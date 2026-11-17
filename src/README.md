@@ -7,9 +7,10 @@ which writes the published text `../texts/ilias.txt`, and `make
 vollmer`, `make baehrens`, `make plessis` and `make lemaire`, which
 write `../texts/6-vollmer/`, `../texts/3-baehrens/`, `../texts/4-plessis/`
 and `../texts/2-lemaire/` once, and `make concordance`, which writes
-`../texts/concordance.md` once.  The files derived from these within
-`../texts/` are built by the scripts there (see
-[../texts/README.md](../texts/README.md)).
+`../texts/concordance.md` once.  The full tables of contents of the four
+edition scans (printed pages and PDF pages) are in [INDEX.md](INDEX.md).
+The files derived from these within `../texts/` are built by the scripts
+there (see [../texts/README.md](../texts/README.md)).
 
 ## Usage
 
