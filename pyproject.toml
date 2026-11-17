@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "beautifulsoup4>=4.15.0",
-    "llm7shi>=0.22.0",
+    "llm7shi>=0.28.1",
     "pillow>=12.3.0",
 ]
 
