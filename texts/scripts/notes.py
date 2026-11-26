@@ -23,7 +23,7 @@ indexes give the own numbers of the editions, converted like the
 labels; Plessis's 873 and 874, numbered in his order, are swapped.
 
 With LANG ("en" or "ja"), the items are read from the translations
-COMMENTARY-LANG.md and the rows from INDEX-LANG.tsv instead, and the
+in ../translations/LANG/ (COMMENTARY.md and INDEX.tsv of each edition) instead, and the
 heading and the explanation are written in that language; the verses,
 and the forms and headwords of the indexes, stay in Latin.
 
@@ -105,7 +105,7 @@ LANGS = {
             "from [concordance.md](concordance.md), the editions' `NNN-ilias.md`, their",
             "`COMMENTARY.md` and `INDEX.tsv`, and rebuilt from them; do not correct",
             "it by hand.",
-            "Translations: [en](notes-en.md), [ja](notes-ja.md).",
+            "Translations: [en](../translations/en/notes.md), [ja](../translations/ja/notes.md).",
             "",
             "- Each verse begins with its number and text in The Latin Library",
             "  (LL); \"79a\", \"79b\" are verses that The Latin Library does not have,",
@@ -134,21 +134,21 @@ LANGS = {
         ],
     },
     "en": {
-        "commentary": "COMMENTARY-en.md",
-        "index": "INDEX-en.tsv",
+        "commentary": "COMMENTARY.md",
+        "index": "INDEX.tsv",
         "testimonia": "Testimonia",
         "marker": "(testimonia)",
         "header": [
             "# Notes",
             "",
-            "English translation of [notes.md](notes.md): the verses of",
-            "the four editions organized in this directory and the items of their",
+            "English translation of [notes.md](../../texts/notes.md): the verses of",
+            "the four editions organized in texts/ and the items of their",
             "commentaries and indexes in English, verse by verse in the order of",
-            "The Latin Library ([ilias.txt](ilias.txt)).  Built by",
-            "`make notes` in this directory ([notes.py](notes.py))",
-            "from [concordance.md](concordance.md), the editions' `ilias.md`, their",
-            "`COMMENTARY-en.md` and `INDEX-en.tsv`, and rebuilt from them; do not",
-            "correct it by hand.",
+            "The Latin Library ([ilias.txt](../../texts/ilias.txt)).  Built by",
+            "`make notes` in texts/ ([notes.py](../../texts/scripts/notes.py))",
+            "from [concordance.md](../../texts/concordance.md), the editions' `NNN-ilias.md`,",
+            "the translations of their `COMMENTARY.md` and `INDEX.tsv` in this directory,",
+            "and rebuilt from them; do not correct it by hand.",
             "",
             "- Each verse begins with its number and text in The Latin Library",
             "  (LL); \"79a\", \"79b\" are verses that The Latin Library does not have,",
@@ -157,7 +157,7 @@ LANGS = {
             "  [3] Baehrens, [4] Plessis and [6] Vollmer, with its own number and text",
             "  of the verse as in the concordance (\"[n]\" a verse the edition",
             "  brackets, \"below\" one Plessis prints below the text, \"—\" none),",
-            "  and the items of its COMMENTARY-en.md on the verse nested under it.",
+            "  and the items of its COMMENTARY.md (in English) on the verse nested under it.",
             "  The verses are in Latin.",
             "- An item keeps its label only where the label is more than the",
             "  number of the verse given above it: a range of verses, whose item",
@@ -165,7 +165,7 @@ LANGS = {
             "  continued from the previous page.  Vollmer's testimonia are marked",
             "  \"(testimonia)\".",
             "- Under [4] Plessis and [6] Vollmer, after the items, the rows of",
-            "  the edition's INDEX-en.tsv that cite the verse, in its order, as",
+            "  the edition's INDEX.tsv (in English) that cite the verse, in its order, as",
             "  \"form (headword; headword in English): description\": the Latin",
             "  form of the word in the verse (\"—\" where the verse does not have",
             "  it), the Latin headword, its English and the description in",
@@ -174,25 +174,25 @@ LANGS = {
             "  first of consecutive ones.  Cross-references, without a verse, are",
             "  left out.",
             "- The texts and the items are quoted as they stand in the files;",
-            "  see each edition's COMMENTARY-en.md and README.md for what is kept",
+            "  see each edition's COMMENTARY.md and README.md for what is kept",
             "  and left out.",
         ],
     },
     "ja": {
-        "commentary": "COMMENTARY-ja.md",
-        "index": "INDEX-ja.tsv",
+        "commentary": "COMMENTARY.md",
+        "index": "INDEX.tsv",
         "testimonia": "証言",
         "marker": "（証言）",
         "header": [
             "# 注記",
             "",
-            "[notes.md](notes.md) の日本語訳。このディレクトリで整理した4つの版の詩行と、各版の注解の項目と索引の日本語訳を、The Latin Library（[ilias.txt](ilias.txt)）の順に詩行ごとに並べる。このディレクトリの `make notes`（[notes.py](notes.py)）が [concordance.md](concordance.md)、各版の `ilias.md`、`COMMENTARY-ja.md` と `INDEX-ja.tsv` から生成し、それらが変わると作り直す。手で修正しないこと。",
+            "[notes.md](../../texts/notes.md) の日本語訳。texts/ で整理した4つの版の詩行と、各版の注解の項目と索引の日本語訳を、The Latin Library（[ilias.txt](../../texts/ilias.txt)）の順に詩行ごとに並べる。texts/ の `make notes`（[notes.py](../../texts/scripts/notes.py)）が [concordance.md](../../texts/concordance.md)、各版の `NNN-ilias.md`、このディレクトリにある `COMMENTARY.md` と `INDEX.tsv` の日本語訳から生成し、それらが変わると作り直す。手で修正しないこと。",
             "",
             "- 各詩行は The Latin Library（LL）の行番号と本文で始まる。「79a」「79b」は The Latin Library にない詩行で、各版でその前にある詩行の後に置く。",
-            "- 続いて各版、[2] Lemaire（ヴェルンスドルフの行番号）、[3] Baehrens、[4] Plessis、[6] Vollmer を箇条書きにし、対照表のとおりにその版の行番号と本文を示す（「[n]」はその版が括弧に入れる詩行、「below」はプレシが本文の下に印刷する詩行、「—」は該当なし）。その下の入れ子にその版の COMMENTARY-ja.md のうち、その詩行の項目を置く。詩行はラテン語のまま。",
+            "- 続いて各版、[2] Lemaire（ヴェルンスドルフの行番号）、[3] Baehrens、[4] Plessis、[6] Vollmer を箇条書きにし、対照表のとおりにその版の行番号と本文を示す（「[n]」はその版が括弧に入れる詩行、「below」はプレシが本文の下に印刷する詩行、「—」は該当なし）。その下の入れ子にその版の COMMENTARY.md（日本語訳）のうち、その詩行の項目を置く。詩行はラテン語のまま。",
             "- 項目のラベルは、上に示した詩行の番号以上の情報がある場合に限って残す。すなわち詩行の範囲（項目はその最初の詩行に置く）と、前の頁から続く Lemaire の注「(cont.)」である。フォルマーの証言には「（証言）」と記す。",
-            "- [4] Plessis と [6] Vollmer では、項目の後にその版の INDEX-ja.tsv のうちその詩行を挙げる行を、表の順に「語形 (見出し語; 見出し語の日本語): 説明」の形で置く。語形はその詩行にあるラテン語の形（詩行にない場合は「—」）、見出し語はラテン語、説明は日本語訳。詩行の範囲を挙げる行はその最初の詩行に、複数の詩行を挙げる行はそれぞれの詩行に置く。ただし連続する詩行では最初の詩行だけに置く。詩行のない相互参照は省く。",
-            "- 本文と項目は各ファイルにあるとおりに引く。何を残し何を省いたかは各版の COMMENTARY-ja.md と README.md を参照。",
+            "- [4] Plessis と [6] Vollmer では、項目の後にその版の INDEX.tsv（日本語訳）のうちその詩行を挙げる行を、表の順に「語形 (見出し語; 見出し語の日本語): 説明」の形で置く。語形はその詩行にあるラテン語の形（詩行にない場合は「—」）、見出し語はラテン語、説明は日本語訳。詩行の範囲を挙げる行はその最初の詩行に、複数の詩行を挙げる行はそれぞれの詩行に置く。ただし連続する詩行では最初の詩行だけに置く。詩行のない相互参照は省く。",
+            "- 本文と項目は各ファイルにあるとおりに引く。何を残し何を省いたかは各版の COMMENTARY.md と README.md を参照。",
         ],
     },
 }
@@ -278,7 +278,11 @@ def last_labels(path: Path) -> dict[str, str]:
 
 def main() -> None:
     texts, output = Path(sys.argv[1]), Path(sys.argv[2])
-    lang = LANGS[sys.argv[3] if len(sys.argv) > 3 else ""]
+    code = sys.argv[3] if len(sys.argv) > 3 else ""
+    lang = LANGS[code]
+    # the commentaries and indexes: the Latin ones here, the translations
+    # in ../translations/LANG/
+    notes_dir = texts.resolve().parent / "translations" / code if code else texts
     ll = read_ll(texts / "ilias.txt")
     rows = read_concordance(texts / "concordance.md")
 
@@ -312,7 +316,7 @@ def main() -> None:
     # The commentary items per row and edition.
     notes: list[dict[int, list[str]]] = [{} for _ in rows]
     for num, d, col in EDITIONS:
-        items = read_commentary(texts / d / lang["commentary"])
+        items = read_commentary(notes_dir / d / lang["commentary"])
         cont = last_labels(ilias(texts, d)) if num == 2 else {}
         pages = list(cont)
         for page, section, label, text in items:
@@ -341,7 +345,7 @@ def main() -> None:
 
     # The rows of the indexes per row and edition, after the items.
     for num, d in INDEXED.items():
-        for head, trans, desc, places in read_index(texts / d / lang["index"]):
+        for head, trans, desc, places in read_index(notes_dir / d / lang["index"]):
             for verse, form in places:
                 own = OWN.get((num, verse), verse).replace("bis", " bis")
                 i = own_row.get((num, own))

@@ -4,6 +4,7 @@ help: ## Show this help
 
 EDITIONS = 2-lemaire 3-baehrens 4-plessis 6-vollmer
 INDEXED = 4-plessis 6-vollmer
+TR = ../translations
 
 join: $(foreach d,$(EDITIONS),$(d)/INDEX.md) ## Join the page files in ../ocr into the section files of the editions
 
@@ -14,7 +15,7 @@ $(foreach d,$(EDITIONS),$(eval $(d)/INDEX.md: scripts/join.py $(wildcard ../ocr/
 %/INDEX.md:
 	uv run python scripts/join.py $*
 
-notes: notes.md notes-en.md notes-ja.md ## Put the verses, commentaries and indexes side by side (notes.md, -en, -ja)
+notes: notes.md $(TR)/en/notes.md $(TR)/ja/notes.md ## Put the verses, commentaries and indexes side by side (notes.md and its translations)
 
 iliad: iliad.md ## List the lines of the Iliad in Vollmer's margin (iliad.md)
 
@@ -24,7 +25,7 @@ COMMENTARIES = $(foreach d,$(EDITIONS),$(d)/INDEX.md $(d)/COMMENTARY.md)
 notes.md: scripts/notes.py ilias.txt concordance.md $(COMMENTARIES) $(foreach d,$(INDEXED),$(d)/INDEX.tsv)
 	uv run python scripts/notes.py . $@
 
-notes-%.md: scripts/notes.py ilias.txt concordance.md $(COMMENTARIES) $(foreach d,$(EDITIONS),$(d)/COMMENTARY-%.md) $(foreach d,$(INDEXED),$(d)/INDEX-%.tsv)
+$(TR)/%/notes.md: scripts/notes.py ilias.txt concordance.md $(COMMENTARIES) $(foreach d,$(EDITIONS),$(TR)/%/$(d)/COMMENTARY.md) $(foreach d,$(INDEXED),$(TR)/%/$(d)/INDEX.tsv)
 	uv run python scripts/notes.py . $@ $*
 
 # Derived from Vollmer's text and never corrected by hand.

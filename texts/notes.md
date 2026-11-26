@@ -7,7 +7,7 @@ of The Latin Library ([ilias.txt](ilias.txt)).  Built by
 from [concordance.md](concordance.md), the editions' `NNN-ilias.md`, their
 `COMMENTARY.md` and `INDEX.tsv`, and rebuilt from them; do not correct
 it by hand.
-Translations: [en](notes-en.md), [ja](notes-ja.md).
+Translations: [en](../translations/en/notes.md), [ja](../translations/ja/notes.md).
 
 - Each verse begins with its number and text in The Latin Library
   (LL); "79a", "79b" are verses that The Latin Library does not have,

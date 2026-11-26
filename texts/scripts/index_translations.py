@@ -1,9 +1,10 @@
-"""Draft INDEX-en.tsv and INDEX-ja.tsv from the translations of an index.
+"""Draft the translations of INDEX.tsv from the translations of an index.
 
 Usage: python index_translations.py DIR
 
-DIR is 4-plessis or 6-vollmer.  Reads DIR/INDEX.tsv, DIR/index.md and
-its translations DIR/index-{en,ja}.md, and writes DIR/INDEX-{en,ja}.tsv
+DIR is texts/4-plessis or texts/6-vollmer.  Reads DIR/INDEX.tsv, DIR/NNN-index.md
+and its translations ../translations/{en,ja}/DIR/NNN-index.md, and writes
+../translations/{en,ja}/DIR/INDEX.tsv
 with the rows, headword, verse and form of INDEX.tsv and the
 description cut from the translation.
 
@@ -51,7 +52,7 @@ def read_pages(path):
     pages = []
     page = None
     for line in Path(path).read_text(encoding="utf-8").splitlines():
-        if line.startswith("## p."):
+        if line.startswith("<!-- p."):
             page = line
         if line.startswith("- "):
             pages.append(page)
@@ -225,10 +226,12 @@ def main():
     plessis = "plessis" in d.name
     rows = [l.split("\t") for l in
             (d / "INDEX.tsv").read_text(encoding="utf-8").splitlines()[1:]]
-    lat = entries(d / "index.md")
-    tr = {lang: entries(d / f"index-{lang}.md") for lang in ("en", "ja")}
+    index = next(d.glob("[0-9][0-9][0-9]-index.md")).name
+    trans = {lang: d.parent.parent / "translations" / lang / d.name for lang in ("en", "ja")}
+    lat = entries(d / index)
+    tr = {lang: entries(trans[lang] / index) for lang in ("en", "ja")}
     assert all(len(t) == len(lat) for t in tr.values())
-    pages = read_pages(d / "index.md")
+    pages = read_pages(d / index)
     groups = []
     for i, t in enumerate(lat):
         if t.startswith("*denotat"):
@@ -300,7 +303,7 @@ def main():
         for r, s in zip(rows, out[lang]):
             lines.append("\t".join([r[0], heads[lang].get(r[0], "")]
                                     + r[1:3] + [s]))
-        (d / f"INDEX-{lang}.tsv").write_text("\n".join(lines) + "\n",
+        (trans[lang] / "INDEX.tsv").write_text("\n".join(lines) + "\n",
                                              encoding="utf-8")
     print("\n".join(report), file=sys.stderr)
 
