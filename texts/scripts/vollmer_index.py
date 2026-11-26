@@ -1,6 +1,6 @@
 """Draft INDEX.tsv from Vollmer's index of names.
 
-Usage: python index.py index.md ilias.md > INDEX.tsv
+Usage: python vollmer_index.py 003-index.md 002-ilias.md > INDEX.tsv
 
 Each entry of index.md is split into the places it cites: a phrase
 followed by one or more verse numbers ("magnus -es 860. 995").  A

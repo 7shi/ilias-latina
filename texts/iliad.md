@@ -1,10 +1,10 @@
 # *Iliad*
 
 The lines of the *Iliad* that Vollmer prints in the left margin of his
-text ([6-vollmer/ilias.md](6-vollmer/ilias.md)), verse by verse in his
+text ([6-vollmer/002-ilias.md](6-vollmer/002-ilias.md)), verse by verse in his
 order under the books of The Latin Library ([ilias.txt](ilias.txt));
 a verse he moves stays in his order (790 after 794, in book 15).
-Built by `make iliad` in this directory ([iliad.py](iliad.py)) from
+Built by `make iliad` in this directory ([iliad.py](scripts/iliad.py)) from
 these two files, and rebuilt from them; do not correct it by hand.
 
 - Vollmer gives the lines of the *Iliad* that the epitomator

@@ -1,6 +1,6 @@
 """Draft INDEX.tsv from Plessis's index of names and subjects.
 
-Usage: python index.py index.md INDEX.tsv
+Usage: python plessis_index.py 004-index.md INDEX.tsv
 
 Reads the index (index.md, one entry per line) and writes a row for
 each place it cites: the headword, the verse and the description.
@@ -36,7 +36,7 @@ def read_items(src):
     items = []
     page_break = False
     for line in src.splitlines():
-        if line.startswith("## p."):
+        if line.startswith("<!-- p."):
             page_break = True
         if not line.startswith("- "):
             continue

@@ -1,6 +1,6 @@
 """Add the form in the verse to INDEX.tsv as its third column.
 
-Usage: python index_forms.py ilias.md INDEX.tsv
+Usage: python plessis_index_forms.py 003-ilias.md INDEX.tsv
 
 For each row with a verse, looks in Plessis's text of that verse
 (ilias.md) for the word that the row cites, by matching the first

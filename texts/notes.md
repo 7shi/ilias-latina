@@ -3,8 +3,8 @@
 The verses of the four editions organized in this directory and the
 items of their commentaries and indexes, verse by verse in the order
 of The Latin Library ([ilias.txt](ilias.txt)).  Built by
-`make notes` in this directory ([notes.py](notes.py))
-from [concordance.md](concordance.md), the editions' `ilias.md`, their
+`make notes` in this directory ([notes.py](scripts/notes.py))
+from [concordance.md](concordance.md), the editions' `NNN-ilias.md`, their
 `COMMENTARY.md` and `INDEX.tsv`, and rebuilt from them; do not correct
 it by hand.
 Translations: [en](notes-en.md), [ja](notes-ja.md).

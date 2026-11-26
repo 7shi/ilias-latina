@@ -22,13 +22,13 @@ all: ../tmp/ilias.txt ## Download the Latin text and extract numbered verses
 
 text: ../texts/ilias.txt ## Add the book headings to the Latin text (texts/ilias.txt)
 
-vollmer: ../texts/6-vollmer/ilias.md ## Extract Vollmer's edition once (texts/6-vollmer)
+vollmer: ../tmp/6-vollmer/ilias.md ## Extract Vollmer's edition from the scan for reference (../tmp/6-vollmer)
 
-baehrens: ../texts/3-baehrens/ilias.md ## Extract Baehrens's edition once (texts/3-baehrens)
+baehrens: ../tmp/3-baehrens/ilias.md ## Extract Baehrens's edition from the scan for reference (../tmp/3-baehrens)
 
-plessis: ../texts/4-plessis/ilias.md ## Extract Plessis's edition once (texts/4-plessis)
+plessis: ../tmp/4-plessis/ilias.md ## Extract Plessis's edition from the scan for reference (../tmp/4-plessis)
 
-lemaire: ../texts/2-lemaire/ilias.md ## Extract Lemaire's edition once (texts/2-lemaire)
+lemaire: ../tmp/2-lemaire/ilias.md ## Extract Lemaire's edition from the scan for reference (../tmp/2-lemaire)
 
 concordance: ../texts/concordance.md ## Build the verse concordance once (texts/concordance.md)
 
@@ -64,39 +64,41 @@ greek: ../tmp/greek.md ## Put the Greek lines beside the verses, for translating
 	mkdir -p ../tmp
 	curl -fsSL -o $@ $(ARCHIVE)/$(VOLLMER)/$(VOLLMER).pdf
 
-# Generated once and then corrected by hand, so it is never rebuilt
-# automatically (order-only prerequisites).
-../texts/6-vollmer/ilias.md: | ../tmp/6-$(VOLLMER).pdf ../tmp/ilias.txt
-	mkdir -p ../texts/6-vollmer
-	uv run python scripts/vollmer.py ../tmp/6-$(VOLLMER).pdf ../tmp/ilias.txt ../texts/6-vollmer
+# These extracted the editions once into texts/; the page files split from
+# them (../ocr/EDITION/NNN.txt) have been corrected since and are now the
+# source of ../texts/EDITION/ (texts/scripts/join.py), so the extraction
+# writes to ../tmp/EDITION/ for reference only (order-only prerequisites).
+../tmp/6-vollmer/ilias.md: | ../tmp/6-$(VOLLMER).pdf ../tmp/ilias.txt
+	mkdir -p ../tmp/6-vollmer
+	uv run python scripts/vollmer.py ../tmp/6-$(VOLLMER).pdf ../tmp/ilias.txt ../tmp/6-vollmer
 
 ../tmp/3-$(BAEHRENS).pdf:
 	mkdir -p ../tmp
 	curl -fsSL -o $@ $(ARCHIVE)/$(BAEHRENS)/$(BAEHRENS).pdf
 
-../texts/3-baehrens/ilias.md: | ../tmp/3-$(BAEHRENS).pdf ../tmp/ilias.txt
-	mkdir -p ../texts/3-baehrens
-	uv run python scripts/baehrens.py ../tmp/3-$(BAEHRENS).pdf ../tmp/ilias.txt ../texts/3-baehrens
+../tmp/3-baehrens/ilias.md: | ../tmp/3-$(BAEHRENS).pdf ../tmp/ilias.txt
+	mkdir -p ../tmp/3-baehrens
+	uv run python scripts/baehrens.py ../tmp/3-$(BAEHRENS).pdf ../tmp/ilias.txt ../tmp/3-baehrens
 
 ../tmp/4-$(PLESSIS).pdf:
 	mkdir -p ../tmp
 	curl -fsSL -o $@ $(ARCHIVE)/$(PLESSIS)/$(PLESSIS).pdf
 
-../texts/4-plessis/ilias.md: | ../tmp/4-$(PLESSIS).pdf ../tmp/ilias.txt
-	mkdir -p ../texts/4-plessis
-	uv run python scripts/plessis.py ../tmp/4-$(PLESSIS).pdf ../tmp/ilias.txt ../texts/4-plessis
+../tmp/4-plessis/ilias.md: | ../tmp/4-$(PLESSIS).pdf ../tmp/ilias.txt
+	mkdir -p ../tmp/4-plessis
+	uv run python scripts/plessis.py ../tmp/4-$(PLESSIS).pdf ../tmp/ilias.txt ../tmp/4-plessis
 
 # The PDF of this scan has no text layer, so the OCR is read from the hOCR.
 ../tmp/2-$(LEMAIRE)_hocr.html:
 	mkdir -p ../tmp
 	curl -fsSL -o $@ $(ARCHIVE)/$(LEMAIRE)/$(LEMAIRE)_hocr.html
 
-../texts/2-lemaire/ilias.md: | ../tmp/2-$(LEMAIRE)_hocr.html ../tmp/ilias.txt
-	mkdir -p ../texts/2-lemaire
-	uv run python scripts/lemaire.py ../tmp/2-$(LEMAIRE)_hocr.html ../tmp/ilias.txt ../texts/2-lemaire
+../tmp/2-lemaire/ilias.md: | ../tmp/2-$(LEMAIRE)_hocr.html ../tmp/ilias.txt
+	mkdir -p ../tmp/2-lemaire
+	uv run python scripts/lemaire.py ../tmp/2-$(LEMAIRE)_hocr.html ../tmp/ilias.txt ../tmp/2-lemaire
 
-# Built from the texts above, then corrected by hand like them.
-../texts/concordance.md: | ../texts/6-vollmer/ilias.md ../texts/3-baehrens/ilias.md ../texts/4-plessis/ilias.md ../texts/2-lemaire/ilias.md
+# Built from the texts, then corrected by hand.
+../texts/concordance.md:
 	mkdir -p ../tmp
 	uv run python scripts/concordance.py ../texts $@ ../tmp/concordance_check.txt
 

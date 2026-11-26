@@ -5,7 +5,7 @@ Usage: python notes.py TEXTS_DIR OUTPUT.md [LANG]
 For each row of the verse concordance (TEXTS_DIR/concordance.md), in
 the order of The Latin Library, writes the verse of The Latin Library
 (TEXTS_DIR/ilias.txt) and then, for each edition, its own number and
-text of the verse (from its ilias.md) as an item of a list, with the
+text of the verse (from its NNN-ilias.md) as an item of a list, with the
 items of its COMMENTARY.md on that verse nested under it.
 
 A commentary item is placed at the verse of its label; a label for a
@@ -48,11 +48,12 @@ EDITIONS = [
 INDEXED = {4: "4-plessis", 6: "6-vollmer"}
 
 # Plessis numbers 873 and 874 in his order, the other way round from
-# The Latin Library, by which his ilias.md and the concordance number
+# The Latin Library, by which his 003-ilias.md and the concordance number
 # them (4-plessis/README.md).
 OWN = {(4, "873"): "874", (4, "874"): "873"}
 
 CELL = re.compile(r"(?<!\\)\|")
+PAGE = re.compile(r"<!-- p\. (\S+) \(\d+\) -->$")
 ENTRY = re.compile(r"(?P<own>.*?)(?P<below> below)? ?\(p\. (?P<page>[^)]+)\)$")
 
 
@@ -100,8 +101,8 @@ LANGS = {
             "The verses of the four editions organized in this directory and the",
             "items of their commentaries and indexes, verse by verse in the order",
             "of The Latin Library ([ilias.txt](ilias.txt)).  Built by",
-            "`make notes` in this directory ([notes.py](notes.py))",
-            "from [concordance.md](concordance.md), the editions' `ilias.md`, their",
+            "`make notes` in this directory ([notes.py](scripts/notes.py))",
+            "from [concordance.md](concordance.md), the editions' `NNN-ilias.md`, their",
             "`COMMENTARY.md` and `INDEX.tsv`, and rebuilt from them; do not correct",
             "it by hand.",
             "Translations: [en](notes-en.md), [ja](notes-ja.md).",
@@ -196,11 +197,16 @@ LANGS = {
     },
 }
 
+def ilias(texts: Path, d: str) -> Path:
+    """The section file of the text of an edition (NNN-ilias.md)."""
+    return next((texts / d).glob("[0-9][0-9][0-9]-ilias.md"))
+
+
 def read_verses(path: Path) -> dict[tuple, list[str]]:
     """Map (LL verse or None, page, below) to the texts, in order."""
     out, page, section, header = {}, "", "", []
     for line in path.read_text().splitlines():
-        if m := re.match(r"## p\. (\S+)", line):
+        if m := PAGE.match(line):
             page, section, header = m[1], "text", []
         elif line.startswith("### "):
             section, header = line[4:], []
@@ -255,11 +261,11 @@ def read_index(path: Path) -> list[tuple[str, str, str, list[tuple[str, str]]]]:
 
 
 def last_labels(path: Path) -> dict[str, str]:
-    """Map each page of Lemaire's ilias.md to the last note label before
+    """Map each page of Lemaire's 003-ilias.md to the last note label before
     the end of it, for the notes continued on the next page."""
     out, page, last, notes = {}, "", "", False
     for line in path.read_text().splitlines():
-        if m := re.match(r"## p\. (\S+)", line):
+        if m := PAGE.match(line):
             page, notes = m[1], False
         elif line.startswith("### "):
             notes = line == "### Notes"
@@ -281,7 +287,7 @@ def main() -> None:
     own_row: dict[tuple[int, str], int] = {}
     ll_row: dict[int, int] = {}
     for num, d, col in EDITIONS:
-        verses = read_verses(texts / d / "ilias.md")
+        verses = read_verses(ilias(texts, d))
         for i, (_, row) in enumerate(rows):
             verse = None if row["LL"] == "—" else int(row["LL"])
             if verse is not None:
@@ -293,7 +299,7 @@ def main() -> None:
                     own = m["own"].strip()
                     key = (verse, m["page"], bool(m["below"]))
                     if not verses.get(key):
-                        # A verse that ilias.md does not number ("863 bis").
+                        # A verse that NNN-ilias.md does not number ("863 bis").
                         key = (None,) + key[1:]
                     text = verses[key].pop(0) if verses.get(key) else ""
                     label = own + (" below" if m["below"] else "")
@@ -307,7 +313,7 @@ def main() -> None:
     notes: list[dict[int, list[str]]] = [{} for _ in rows]
     for num, d, col in EDITIONS:
         items = read_commentary(texts / d / lang["commentary"])
-        cont = last_labels(texts / d / "ilias.md") if num == 2 else {}
+        cont = last_labels(ilias(texts, d)) if num == 2 else {}
         pages = list(cont)
         for page, section, label, text in items:
             if num == 2:

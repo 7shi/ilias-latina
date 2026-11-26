@@ -2,7 +2,7 @@
 
 Usage: python iliad.py TEXTS_DIR OUTPUT.md
 
-Reads the Margin column of Vollmer's text (TEXTS_DIR/6-vollmer/ilias.md)
+Reads the Margin column of Vollmer's text (TEXTS_DIR/6-vollmer/002-ilias.md)
 and writes, for each verse with a line of the *Iliad* or a dash in the
 margin, its number in The Latin Library, the margin as printed, the
 lines as book.line and Vollmer's text of the verse, under the book
@@ -24,10 +24,10 @@ HEADER = [
     "# *Iliad*",
     "",
     "The lines of the *Iliad* that Vollmer prints in the left margin of his",
-    "text ([6-vollmer/ilias.md](6-vollmer/ilias.md)), verse by verse in his",
+    "text ([6-vollmer/002-ilias.md](6-vollmer/002-ilias.md)), verse by verse in his",
     "order under the books of The Latin Library ([ilias.txt](ilias.txt));",
     "a verse he moves stays in his order (790 after 794, in book 15).",
-    "Built by `make iliad` in this directory ([iliad.py](iliad.py)) from",
+    "Built by `make iliad` in this directory ([iliad.py](scripts/iliad.py)) from",
     "these two files, and rebuilt from them; do not correct it by hand.",
     "",
     "- Vollmer gives the lines of the *Iliad* that the epitomator",
@@ -94,8 +94,8 @@ def main() -> None:
     ll_book = greek = 0
     header: list[str] = []
     section = ""
-    for line in (texts / "6-vollmer" / "ilias.md").read_text().splitlines():
-        if line.startswith("## p. "):
+    for line in (texts / "6-vollmer" / "002-ilias.md").read_text().splitlines():
+        if line.startswith("<!-- p. "):
             section, header = "text", []
         elif line.startswith("### "):
             section, header = line[4:], []
