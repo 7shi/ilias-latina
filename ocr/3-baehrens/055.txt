@@ -1,0 +1,37 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 884 | 884 | Stamina compositum mundi resonantia motum. |  |  |
+| 885 | 885 | Rura colunt alii, sulcant grauia arua iuuenci | 885 |  |
+| 886 | 886 | Maturasque metit robustus messor aristas |  |  |
+| 887 | 887 | Et gaudet pressis inmundus uinitor uuis; |  |  |
+| 888 | 888 | Tondent prata greges, pendent in rupe capellae. |  |  |
+| 889 | 889 | Haec inter mediis stabat Mars aureus armis, |  |  |
+| 890 | 890 | Post quem diua potens belli; circaque sedebant | 890 |  |
+| 891 | 891 | Sanguineis maestae Clotho Lachesisque quasillis. |  |  |
+| 892 | 892 | Talibus ornatus donis Thetideius heros |  | XVIIII |
+| 893 | 893 | In medias acies inmani turbine fertur, |  |  |
+| 894 | 894 | Cui uires praebet cum casta Pallade Iuno |  |  |
+| 895 | 895 | Dantque animos iuueni; contra Cythereius heros | 895 |  |
+| 896 | 896 | Occurrit feruens; sed enim non uiribus aequis, |  |  |
+| 897 | 897 | Aeacidae nec erat conpar; tamen ira coegit |  |  |
+| 898 | 898 | Conferre inuictis iuuenem cum uiribus arma. |  |  |
+| 899 | 899 | Quem nisi seruasset magnarum rector aquarum, |  |  |
+| 900 | 900 | Ut profugus laetis Troiam repararet in aruis | 900 |  |
+
+### Apparatus
+
+- **884** Stamina compositum scripsi: Carmina 0, tum componunt EFGV componit LMN Carm. compositum Wakkerus | mota E motu FV motus G (de L non constat); totum uersum spurium habet L. Muellerus
+- **887** uinitor inmundus E, corr. m. 1
+- **888** pendentque Gesta Bereng.
+- **post 888** lacunam statuit L. Muellerus
+- **889** mediis 0, nisi quod me≡us (di supra ras., et mediis infra lin.) E: medius uulgo
+- **890** Post quem E: Quem FMNV, om. G (de L non constat) | diua potens belli scripsi: diua potens (poesis m. 2 suprascr.) reliquę E diua poesis reliqu(a)e FMNV (cum glossa atropos ad diua MN) Diua potens atropos circa reliquęq; G (L euanidus) | circa (q; add. m. 2) E | sedebat MN
+- **891** cloto EGMN glotho L | quasillis scripsi: capillis 0 cucullis Hauptius | post 891 addit G Cloto colum baiolat. lachesis trahit. atropos occat.
+- **XIX** EL XVIII F, om. ceteri
+- **892** donis] armis E | thetideis E thetideus LV t(h)idideus FMN
+- **894** Qui L | cum casta 0: casta cum (transp. m. 2) E
+- **895** que om. FGLV | contra EV: huic contra LMN (E m. 2) huic F huic (in hunc corr.) tunc G
+- **896** Occurrit feruens scripsi: Concurrit (0 supra Con m. 2) forte E Occurritq; uiro ceteri (uiros L) | sed enim non E et enim non L: sed non cum ceteri (E m. 2)
+- **897** erat compar Spondanus: corpus erat 0 (opus V, corr. mg.)
+- **899** ni GV
+- **900** Nec (ut suprascr. m. 2) E Et L | profugus

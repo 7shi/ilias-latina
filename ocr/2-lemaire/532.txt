@@ -1,0 +1,25 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 69 | 69 | Et prope consumptae vires redduntur Achivis. |  |
+| 70 | 70 | Non tamen Atridae Chryseidis excidit ardor : | 70 |
+| 71 | 71 | Moeret , et amissos deceptus luget amores. |  |
+| 72 | 72 | Mox rapta magnum Briseide privat Achillem , |  |
+| 73 | 73 | Solaturque suos alienis ignibus ignes. |  |
+| 74 | 74 | At ferus Aeacides nudato protinus ense |  |
+| 75 | 75 | Tendit in Atriden , cui , ni sibi reddat honestae | 75 |
+| 76 | 76 | Munera militiae , letum crudele minatur. |  |
+| 77 | 77 | Nec minus ille parat contra defendere sese, |  |
+| 78 | 78 | Et nisi casta manu Pallas tenuisset Achillem, |  |
+| 79 | 79 | Turpem caecus amor famam liquisset in aevum |  |
+| 80 | 80 | Gentibus Argolicis : contentus voce minisque , | 80 |
+
+### Notes
+
+- **69** Et prope consumptae. Hunc versum in contextu omittit G. 1, sed in margine notatur, hunc in aliis exemplaribus addi.
+- **70** Non tamen Atridi G. 1.
+- **73** Ignibus ignes, ut Ovid. Trist. IV, 3, 65, « compescuit ignibus ignes ». Pari sententia Val. Flaccus, II, 151, ex emendatione Heinsii: « Attamen hos aliis forsan solabere casus Tu thalamis ». Quintilianus, Declam. II, 3: « Hoc juveni fuit consilium, ut pater, cui matrimonium filiumque abstulerat incendium, residua senectutis alia solaretur uxore ».
+- **75** Et ni sibi reddat: sic Basil. quod ni sibi G. 1. qui ni sibi A. et L. et hoc postremum praetuli. — Sed ego et hanc lectionem in melius immutavi, et scripsi, cui. Ed.
+- **76** Munera militiae. Rectius praemia dixisset: nam intelligit Briseidem, quae in praemium belli, quasi praeda et spolium, cesserat Achilli.
+- **78** Et nisi casta manu. Auctor Epitomes ordinem et narrationem rerum paullum mutat ab Homero observatam. Homerus Achillem narrat ensem voluisse stringere in Agamemnonem, et a Minerva cohibitum esse, antequam Briseis Achilli auferretur. Noster de ea contentione, quasi post ablatam Briseidem facta, loquitur.
+- **79** Turpem caecus amor famam. Non hoc ad mentem Homeri, et ad mores priscorum heroum dictum videtur qui sibi minime turpe putarunt furore amoris propter puellam in arma agi. Sed videtur rationem ejus dicti e verbis Achillis, v. 298, petiisse, quibus adfirmat, scilicet monitus a Pallade, se quidem caussa puellae non pugnaturum manibus: Χερσὶ μὲν οὔτι ἔγωγε μαχήσομαι εἵνεκα κούρης.
+- **80** Gentibus Argolicis. G. 2 Fontibus Argolicis, mendose. — Vulgatae edd. Bas. et Spond. legunt contempta voce; cod. A. et ed. L. habet contemptus nempe Achilles. Unde lego contentus voce minisque, h. e. Achilles contentus voce, conviciis et minis decertasse cum Agamemnone, non manibus et ferro (hoc enim ei praeceperat Minerva), ultionem injuriae sibi illatae petit a matre.

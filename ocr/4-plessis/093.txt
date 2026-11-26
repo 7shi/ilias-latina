@@ -1,0 +1,38 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 355 | Bellum ingens oritur, multumque utrimque cruoris | 355 |
+| 356 | Funditur et totis sternuntur corpora campis ; |  |
+| 357 | Inque vicem Troumque cadunt Danaumque catervae. |  |
+| 358 | Nec requies datur ulla viris; sonat undique Mavors, |  |
+| 359 | Telorumque volat cunctis e partibus imber. |  |
+| 360 | Occidit Antilochi rigido demissus ad umbras | 360 |
+| 361 | Ense Thalysiades optataque lumina linquit. |  |
+| 362 | Inde manu forti Grajorum terga prementem |  |
+| 363 | Occupat Anthemione satum Telamonius Ajax |  |
+| 364 | Et praedurato transfigit pectora telo : |  |
+| 365 | Purpuream vomit ille animam, sua sanguine multo | 365 |
+| 366 | Arma rigat moriens. Tum magnis Antiphus hastam |  |
+| 367 | Viribus adversum conisus corpore toto |  |
+| 368 | Torquet in Ajacem : telumque erravit ab hoste |  |
+
+### Codices
+
+- **355** cruoris utrimque Y utrumque cruoris ELGMB uirumque cr. F V X A I uixque cr. R hinc illincque cr. Gesta Bereng.
+- **358** mauors in bellum corr. E.
+- **359** ex cunctis MN cunctis ex A cunctisque R || uolat — imber Y (Cf. Aen. XII, 284) uolant — imbres ceteri.
+- **360** omis. L BF V habcnt in mary. E m 1 R rigido] Stygias Y || demissus R dimissus Y demersus M X dimersus E diuisus A || ad E A in M X.
+- **361** omis. B habet in marg. R tlialestiades A (— dis m 2 E) talestiade 5 R talesiades MX cadit sitades (cadit s in ras. m 2) L thales ita des F Y.
+- **362** premuntur A.
+- **363** amphione EMXB amphibione FV amphy ^= one L.
+- **364** tranfigit Y transfixit ceteri ]| corpora M X || ferro R B.
+- **365** cum sanguine mixtam omnes.
+- **366** Ora rigat omncs || tunc FYRA cum S || magnis] maximus E II 3 >7 aduersam E F Y M X A || conatus omnes II pectore E m 2 A (pectore et corpore simul ponit Y).
+
+### Notes
+
+- **360** demersus in veter. edit. demersus ad Baehrens.
+- **361** Thalysiades Bondam (Iliad. IV, 458).
+- **363** Anthemione Bondam (ibid., 473).
+- **365-366** Locum aperte corruptum, ut potui, emendavi; post 365 unum versum periisse suspicatur Havet.
+- **367** conisus Wernsdorf corr. ex Aen. V, 642 et X, 127.
+- **368** telum derravit Baehrens.

@@ -1,0 +1,32 @@
+Book heading: VIII.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 650 | Ut nitidum Titan radiis patefecerat orbem, | 650 |
+| 651 | Convocat in coetum superos Jovis et monet omnes, |  |
+| 652 | Ne contra sua dicta velint contendere divi. |  |
+| 653 | Ipse per aethereas caeli delabitur auras |  |
+| 654 | Umbrosisque simul consedit montibus Idae; |  |
+| 655 | Inde acies videt Iliacas dextraque potenti | 655 |
+| 656 | Sustinet auratas aequato pondere lances |  |
+| 657 | Fataque dura Phrygum casusque expendit Achivum |  |
+| 658 | Et Grajum clades gravibus praeponderat armis. |  |
+| 659 | Interea Danaos, ingenti concitus ira, |  |
+| 660 | Priamides agit et gradiens supereminet omnes, | 660 |
+
+### Codices
+
+- **(cont.)** Lib. VIII fere omnes; omis. G M X.
+- **650** Et E corr. w2 L || nitidis radiis titan MN.
+- **651** omnes L cx corr. orbem G armis ceteri.
+- **652** dicta] iura S.
+- **653** dilabitur A Y || horas Y.
+- **655** Unde B I = nde G (Turn uidet acies Y).
+- **657** expendet E corr. m2 expandit S.
+- **659** conditus Y.
+- **660** gradiens supereminet omnes] totis grauis imminet armis fere omnes (grais MN) totis supereminet armis S totis imminet armis Y.
+
+### Notes
+
+- **658** armis] ulnis Schenkl.
+- **660** gradiens supereminet omnes ego (Cf. Aeneid. I, 501) totis gravis imminet armis vulgo [armis capiendum videtur de umeris... Totis armis Samtenius accipiebat pro « toti exercitui » KOOTEN] Sed voces gravis et armis e v. 658 huc irrupisse parum dubito. — totis gravis imminet arvis Baehrens.

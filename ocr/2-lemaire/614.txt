@@ -1,0 +1,25 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 1011 | 1016 | Caestibus adversis cunctos superavit Epeus , |  |
+| 1012 | 1017 | Et disco fortis Polypoetes depulit omnes , |  |
+| 1013 | 1018 | Merionesque arcu : tandem certamine misso |  |
+| 1014 | 1019 | In sua castra redit turbis comitatus Achilles. |  |
+| 1015 | 1020 | XXIV. Flent miseri amissum Phryges Hectora, totaque moesto | 1020 |
+| 1016 | 1021 | Troja sonat planctu; fundit miseranda querelas  |  |
+| 1017 | 1022 | Infelix Hecube, saevisque arat unguibus ora, |  |
+| 1018 | 1023 | Andromacheque suas scindit de pectore vestes, |  |
+| 1019 | 1024 | Heu! tanto spoliata viroruit omnis in uno |  |
+| 1020 | 1025 | Hectore caussa Phrygum, cecidit defessa senectus | 1025 |
+| 1021 | 1026 | Adflicti miseranda patris, quem nec sua conjux |  |
+| 1022 | 1027 | Turbaque natorum , nec magni gloria regni |  |
+
+### Notes
+
+- **(cont.)** que ferocem Merionem superat »; quum Helmst. Tytides tirsim, G. 1 thirsim, et G. 2 tirsum. Corruptae huic voci nomen proprium non subest, nam sequitur Merionem. Agitur de certamine equorum, quo Diomedes vicit Merionem, qui hic absurde dicitur pedibus ferox, vel velox, ut in Lips. legitur. Ego sic statuo legendum: « Tydides circi cursu pedibusque ferorum Merionem superat ». — Circum de hippodromis poni a poetis monet Schraderus, Emend. cap. 8, p. 160. Ed. — Ferorum dixit pro equorum, exemplo Virgilii, Aen. II, 51, V, 818; Manilii lib. V, 76, ubi de ipso auriga circi: « Aut quum laxato fregerunt cardine claustra, Exagitare feros, pronumque anteire volantes »: adde Petronii cap. 89, in Trojae halosi, v. 12, et Ausonii, qui Diomedis feros, i. e. equos dicit Epist. 24, 17. Sic emendatum, quamvis e sola conjectura, versum in contexto posui, ut posset intelligi.
+- **1016 (LL 1011)** Superavit Epeus: sic emendarunt Dorpius et Dussenius, et sic Homerus docet, Iliad. XXIII, 665. In vulgatis et scriptis est Ephoebus, Ephebus, Ephemus.
+- **1017 (LL 1012)** Fortis Polypoetes: sic scribendum ex Homero, Iliad. XXIII, 836. Editi habent Poliboetes. G. 1 et L. forti Polibetes.
+- **1020 (LL 1015)** Troes Hectora pro Phryges Helmstad.
+- **1021 (LL 1016)** Miseranda querelas Infelix. Geminare epitheta Noster solet, ubi alterum adverbialiter exponendum, velut hic miseranda, i. e. miserandum in modum; idemque recurrit versu 1026.
+- **1023 (LL 1018)** De pectore vestes. Videatur versus 850.
+- **1024 (LL 1019)** Tanto spoliata viro; ut Ovid. Met. XIV, 839: « Praecipuum matrona decus, dignissima tanti Ante fuisse viri conjux ».
+- **1025 (LL 1020)** In uno Hectore caussa Phrygum: ut Pentadius in tumulo Hect. « Occubuere simul spesque salusque Phrygum »; et Ausonius, Epitaph. Her. XIV: « Hectoris hic tumulus, cum quo sua Troja sepulta est. Conduntur pariter, qui periere simul ». Cf. v. 1045 et 1059. — Defecta senectus est in edd. funesta senectus in A.

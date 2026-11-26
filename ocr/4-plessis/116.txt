@@ -1,0 +1,43 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 661 | Unum quippe decus Phrygiae; turbantur Achivi |  |
+| 662 | Doricaque ingenti complentur castra tumultu. |  |
+| 663 | Hortatur socios muris inclusus Atrides |  |
+| 664 | Languentesque animos juvenum in certamina firmat. |  |
+| 665 | Princeps Tydides ardentibus emicat armis, | 665 |
+| 666 | Per mediosque hostes immani turbine fertur. |  |
+| 667 | Hic illi occurrit fatis Agelaus iniquis, |  |
+| 668 | Telum immane manu quatiens, quem maximus heros |  |
+| 669 | Occupat et duro medium transverberat ense. |  |
+| 670 | Hinc Phrygas Ajacis vastis protectus in armis | 670 |
+| 671 | Teucer agit spargitque leves in terga sagittas. |  |
+| 672 | Gorgythiona ferum letali vulnere fundit, |  |
+| 673 | Mox alias acies petit aurigamque superbi |  |
+| 674 | Hectoris obtruncat. Quem saxo Troius heros |  |
+| 675 | Occupat excussoque incautum proterit arcu : | 675 |
+| 676 | Ast illum fidi rapiunt de caede sodales |  |
+| 677 | Prostratumque levant. Ruit undique turbidus Hector |  |
+| 678 | Adversasque acies infesta cuspide terret. |  |
+| 679 | Sic rursus Danai turbati caede suorum |  |
+
+### Codices
+
+- **661** phrygum S.
+- **665** eminet A.
+- **667** Tunc MN A || egeus fere omnes.
+- **668** manu quatiens] ferens dextra S.
+- **670** Hinc L Ilic FM || contentus B.
+- **671** spargit (que add. m 1) E sparsit L (agitque leues torquet que in t. s. F).
+- **672** Gorithiona fere omnes (Gorchiona A Cretheona E m 2).
+- **674** troilus L troicus M (E m 2).
+- **675** excussoque LMN excussumque ceteri (que omis. F) || incautum MN extento FVGAS extemplo Y ex toto EL.
+- **676** Atque MN.
+- **678** Aduersaque L || inuisa A inuiso (in inuisa m 2 corr.) E uniuersa B inuersa ceteri.
+- **679** Sed (vel &) omnes (hunc versum omis. B).
+
+### Notes
+
+- **667, 672** Agelaus, Gorgythiona Bondam (Iliad. VIII, 257 et 302).
+- **675** incautum] extentum Baehrens.
+- **678** Adversaque acies inversas c. l. Baehrens; sed. cf. 903.
+- **679** Sic Mueller restituit.

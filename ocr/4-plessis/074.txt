@@ -1,0 +1,41 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 83 | At Thetis audita nati prece deserit undas |  |
+| 84 | Castraque Myrmidonum juxta petit et monet, armis |  |
+| 85 | Abstineat dextra, gressuque exinde per auras | 85 |
+| 86 | Emicat aethereas et in aurea sidera fertur. |  |
+| 87 | Tunc genibus regis sparsis affusa capillis : |  |
+| 88 | « Pro nato venio genetrix, en, ad tua supplex |  |
+| 89 | Numina, summe parens! ulciscere meque meumque |  |
+| 90 | Pignus ab Atrida; quodsi permittitur illi, | 90 |
+| 91 | Ut flammas impune mei violarit Achillis, |  |
+| 92 | Turpiter occiderit superata libidine virtus. » |  |
+| 93 | Juppiter huic contra : « Tristes depone querellas, |  |
+| 94 | Magni diva maris, mecum labor iste manebit. |  |
+| 95 | Tu solare tui maerentia pectora nati » | 95 |
+| 96 | Dixit; at illa leves caeli delapsa per auras |  |
+| 97 | Litus adit patrium gratasque sororibus undas. |  |
+| 98 | Offensa est Juno : « Tantumque » ait « optime conjunx, |  |
+| 99 | Doride nata valet, tantum debetur Achilli, |  |
+
+### Codices
+
+- **83** praece nati T.
+- **84** iuxta petit et monet armis E arina D praeteruolat inde per auras E m 2, et ita in textu ceteri (p̃ceps uolat V aureas C) qui v. 85 omittunt.
+- **85** Abstineat dextre congressu inde per auras E Abstinet hac dextra gressus indeque per auras D versum ceteri omis.
+- **86** Et micat D.
+- **87** sparsos — capillos E L m 1 M S effusa E m 1 F A Y efusa M defusa D.
+- **88** uenio L m 2 R D uenit (t man. rec.) M ueni ≡ B ueni ceteri.
+- **90** corpus omnes.
+- **91** uiolarit L F V Y T C uiolaret ceteri.
+- **92** occideret D occiditur A.
+- **93** hic T haec F h̃ (= hoc) C || contra] dixit E m 2 VBG R C (in quo dĩx) || tristis (e m 1 supra i alt.) E tristes ceteri querelas omnes (q̃relas T).
+- **96** Dixit ; at] Dixerat Y D || leuis D (es corr. m 1 E) || dilapsa T.
+- **97** proprium D.
+- **98** tantumne R Y A tantumque ceteri (tandēque E).
+
+### Notes
+
+- **85** dextra, gressuque exinde scripsi dextra, e congressuque inde Baehrens dextram congressuque; inde Ritschl. Mueller.
+- **88** veni Wernsdorf, Baehrens (sed cf. Aeneid. VIII, 382 et Metam. V, 514).
+- **90** Pignus Higt.

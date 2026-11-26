@@ -1,0 +1,40 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 535 | 535 | Attonitumque simul caelum petere inde coegit; | 535 |  |
+| 536 | 536 | Hic ille aethereo queritur sua uulnera regi |  |  |
+| 537 | 537 | Saucius et magni genitoris iurgia suffert. |  |  |
+| 538 | 538 | Interea magnis Acamantem uiribus Aiax |  | VI |
+| 539 | 539 | Interimit, uastumque capit Menelaus Adrastum |  |  |
+| 540 | 540 | Et rapit ad classes manibus post terga reuinctis, | 540 |  |
+| 541 | 541 | Ut uiuo ducat laetos ex hoste triumphos. |  |  |
+| 542 | 542 | Incumbunt Danai, cedit Troiana iuuentus |  |  |
+| 543 | 543 | Tergaque nuda tegit; sensit Mauortius Hector, |  |  |
+| 544 | 544 | Pro Danais pugnare deos ualidasque suorum |  |  |
+| 545 | 545 | Uirginis armigerae subduci numine uires, | 545 |  |
+| 546 | 546 | Continuoque petit muros Hecubamque uocari |  |  |
+| 547 | 547 | Imperat et diuae placari numina suadet. |  |  |
+| 548 | 548 | Protinus elatas innuptae Palladis arces |  |  |
+| 549 | 549 | Iliades subeunt: festis altaria sertis |  |  |
+| 550 | 550 | Exornant caeduntque sacras ex more bidentes. | 550 |  |
+| 551 | 551 | Dumque preces Hecube supplex ad templa Mineruae |  |  |
+| 552 | 552 | Pro caris genetrix natis et coniuge fundit, |  |  |
+| 553 | 553 | Interea Glaucus stricto decernere ferro |  |  |
+| 554 | 554 | Cum Diomede parat nomenque genusque roganti, |  |  |
+| 555 | 555 | Qui sit et unde, ferus magnis cum uiribus hastam | 555 |  |
+
+### Apparatus
+
+- **535** appetere MN petit L | inde scripsi: ipsa 0 illa ς; an ilico cogit ?
+- **536** etherio EL
+- **Lib. VI** post 537 librum VI incipit 0 (om. LM)
+- **538** achamantem 0
+- **540** posterga B
+- **541** uiuo ducat Higtius: uiuo ducant E ui deducant LNV (E m. 2) inde ducant B deinde ducant M ducant auidi F; malim ciuis (-es) ducant
+- **548** elatas scripsi: armatas 0 auratas Sterkius (arquatas uel ornatas L. Muellerus)
+- **549** festisque MN
+- **550** habet L in marg. m. 1 post 546 | ex more L mg.: ad templa 0 e u. seq. | bidentes] minerue FM
+- **551** om. FV, add. in marg. m. 1 E (uerba Cumque — supplex in ras. L) | Tumq; E Cumque L | hecube L in ras.: hecuba ceteri (eccuba B) Hecabe L. Muellerus
+- **552** genitrix codd. praeter N
+- **553** claucus BFV
+- **554** nomen MN (q; in L supra lin. m. 1)
+- **555** Qui (ex Qus corr. F) sit 0: Quis sit B, et L ita ut altera s a m. 2 sit addita | ferus ego: ferat 0 (fuerat F) ferox L. Muellerus fuat Schenkelius

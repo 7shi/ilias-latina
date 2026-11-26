@@ -1,0 +1,38 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 71 | 70 | Maeret et amissos deceptus luget amores. | 70 |  |
+| 72 | 71 | Mox rapta magnum Briseide priuat Achillem |  |  |
+| 73 | 72 | Solaturque suos alienis ignibus ignes. |  |  |
+| 74 | 73 | At ferus Aeacides nudato protinus ense |  |  |
+| 75 | 74 | Tendit in Atriden et, ni sibi reddat honestae |  |  |
+| 76 | 75 | Munera militiae, letum crudele minatur; | 75 |  |
+| 77 | 76 | Nec minus ille parat contra defendere sese. |  |  |
+| 78 | 77 | Quod nisi casta manu Pallas tenuisset Achillem, |  |  |
+| 79 | 78 | Turpem caecus amor famam liquisset in aeuum |  |  |
+| 80 | 79 | Gentibus Argolicis. contempta uoce minisque |  |  |
+| — | 80 | . . . . . . . . . . . . . . . . . . . . | 80 |  |
+| 81 | 81 | Inuocat aequoreae Pelides numina matris, |  |  |
+| 82 | 82 | Ne se Plistheniden contra patiatur inultum. |  |  |
+| 83 | 83 | At Thetis audita nati prece deserit undas |  |  |
+| 84 | 84 | Castraque Myrmidonum iuxta petit et monet, armis |  |  |
+| 85 | 85 | Abstineat dextra, e congressuque inde per auras | 85 |  |
+| 86 | 86 | Emicat aethereas et in aurea sidera fertur. |  |  |
+| 87 | 87 | Tunc genibus regis sparsis affusa capillis |  |  |
+| 88 | 88 | 'Pro nato ueni genetrix en ad tua supplex |  |  |
+| 89 | 89 | Numina, summe parens! ulciscere meque meumque |  |  |
+| 90 | 90 | Pignus ab Atrida. quodsi permittitur illi, | 90 |  |
+
+### Apparatus
+
+- **70** deceptus EG: decōptus uel decomptus FLMNV detētus (tē ex corr.) B
+- **76** sese] se ense BL se hense V ense N se=se G
+- **77** cauta G. T. Suringar
+- **79** Mentibus FLV | contenta L; intenta Hoeufftius | manuque Higtius
+- **80** lacunam unius uersus significaui
+- **82** Ne = L | se Plistheniden Bergkius Philol. XVI p. 623: se (eras. N) plus thetis (t prior ex corr. L) 0; incredibilia anteriores proposuere | cōtra ita ut cō ex corr. sit B = = tra N; num Plisthenidis probro ?
+- **84** iuxta petit et monet armis E: praeteruolat inde per auras E m. 2 suprascr., et ita in textu ceteri omnes (p̄ceps uolat V), qui u. 85 omittunt
+- **85** solus E habet a m. 1 post 82 additum; huc reuocauit Ritschelius | dextra e congressuq; inde scripsi: dextre congressū inde E dextram congressuque; inde Ritschelius (dextram et congressibus Bergkius)
+- **86** aetherias EFV
+- **87** sparsos-capillos EM, et hoc m. 1 in sparsis-capillis corr. L | effusa E (corr. m. 2) F efusa M
+- **88** ueni 0: uenio (o m. 2 add.) L uenit (t m. rec.) M ueni = B | genitrix 0
+- **90** Pignus Higtius: Corpus 0; num Germen? | atride (a supra e m. 1) E

@@ -1,0 +1,40 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 210 | 210 | Et totidem puppes clara de gente Menestheus | 210 |  |
+| 211 | 211 | Duxit Athenaeus, quot uiribus addit Achilles. |  |  |
+| 212 | 212 | Amphimachusque ferox et Thalpius, Elide nati, |  |  |
+| 213 | 213 | Et clara uirtute Polyxenus atque Diores. |  |  |
+| 214 | 214 | Hi bis uicenas onerarunt milite naues. |  |  |
+| 215 | 215 | Protesilaus agit totidem fortisque Podarces | 215 |  |
+| 216 | 216 | {{Instructas}} puppes, quot duxit Oileos Aiax. |  |  |
+| 217 | 217 | Et septem Poeante satus dat in arma carinas. |  |  |
+| 218 | 218 | Quem sequitur iuxta Podalirius atque Machaon, |  |  |
+| 219 | 219 | Altaque ter denis sulcarunt aequora proris. |  |  |
+| 220 | 220 | His ducibus Graiae Troiana ad litora puppes | 220 |  |
+| 221 | 221 | Bis septem uenere minus quam mille ducentae. |  |  |
+| 222 | 222 | Iamque citam appulerant classem camposque tenebant, |  |  |
+| 223 | 223 | Cum pater ad Priamum mittit Saturnius Irim, |  |  |
+| 224 | 224 | Quae doceat fortes uenisse ad bella Pelasgos. |  |  |
+| 225 | 225 | Nec mora: continuo iussu capit arma parentis | 225 |  |
+| 226 | 226 | Priamides Hector totamque in praelia pubem |  |  |
+| 227 | 227 | Festinare iubet portisque agit agmen apertis. |  |  |
+| 228 | 228 | Cui fulgens auro cassis iuuenile tegebat |  |  |
+| 229 | 229 | Omni parte caput, munibat pectora thorax, |  |  |
+
+### Apparatus
+
+- **210** legente E | Menestheus Bondamus: menetes EM moenetes L menetis V monetis ceteri
+- **211** quot Schraderus: quos 0 | addit Wernsdorfius: ambit 0
+- **212** Amphimacusq; EM | et om. E, ras. in L (suprascr. atq;) | Thalpius Bondamus: alpius M alpinus EFLV alpinor N alpinus B | eolide E
+- **214** ornarunt M | naues E: puppes ceteri (E m. 2 suprascr.)
+- **215** Prothes. E | podartes EM
+- **216** Instructas in Sex duxit corr. m. 2 E | quot Schraderus: quod M quos ceteri (quos duxit] septem quos E m. 2) | Oileos Schraderus: oileus BLNV oleius E oileius F olenius M
+- **217** = peante L: photonte E phetonte N phoetante F ferante B (Poeante-sequitur om. MV) | dat in a. carinas E: tulit a. carinis ceteri omnes
+- **218** polidarius codd. praeter EL | machaon EL: met(h)eon BFV mecheon M metonta N
+- **220** littora codd. praeter BN
+- **221** semptem E
+- **222** citam— classem EL: cite-classes ceteri (citi V cito M); ceterum totum uersum spurium censet L. Muellerus, ego grauiter corruptum putans sic fere refinxerim: Iam sese extulerant castris
+- **223** Cum 0 (C in V ex corr.): Tum M
+- **224** exisse Schenkelius
+- **226** Primiades E
+- **228** Qui E, corr. m. 2 ‖

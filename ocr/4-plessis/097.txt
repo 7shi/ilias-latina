@@ -1,0 +1,39 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 401 | Conversi dant terga Phryges; fugientibus ille |  |
+| 402 | Instat et exstructos morientum calcat acervos. |  |
+| 403 | Dumque ferit sternitque viros, videt ecce Daretis |  |
+| 404 | Adverso stantes furibundus in agmine natos, |  |
+| 405 | Phegeaque Idaeumque simul; quem cuspide Phegeus | 405 |
+| 406 | Occupat ante gravi, sed vulnera depulit umbo, |  |
+| 407 | Vitatumque solo ferrum stetit : haut mora, totis |  |
+| 408 | Ingentem torquet Tydides viribus hastam |  |
+| 409 | Transadigitque viri pectus ; pars cuspidis ante |  |
+| 410 | Eminet, et prodit scapulis pars altera fossis. | 410 |
+| 411 | Hunc ubi fundentem calidum de pectore flumen |  |
+| 412 | Versantemque oculos animamque per ora vomentem |  |
+| 413 | Conspexit frater, stricto celer advolat ense |  |
+| 414 | Germanique cupit fatorum existere vindex. |  |
+| 415 | Sed neque vim saevi nec fortia sustinet arma | 415 |
+| 416 | Tydidae contraque tamen defendere temptat. |  |
+
+### Codices
+
+- **402** instructos FMiV constructos (ex m 2 supra con) L.
+- **403** ferit R furit ceteri || danitis plerique (doanus E m 2 add.) danit = = IV erasum in L tonantis A doantis B cloantis R S.
+- **404** Aduersos F Abuersos R || in agni nates R.
+- **405** Praegeumque R Pregneumque F Pringeumque S Egeumque M Pregeum E B Praege = um L Pr (a)egneum A V || Phegeus] praepes Y pr (a)eceps ceteri.
+- **406** graui E (et erasa supra i virgula s indicanti L) grauis ceteri.
+- **407** Vitatoque R Vibratumque E m 2.
+- **409** Transadiit EFV Transegit M Transaegit IV.
+- **410** Inminet LR = minet (Im m 2 supra ras.) E Imminet F V || prodiit E || scapulis] humeris A scapulas — fossas R scapulis — fossos E corr. m 2. || 4H corpore MN.
+- **412** deest in S.
+- **414** uictor F.
+- **415** fortis Y.
+
+### Notes
+
+- **402** furit Wernsdorf, Baehrens receperunt.
+- **404** fremibundus Baehrens.
+- **405** Phegeaque Higt (Iliad. V, 9 sqq.). — Phegeus Schrader, Higt. praeceps e codd. Wernsdorf retinuit.
+- **407** Vibratumque Wernsdorf recepit.

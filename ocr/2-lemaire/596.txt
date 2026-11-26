@@ -1,0 +1,30 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| — | 831 | Objicit et saxum multo cum pondere missum, |  |
+| 828 | 832 | Quod clypeo excussum viridi tellure resedit |  |
+| 829 | 833 | Tunc rigidos stringunt enses, et cominus arma |  |
+| 830 | 834 | Inter se miscent, donec Trojanus Apollo |  |
+| 831 | 835 | Mentitos vultus simulati pandit Achillis, | 835 |
+| 832 | 836 | Denudatque virum : quem bello maximus Hector |  |
+| 833 | 837 | Pugnantem falsis postquam deprendit in armis, |  |
+| 834 | 838 | Irruit, et juvenem , nudato pectore , ferro |  |
+| 835 | 839 | Trajicit, et victo Vulcania detrahit arma. |  |
+| 836 | 840 | XVII. Vindicat exstincti corpus Telamonius Ajax, | 840 |
+| 837 | 841 | Oppositoque tegit clypeo. Priameia pubes |  |
+| 838 | 842 | Laetitia exsultat; Danai sua funera moerent. |  |
+| 839 | 843 | Interea juvenis tristi cum pube suonim |  |
+| 840 | 844 | Nestorides in castra refert miserabile corpus. |  |
+| 841 | 845 | XVIII. Tunc ut Pelidae rumor deverberataures, | 845 |
+
+### Notes
+
+- **(cont.)** Sic et gratiam referre in malam partem pro ultione aut talione dicitur. Terent. Eun. V, 3, 2: « qui referam illi sacrilego gratiam ». Ed.
+- **831 (LL —)** Objicit. Deest hic versus in G. 1, et in H. ponitur margini adscriptus. Multo et magno cum pondere G. 2.
+- **833 (LL 829)** Cominus armis Inter se pugnant H. annis G. 1.
+- **835 (LL 831)** Simulantis pandit A. et L.
+- **838 (LL 834)** Nudato pectore. Barthius, Adv. p. 2808, legendum putat pectora. Sed pectore probum esse arbitror, et nudato pectore esse ablativos absolutos. Nempe juvenem ferro trajicit, postquam ejus pectus nudatum erat ab Apolline, ut dixit versu 836. Etenim Homerus narrat, arma Patroclo detracta ab Apolline: Homerista, eum deserens, detracta dicit ab Hectore.
+- **839 (LL 835)** Trajicit, et victor edd. et victo G. 1. Transfigit, victor H. detulit arma G. 1, sed superscriptum detrahit.
+- **840 (LL 836)** Vendicat exstinctum L. et in eo hic versus subjicitur: Ingentes lacrymas gemitusque in corpore fudit.
+- **842 (LL 838)** Danai sua funera H. et G. 2. Editi habent Danai dum funera.
+- **844 (LL 840)** Testorides legunt omnes vulgati. Sed viri eruditi dudum conjecerunt Nestorides, id est, Antilochus, idque Dorpius l. c. pag. 129 confirmari ait cod. Vossiano: idem de tribus Msptis, quibus utor, adfirmare possum. — In castra gerit perperam legi videtur in editis. G. 1, ut et Leidensis, habent in castra refert. Helmst. in castra trahit. Caeterum et hic diverse ab Homero narrat auctor. Nam secundum eum Menelaus et Meriones corpus Patrocli retulerunt in castra, Antilochus tantum nuntium de morte ejus pertulit ad Achillem.
+- **845 (LL 841)** Tunc ut Pelidae. Retinui lectionem vulgatam: tantum deverberat malo, quam diverberat. Helmst. Pelidis aures deverberat impius hor-

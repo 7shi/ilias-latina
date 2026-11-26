@@ -1,0 +1,36 @@
+Book heading: XVIII.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 839 | Interea juvenis tristi cum pube suorum |  |
+| 840 | Nestorides in castra ferunt miserabile corpus. | 840 |
+| 841 | Hic ut Pelidae devenerat horror ad aures |  |
+| 842 | Palluit infelix juvenis; calor ossa reliquit, |  |
+| 845 | Unguibus ora secat, comptos in pulvere crines | 845 |
+| 846 | Deformat scinditque suas de pectore vestes |  |
+
+### Below the text
+
+| Verse | Text | Printed |
+|---|---|---|
+| 843 | Membra simul lacrimans materno nectit amictu | 843 |
+| 844 | Deflens Aeacides tristi de caede sodalis. | 844 |
+
+### Codices
+
+- **(cont.)** Lib. XVIII EL XVII F XVI V omis. ceteri.
+- **839** iuuenes S (L si Kootenio cred.) || tristis I.
+- **840** ferunt] refert FG tulit M.
+- **841** Hic ENB Tunc IFVMG Nunc L || ut] et I || pelidis A || diuerberat horror ad aures I aures diuerberat horror fere ceteri.
+- **842** iuuenis omis. F.
+- **843** Tristia membra simul mat. B (AS?) || tersit G uestit IY || amore A.
+- **844** tristis EFGBS.
+- **845** comptos VMB cunctosque LI comptosque ceteri.
+- **846** scinditque etiam A scindit firmas ceteri || corpore I.
+
+### Notes
+
+- **841** Hic ut Pelidae devenerat horror ad aures Kooten (« Sane hoc fere ordine verba exhibet codex Virgilianus »). Hic aures ut Pelidae devenerat horror Mueller Hic Pelidae aures ut dirus verberat horror Baehrens.
+- **843, 844** uncis incluserunt Mueller et Baehrens; jam 843 suspectus erat Kootenio, 844 spurius.
+- **845** comptos dein pulvere Baehrens.
+- **846** scinditque suas Wakker, Weytingh, Baehrens scindit firmas vulgo.

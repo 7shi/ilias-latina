@@ -200,6 +200,13 @@ be read side by side. Both cover all 24 books; they were drafted by
 models, partly in an agent harness ([HARNESS.md](HARNESS.md)), and
 corrected by hand.
 
+[ocr/](ocr/README.md) holds the transcriptions of the four editions in
+[texts/](texts/README.md) split page by page, restricted to the 440
+pages of the *Ilias Latina*, with independent OCR readings (GLM-OCR and
+Tesseract) and scripts for checking the transcriptions against the page
+scans word by word; the method is described in
+[ocr/GUIDE.md](ocr/GUIDE.md).
+
 ## References
 
 - "[Ilias Latina](https://en.wikipedia.org/wiki/Ilias_Latina)", English

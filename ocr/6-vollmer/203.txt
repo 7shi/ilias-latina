@@ -1,0 +1,40 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 874 | — | fecerat et liquidas mira Nereidas arte. |  |
+| 875 | — | terra gerit silvas horrendaque monstra ferarum | 875 |
+| 876 | Σ 490 | fluminaque et montes cumque altis oppida muris, |  |
+| 877 |  | in quibus exercent leges annosaque iura |  |
+| 878 | 506 | certantes populi; sedet illic aequus utrisque |  |
+| 879 |  | iudex et litem discernit fronte severa. |  |
+| 880 | 593 | parte alia castae resonant Paeana puellae | 880 |
+| 881 |  | dantque choros molles et tympana dextera pulsat: |  |
+| 882 |  | ille lyrae graciles extenso pollice chordas |  |
+| 883 |  | percurrit septemque modos modulatur avenis: |  |
+| 884 | — | carmina componunt mundi resonantia motum. |  |
+| 885 | 542 | rura colunt alii, sulcant gravia arva iuvenci | 885 |
+| 886 | 551 | maturasque metit robustus messor aristas |  |
+| 887 | 561 | et gaudet pressis immundus vinitor uvis; |  |
+| 888 | 587 | tondent prata greges, pendent in rupe capellae. |  |
+
+### Testimonia
+
+- **880** puellae — 883 recepta in Gesta Berengarii 1, 64—67
+- **885** = Gesta Ber. 1, 68
+- **888** = Gesta Ber. 1, 69 (pendentque)
+
+### Apparatus
+
+- **874** hoc loco dant PWEGLRαβδ, omiserunt BCFMNV Helmstad. φλ; cf. ad v. 863 | mira EGLR, mir(a)e PW | nereidas EGLR, -dos PW | arte EG, artes LR, arces PW
+- **874. 873** ordinavit Baehrens
+- **875** Terra gerit BEG Helmstad. P²W²C²φλ, Terga gerit (ger̃ CFLN¹) P¹(W¹?)C¹FLN¹, Terga gerunt (ger̃t M) MRV², Tergeger̃ V¹, Terrâ igitur α, Terram addit βδ
+- **876** cumque (q; om. E¹) Ω, et cum V
+- **877** annosaque M, animosaque (anio- B) Ω
+- **879** litem Ω, lites Helmstad. | discernit Ω, dec- BE | seuera PWBE³, serena (-nus E¹) CE¹FGLMNRV Helmstad.
+- **880** cast(a)e (custę W¹) resonant PWBλ, resonant castae (castum CF¹) cett. | p(a)eana Ω, -ne L¹
+- **881** et Ω Gesta Ber., hic Helmstad., hec λ | tympana (varie scriptum) dextera (-raque L) pulsat (-ant P¹NV¹B³) P¹(W¹ n. l.) BCEFGLNRVαβδφ Gesta Ber., dextra (-era M Helmstad.) tympana pulsant (-at Helmstad. λ) M Helmstad. P²W²λ
+- **882** Ille P(W¹)CF (hic c. glossa apollo) V Floril. Phill., Illae N², Illa BEGLMN¹R Helmstad. W²αβδφ, Atque Gesta Ber.
+- **883** modos Ω, -is Lλ | modulatur Ω, -antur EMNR
+- **884** componunt Ω, -nit L | motum (motu P¹?) PF¹MW²N² (in L non l. nisi mot) λ, motu W¹CN¹RVF², mota E ut vid., motus G Flor. Phill. et αβδφ
+- **885** Rura (ura R) Ω, Iura C
+- **887** om. G¹
+- **888** Tondent (Con- M) Ω, -unt P¹, Tundent W¹P² | pendent (-unt W¹) Ω, splendent R, pendentque Gesta Ber.

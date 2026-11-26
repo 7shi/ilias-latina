@@ -1,0 +1,27 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 333 | 333 | O meus ardor, ait, sed castae Palladis ira. |  |
+| 334 | 334 | Mox illum nostris succumbere turpiter armis |  |
+| 335 | 335 | Adspicies, aderitque meo Cytherea labori.» | 335 |
+| 336 | 336 | Post haec amplexu per mutua corpora juncto |  |
+| 337 | 337 | Incubuit membris Cygneidos; illa soluto |  |
+| 338 | 338 | Accepit flammas gremio Trojaeque, suasque. |  |
+| 339 | 339 | Interea toto Menelaus in agmine Troum |  |
+| 340 | 340 | Quaerit Alexandrum, victorque huc fertur et illuc. | 340 |
+| 341 | 341 | Quem frater socias acuens in bella catervas |  |
+| 342 | 342 | Adjuvat, et forti pulsos Phrygas increpat ore, |  |
+| 343 | 343 | Servarique jubet leges, Helenamque reposcit. |  |
+| 344 | 344 | IV. Quumque inter sese proceres certamen haberent , |  |
+
+### Notes
+
+- **(cont.)** Pro quo A. Ad quam Priamides, non me.
+- **333** Cautae Palladis Helmst. cod. quod fere melius.
+- **336** Post haec amplexu. G. 2 habet Post hoc, et A. per mutua corpora victis. Non est dubium, scriptorem his versibus respexisse notum locum Maronis, Aeneid. VIII, 405: « Optatos dedit amplexus, placidumque petivit Conjugis infusus gremio per membra soporem ».
+- **337** Incubuit G. 2. A. et L. quod praetuli vulgato Incumbit. Pro Cygneidos H. vitiose ponit Etneidos. Cygneis autem Helena nuncupatur, quod filia Jovis in cygnum conversi credebatur: illud nomen nescio, an alius poeta usurpaverit, quamquam « cygneo edita Tyndaris ovo » dicitur a Virg. Eleg. ad Messal. 27, et ipsa Helena apud Ovid. Her. XVII, 55: « Dat mihi Leda Jovem, cygno decepta, parentem ».
+- **338** Flammas Trojaeque suasque. Acute de Paride, cujus amor in Helenam exitium Trojae futurus erat. Videtur et hoc dictum eo loco epistolae Paridis apud Ovidium niti, Heroid. XVI, 45 seq. quo Paris somnium matris suae, quae ante diem partus visa erat facem ardentem parere, de ardore animi sui Trojae exitioso interpretatur: « Arsuram Paridis vates canit Ilion igni; Pectoris, ut nunc est, fax fuit illa mei ».
+- **339** In agmine Troum. Helmst. ab agmine.
+- **341** Frater, Agamemnon. — Acuens in praelia dextras H. legit, sed ab alia manu appositum est in bella catervas.
+- **342** Populos Phrygas scriptus A. et impressi habent; et Barthius, Adv. pag. 2770, hoc eleganter dici adfirmat, sed exercitum vel militem solum intelligi: in quo ille admodum falsus est; nam sine dubio vitiosa haec lectio est, legendumque auctoritate codicis H. et G. 2 pulsos Phrygas.
+- **343** Servarique jubet: sic H. G. 2 et A. servareque jubet L. reliquae edd. habent Et servare jubet, quod minus commodum est.
+- **344** Certamen haberent. Phrasis

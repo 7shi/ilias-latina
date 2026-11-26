@@ -1,0 +1,33 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 813 | 816 | Praeliaque horrendi sub imagine versat Achillis.' |  |
+| 814 | 817 | Quem postquam socias miscentem caede catervas, |  |
+| 815 | 818 | Turbantemque acies conspexit fervidus Hector, |  |
+| 816 | 819 | Tollit atrox animos, vastisque immanis in armis |  |
+| 817 | 820 | Occurrit contra, magnoque hunc increpat ore : | 820 |
+| 818 | 821 | «Huc, age, nunc converte gradum, fortissime Achilles, |  |
+| 819 | 822 | Jam nosces, ultrix quid Troica dextera possit, |  |
+| 820 | 823 | Et quantum bello valeat fortissimus Hector. |  |
+| 821 | 824 | Nam licet ipse suis Mavors te protegat armis, |  |
+| 822 | 825 | Invito tamen haec perimet te dextera Marte ». | 825 |
+| 823 | 826 | Ille silet , spernitque minas animosaque dicta , |  |
+| 824 | 827 | Ut , quem mentitur, verus credatur Achilles. |  |
+| 825 | 828 | Tunc prior intorquet collectis viribus hastam |  |
+| 826 | 829 | Dardanides, quam prolapsam celeri excipit ictu |  |
+| 827 | 830 | Patroclus, redditque vices et mutua dona. | 830 |
+
+### Notes
+
+- **816 (LL 813)** Horrenti G. 1. Bellaque horrenda G. 2.
+- **818 (LL 815)** Conspexit fervidus dedi ex H. Vulgatae respexit.
+- **819 (LL 816)** Vastisque horrendus H. immanis vel animosus G. 2, qui et hunc versum cum sequente transponit.
+- **820 (LL 817)** Vastoque hunc increpat habet H. sed retinui magnoque, quod in A. et vulgatis est, quia superiore versu jam adfuit vastis.
+- **821 (LL 818)** Huc age huc G. 1: converte gradum H. et G. 1: alii gradus.
+- **822 (LL 819)** Quid Troica dextera G. 1 et L. cui accedit H. qui Troa dextera. Illud itaque praetuli vulgato Trojae dextera.
+- **823 (LL 820)** Et quantum bello valeat H. in bello valeat G. 2. Hoc malui, quam quod in excusis est, quantum in bello possit.
+- **824 (LL 821)** Nam licet ipse. Pulcherrimos hos versus praedicat Barthius, Adv. LIX, 15, p. 2808. At vero eos auctor non suo, sed Ovidii ingenio debet, quem paene ad verbum exscripsit, Metam. VIII, 394: « Ipsa suis licet hunc Latonia protegat armis, Hunc tamen invita perimet mea dextra Diana ».
+- **825 (LL 822)** Invito perimet tamen haec mutato verborum ordine G. 1.
+- **827 (LL 824)** Ut qui mentitur A. et L.
+- **828 (LL 825)** Tunc prius G. 1.
+- **829 (LL 826)** Dardanides dedi e G. 1 et 2. Priamides habet A. cum excusis.
+- **830 (LL 827)** Et mutua dona. Ad haec verba Barthius, Advers. LVIII, 14, p. 2752, notat idiotismum auctoris esse, quod ictum vocet donum. At vero sic Virgilius etiam loquutus est, Aen. X, v. 881: « Desine, jam venio moriturus, et haec tibi porto Dona prius ». — Sic Catullus in epigr. ad Calvum: « Ac te his suppliciis remunerabor »; et Val. Flaccus, V, 550: « Qui gemitus, irasque pares, et mutua Graiis dona ferant ». Jam hoc monuit Jo. Schraderus, Observ. I, cap. 3, pag. 35.

@@ -1,0 +1,39 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 193 | Β 678 | Thessalici iuvenes Phidippus et Antiphus ibant |  |
+| 194 |  | altaque ter denis pulsarunt aequora proris. |  |
+| 195 | 671 | et tribus † assumptis ratibus secat aequora Nireus, | 195 |
+| 196 | 653 | Tlepolomusque novem Rhodius, quos viribus acer |  |
+| 197 | 714 | Eumelus sequitur, minus una nave profectus |  |
+| 198 |  | quam duxit Telamone satus Salaminius Aiax. |  |
+| 199 | 756 | ast Prothous Magnes Tenthredone natus et una |  |
+| 200 | 540 | Euboeae a † magnis Elephenor finibus ortus | 200 |
+| 201 | 627 | Dulichiusque Meges, animisque insignis et armis, |  |
+| 202 | 638 | Aetola de gente Thoas Andraemone natus, |  |
+| 203 |  | hi quadragenas omnes duxere carinas. |  |
+| 204 | 631 | et bis sex Ithaci naves sollertia duxit; |  |
+| 205 | 557 | quem sequitur totidem ratibus Telamonius Aiax, | 205 |
+| 206 | 748 | egregia virtute potens; simul horrida Guneus |  |
+| 207 |  | ire bis undenis temptabat in arma carinis. |  |
+| 208 | 645 | Idomeneus et Meriones, Cretaeus uterque, |  |
+| 209 |  | bis quadragenis muniti navibus ibant. |  |
+| 210 | 552 | et totidem puppes clara de gente Menestheus | 210 |
+| 211 |  | duxit Athenaeus, quot viribus ambit Achilles. |  |
+
+### Apparatus
+
+- **193** Phidippus φ, pedip(p)us (pedibus N) fere Ω | antiphus BD, -pus vel -bus cett., antimus E¹, amphius M
+- **195** assumptis Ω, ex Syme (Σύμηθεν) Wernsdorf | Nireus Bondam, teucer (th- D, -ter P) Ω
+- **196** Tlepolemusque αβδ (cf. v. 523), Striptolomusque (Ne- E¹, Tri- MV) fere Ω
+- **197** Eumelus L¹φ, Eumeleus P¹, Eumeneleus (-lus CFV, Nu- E¹) fere cett. | minus una scil. undecim | profectus Bφ, prouectus Ω
+- **198** salaminius PWB¹VL² et similiter L¹MN, t(h)elamonius (tal- D) CDE¹F
+- **199** At Prothous Bondam, Astropius PWD, Astropus cett., Ostrophus E¹, Astraphus B¹ | Magnes Schrader, magno Ω, et magno ME², a magno E¹ | Tenthredone Bondam, tetere dene W, tetere dine P, th(a)etheredone vel similia monstra cett.
+- **200** Euboee a L², Euboea ac Ω. Euboea et corr. in ac M, Eubous ac V | magnis Ω (ex v. priore), longis Plessis; sanctis Vollmer (ἱερῆς B 535) | Elephenor φ, helpenor (elp- N, helf- D) Ω
+- **201** -que bis om. P
+- **202** Ethola Ω, Et clara D
+- **204** Et Ω, At M
+- **205** totidem ratibus Ω, r. t. E
+- **206** om. B¹ | (h)or(r)ida Ω, orda P¹W, ordine P³ | Guneus Bondam, pheneus PW, phineus (-eos M, -meus N: fin- L) cett.
+- **208** Idomeneus (Idem- E) Ω, Idoneus PW
+- **210** Menestheus Bondam, menetis PWV, menetes EM, monetis (-es N¹?) BCFN, moenetes L, meneus D
+- **211** Duxit Ω, Auxit DE | quot Schrader, quos Ω | ambit Ω, addit Wernsdorf

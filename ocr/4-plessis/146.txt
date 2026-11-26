@@ -1,0 +1,28 @@
+Book heading: XXIII.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 1004 | Interea victor defleti corpus amici |  |
+| 1005 | Funerat Aeacides pompasque ac munera ducit. | 1005 |
+| 1006 | Ter circa tumulum miseros rapit Hectoris artus |  |
+| 1007 | Et varios cineri ludorum indicit honores. |  |
+| 1008 | Tydides cunctos curru pedibusque ferorum |  |
+| 1009 | Magnanimus superat; luctando vincitur Ajax |  |
+| 1010 | Cujus decepit vires Laertius astu; | 1010 |
+
+### Codices
+
+- **(cont.)** Lib. XXIII EL XXII F XIII V omis. ceteri.
+- **1005** Sepelit A || ad funera omnes || ducit] dura I.
+- **1006** Ter MN || Tum vel Tunc ceteri (Nunc A).
+- **1007** varios] rapidos LS uapido ≡ F uapido V || cineri] queri T inducit AYC inuidet D ducit T.
+- **1008** cunctos] tirsim VMCD cirsim A scirsim T tyrsin E thyrsim LG thyrsum F tirph sim AT celeri S (ex versu praeced. in quo cineri) || cursu omnes (curtu L casu N) || ferocem omnes (ferentem A uolantem vel uolentem corr. in uolocem C).
+- **1009** Magnanimus] Merionem omnes, e v. 1013 (≡erion et L) || ludendo MN.
+- **1010** Iaercius G E m 2 lertius V tunc lercius D ilercius ELN illercius (vel — tius) FMC || hastur L astur C acer in ras F.
+
+### Notes
+
+- **1004** defletum edit. veter.
+- **1005** in funere Schenkl.
+- **1008** cunctos Baehrens circi Wernsdorf Tirsum edit. veter. — curru Kooten, Baehrens. — ferorum, id est « equorum », Wernsdorf (cf. Manil. V, 77) feroces Baehrens fugacem Higt.
+- **1009** Magnanimus scripsi Merionen vulgo Aeolides Baehrens.

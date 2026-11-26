@@ -1,0 +1,15 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 800 | Stans prima in puppi, clipeoque incendia saeva | 800 |
+| 801 | Sustinet et solus defendit mille carinas. |  |
+| 802 | Hinc jaciunt Danai robustae cuspidis hastas, |  |
+| 803 | Illinc ardentes taedas Phryges undique jactant : |  |
+| 804 | Sudor per vastos pugnantum defluit artus. |  |
+
+### Codices
+
+- **804** Sudor per fessos (sed punctis a m 1 appositis per fessos sudor corr.) E Per uastos sudor ceteri.
+
+### Notes
+
+- **804** Sudor per vastos scripsi Per vastos sudor vulgo.

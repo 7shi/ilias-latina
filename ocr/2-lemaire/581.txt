@@ -1,0 +1,24 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 645 | 647 | Trojae, contemptum duro se reddit ab hoste. |  |
+| 646 | 648 | Interea Danai conflisi caede suorum |  |
+| 647 | 649 | Ingentes struxere pyras, collectaque passim |  |
+| 648 | 650 | Fortia tradiderunt sociorum corpora flammis. | 650 |
+| 649 | 651 | Tunc renovant fossas, et vallum robore cingunt. |  |
+| 650 | 652 | VIII. Ut nitidum Titan radiis patefecerat orbem , |  |
+| 651 | 653 | Convocat in coetum Superos Jovis, et movet omnes, |  |
+| 652 | 654 | Ne contra sua dicta velint contendere Divi. |  |
+| 653 | 655 | Ipse per aethereas caeli delabitur auras, | 655 |
+| 654 | 656 | Umbrosisque simul consedit montibus Idae : |  |
+
+### Notes
+
+- **647 (LL 645)** Contemptum duro se narrat ab hoste, sic habent A. et editi L. T. Sp. Sed H. G. 1 et 2 melius duro se reddit ab hoste. Neque enim oratio ipsa Idaei ab Homero refertur, qua se contemptum narret. Neque offendere debet se reddit, quod jam adfuit iterum reversus. Talis enim pleonasmus frequens est bonis scriptoribus. Suetonius in Jul. cap. 2: « intra paucos rursus dies repetita Bithynia ». Plautus in Poenuli Prol. 79: « Revertor rursus denuo Carthaginem ».
+- **648 (LL 646)** Confusi a sede H. perperam. Confundi dicunt sequioris latinitatis scriptores pro perturbari animo. Sic Juvenal. Sat. III, vs. 1: « Quamvis digressu veteris confusus amici ». Plinius, Epist. V, 5, 1: « qui nuntius gravi me dolore confudit ». Idem, Paneg. c. 86: « Quam ego audio confusionem tuam fuisse, quum digredientem prosequereris ». Infra, v. 681, dicit Noster: « Danai turbati caede suorum ».
+- **650 (LL 648)** Pro tradiderant, quod in vulgatis est, Dussenius, pag. 34, restituendum arbitratur tradiderunt, et recte. Nam talia a librariis metri legum imperitis et consuetudinis poetarum ignaris saepius commutata esse constat. A. mendose Fortia tenderunt.
+- **651 (LL 649)** Tunc removent fossas vulgatae edd. tenent, quod Barthius dudum, pag. 2807, mutandum in renovant censuit, i. e. reficiunt et instaurant. Sed quod ille conjectura adsequutus est, ultro offerunt libri veteres. Tunc renovant legunt H. G. 2, et L. Tum renovant vires G. 1. Pro robore cingunt G. 1 habet robore firmant. Robur, notante Barthio, designat ligneam sepem, roboreum cinctum. Talis autem roborei valli saepe Noster meminit, ut v. 683 et 764.
+- **652 (LL 650)** Jam nitidum H. Hunc versum Bondamius l. c. monet ex hoc Ovidii effictum esse, Met. IX, 796: « Postera lux radiis totum patefecerat orbem ». Sic et Virg. Aen. IV, 118: « ubi ortus Extulerit Titan radiisque retexerit orbem ».
+- **653 (LL 651)** Superos Jovis H. A. et L. Superos pater T. sed Jovis satis videtur auctoritate munitum. — Et monet armis H. et monet orbem G. 1.
+- **654 (LL 652)** Sua dicta H. G. 1 et 2. Sua fata vulgatae.
+- **655 (LL 653)** Dilabitur G. 2, A. et L. horas G. 2.
+- **656 (LL 654)** Consedit montibus G. 1 et 2, A. L. concedit ed. Tor. et Sp. — Pro

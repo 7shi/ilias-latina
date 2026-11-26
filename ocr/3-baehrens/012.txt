@@ -1,0 +1,40 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 4 | 4 | Latrantumque dedit rostris uolucrumque trahendos |  |  |
+| 5 | 5 | Illorum exsangues inhumatis ossibus artus. | 5 |  |
+| 6 | 6 | Confiebat enim summi sententia regis, |  |  |
+| 7 | 7 | Ut primum tulerant discordi pectore pugnas |  |  |
+| 8 | 8 | Sceptriger Atrides et bello clarus Achilles. |  |  |
+| 9 | 9 | Quis deus hos ira tristi contendere iussit? |  |  |
+| 10 | 10 | Latonae et magni proles Iouis. ille Pelasgum | 10 |  |
+| 11 | 11 | Infestus regi pestem in praetoria misit |  |  |
+| 12 | 12 | Inplicuitque graui Danaorum corpora morbo. |  |  |
+| 13 | 13 | Nam quondam Chryses, sollemni tempora uitta |  |  |
+| 14 | 14 | Inplicitus, raptae fleuit solatia natae |  |  |
+| 15 | 15 | Inuisosque dies inuisaque tempora noctis | 15 |  |
+| 16 | 16 | Egit et assiduis impleuit questibus auras. |  |  |
+| 17 | 17 | Postquam nulla dies animum maerore leuabat |  |  |
+| 18 | 18 | Nullaque lenibant patrios solatia fletus, |  |  |
+| 19 | 19 | Castra petit Danaum genibusque affusus Atridae |  |  |
+| 20 | 20 | Per superos regnique decus miserabilis orat, | 20 |  |
+| 21 | 21 | Ut sibi causa suae reddatur nata salutis. |  |  |
+| 22 | 22 | Dona simul praefert. uincuntur fletibus eius |  |  |
+| 23 | 23 | Myrmidones reddique patri Chryseida censent. |  |  |
+| 24 | 24 | Sed negat Atrides Chrysenque excedere castris |  |  |
+
+### Apparatus
+
+- **4** trahendas M traendās (sic; r supra a) F
+- **6** Confiebat Schraderus et Higtius: Conficiebat 0
+- **7** in marg. infer. add. m. 1 E | Ut primum tulerant scripsi: Ex quo pertulerant B Pertulerant ex quo ceteri codd. Protulerunt ex quo Ermenricus (cf. p. 3); ex quo illius ut glossam esse apparet; contulerant uulgo | discordi pectore E (et V ex corr.): discordia pectora ceteri (V m. 1) | pugnis FV turmas Ermenricus
+- **8** Sceptri = = (ger. suprascr. m. 2) L Sceptrier M
+- **10** proles magni B | illa B
+- **11** Infestus Brantsma: Infestam 0 | regis (s m. 2 add.) E | praetoria Schraderus et Higtius: praecordia 0
+- **12** m. 2 eiusdem aeui add. G | Impl. FV Impleuitq; B
+- **13** crises uel chrises semper codd. (etiam creses sim.) | sollemnis V | timpora BFG tempore V, E et L m. 1 | uicta M uite (-ta corr.) E uite in uitta corr. L uitte V
+- **14** Inpl. E: Impl. ceteri | solacie (a supra e) L | natae fl. s. rapta Schraderus; malim rapta heu f. s. natae
+- **17** plangore L | leuauit B
+- **19** genibus (q; add. m. 2) profusus atridis G
+- **22** praefert, sic 0
+- **23** cessn̄t M
+- **24** a castris B

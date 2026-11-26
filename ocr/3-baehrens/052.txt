@@ -1,0 +1,45 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 829 | 829 | Tunc rigidos stringunt enses et cominus arma |  |  |
+| 830 | 830 | Inter se miscent, donec Troianus Apollo | 830 |  |
+| 831 | 831 | Mentitos uultus simulati pandit Achillis |  |  |
+| 832 | 832 | Denudatque uirum; quem bello maximus Hector |  |  |
+| 833 | 833 | Pugnantem falsis postquam deprendit in armis, |  |  |
+| 834 | 834 | Irruit et iuuenem nudato pectore ferro |  |  |
+| 835 | 835 | Traicit et uicto Uulcania detrahit arma. | 835 |  |
+| 836 | 836 | Uindicat extincti corpus Telamonius Aiax |  | XVII |
+| 837 | 837 | Oppositoque tegit clipeo. Priameia pubes |  |  |
+| 838 | 838 | Laetitia exultat, Danai sua funera maerent. |  |  |
+| 839 | 839 | Interea iuuenis tristi cum pube suorum |  | XVIII |
+| 840 | 840 | Nestorides in castra ferunt miserabile corpus. | 840 |  |
+| 841 | 841 | Hic Pelidae aures ut dirus uerberat horror, |  |  |
+| 842 | 842 | Palluit infelix iuuenis; calor ossa reliquit, |  |  |
+| 843 | 843 | [Membra simul lacrimans materno nectit amictu |  |  |
+| 844 | 844 | Deflens Aeacides tristi de caede sodalis.] |  |  |
+| 845 | 845 | Unguibus ora secat, comptos dein puluere crines | 845 |  |
+| 846 | 846 | Deformat scinditque suas de pectore uestes |  |  |
+| 847 | 847 | Et super extincti prostratus membra sodalis |  |  |
+| 848 | 848 | Crudeles fundit questus atque oscula figit. |  |  |
+
+### Apparatus
+
+- **829** arma E: armis ceteri (E m. 2)
+- **832** Denudat utrum L
+- **833** deprehendit L
+- **834** pectora Barthius (iuueni n. pectora Higtius nudatum pectora Kootenus)
+- **835** uictor B (E m. 2) | detrahit] detulit L (et suprascripto ł detrahit G) traicit B
+- **Lib. XVII** XVII EL, XVI F, om. ceteri (836—38 abscissi in G)
+- **836** Uendicat 0 | thelam. E
+- **837** priamea L
+- **838** uulnera BMN
+- **Lib. XVIII** XVIII EL, XVII F, XVI V, om. reliqui
+- **840** Nect. L | refert FG tulit M
+- **841** Hic BEN: Tunc FGMV Nunc L | Pelidae aures ut dirus uerberat scripsi: ut pelid(a)e (-des m. 1 in -dis corr. E) aures diuerberat 0 (pelide hic aures G, di ≡ uerberat N) ut Pelidae deuenerat horror ad aures Kootenus (a. u. P. deuenerat h. L. Muellerus)
+- **842** iuuenis om. F (unde subitus calor Schenkelius)
+- **843 sq.** ut spurios inclusit Kootenus
+- **843** Tristia m. simul B | nectit] tersit G
+- **844** eacide L | tristis BEFG
+- **845** comptos dein scripsi: comptosq; in 0 (cūtosq; in L que om. BMV)
+- **846** scinditque suas Wakkerus: scindit firmas 0 (fr̃nas M)
+- **847** properatus L
+- **848,49** fundit questus lacrimeque E, media add. m. 2

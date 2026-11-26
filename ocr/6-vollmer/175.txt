@@ -1,0 +1,45 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 336 | Γ 447 | post haec amplexus per mutua corpora iunctis |  |
+| 337 |  | incubuit membris Cygneidos; illa soluto |  |
+| 338 | — | accepit flammas gremio Troiaeque suasque. |  |
+| 339 | 449 | interea toto Menelaus in agmine Troum |  |
+| 340 |  | quaerit Alexandrum victorque huc fertur et illuc. | 340 |
+| 341 | 455 | quem frater socias acuens in bella catervas |  |
+| 342 |  | adiuvat et forti pulsos Phrygas increpat ore |  |
+| 343 |  | servarique iubet leges Helenamque reposcit. |  |
+| 344 | Δ 1 | dumque inter sese proceres certamen haberent, |  |
+| 345 |  | concilium omnipotens habuit regnator Olympi | 345 |
+| 346 | 124 | foederaque intento turbavit Pandarus arcu, |  |
+| 347 |  | te, Menelae, petens; laterique volatile telum |  |
+| 348 | 135 | incidit et tunicam ferro squamisque rigentem |  |
+| 349 | 150 | dissecat: excedit pugna gemebundus Atrides |  |
+| 350 |  | castraque tuta petit; quem doctus ab arte paterna | 350 |
+| 351 | 213 | Paeoniis curat iuvenis Podalirius herbis |  |
+| 352 | — | itque iterum in caedes horrendaque proelia victor. |  |
+| 353 | 223 | armavit fortes Agamemnonis ira Pelasgos |  |
+| 354 |  | et dolor in pugnam cunctos communis agebat. |  |
+| 355 | 446 | bellum ingens oritur multumque utrimque cruoris | 355 |
+| 356 |  | funditur et totis sternuntur corpora campis; |  |
+
+### Testimonia
+
+- **355/6** = Gesta Ber. 2, 180/1 (multum hinc illincque)
+
+### Apparatus
+
+- **336** h(a)ec Ω, hoc B¹F | amplexus Ω, -xu BLW²E² Helmstad. iunctis vel uinctis (-tus C¹) Ω, iuncti L², iuncto E² Helmstad., iungens V
+- **337** Incubuit Ω, Incumbunt W¹, Incumbit MN | cigneidos E¹, cineidos BMNV, cyneidos DW², cycnegos L¹ ut vid., cyn W¹, cynoidus P, cyneidus CF
+- **340** que Ω, om. L¹
+- **341** Quem Ω, Cui L
+- **342** phryges vel friges, phriges Ω
+- **344** Dumque PWBEFV, Cumque CLMN
+- **345** Concilium E¹LW², Cons- cett., Consiliumque MN
+- **346** pandarus Ω, pind- MN; cf. v. 239
+- **347** telum PWBLE², ferrum CE¹FMNV
+- **349** Dissecat Ω, Discidit CF | gemebundus PWBCFLV, trem- EMN
+- **351** podalirius (-sius C) CEFLV, polydorius (-lid- P) PW¹, polidarius BMNW²
+- **352** Itque V, Atque Ω | uictor PW¹E¹F¹LV, uictrix CW², misit E²F², uenit MNB³, mittit illum B¹
+- **353** fortes Ω, fortesque MN
+- **354** cunctos Ω, -is F¹
+- **355** oritur Ω, agitur W¹ | utrimque PWE²L², utrumque E¹L¹, uirumque BCFMNV, hinc illincque Gesta Ber.

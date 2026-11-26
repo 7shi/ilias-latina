@@ -1,0 +1,28 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 397 | 397 | Quam stimulat jejuna fames, ruit agmina contra, |  |
+| 398 | 398 | Et prostrata necat vesano corpora dente; |  |
+| 399 | 399 | Sic ruit in medios hostes Calydonius heros, |  |
+| 400 | 400 | Virginis armigerae monitis et numine tutus. | 400 |
+| 401 | 401 | Conversi dant terga Phryges ; fugientibus ille |  |
+| 402 | 402 | Instat, et exstructos morientum calcat acervos. |  |
+| 403 | 403 | Dumque furit stemitque viros, videt ecce Daretis |  |
+| 404 | 404 | Adverso stantes furibundus in agmine natos, |  |
+| 405 | 405 | Phegeum Idaeumque simul, quem cuspide praeceps | 405 |
+| 406 | 406 | Occupat ille gravi, sed vulnera depulit umbo, |  |
+| 407 | 407 | Vibratumque solo ferrum stetit : haud mora , totis |  |
+| 408 | 408 | Ingentem torquet Tydides viribus hastam, |  |
+| 409 | 409 | Transadigitque viri pectus : pars cuspidis ante |  |
+
+### Notes
+
+- **(cont.)** renti, pontes et septa et segetes dissipanti, adsimilat, sed Noster saepius Homeri exemplar deserit, et, ubicumque occasio est, mavult copiis a Virgilio et Ovidio suppeditatis uti.
+- **397** Agmina circum habet Helmst.
+- **400** Virginis armigerae, Palladis. Nescio an armiferae legendum sit. Sic enim saepe ab Ovidio vocatur, ut Met. XIV, 475, Fast. III, 681; Eleg. ad Liv. 22. Armipotens a Virgilio, Aen. II, 425, et XII, 483.
+- **402** Et exstinctos habent vulgatae; sed exstructos legendum esse monuit Dussenius, p. 25, idque ipsum exhibet cod. Helmst. mutuatumque a Nasone adparet ex Met. V, 88: « Sternit, et exstructos morientum calcat acervos »; quo etiam loco multos e veteribus codicibus exstinctos legere Heinsius notavit, dum Burmannus adstructos e quibusdam aliis posuit.
+- **403** Dumque furit. Dussenius vult ferit, quod necessarium non puto; immo furit eo melius est, quod quasi proprium illud de Diomede usurpat Hor. Carm. I, 15, 27: « Ecce furit te reperire atrox Tydides, melior patre ». — Videt ecce Thoantis legunt edd. cum cod. A. Sed cel. Bondamius, p. 157, evincit Daretis legendum esse, quem Phegei et Idaei patrem nominat Homerus, V, 10, idque confirmatum codice Helmst. in quo ecce Danetis exstat. Pariter ille versu sequenti Phegeum Idaeumque exhibet, uti Homerus nominat.
+- **405** Vulgatae proferunt Aegeum Idaeumque: sed vid. not. ad vers. 403. Cuspide praepes habet G. 2.
+- **406** Occupat ille: sic scripsi auctoritate codicis H. Vulgatae cum A. Occupat ante.
+- **407** Vibratumque solo. Helmst. legit Vitatumque, quod nescio an praeferendum sit. — Stetit e Virgil. Aen. II, 52, de hasta Laocoontis, « stetit illa tremens ». Ed.
+- **408** Ingentem torquet, etc. sunt ipsa verba Virgilii, Aeneidos loco citato.
+- **409** Transfoditque A. et T. Transadiitque H. unde Transadigit dedimus. Virg. Aen. IX, 544: « pectora duro Transfossi ligno ».

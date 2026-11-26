@@ -1,0 +1,32 @@
+Book heading: XXI.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 911 | At Venus et Phrygiae gentis tutator Apollo |  |
+| 912 | Cogunt in Danaos Xanthi consurgere fluctus, |  |
+| 913 | Ut fera terribili miscentem proelia dextra |  |
+| 914 | Obruat Aeaciden : qui protinus undique totis |  |
+| 915 | Exspatiatur aquis et vasto gurgite praeceps | 915 |
+| 916 | Volvitur atque virum torrentibus impedit undis |  |
+| 917 | Praetardatque gradus; ille omni corpore saevas |  |
+| 918 | Contra pugnat aquas adversaque flumina rumpit |  |
+| 919 | Et modo disjectos umeris modo pectore vasto |  |
+| 920 | Propellit fluctus. Quem longe provida Juno | 920 |
+
+### Codices
+
+- **(cont.)** XX EL XVIII F XIIII (sic) V omis. ceteri.
+- **911** Et L.
+- **912** conuertere A.
+- **913** Tunc f. t. miscentur pr. d. I in quo desunt v. 914-925.
+- **914** Irruat MN.
+- **915** Expatiatur edit. Fan. Expediatur plerique Impediatur FGE m 2 Implebatur S || et A set vel sed ceteri (qui E corr. m 2).
+- **916** Soluitur E (corr. m 2) GY.
+- **917** Predaratque E corr. m 2.
+- **918** auersaque flumine L rupit E.
+- **919** disiectos NA disiectis L diectos (e m 2 supra di) E deiectos ceteri || humeros A.
+- **920** Perpellit Y Percellit A || quem longe nā prouida L.
+
+### Notes
+
+- **Lib. XX** Mueller, Baehrens.

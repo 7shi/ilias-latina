@@ -1,0 +1,40 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 492 | Ε | invadit Danaos et territat ense cruento. |  |
+| 493 | — | deficiunt Graiorum acies, Phryges acrius instant |  |
+| 494 | — | attolluntque animos: geminat victoria vires. |  |
+| 495 |  | ut vidit socios infesto cedere marte | 495 |
+| 496 | 528 | rex Danaum, sublimis equo volat agmina circum |  |
+| 497 |  | hortaturque duces animosque in proelia firmat. |  |
+| 498 |  | mox ipse in medios audax se proripit hostes |  |
+| 499 |  | oppositasque acies stricto diverberat ense. |  |
+| 500 | 161 | ut Libycus cum forte leo procul agmina vidit | 500 |
+| 501 |  | laeta boum passim virides errare per herbas, |  |
+| 502 |  | attollit cervice iubas sitiensque cruoris |  |
+| 503 |  | in mediam erecto contendit pectore turbam: |  |
+| 504 | 533 | sic ferus Atrides adversos fertur in hostes |  |
+| 505 |  | infestaque Phrygum proturbat cuspide turmas. | 505 |
+| 506 |  | virtus clara ducis vires accendit Achivum |  |
+| 507 |  | et spes exacuit languentia militis arma: |  |
+| 508 |  | funduntur Teucri, Danai laetantur ovantes. |  |
+| 509 |  | tandem hic Aenean immisso tendere curru |  |
+| 510 | 561 | conspicit Atrides: stricto concurrere ferro | 510 |
+| 511 | — | comparat et iaculum, quantas furor ipse movebat, |  |
+| 512 | — | viribus intorquet, quod detulit error ab illo |  |
+
+### Testimonia
+
+- **500—508** fere = Gesta Ber. 1, 208—10 (500 cernit, 502 Attollens)
+
+### Apparatus
+
+- **493** Deficiunt Ω, Diffugiunt MN
+- **494** que Ω, om. B¹E¹M | marte Ω, marti W²αβδ
+- **497** que alterum dedit Ω, om. BMN
+- **504** aduersos Ω, au- W
+- **505** Infestasque (-aque βδ) . . . turmas Ω, -amque . . . turmam MN | proturbat ELMNR, pert- PWBCFV
+- **508** l(a)etantur Ω, gratantur W²
+- **509** Tandem hic Ω (R anceps), Et tandem hic PW¹, Et tandem B¹ | aenean Rv², (a)eneā WBCFLMN, ęneam P, enea V, eneamque Ev¹ | inmisso BCE¹FLR, iñ (= inde) misso MN, inmenso P, inm̃so W, dimisso V, admisso E² | tendere Ω, contendere BCF | curru Ω, cursu F, cura L¹, om. N¹
+- **510** stricto concurrere PW¹BCFL¹, strictoque occurrere EMNRV Helmstad. W²L²
+- **511** Comparat PW¹ELMNV, Apparat BW²E³, Ampat Helmstad., Et parat CF, abscissum in R, Se parat αβδφ | quantas Hoeufft, quantum (-tus L²) Ω, quantis Higt | mouebat BCFN¹R, monebat PWELM Helmstad. N², sinebat V
+- **512** detulit Schrader ex Ov. met. 5, 90; depulit Ω

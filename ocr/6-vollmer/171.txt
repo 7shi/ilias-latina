@@ -1,0 +1,44 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 247 | Β 862 | florentes aetate viri, quos Phorcus et ingens |  |
+| 248 |  | Ascanius sequitur, simul et Iovis inclita proles |  |
+| 249 | 876 | Sarpedon claraque satus tellure Coroebus. |  |
+| 250 | — | his se defendit ducibus Neptunia Troia, | 250 |
+| 251 | — | vicissetque dolos Danaum, ni fata fuissent. |  |
+| 252 |  | iamque duae stabant acies fulgentibus armis, |  |
+| 253 | Γ 16 | cum Paris, exitium Troiae funestaque flamma, |  |
+| 254 | 30 | armatum adverso Menelaum ex agmine cernit |  |
+| 255 | 33 | seque velut viso perterritus angue recepit | 255 |
+| 256 | 38 | ad socios amens; quem postquam turpiter Hector |  |
+| 257 |  | confusum terrore videt, 'o dedecus' inquit |  |
+| 258 |  | 'aeternum patriae generisque infamia nostri, |  |
+| 259 |  | terga refers? at non dubitabas hospitis olim |  |
+| 260 |  | expugnare toros, cuius nunc defugis arma | 260 |
+| 261 | — | vimque times. ubi sunt vires, ubi cognita nobis |  |
+| 262 | — | ludorum quondam vario in certamine virtus? |  |
+| 263 | — | hic animos ostende tuos: nihil adiuvat armis |  |
+| 264 | — | nobilitas formae: duro Mars milite gaudet. |  |
+| 265 | — | dum iaceas in amore tuo, nos bella geremus | 265 |
+| 266 | — | scilicet et nostrum fundemus in hoste cruorem. |  |
+| 267 | 52 | aequius adversis tecum concurrat in armis |  |
+| 268 |  | impiger Atrides: spectet Danaumque Phrygumque |  |
+| 269 |  | depositis populus telis, vos foedere iuncto |  |
+| 270 |  | adversas conferte manus, decernite ferro.' | 270 |
+
+### Apparatus
+
+- **(cont.)** eunomus CFL¹NV, et eunonius D, et enouius M, et eunonus B, et euomonus E¹
+- **247** forcus (ph- E¹M) Ω, fortis DE²V²
+- **248** Ascanius Ω, Ascalaphus M | simul et iouis (iocas D) Ω, iouisque simul V
+- **249** claraque (que om. CF) Ω, Thracaque Nodell | c(h)or(o)ebus Ω, Pylaemen Baehrens
+- **251** Vicissetque (que om. B¹N¹) Ω, -entque ELN²B³ | ni Ω, nisi CL
+- **252** Iamque Ω, Namque N
+- **253** Cum EW²L², Dum P(W¹?)BCDFL¹MNV | exitium Ω, excidium E¹M
+- **254** cernit CDEFLMNV, uidit PWB¹
+- **257** o Ω, proh λ
+- **259** at Ω, an PVα
+- **262** uario (-ia B¹) in certamine BDE, uaria in certamina Ω | uirtus cod. Santen., uis est Ω
+- **263** armis (i. in pugna) Ω, armas L, arma λ
+- **265** Dum Ω, Cum D
+- **267** aduersis Ω, -sus W¹L¹ | concurrat Ω, -et B
+- **270** Aduersas Ω, -si F | post v. 270 addiderunt Quis uestrum melius sit tanta coniuge dignus L² in margine, uestram nunc elenam sumat quis rectius ipsam E²λ

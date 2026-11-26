@@ -1,0 +1,15 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 1064 | 1069 | Calliope, vatisque tui moderare carinam, |  |
+| 1065 | 1070 | Quem cernis paucis stringentem litora remis. | 1070 |
+| 1066 | 1071 | Jamque tenens portum metamque patentis Homeri , |  |
+| 1067 | 1072 | Pieridum comitata cohors , submitte rudentes; |  |
+| 1068 | 1073 | Sanctaque virgineos lauro redimita capillos |  |
+
+### Notes
+
+- **1069 (LL 1064)** Calliope. Quod auctor hic Musam adloquitur pro se et extra carmen Homericum, eo videtur velle indicare, se in Iliade Homeri latine contrahenda et proprio ingenio et officio poetae usum esse: quod negare illi totum nolim. — Moderare carinam. Solenne quidem poetis est, opera sua cum navigatione, sicut etiam curru et quadrigis comparare, ut a Statio, Silv. IV, 4, 99; Nemesiano, Cyneg. 59, et Claud. in praef. ad I de Rapt. Pros. factum est; sed quae allegoria navigationis hic totum fere epilogum occupat, haud parum efficit verisimile, auctorem hujusce poematis eumdem esse, qui epigrammatis de navigatione, quod in Anthol. Lat. lib. III, epigr. 62 exstat, et inter testimonia de hoc poemate a nobis relatum est, ubi auctor ait, se in villa maritima Iliadem seu bellum Trojanum descripsisse, simulque pericula maris cum securitate ruris comparat. Qua de re plura diximus in prooemio.
+- **1070 (LL 1065)** Stringentem simul et urgentem ponit G. 2. — Paucis remis est parva navi, quae paucis remis utitur. Olympius, Cyneg. 59: « Dum non magna ratis vicinis sueta moveri Litoribus, tutosque sinus percurrere remis ». — Et Claud. l. c. (edit. nost. vol. II, p. 182 sq. Ed.) « Qui dubiis ausus committere flatibus alnum, Quas natura negat, praebuit arte vias, Tranquillis primum trepidus se credidit undis, Litora securo tramite summa legens ». Ed.
+- **1071 (LL 1066)** Namque tenet portum scribit G. perperam, ut puto: similiter Jamque tenes. Lips. — Potentis Homeri habent H. et G. 1: sed multo melius G. 2 et vulgatae edd. patentis Homeri. Vult enim, se magnum opus Homeri, tamquam patens mare, nunc emensum esse. Horatius, Carm. II, 16, 1: in patenti Prensus Aegaeo. — Et verbum patefecit alio et notando sensu occurrit apud Saleium Bassum, Carm. ad Pisonem, vs. 230: « Ausoniamque chelyn gracilis patefecit Horati »; ubi si recte verbum patefacere potuimus interpretari clarum facere, famae ostendere, nunc non immerito patentis Homeri exponi possit illustris, inclyti vatis, cujus omnibus fama innotuit. Videantur adnotata nostra ad loc. citatum hujus tomi, pag. 265 seqq. Hanc vero observationem quasi de superfluo addo, nec ideo deserendam Wernsd. explicationem puto. Ed.
+- **1072 (LL 1067)** Submitte rudentes, trahe et demitte vela. Est idem quod Virg. significavit Georg. IV, 116: « extremo ni jam sub fine laborum Vela traham, et terris festinem advertere proram ». Et Statius, Silv. IV, 4, 89 de Thebaide finita: « Jam Sidonios emensa labores Thebais optato collegit carbasa portu ».
+- **1073 (LL 1068)** Sanctaque virgineos lauro redimita. Pro more suo auctor duplici epitheto Musarum cohortem ornat. — Videantur adnotata ad vs. 1021 et 1026. Ed.

@@ -1,0 +1,35 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 1055 | — | tollitur et iuvenum magno cum murmure clamor | 1055 |
+| 1056 | — | flebilis: ardebat flamma namque Ilion illa. |  |
+| 1057 | — | inter quos gemitus laniato pectore coniunx |  |
+| 1058 | — | provolat Andromache mediosque inmittere in ignes |  |
+| 1059 | — | se cupit Astyanacta tenens, quam iussa suorum |  |
+| 1060 | — | turba rapit; contra tamen omnibus usque resistit, | 1060 |
+| 1061 | — | donec conlapsae ceciderunt robora flammae |  |
+| 1062 | — | inque leves abiit tantus dux ille favillas. |  |
+| 1063 | — | Sed iam siste gradum finemque inpone labori, |  |
+| 1064 | — | Calliope, vatisque tui moderare carinam, |  |
+| 1065 | — | Remis quem cernis stringentem litora paucis. | 1065 |
+| 1066 | — | Iamque tenet portum metamque potentis Homeri: |  |
+| 1067 | — | Pieridum comitata cohors, summitte rudentes |  |
+| 1068 | — | Sanctaque virgineos lauro redimita capillos |  |
+| 1069 | — | Ipsa tuas depone lyras. ades, inclita Pallas, |  |
+| 1070 | — | Tuque fave cursu vatis iam, Phoebe, peracto. | 1070 |
+
+### Apparatus
+
+- **1055** murmure Ω, uulnere L
+- **1057** pectore PWαβδφ, corpore CEFGLMNVλ, ꝑ corpore A
+- **1058** Prouolat (Peru- Pαβδφ) Ω, Adu- Eλ | que PWELαβδφλ, om. CFGMNV | in PWCGVE²F²αβδφλ, om. E¹F¹LMN
+- **1059** iussa Ω, maesta van Kooten | suorum Ωλ, suarum Lαβδφ
+- **1060** ut supra PW, T. rapit (tristis add. Helmstad.) contra (que add. MN) tamen usque res. CEFGLMNV Helmstad., T. ruit contraq. tamen sed illa res. α, T. rapit contra multum sed et illa res. βδ, Tristis turba r. c. t. u. r. λ, Turba rapit manibus contra t. u. r. φ
+- **1062** tantus Ω, -tum C | dux ille (ipse W¹P²) Ω, dux // N, duxere M¹
+- **1063** gradum Ω, -us G | labori Ω, -ris E¹
+- **1064** carinam Ω, -nas L
+- **1065** ut supra Baehrens, Quem (Quam E¹) cernis (cornis E¹) paucis stringentem litora remis (rhenus E¹) Ω αβδφλ
+- **1066** Iamque EMNVλ, Namque APWCFGLαβδφ | tenet APWCFGE³φ, tenens E¹LMNV, tenes αβδλ
+- **1067** Pieridum sic Ω
+- **1068** om. P
+- **1069** Ipsa (-as L) Ω, Ips(a)e MN¹ | ades Ω, nunc βδ
+- **1070** cursu uatis (-es L) Ω, uati cursu cod. Voss.

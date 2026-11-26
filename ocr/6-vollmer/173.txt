@@ -1,0 +1,44 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 294 | Γ — | insequitur iuxta clamor; tum adversus uterque |  |
+| 295 | — | constitit et galeam galea terit et pede plantam | 295 |
+| 296 | — | coniungit, stridetque mucro mucrone corusco, |  |
+| 297 | — | corpus collectum tegitur fulgentibus armis. |  |
+| 298 | — | non aliter fortes nitida de coniuge tauri |  |
+| 299 | — | bella gerunt vastisque replent mugitibus auras. |  |
+| 300 | — | atque diu rigido rimabant corpora ferro, | 300 |
+| 301 | — | cum memor Atrides raptae sibi coniugis instat |  |
+| 302 | 361 | Dardaniumque premit iuvenem. mox ense rigente |  |
+| 303 |  | cedentem retro dum desuper appetit hostem, |  |
+| 304 |  | splendidus extremas galeae percussus ad oras |  |
+| 305 |  | dissiluit mucro; gemuerunt agmina Graium. | 305 |
+| 306 |  | tum vero ardescit, quamvis manus ense carebat, |  |
+| 307 | 369 | et iuvenem arrepta prosternit casside victor |  |
+| 308 |  | ad socios † traheretque nisi caligine caeca |  |
+| 309 |  | texisset Cytherea virum subiectaque mento |  |
+| 310 | 375 | fortia rupisset laxatis vincula nodis, | 310 |
+| 311 |  | ultimus ille dies Paridi foret. abstrahit auro |  |
+| 312 |  | fulgentem galeam secum Menelaus et ardens |  |
+| 313 | 377 | in medios mittit proceres rursumque recurrit |  |
+| 314 | 379 | et magnam validis contorsit viribus hastam |  |
+| 315 |  | in cladem Phrygii, sua quem Venus eripit hosti | 315 |
+
+### Apparatus
+
+- **294** tum (cum uel tum P) aduersus Ω, tunc uersus VE²
+- **295** galeam galea terit WCFLV, galea galeam terit PBDE, galeam terit galea MN
+- **296** stridetque Ω, stridet DE¹L
+- **297** male versum in suspicionem vocaverunt L. Müller et Baehrens: cf. Verg. Aen. 12, 491 et 10, 412; armis i. scuto
+- **298** de Ω, pro MN²
+- **299** auras Ω, auram E
+- **300** Atque Ω, Utque van Hoeufft, Iamque αβδ | rigido Ω, -di PW¹ | rimabant MN, captabant PWBCDEFLV; cf. v. 456
+- **301** Cum Ω, Tum PE
+- **302** male post iuvenem non distinguebant editiones recentes
+- **303** Cedentem (sine que) Ω, que add. λ
+- **304** percussus Ω, percussit CDFLV
+- **305** Dis(s)iluit (-iit E) Ω, Des- B; cf. Verg. Aen. 12, 741
+- **308** Ad socios tra(h)eretque nisi (nisi in E) Ω, Ad socios traheret quod nisi D, Ad socios traheret quem ni αφ, Ad sociosque nisi traeret B; Ad sociosque trahit quem ni (et ni Baehrens) van Kooten
+- **311** Paridi Ω, -dis V
+- **313** medios Ω, medio W¹C¹D
+- **314** contorsit Ω, int- P
+- **315** frigii VB²E²L², frigię Ω | quem uenus eripit (arr- BV, abr- D) Ω, quem eripuit (cum glossa i. uenus paridem) MN

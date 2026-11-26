@@ -1,0 +1,35 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 598 | 598 | Fortia terga tremunt spumantque fera ora uicissim, |  |  |
+| 599 | 599 | Fumiferae nubes concrescunt, fulgura et ignes |  |  |
+| 600 | 600 | Iactantur magnoque inplentur murmure siluae. | 600 |  |
+| 601 | 601 | [Talis Priamides similisque Eacides armis.] |  |  |
+| 602 | 602 | Tandem animis armisque furens Telamonius Aiax |  |  |
+| 603 | 603 | Insignem bello petit Hectora, quaque patescit |  |  |
+| 604 | 604 | Nuda uiri ceruix, fulgentem derigit hastam: |  |  |
+| 605 | 605 | Ille ictum celeri praeuidit callidus actu | 605 |  |
+| 606 | 606 | Tergaque summisit ferrumque umbone repellit. |  |  |
+| 607 | 607 | Sed leuis extremas clipei perlabitur oras |  |  |
+| 608 | 608 | Cuspis et exiguo ceruicem uulnere libat. |  |  |
+| 609 | 609 | Acrius inpugnans rursus consurgit in hostem |  |  |
+| 610 | 610 | Priamides nec iam ferro Telamone creatum, | 610 |  |
+| 611 | 611 | Sed magno saxi iactu petit; at ferus Aiax |  |  |
+| 612 | 612 | Ingentem clipeo septemplice reppulit ictum |  |  |
+| 613 | 613 | Et iuuenem saxo percussum sternit eodem. |  |  |
+| 614 | 614 | Quem leuat exceptum Grais inimicus Apollo, |  |  |
+
+### Apparatus
+
+- **598** tremunt Kootenus: premunt 0 (petunt MN; terga premunt supra ras. B) | spumant MN spumamq; B | fera scripsi: per 0
+- **599** Fumiferas (e supra as m. 2) E Fumigere (g et alt. e ex corr.) L | concrescunt scripsi: concretaq; 0 (cō = = ctaq B concreta MN et crebri E m. 2) | fulgura et ig. E: fulguraq; ig. BFL fulgura in ig. V fulmina et ig. MN (fulminis ig. E m. 2)
+- **600** magnoque impl. murm. L (et sic E m. 2 corr.): impl. magno quoque murm. E magno impl. (inpl.) sic murm. BFV (in hoc sic supra lin. m. 2) magno inpl. tum murm. MN
+- **601** spurium agnouere Schraderus et Higtius (similis F, M m. 1; q; m. 1 sub lin. add. L)
+- **602** animo MN | armisq; E: teloq; ceteri (telo ex corr. m. 2 L)
+- **603** patescit L: patebat EFMN petiuit BV
+- **604** dirigit 0 (diripit V deprime B, ut uid.), correxi | hastam L. Muellerus: ensem 0
+- **605** om. LV, in marg. habent BFE (hic eius uice in textu hunc u. praebet: Cedebat iuueni paulum mauortius heros, quod uoci actu interpretandae adscriptum) | actu scripsi: ictu F astu BEMN
+- **608** Cuspis L. Muellerus: Ensis 0
+- **609** Acrior MN (L ita ut or m. 2 ex corr. sit) | inpugnans Wernsdorfius: in pugnam 0 (upugnam B, unde at pugnans conicias, aduersum E)
+- **610** nec iam BV: iam nec ceteri | cretum FV
+- **611** at] ů (= ut) B
+- **612** Ingentis clipe = = (o supra ras.) L | repulit BLMN

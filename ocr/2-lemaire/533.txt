@@ -1,0 +1,24 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 81 | 81 | Invocat aequoreae Pelides numina matris , |  |
+| 82 | 82 | Ne se plus contra Atridem patiatur inultum. |  |
+| 83 | 83 | At Thetis, audita nati prece, deserit undas, |  |
+| 84 | 84 | Castraque Myrmidonum praetervolat, inde per auras |  |
+| 86 | 85 | Emicat aethereas, et in aurea sidera fertur; | 85 |
+| 87 | 86 | Tunc genibus regis sparsis affusa capillis: |  |
+| 88 | 87 | « Pro nato veni genitrix en ad tua supplex |  |
+| 89 | 88 | Numina , summe parens : ulciscere meque meumque |  |
+| 90 | 89 | Corpus ab Atride : quod si permittitur illi , |  |
+| 91 | 90 | Ut flammas impune mei violarit Achillis, | 90 |
+| 92 | 91 | Turpiter occiderit superata libidine virtus». |  |
+| 93 | 92 | Jupiter huic contra : « Tristes depone querelas , |  |
+
+### Notes
+
+- **81** Pro Invocat G. 2 Convocat, mendose: numina matris G. 2 A. L. et Sp. reliqui nomina, minus recte.
+- **82** Ne se plus Thetis contra. Sic omnes scripti et impressi; et tamen Thetidis nomen neque loco aptum, neque metro, propter syllabam correptam, est. Barth. Advers. p. 2753 adnotat ad hunc versum, plus sonare amplius, quomodo Plautus, Claudianus, Sidonius, Apuleius, alii habeant; de latente vitio nihil monet. Dussenius l. c. p. 14 varie medelam tentat, e cujus conjecturis hanc maxime probabilem arbitror; Ne se plus contra Atriden patiatur inultum. Caeterum judicat, sine ope codicum haec sanatu perdifficilia esse. Olim jam sanare tentavit docti viri manus, quae in antiquae Lipsiensis exemplari, in bibliotheca ejus Academiae servato, correxit: Ne se diva Thetis. Sed Thetidis nomen hoc loco importunum videtur, quia statim recurrit versu seq.
+- **86 (LL 87)** Sparsis affusa capillis. G. 2 et ed. L. effusa habent. Hic plane imitatus est Noster Ovidium, de Cerere, Jovi pro filia Proserpina supplicante, loquentem Met. V, 513: « Ante Jovem passis stetit invidiosa capillis, Proque meo venio supplex tibi, Jupiter, inquit, Sanguine, proque tuo.
+- **87 (LL 88)** Genitrix en ad tua. Suspicor pro en ponendum esse ait. Hoc enim, aut inquit, desiderat oratio, et Ovidius similiter fecit in loco, quem expressit Noster.
+- **89 (LL 90)** Corpus ab Atrida G. 2. Notante Barthio l. c. corpus suum Thetis dicit Achillem filium, atque hoc noviter dictum ab auctore, neque in aliis poetis facile reperiundum puto: nam viscera, sanguinem parentum liberos dici, vulgare est.
+- **90 (LL 91)** Pro violaret, quod in vulgatis est, G. 2 violarit, quod rectius puto.
+- **91 (LL 92)** Turpiter occiderit. G. 2 Turpiter occidet, perperam. Hanc sententiam auctor ex ingenio suo addit; apud Homerum talia non loquitur Thetis. Contra omittit ille, quod praecipue petebat Thetis a Jove, quodque sequens Junonis expostulatio respicit, ut Trojanos esse victores sineret tam diu, donec Graeci

@@ -1,0 +1,22 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 751 | Hic regis dextram frater ferit; ille dolore |  |
+| 752 | Acrior accepto fugientem Antenore natum |  |
+| 753 | Persequitur traxitque ferox cum vulnere poenas. |  |
+| 754 | Hector tum pugnae subit acri concitus ira |  |
+| 755 | Priamides et percussos agit undique Grajos; | 755 |
+| 756 | Nec Paris hostiles cessat prosternere turmas |  |
+| 757 | Eurypylique femur contento vulnerat arcu. |  |
+
+### Codices
+
+- **751** omiserunt plerique, add. m. 2 E G || Hic regis A G m 2 Hinc fratris E m 2 Y Hic frater ceteri(?) || frater] gladio E G m 2.
+- **752** deest in S || fatum (satum?) L.
+- **753** Prosequitur L M N || feras A simul B.
+- **754** acri concitus in ras. E acrique concitus N m. rec. corr. acri quoque concitus M acri incitus B acerque incitus S acrique incitus ceteri.
+- **756** turmas et turbas Y.
+- **757** extento A.
+
+### Notes
+
+- **751** Hic regis dextram frater ferit Santen, et ita Baehrens Hinc frater regis dextram ferit Wernsdorf Hic frater dextram gladio ferit Kooten Mueller (Huic Weytingh).

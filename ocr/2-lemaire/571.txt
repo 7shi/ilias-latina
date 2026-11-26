@@ -1,0 +1,20 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 527 | 527 | Sarpedon, fraudisque subit commentor Ulysses, |  |
+| 528 | 528 | Et septem juvenum pulcherrima corpora fundit. |  |
+| 529 | 529 | Hinc pugnat patriae culmen, Mavortius Hector, |  |
+| 530 | 530 | Illic Tydides : stemuntur utrimque virorum | 530 |
+| 531 | 531 | Corpora per campos, et sanguine prata rigantur. |  |
+| 532 | 532 | Pugnat bellipotens casta cum Pallade Mavors , |  |
+| 533 | 533 | Ingentemque movet clypeum, quem sancta virago |  |
+| 534 | 534 | Aegide et extrema percussum cuspide caedit, |  |
+
+### Notes
+
+- **(cont.)** nues nascentem arcessere vitas. » Et Aen. IV, 705: « omnis et una Dilapsus calor, atque in ventos vita recessit ».
+- **527** Fraudis commentor Ulysses dicitur, veluti hoc ejus fuerit artificium, inquit Barthius, Adv. LIX, 15, quale ab Homero aliisque Veteribus ei perpetuo tribuitur. Virgil. Aen. II, 164: « scelerumque inventor Ulysses »: idemque repetit Noster infra, v. 579. Similiter Ovidius de eo, Met. XIII, 31: « quid sanguine cretus Sisyphio, furtisque et fraude simillimus illi », cujus et commenta mox notat vs. 38. Hinc etiam, notante Dussenio ad Nostri versum 65, Ulysses in ara Dosiadae secunda φὼρ appellatur, ut pluribus ostendit Salmasius in notis, p. 156.
+- **528** Et septem juvenum, Lyciorum, quos enumerat Homerus, Il. V, 677, Coeranum, Alastora, Chromium, Alcandrum, Halium, Noemona, Prytanim.
+- **529** Guelf. 2 aliter verba ordinat: Hinc patriae culmen pugnat. Dussenius mavult columen legere, p. 29; quod sane maxime aptum Hectori, atque alteri elogio, quod ei supra tribuebat Noster, v. 486, spes una Phrygum, convenientissimum est. Similiter Seneca in Troad. vs. 126, de Hectore: « Columen patriae, mora fatorum, Tu praesidium Phrygibus fessis, Tu murus eras ». — « Graium murus Achilles », Ovid. Met. XIII, 281. Lucan. VI, 201, de Scaeva: « stat non fragilis pro Caesare murus, Pompeiumque tenet ». Caeterum quod addit Seneca l. c. « Tecum cecidit, summusque dies Hectoris idem patriaeque fuit », imitatus videtur Noster, infra vs. 1061. Vide notata a nobis ad Pentadii tumulum Hect. huj. op. t. II, p. 329. Ed. — Verum tamen nolim vocabulum in ipso contextu mutare, quum culmen adeo non disconveniat Hectori, ut saltem summam ejus dignitatem indicet. Ita plane Cornel. Severus Ciceronem vocat « Egregium semper patriae caput », supra pag. 211 hujus tomi.
+- **530** Illic Thitides G. 2.
+- **533** Clypeo quem sacra virago legit G. 2. Virago frequens et fere proprium de Pallade. Flava virago Nasoni dicitur Met. VI, 130, « sancta virago », judice Barthio l. c. p. 2806, castam simul innuit et Martiam seu bellicosam.
+- **534** Egit, et extrema hic quidem omnes libri legunt. Dussenius tamen p. 29 legendum putat Fregit, de clypeo, qui praecessit, intelligens, idque confirmari Ovidii loco, quem Noster imitatus sit, Met. V, 172: « Non circumspectis exactum viribus ensem Fregit ». Sed mihi

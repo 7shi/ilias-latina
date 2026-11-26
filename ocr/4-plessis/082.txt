@@ -1,0 +1,39 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 202 | Aetola de gente Thoas Andraemone natus, |  |
+| 203 | Hi quadragenas omnes duxere carinas. |  |
+| 204 | Et bis sex Ithaci naves sollertia duxit; |  |
+| 205 | Quem sequitur totidem ratibus Telamonius Ajax, | 205 |
+| 206 | Egregia virtute potens; simul horrida Gunei |  |
+| 207 | Ira his undenis tendebat in arma carinis. |  |
+| 208 | Idomeneus et Meriones, Cretaeus uterque, |  |
+| 209 | Bis quadragenis muniti navibus ibant. |  |
+| 210 | Et totidem puppes clara de gente Menestheus | 210 |
+| 211 | Duxit Athenaeus, quot viribus addit Achilles. |  |
+| 212 | Amphimachusque ferox et Thalpius, Elide nati, |  |
+| 213 | Et clara virtute Polyxenus atque Diores. |  |
+| 214 | Hi bis vicenas onerarunt milite naves. |  |
+| 215 | Protesilaus agit totidem fortisque Podarces | 215 |
+| 216 | Instructas puppes, quot duxit Oileos Ajax. |  |
+| 217 | Et septem Poeante satus dat in arma carinas. |  |
+| 218 | Quem sequitur juxta Podalirius atque Machaon, |  |
+
+### Codices
+
+- **206** Gunei] fine (suprascr. os) M phines A pliineus E F V G Y pheneus R lineus L B C fimeus IV.
+- **207** Ire omnes.
+- **208** cretensis A.
+- **210** menetes E 31 menites A moenetes L menetis V monetis ceteri.
+- **211** quos — ambit omncs.
+- **212** alpiusMalpinus, alphinus ceteri (alpinor IV.)
+- **214** ornarunt M naues (puppes m 2 suprascr.) E puppes ceteri.
+- **216** quod M quos ceteri (quas Y) (Instructas in Sex duxit, e^quos duxit in septem quos corr. m 2 E) |j rexit Y || oileus L IV V B oleius E olenius M iolius A doricus Y.
+- **217** = peante L phetonte IVAR pheronte Y photonte E phoetante F ferante B (Poeante — sequitur om. M X) || dat in arma carinas E tulit arma carinis ccteri.
+
+### Notes
+
+- **206-207** Gunei Ira scripsi (cf. v. 175) Guneus Ire vulgo (Guneus Bondam, Iliad. II, 748).
+- **210** Menestheus Bondam (ibid. 552).
+- **211** quot Schrader. — addit Wernsdorf.
+- **212** Thalpius Bondam (ibid. 620).
+- **216** Oileos Schrader.

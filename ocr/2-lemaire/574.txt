@@ -1,0 +1,24 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 560 | 560 | Perculit, et summo repulit certamine Martem. | 560 |
+| 561 | 561 | Pone truces animos, infestaque tela coerce». |  |
+| 562 | 562 | Post haec inter se posito certamine pugnae |  |
+| 563 | 563 | Commutant clypeos, inimicaque praelia linquunt. |  |
+| 564 | 564 | Colloquium petit interea fidissima conjux. |  |
+| 565 | 565 | Hectoris Andromache, parvumque ad pectora natum | 565 |
+| 566 | 566 | Astyanacta tenet, cujus dum maximus heros |  |
+| 567 | 567 | Oscula parva petit, subito perterritus infans |  |
+| 568 | 568 | Convertit timidos materna ad pectora vultus, |  |
+| 569 | 569 | Terribilemque fugit galeam , cristamque micantem. |  |
+| 570 | 570 | Utque caput juvenis posito detexerat aere , | 570 |
+| 571 | 571 | Protinus infantem geminis amplectitur ulnis, |  |
+| 572 | 572 | Attollensque manus : «Precor, o pater optime, dixit. |  |
+
+### Notes
+
+- **(cont.)** tram omnes dant. Barthius, Advers. p. 2807 hic docet iterandam esse vocem dextram hoc modo: Vides dextram, quae Veneris dextram vulneravit; et esse figuram poetis usitatam, qua, ubi vox quaedam eodem positu duabus rebus convenire possit, semel eam tantum ponant, sic tamen ut ambobus locis debeat aptari. Sic Nostrum versu 964 particulam quam omisisse putat, quum geminare debuisset: Quam post elapsam, i. e. Quam postquam elapsam vitavit. Sed praestat hoc loco legere qui vulnere, ut simplicius ad praecedens hospitis referatur.
+- **560** Pro Perculit G. 2 perperam scribit Protulit. Porro pupugit certamine H. fortasse retudit aptius. — Sed hoc, ut alia similiter composita, repulit, recidit, apud bonos poetas prima longa adhiberi solet. Et Jo. Schraderus, in Praefat. ad lib. Emend. p. 42, probabilius emendat: « summo pepulit certamine Martem ». Ed.
+- **562** Post hoc G. 2 et ed. L.
+- **565** Ad pectora natum tenet. Virg. Aen. VII, 318: « Et trepidae matres pressere ad pectora natos ».
+- **569** Cristamque micantem. Sic dant edd. et scriptus H. a quo parum abludit G. 2, qui minantem habet. Cel. Dorpius, Observ. p. 123, multo aptius putat comantem legere, ut cristae comantes saepe apud Virg. Eam correctionem confirmari ait codice Burmann. atque hoc Statii, Theb. IX, 107: « Lycus excelso terrore comantem Perstrinxit galeam ». Ego vero non movendum illud micantem, neque sine caussa id ab auctore adhibitum crediderim. Nam micare poetis saepe idem est ac vibrari et tremere. Crista vero galeae eo maxime terrebat infantem, quod valde micabat nutabatque adversus ora ipsius. Manus jactare micantes vidimus in Calp. Ecl. II, 26. Ovid. Her. V, 37: « Attoniti micuere sinus ». Idem, Met. IX, 37: « Et modo cervicem, modo crura micantia captat ».
+- **570** Juvenis, de quovis bellatore dicitur; hic de Hectore. — Posito aere, deposita galea aerea.

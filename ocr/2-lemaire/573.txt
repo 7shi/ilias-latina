@@ -1,0 +1,31 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 543 | 543 | Tergaque nuda tegit : sensit Mavortius Hector |  |
+| 544 | 544 | Pro Danais pugnare Deos, validasque suorum |  |
+| 545 | 545 | Virginis armigerae subduci numine vires. | 545 |
+| 546 | 546 | Continuoque petit muros , Hecubamque vocari |  |
+| 547 | 547 | Imperat , et Divae placari numina suadet. |  |
+| 548 | 548 | Protinus armatas innuptae Palladis arces |  |
+| 549 | 549 | Iliades subeunt, festisque altaria sertis |  |
+| 550 | 550 | Exornant, caeduntque sacras de more bidentes. | 550 |
+| 551 | 551 | Duroque preces Hecubae supplex ad templa Minervae |  |
+| 552 | 552 | Pro charis genitrix natis et conjuge fundit, |  |
+| 553 | 553 | Interea Glaucus stricto contendere ferro |  |
+| 554 | 554 | Cum Diomede parat, nomenque genusque roganti, |  |
+| 555 | 555 | Quis sit, et unde ferat, magnis cum viribus hastam | 555 |
+| 556 | 556 | Mittere tentabat ; tentanti Aetolius heros, |  |
+| 557 | 557 | « Quo ruis! exclamat; quae te, scelerate, furentem |  |
+| 558 | 558 | Mens agit imparibus mecum concurrere telis? |  |
+| 559 | 559 | Hospitis arma vides, Veneris qui vulnere dextram |  |
+
+### Notes
+
+- **543** Tergaque nuda tegit, clypeis puto, ne impune caedantur. Virg. Aen. XI, 630: « Bis rejecti armis respectant terga tegentes ».
+- **546** Hecubamque vocare G. 2.
+- **548** Armatas nescio an satis conveniens vocabulum sit, nec tamen aliud e scriptura librorum petendum. — Innuptae Minervae Virgil. Aen. II, 31.
+- **549** Altaria sertis. Placandis scilicet numinibus, inquit Barthius l. c. Veteres non tantum victimas adhibebant, sed etiam coronas, aris cingendis, addo etiam delubris. Virg. Aen. II, 249: « Nos delubra Deum ... festa velamus fronde per urbem »; et IV, 202: « variis florentia limina sertis »; idem, Georg. IV, 276, « Saepe Deum nexis ornatae torquibus arae ».
+- **550** Ex more bidentes vulgatae; de more H. idque rectius, et est Virgilii, Aeneid. IV, 57; V, 96. — Sacras ad templa bidentes G. 2: quod sine dubio per errorem e versu sequente huc migravit.
+- **553** Decernere ferro G. 2.
+- **555** Et unde ferat, scilicet arma: sic dedi ex H. et G. 2. Vulgatae Quis sit et unde foret.
+- **557** Te, scelerate: hoc profecto durius est, quam pro blanda oratione Diomedis, quae est apud Homerum, Iliad. VI, 123 seqq. neque tamen juvat quidquam lectio codicis H. te celerare furentem. — Sed sceleratum saepe pro molesto et impio adhiberi monet Barthius, Adv. XXV, 15; ut Virgilius quidem « sceleratum frigus » dixit, et Rutilius: « Obruerint citius scelerata oblivia solem ». Ed.
+- **559** Veneris quae vulnere dex-

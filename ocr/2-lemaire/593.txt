@@ -1,0 +1,23 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 787 | 790 | Archelochumque Antenoriden Teiamonius Ajax, | 790 |
+| 788 | 791 | Boeotumque Acamas Promachum, quem sternit atrocem |  |
+| 789 | 792 | Penelei dextra , inde cadit Priameia pubes. |  |
+| 790 | 793 | XV. Acrius insurgunt Troes ad Achaica bella, |  |
+| 791 | 794 | Instaurantque manus ; cedit Pelopeia virtus |  |
+| 792 | 795 | Pulsa metu, vallumque et muros aggere septos | 795 |
+| 793 | 796 | Transiliunt; alii fossas volvuntur in ipsas. |  |
+| 794 | 797 | Advolat interea Danaum metus, impiger Hector : |  |
+| 795 | 798 | Confugiunt iterum ad classes Agamemnonis alae, |  |
+| 796 | 799 | Atque inde adversis propellunt viribus hostem. |  |
+
+### Notes
+
+- **(cont.)** 462-488, emendatos accepi, ne singulis aberrationibus scribarum et monstris vocabulorum huc referendis et corrigendis immorari necesse habeam. Protenora vel Prothenora, quod in vulgatis est, ille ab ipso auctore scriptum esse putat, licet secundum Homerum Prothoenora scribendum sit, eo quod idem nomen auctor supra, v. 167, similiter extulerit: Clonius dux atque Protenor. Sed vitiosum eo loco nominum positum esse, ibidem ostendi e scriptis. Quamvis Munckerus, a Bondamio adductus, ad Hyg. fab. 86 et 97 adfirmet, a Latinis scriptoribus frequenter synaeresin in Graecis nominibus scribendis admitti; ea tamen quomodo intelligi a nobis, literis saepe iisdem manentibus, possit, ipse difficile intelligo. Agnoscendus potius est mos scribarum, veteres libros describentium, qui diphthongos fere aversari solent, et quorum adeo scriptura, ubi contractio facta videtur, ad rationem graecam redigenda est.
+- **790 (LL 787)** Telamonius Ajax. Post hunc versum in G. 2 temere insertus est v. 794 Instaurantque.
+- **791 (LL 788)** Sternit atrocem. Malim hic quem sternit atroci Peneleus dextra.
+- **792 (LL 789)** Cecidit Priameia H. dextra ruit hinc Priameia G. 2.
+- **793 (LL 790)** Acrius insurgunt. Pro eo G. 1 assurgunt habet: ad Dorica bella G. 2. Per nimiam brevitatem scriptoris jejunamque in narrando exilitatem fit, ut hoc loco perspici nequeat, unde tam repentina conversio rerum facta sit, ut Trojani paullo ante caesi fugatique, nunc acrius insurgant, et Graecos adeo ad naves suas, multa caede facta, compellant. Nimirum brevius saltem attingi debebant caussae, quas Homerus fingit, Jovem expergefactum Trojanis virtutem reddidisse, Neptunumque dehortatum, ne Graecos amplius juvaret, Hectoremque ab Apolline excitatum et novis viribus instructum, ut pugnam integraret. Haec commenta Homeri si diligentius retulisset auctor, quam pugnas et caedes, impetus et fugas, magis servasset amoenitatem poematis, nec meram historiam narrasset.
+- **794 (LL 791)** Instaurantque. Hic versus deest in G. 1. Pelopeia juventus A. quod fere praetulerim.
+- **796 (LL 793)** Fossa volvuntur in ipsa G. 1.
+- **799 (LL 796)** Atque etiam adversis G. 2: hostes G. 1.

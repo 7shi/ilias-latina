@@ -1,0 +1,33 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 100 | Ut mihi, quae conjunx dicor tua quaeque sororis | 100 |
+| 101 | Dulce fero nomen, dilectos fundere Achivos |  |
+| 102 | Et Troum renovare velis in proelia vires ? |  |
+| 103 | Haec tu dona refers nobis? sic diligor a te? » |  |
+| 104 | Talibus incusat dictis irata Tonantem |  |
+| 105 | Inque vicem summi patitur convicia regis. | 105 |
+| 106 | Tandem interposito lis Ignipotente resedit, |  |
+| 107 | Conciliumque simul genitor dimittit [Olympo]; |  |
+| 109 | Et dapibus divi curant sua corpora largis. | [109] |
+| 110 | Inde petunt thalamos jocundaque dona quietis. | [110] |
+| 108 | Interea sol emenso decedit Olympo. | [108] |
+
+### Below the text
+
+Sic versus disposuit Havet. — 107 et 109 inter se locum mutare jussit Mueller; cui Baehrens assentitur; versum 109 versui 106 Mueller praeposuit.
+
+### Codices
+
+- **100** dicor tua coniunx E.
+- **102** troium reuocare T.
+- **103** tu] ita omnes.
+- **105** patitur summi A.
+- **107** demittit EA dimisit SD || olimpo E (et L qui m 1 corr. in olimpi) olimpi ceteri (holimpi B olimphi D).
+- **108** discedit T descendit D.
+- **109** omnipotente TCD et omnes libri manu scripti et impressi quod Wernsdorf viderit || recedit T recessit A. || divi] uini A danai D.
+- **110** iucunda RI.
+
+### Notes
+
+- **103** Haec tu Wernsdorf Haecine Dussen.
+- **107** ab aula vulgo; totum versum spurium habet Schenkl.

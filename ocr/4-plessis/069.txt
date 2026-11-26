@@ -1,0 +1,30 @@
+Book heading: I.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 1 | Iram pande mihi Pelidae, Diva, superbi, |  |
+| 2 | Tristia quae miseris injecit funera Grais |  |
+| 3 | Atque animas fortes heroum tradidit orco, |  |
+| 4 | Latrantumque dedit rostris volucrumque trahendos |  |
+| 5 | Ipsorum exsangues inhumatis ossibus artus. |  |
+| 6 | Confiebat enim summi sententia regis, |  |
+| 7 | Volverunt ex quo discordi pectore turbas |  |
+| 8 | Sceptriger Atrides et bello clarus Achilles. |  |
+
+### Codices
+
+- **Titul.** incipit liber Homeri EF incipit liber omeri L incipit Homerus G de bello troyano homerus N man. rec.
+- **2** que B quo V qui ceteri || ingessit S || uulnera A.
+- **3** animas ex -os corr. EMGS ex -is (ut Baehrensio videtur) L animos FVABC || edidit S misit ad orcos A.
+- **4** trahendas M traendas F.
+- **5** Illorum omnes.
+- **6** Conficiebat omnes.
+- **7** Volverunt ex quo] Pertulerant ex quo plerique Ex quo pertulerant BSYT Protulerunt ex quo Ermenr. || discordi pectore ETC (V ea corr.) discordia pectora LFGMATBS || turbas] pugnis FV pugnam TA pugnas ceteri turmas Ermenr.
+- **8** Impiger T.
+
+### Notes
+
+- **2** quae Higt.
+- **5** Ipsorum Havet; cf. Iliad. I, 4 αὐτοὺς δέ.
+- **6** confiebat Higt cum aliis.
+- **7** Volverunt — turbas Havet. (cf. p. V et VI). Ex quo contulerant — pugnas vulgo Ut primum tulerant — pugnas Baehrens. Versarant ex quo — pugnas Doering.

@@ -1,0 +1,39 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 317 | Ipsa dehinc Helenam muris arcessit ab altis |  |
+| 318 | Dardanioque suos Paridi deducit amores. |  |
+| 319 | Quem tali postquam conspexit voce locuta est |  |
+| 320 | « Venisti, mea flamma, Paris, superatus ab armis | 320 |
+| 321 | Conjugis antiqui? vidi puduitque videre, |  |
+| 322 | Arreptum cum te traheret violentus Atrides |  |
+| 323 | Iliacoque tuos foedaret pulvere crines. |  |
+| 324 | Nostraque, me miseram! timui ne Doricus ensis |  |
+| 325 | Oscula disiceret; toto mihi mente relapsa | 325 |
+| 326 | Fugerat ore color, sanguisque reliquerat artus. |  |
+| 327 | Quis tibi cum saevo suasit contendere Atrida? |  |
+| 328 | An nondum vaga fama tuas pervenit ad aures |  |
+| 329 | De virtute viri? moneo, ne rursus iniquae |  |
+| 330 | Illius tua fata velis committere dextrae. » | 330 |
+| 331 | Dixerat, et largis perfundit fletibus ora. |  |
+| 332 | Tristis Alexander « Non me superavit Atrides, |  |
+| 333 | O meus ardor! » ait, « sed castae Palladis ira. |  |
+
+### Codices
+
+- **317** accersit VB arccersit E.
+- **318** suo A.
+- **319** Que B (L ut vid.) || postquam tali A.
+- **323** Iliacos — foedauit I.
+- **325** Disiiceret E dis = = ceret (cu m 1 suprascr.) L discideret FV diuideret MNI dideret A discuteret B || toto EL tota I totus ceteri || relicta omnes.
+- **326** calor MN A (et ita ex color m 1 corr. E).
+- **327** suasit contendere E contendere suasit L contendere iussit ccteri.
+- **328** An E m 2 BB A Y Aut ceteri || russus B || inique E L IV.
+- **331** Dixit tum omnes Baehrensiani A I Y (Dixerat B S? de quibus silct apud Kooteniwn el Muellerum qui dixeratm textumreceperunt) || perfundit LF perfudit E B profundens VMN.
+- **333** castae BB (s ex u m 1 corr. L) cau = tc E cautae ceteri.
+
+### Notes
+
+- **325** disiceret (diss.) Baehrens. — relapsa scripsi revincta Baehrens relictae Anton. de Rooy.
+- **327** suasit contendere Atrida Mueller cont. s. A. vulgo.
+- **328** inique Baehrens.
+- **331** Dixit, tum — perfudit Baehrens. — Fortasse scribendum est : Dixit; tum largis perfundens fletibus ora, Tristis Alexander.

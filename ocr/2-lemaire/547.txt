@@ -1,0 +1,19 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 244 | 243 | Cum quibus et Mesthles atque Antiphus, et bonus armis |  |
+| 245 | 244 | Hippothus atque Acamas venere, et Pirous una, |  |
+| 246 | 245 | Alcinoque sati, Chromiusque ac Ennomus, ambo | 245 |
+| 247 | 246 | Florentes aetate viri , quos Phorcis et ingens |  |
+| 248 | 247 | Ascanius sequitur, simul et Jovis inclyta proles |  |
+| 249 | 248 | Sarpedon, claraque satus tellure Coroebus. |  |
+| 250 | 249 | His se defendit ducibus Neptunia Troja, |  |
+
+### Notes
+
+- **243 (LL 244)** Et Mesthles atque Antiphus, Maeonii. Hom. v. 864. Excusi habent Cum quibus Enesteus ac Amphius; sed scriptus G. 2 Enesteus atque Antiphus. A. et L. Cum quibus Monostes ac Amphius.
+- **244 (LL 245)** Hippothus. Aliter hunc versum legit cl. Bondamius: Pirous atque Acamas venere, Pylaeus et una. Sed Hippothoum, quem Homerus inter praecipuos et proxime ante Acamanta nominat, non omisisse Noster, neque alio, quam hoc loco posuisse videtur, et confirmat scriptura codicis Guelf. 2: Ippodomus atque Athamas una cum fortibus armis: excusi vero habent Ipothus atque Othamas. Quoniam Hippothous metrum recusabat, suspicor auctorem contraxisse in Hippothus. Reliquo versu excusi habent venere Pigerius una, ex quo fingere malui Pirous, quam Pylaeus, quia Piron vel Piroum Homerus cum Acamante conjungit v. 844, et Pylaeus jam supra locum invenit.
+- **245 (LL 246)** Alcinoque sati. Vulgati habent Ixioneque sati; hi quinam sunt Bondamius ignorare se fatetur. Et certe mendosa haec scriptura est, quam vulgati praeferunt, neque tamen dubium est, patris nomen Chromii et Ennomi, qui post nominantur, in ea latere. Et ipse vir doctissimus ex Ausonii Epitaphiis her. epigr. 22, adlegat, ubi Ennomi et Chromii pater Alcinus vocatur. Itaque scribo Alcinoque sati. Non multum sane abit hoc a vitiosa lectione, propius etiam abest ab alia codicis G. 2: Axinonoque sati. Apud Homerum non exstat pater, qui Chromin et Ennomum Mysis praefuisse dicit v. 858. Sed Noster plura ex aliis haurire solet.
+- **246 (LL 247)** Quos Phorcys. Ita scripsi auctore Homero, qui v. 862 Phorcyn et Ascanium Phrygum duces conjungit. Impressi libri mendose legunt quos fortis. Ascanius hic discernendus a filio Aeneae, qui tum puer admodum erat.
+- **247 (LL 248)** Jovis inclyta proles. Ovidius, Met. IX, 229.
+- **248 (LL 249)** Coroebus. Falso Basil. ed. Choroebus. Lips. Achorebus. A. Achoebus. Hunc autem Coroebum Homerus non nominat, sed eum Virgilius Mygdonis filium dicit, Trojanisque auxilio venisse et a Peneleo interfectum tradit, Aen. II, 341 et 425. A Diomede perimi facit Quintus Cal. XIII, 168 seq. Contra Homerus Pylaemenem, Paphlagonum ducem, inter socios Trojanorum nominat, quem Noster, nisi fallor, omisit. De Coroebo plura videas notata ab Heynio V. C. Excurs. X ad Aen. II. — Choroebus alius memoratur a Statio, Theb. I, 650. Ed.
+- **249 (LL 250)** Neptunia Troja: e Virgilii Aen. II, 625, et III, 3.

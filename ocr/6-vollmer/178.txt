@@ -1,0 +1,39 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 392 | Ε | inruit et versas prosternit caede phalangas: |  |
+| 393 |  | huc illuc ensemque ferox hastamque coruscat. |  |
+| 394 | 4 | bellica Pallas adest flagrantiaque ignibus arma |  |
+| 395 |  | adiuvat atque animos iuveni viresque ministrat. | 395 |
+| 396 | 136 | ille — boum veluti viso grege saeva leaena, |  |
+| 397 |  | quam stimulat ieiuna fames, ruit agmina contra |  |
+| 398 |  | et prostrata necat vesano corpora dente: |  |
+| 399 |  | sic ruit in medios hostes Calydonius heros, |  |
+| 400 |  | virginis armigerae monitis et numine tutus. | 400 |
+| 401 |  | conversi dant terga Phryges; fugientibus ille |  |
+| 402 |  | instat et exstructos morientum calcat acervos. |  |
+| 403 |  | dumque ferit sternitque viros, videt ecce Daretis |  |
+| 404 |  | adverso stantes furibundus in agmine natos, |  |
+| 405 | 11 | Phegeaque Idaeumque simul; quem cuspide Phegeus | 405 |
+| 406 |  | occupat ante gravi, sed vulnera depulit umbo |  |
+| 407 |  | vitatumque solo ferrum stetit: haud mora, totis |  |
+| 408 |  | ingentem torquet Tydides viribus hastam |  |
+| 409 |  | transadigitque viri pectus; pars cuspidis ante |  |
+| 410 | — | eminet et prodit scapulis pars altera fossis. | 410 |
+| 411 |  | hunc ubi fundentem calidum de pectore flumen |  |
+| 412 |  | versantemque oculos animamque per ora vomentem |  |
+
+### Apparatus
+
+- **392** phalanges (fal- B) Ω
+- **393** Huc illuc (que add. P) ensemque ferox (h)astamque (que om. E¹) c(h)oruscat (cruentat vel choruscat P) Ω, Huc illuc (que add. M²) ferox tunc ense (ferox enseque N) cor(r)uscat et asta MN
+- **396** Ille boum Ω, Elleborum M
+- **400** numine Ω, tecmine F¹
+- **402** extructos CVL² Helmstad., ex(s)tinctos PWBE, constructos L¹, instructos FMN
+- **403** ferit cod. Utrecht., furit Ω | Daretis Bondam, danites PCE¹FN¹, danitis MVN², cloantis W² (W¹ erasa) B¹, erasum L
+- **404** Aduerso Ω, -sos CF
+- **405** Phegeaque Higt, Phegeumque Helmstad., Pregeumque (-nũ L¹, que om. B¹E¹L) BE¹LN¹W², Egeumque P (W¹ erasa) MN², Pregneumque (que om. CV) CFV | Phegeus Schrader, pregneus PW, pr(a)eceps BCEFLMNV Helmstad.
+- **406** ante Ω, ense B¹ | graui PWE²L², grauis BCE¹FL¹MNV
+- **408** sic Ω (titides fere); Torquet (Int- M²) titides ing. u. astam M, Intorquet ing. uir. tit. astam N
+- **409** Transadigitque B¹LN¹, Transadiitque PWCEFVB², Transegitque MN²; cf. v. 374
+- **410** Eminet B¹E¹MN, Imm- vel Inminet PWCFLV Helmstad.
+- **411** calidum Ω, -do P | pectore Ω, corpore MN

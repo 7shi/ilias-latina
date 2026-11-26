@@ -1,0 +1,41 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 156 | Dux jubet atque animos, aptari et corpora pugnae. |  |
+| 157 | Postera lux tacitas ut primum depulit umbras |  |
+| 158 | Et nitidum Titan radiis caput extulit undis, |  |
+| 159 | Protinus armari socios jubet acer Atrides |  |
+| 160 | Et petere Iliacos instructo milite campos. | 160 |
+| 161 | Vos mihi nunc, Musae (quid enim non ordine nostis ?), |  |
+| 162 | Nomina clara ducum clarosque referte parentes |  |
+| 163 | Et dulces patrias : nam sunt haec munera vestra. |  |
+| 164 | Dicamus quot quisque rates ad Pergama duxit, |  |
+| 165 | Et coeptum peragamus opus, sitque auctor Apollo | 165 |
+| 166 | Aspiretque libens operi per singula nostro. |  |
+| 167 | Peneleus princeps et bello Leitus acer |  |
+| 168 | Arcesilaus atrox Prothoenorque Cloniusque |  |
+| 169 | Boeoti decies quinas egere carinas |  |
+| 170 | Et tumidos valido pulsarunt remige fluctus. | 170 |
+| 171 | Inde Mycenaeis Agamemnon moenibus ortus, |  |
+| 172 | Quem sibi delegit bellatrix Graecia regem, |  |
+| 173 | Centum egit plenas armato milite puppes. |  |
+| 174 | Et bis tricenis Menelai navibus ardor |  |
+| 175 | Insequitur totidemque ferox Agapenoris ira. | 175 |
+| 176 | Quos juxta fidus sollerti pectore Nestor |  |
+
+### Codices
+
+- **156** Dux] Rex A Y II pectora omnes.
+- **157** ut] ubi Y 11 repulit S.
+- **158** mediis S II =e tulit L.
+- **160** armato E constructo N (verswn omis. Y) || lncipit lib. IV in spatio vacuo L.
+- **167** lercius EFIVB laertius L M lertius G ler = tius (ler ex corr.) V.
+- **169** Boeti = (i ex corr.) L Boetes ceteri || quinas decies. A
+- **172** bellatrix delegit R.
+- **173** puppes — plenas AR.
+
+### Notes
+
+- **156** Dux omnis jubet atque aptari c. p. Baehrens. — corpora Higt.
+- **162** penates edit. vet., Kooten.
+- **167** Leitus Bondam (cf. Iliad. II, 494).
+- **169** Boeoti (ibid., 495 et 509). Boeotas Wernsdorf.

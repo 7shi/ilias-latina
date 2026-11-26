@@ -1,0 +1,38 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 611 | Η 264 | sed magno saxi iactu petit; at ferus Aiax |  |
+| 612 |  | ingentem clipeo septemplice reppulit ictum |  |
+| 613 |  | et iuvenem saxo percussum sternit eodem. |  |
+| 614 | 272 | quem levat exceptum Grais inimicus Apollo |  |
+| 615 |  | integratque animum; iam rursus ad arma coibant. | 615 |
+| 616 |  | stringebant iterum gladios, cum fessus in undas |  |
+| 617 | 282 | coeperat igniferos Titan immergere currus |  |
+| 618 | 274 | noxque subire polum: iuxta mittuntur, utrosque |  |
+| 619 |  | qui dirimant a caede viros; nec segnius illi |  |
+| 620 | 287 | deponunt animos. tum bello maximus Hector | 620 |
+| 621 | — | 'quae te terra virum, qui te genuere parentes? |  |
+| 622 | — | viribus es proles generosa atque inclita' dixit. |  |
+| 623 | — | at contra se ferre parat Telamonius Aiax: |  |
+| 624 | — | 'Hesiona de matre vides Telamone creatum, |  |
+| 625 | — | nobilis est domus et fama generosa propago'. | 625 |
+| 626 | — | Hector, ut Hesionae nomen casusque recordans, |  |
+| 627 | — | 'absistamus' ait, 'sanguis communis utrique est' |  |
+| 628 | 303 | et prior Aeaciden aurato munerat ense |  |
+| 629 |  | inque vicem, quo se bellator cinxerat Aiax, |  |
+| 630 |  | accipit insignem vario caelamine balteum. | 630 |
+
+### Apparatus
+
+- **611** ut supra Ω; Sed magni sasi (N, om. M) ictu (iactu M) petit hector (om. N, del. M²) at ferus aiax MN
+- **612** Ingentem clipeo Ω, Ingentis clipei (-eo L²) L¹ Helmstad.
+- **615** Integratque (que om. L¹) PWBCFVL, Integrat atque E Helmstad., Integrat et MN | ad (in E) arma Ω, ad ima PW¹
+- **616** post Stringebant (Ω) addunt que Helmstad. et E³ et αβδ | undas Ω, undis PW
+- **617** currus Ω, cursus CFL¹V
+- **618** polum Ω, simul M¹N¹, polo M²N² | iuxta Ω, cepit W² | utrosque (q; om. L¹) Ω, utrimque Weytingh
+- **620** tum (cum C) Ω, tunc PW
+- **622** proles generosa atque (-osatque P¹) Ω, gen. proles atq; MN
+- **623** 624. 623 ordinat et 625 omisit B | At Ω, Et L | se (// W¹) ferre PW¹, refer(r)e BCFLMNV, conferre E; cf. Verg. Aen. 5, 372
+- **626** ut (at W², hic V¹) Ω, ut audiuit MN | recordans Ω, -at G² (G¹ n. l.) L Helmstad.
+- **627** Absistamus Ω, Ass- B¹, Ads- L | ait Ω, ait pugna E | est in fine habent MNG² (G¹ n. l.), om. PWBCEFLV
+- **628** Aeaciden C. Schenkl, aiacem (-en PW) Ω | aurato Ω, deaurato V, falcato E, aurato vel deaurato E³; cf. v. 368
+- **630** Accipit Ω, Concipit G² (G¹ n. l.) | uario Ω, miro E | c(a)elamine (telamini W¹) Ω, certamine P

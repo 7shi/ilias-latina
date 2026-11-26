@@ -1,0 +1,28 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 234 | Β — | belli causa Paris, patriae funesta ruina, |  |
+| 235 | — | Deiphobusque Helenusque simul fortisque Polites, | 235 |
+| 236 | 820 | et sacer Aeneas, Veneris certissima proles, |  |
+| 237 | 823 | Archelochusque Acamasque ferox Antenore creti. |  |
+| 238 | 827 | nec non et proles generosa Lycaonis ibat |  |
+| 239 | 876 | Pandarus et magnae Glaucus virtutis in armis; |  |
+| 240 | 830. 837. 842 | Amphiusque et Adrastus et Asius atque Pylaeus. | 240 |
+| 241 | 870 | ibat et Amphimachus Nastesque, insignis uterque, |  |
+| 242 | 856 | magnanimique duces Odiusque et Epistrophus ingens |  |
+| 243 | 846. 848 | Euphemusque ferox clarusque aetate Pyraechmes; |  |
+| 244 | 864 | cum quibus et Mesthles atque Antiphus et bonus armis |  |
+| 245 | 840. 844 | Hippothous † atque Acamas † venere Pirous una, | 245 |
+| 246 | 858 | Arsinooque sati Chromiusque atque Ennomus, ambo |  |
+
+### Apparatus
+
+- **235** Deiphobus (om. que) C¹, Deiphe- vel Deifebusque (que om. W¹CDFMNV) Ω
+- **237** Archil- Ω | que prius habent EMNL², om. cett. | creti CLVE²F², nati et. s. s. creti M¹, creati DF¹ et E¹ ut vid., nati PWBN
+- **239** Pandarus Ω, Pindarus N
+- **240** Amphiusque \<et Baehrens> Bondam, Amphin (Anph- P) et PW¹, Amphion DN, Amphionque (An- CFL) BCEFLMV | adrastus PWEV, ad clerastus B, adrastusque (-uque F) CDFLMN | et asius (ans- CF, aus- DNV) Ω, ausiusque M | Pylaeus φ, ephialtes (fialtes DN et L¹ ut vid.) Ω
+- **241** Ibat et PWBCL, Ibant et DE, Ibant MNV, Ibat F Nastesque Bondam, nactesque E¹, nactisque L, natusque (-uq; B¹) BM, natiusque CFV, naucius N, matiusque PWE²
+- **242** que prius om. B¹N | Hodiusque Bondam, r(h)odius (que EL²) Ω
+- **243** Euphimusque fere Ω | clarusque Ω, claraque CF | Pyraechmes Bondam, piragmes (-gnes DM) Ω
+- **244** et Mesthles Bondam, et mnesteus (me- FL¹, mene- N, ne- B¹MVL²) Ω, emnesteus P
+- **245** versus corruptissimus sic fere traditus erat in Ω: Ippodus atque athamas uenere pierius una (nec non et pigreus una interpolavit D, feroxque pierius una Monac. 29038); nomina restituerunt Hippothous van Kooten, Pirous Wernsdorf; totum sic emendavit L. Müller: Hippothous venere Acamasque et Pirous una, minus bene Baehrens: Hippothousque Acamasque iuere et Pirous una
+- **246** Arsinooque Vollmer (ex Apollod. epit. 3, 35 p. 199 Wagner), Axinonoque (Axio- CDF, Anxio- M, Anxino- N) Ω, Axui nonoque P, Hesione B; Alcinooque van Kooten ex Auson. epitaph. 32 (239 p. 79 Peiper) | cromiusque N, c(h)roniusque PBCDEFLV, cromusque WM | atque Ennomus Kooteni amicus, eumonius (-men- P) PW, et

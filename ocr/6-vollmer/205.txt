@@ -1,0 +1,41 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 903 | Υ 381 | inde agit Aeacides infesta cuspide Teucros |  |
+| 904 |  | ingentemque modum prosternit caede virorum, |  |
+| 905 |  | sanguinis Hectorei sitiens; at Dardana pubes | 905 |
+| 906 | Φ 1 | confugit ad Xanthi rapidos perterrita fluctus |  |
+| 907 |  | auxiliumque petit divini fluminis; ille |  |
+| 908 | 233 | instat et in mediis bellatur gurgitis undis. |  |
+| 909 |  | ira dabat vires; stringuntur sanguine ripae |  |
+| 910 |  | sparsaque per totos volvuntur corpora fluctus. | 910 |
+| 911 | 234 | at Venus et Phrygiae gentis tutator Apollo |  |
+| 912 |  | cogunt in Danaos Xanthi consurgere fluctus, |  |
+| 913 |  | ut fera terribili miscentem proelia dextra |  |
+| 914 |  | obruat Aeaciden: qui protinus undique totis |  |
+| 915 | 24? | expatiatur aquis et vasto gurgite praeceps | 915 |
+| 916 |  | volvitur atque virum torrentibus inpedit undis |  |
+| 917 |  | praetardatque gradus; ille omni corpore saevas |  |
+| 918 |  | contra pugnat aquas adversaque flumina rumpit |  |
+| 919 |  | et modo disiectos umeris modo pectore vasto |  |
+| 920 | 328 | propellit fluctus. quem longe provida Iuno | 920 |
+| 921 | 330 | asseruit, rapidae quia cederet, ignibus, undae, |  |
+
+### Apparatus
+
+- **903** agit (ait M) Ω, adit E² (E¹ periit)
+- **905** Sanguinis Ω, Sanguis C | sitiens Ω, sedens R, cedens C | at Ω, sed PW
+- **906** Confugit Ω, Eff- E
+- **907** fluminis Ω, num- PWαβδφ
+- **908** Instat Ω, Adstatque L | bellatur (-or L) ELMNαβδφ, pugnatur PWCFGVλ
+- **909** Ira (Era L, Terra PW¹) dabat Ω, Tradebat V | uires Ω, cunctis E¹ | stringuntur PW¹E¹LV, ting(u)untur CFGMNW²E³αβδφλ; cf. Verg. Aen. 8, 62
+- **910** Corpora Ω, sanguine E¹CV, pectora E³ | fluctus (-os F) Ω, campos MN
+- **911. 912** om. E¹
+- **911** At Ω, Et C¹L
+- **914** Obruat Ω, Irruat MN | eacidē (-em E) Ω, -en φ
+- **915** Expatiatur van Kooten (cf. Ov. met. 1, 285), Expediatur (Imp- CFG¹E³) Ω | et W², sed vel set Ω, qui E¹
+- **916** Voluitur Ω, Solu- E¹G | torrentibus Ω, torqu- MN | undis Ω, armis MN
+- **917** Pr(a)etardatque Ω, Predaratque E¹, Pre da datque N¹
+- **918** rumpit Ω, rupit P¹E
+- **919** disiectos N, die- E, disiectis Lλ, deiectos (-is W²) Ω
+- **920** Propellit Ω, App- P | longe Ω, longe nam L
+- **921** Asseruit Ω, Admonuit E Helmstad.² λ, Seruauit V | rapid(a)e Ω, rab- Baehrens | quia PWCFV Helmstad., qua L, quo MNαβδφ, ne G, tandem quod E¹, quod E³λ | cederet Ω, cedunt V | ignibus Ω, om. E¹, ictibus Gλ, vel fluctibus G², imbribus L. Müller | ignibus iungendum cum asseruit (cf. Thesaurus II p. 864); ad hyperbaton cf. natus v. 573, uictor 852

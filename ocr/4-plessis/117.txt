@@ -1,0 +1,20 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 680 | Convertunt, iterumque leves in castra catervae | 680 |
+| 681 | Confugiunt portasque objecto robore firmant. |  |
+| 682 | At Phryges obsidunt inclusos aggere Grajos |  |
+| 683 | Excubituque premunt muros flammisque coronant. |  |
+| 684 | Cetera per campos sternunt sua corpora pubes |  |
+| 685 | Indulgentque mero, curis animosque resolvunt. | 685 |
+
+### Codices
+
+- **680** in] ad Y.
+- **681** portasque] que omis. omnes Baehrensiani .
+- **683** Excubiisque E m 2.
+- **684** sternit BG.
+- **685** curas omnes || reuoluunt AI.
+
+### Notes
+
+- **685** curis animosque resolvunt Wernsdorf curasque Higt, vulgo.

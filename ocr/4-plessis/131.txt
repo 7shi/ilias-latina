@@ -1,0 +1,14 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 831 | Mentitos vultus simulati pandit Achillis |  |
+| 832 | Denudatque virum; quem bello maximus Hector |  |
+| 833 | Pugnantem falsis postquam deprendit in armis, |  |
+| 834 | Irruit et juvenem nudato pectore ferro |  |
+| 835 | Traicit et victo Vulcania detrahit arma. | 835 |
+
+### Codices
+
+- **831** subuersi S.
+- **832** Denudat utrum L.
+- **834** et] in I.
+- **835** uictor BE m 2 || detulit L.

@@ -1,0 +1,31 @@
+Book heading: III.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 252 | Jamque duae stabant acies fulgentibus armis, |  |
+| 253 | Cum Paris, exitium Trojae funestaque flamma, |  |
+| 254 | Armatum adverso Menelaum ex agmine cernit |  |
+| 255 | Seque velut viso perterritus angue recepit | 255 |
+| 256 | Ad socios amens; quem postquam turpiter Hector |  |
+| 257 | Confusum terrore videt : « O dedecus » inquit |  |
+| 258 | « Aeternum patriae generisque infamia nostri, |  |
+| 259 | Terga refers? at non dubitabas hospitis olim |  |
+| 260 | Expugnare toros, cujus nunc defugis arma | 260 |
+| 261 | Vimque times! ubi sunt vires, ubi cognita nobis |  |
+| 262 | Ludorum quondam vario in certamine virtus? |  |
+| 263 | Hic animos ostende tuos : nihil adjuvat arma |  |
+
+### Codices
+
+- **(cont.)** Lib. III (omis. MN).
+- **253** Cum EL Tunc A Dum ceteri.
+- **254** Adverso postquam menelaum examine vidit R.
+- **260** diffugis AI difugis R.
+- **262** vario in certamine ERAI varia in certamina ceteri || virtus S vis est ceteri.
+- **263** nil B || armas L antas R armis ceteri.
+
+### Notes
+
+- **257** O Baehrens restituit proh vulgo.
+- **261** vires] artes Schenkl, Baehrens.
+- **262** virtus] mens est Baehrens.

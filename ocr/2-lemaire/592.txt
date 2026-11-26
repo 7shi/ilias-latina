@@ -1,0 +1,27 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 775 | 778 | Amphimachum obtruncat; nec non occumbit in armis |  |
+| 776 | 779 | Anchisae gener Alcathous, quem foederat ense |  |
+| 777 | 780 | Magnanimus ductor Cretum; tunc fervidas hasta | 780 |
+| 778 | 781 | Deiphobus ferit Ascalaphum , mergitque sub umbras. |  |
+| 779 | 782 | XIV. Hector ubique ferox violento pectore saevit, |  |
+| 780 | 783 | Quem saxo ingenti percussum maximus Ajax |  |
+| 781 | 784 | Depulit, et toto prostratum corpore fudit. |  |
+| 782 | 785 | Concurrit Trojana manus , juvenemque vomentem | 785 |
+| 783 | 786 | Sanguineos fluctus Xanthi lavere fluento. |  |
+| 784 | 787 | Inde iterum ad pugnam redeunt, fit maxima caedes |  |
+| 785 | 788 | Amborum , et manat tellus infecta cruore. |  |
+| 786 | 789 | Polydamas valido Prothoenora percutit ictu, |  |
+
+### Notes
+
+- **(cont.)** legendum esse, eoque Teucri et Imbrii nomina esse reponenda.
+- **778 (LL 775)** Nec non incumbit in armis. Sic mendose legunt vulgatae. Scribendum est occumbit, ut lego in H. et quemadmodum exstare in Leidensi, atque Schraderum sine Mspto conjecisse testatur cl. Dorpius, pag. 127. Procumbit exhibet G. 1.
+- **779 (LL 776)** Gener Achatius, ignotum et mendosum nomen est in editis, pro quo Alcathous ex Homero recte reponunt Dorpius et Dussenius: idemque nomen aperte produnt tres scripti mei.
+- **780 (LL 777)** Ductor Rhodius est in omnibus editis, et tamen Idomeneus, qui Alcathoum occidit, ductor Cretum vocatur ab Homero, Il. XIII, 221, 259, 274, aliisque in locis. Hinc recte emendat Dorpius l. c. Magnanimus ductor Cretum, idque non modo ille adstruit lectione codicis biblioth. Lugd. Bat. qui pro Rhodius Rhaeteis habet, sed ego adserere e duobus Msptis Guelf. possum, quorum uterque Retheus legit. Helmst. simile sed obscurius vocabulum habet. — Pro Fervidus hasta legitur Fervidus ira. Haec vulgatarum edd. lectio defendi quidem, monente cl. Dorpio, p. 128, loco Maronis potest, Aen. VIII, 230: « ter totum fervidus ira Lustrat Aventini montem »; vera tamen lectio est tunc fervidus hasta, quam ille in cod. Leid. manu secunda adscriptam legit, ego item in H. et G. 2. reperi.
+- **781 (LL 778)** Ascelaphum G. 1. — Mergitque sub undas absona est lectio vulgatorum, quia sic quidem Stygiae aquae intelligi nequeunt. Rectius cum G. 1 et 2 scribo sub umbras. — Caeterum haec saepe permutantur a scribis et librariis.
+- **782 (LL 779)** Ubique ferus est in editis, sed ferox in tribus Msptis.
+- **784 (LL 781)** Fundit G. 2.
+- **786 (LL 783)** Pro vulgato fluentis videtur fluento legendum, quod habent H. et G. 2; et fluente L. In G. 1 hic deficiunt tres versus, ob paginam mala manu accisam.
+- **788 (LL 785)** Immanat tellus H.
+- **789 (LL 786)** Hos quatuor versus reddo, uti eos cura cel. Bondamii, p. 171 seq. ex Homeri narratione, XIV,

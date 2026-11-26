@@ -1,0 +1,42 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 497 | Hortaturque duces animosque in proelia firmat. |  |
+| 498 | Mox ipse in medios audax se proripit hostes |  |
+| 499 | Oppositasque acies stricto diverberat ense. |  |
+| 500 | Ut Libycus cum forte leo procul agmina vidit | 500 |
+| 501 | Laeta boum passim virides errare per herbas, |  |
+| 502 | Attollit cervice jubas sitiensque cruoris |  |
+| 503 | In mediam erecto contendit pectore turbam : |  |
+| 504 | Sic ferus Atrides adversos fertur in hostes |  |
+| 505 | Infestasque Phrygum proturbat cuspide turmas. | 505 |
+| 506 | Virtus clara ducis vires ascendit Achivum, |  |
+| 507 | Et spes exacuit languentia militis arma : |  |
+| 508 | Funduntur Teucri, Danai laetantur ovantes. |  |
+| 509 | Tandem hic Aenean immisso tendere curru |  |
+| 510 | Conspicit Atrides strictoque occurrere ferro | 510 |
+| 511 | Comparat et jaculum, quantas furor ipse movebat, |  |
+| 512 | Viribus intorquet, quod detulit error ab illo |  |
+| 513 | Pectus in aurigae stomachoque infigitur alto : |  |
+| 514 | Ille ruens ictu media inter lora rotasque |  |
+| 515 | Volvitur et vitam calido cum sanguine fundit. | 515 |
+
+### Codices
+
+- **497** animosque] animosMX || ad praelia A.
+- **501** herbas] agros A.
+- **502** iubam R.
+- **503** conscendit AI.
+- **504-505** desunt in I.
+- **505** Infestam — turmam MN Infestas — turmas ceteri || perturbat BV turbabat Y.
+- **508-512** desunt in I.
+- **509** huc S || admisso E m 2 dimisso V misso Y || contendere YF contondere B.
+- **510** stricto concurrere BY stricto et concurrere S.
+- **511** Cum parat A Ilinc parat Y Apparat B Et parat F || quantum omnes (quantus L m 2 ex corr.) || mouebat FX B manebat Y monebat cetcri.
+- **512** depulit omnes.
+- **515** fudit MX (corr. m 1 E).
+
+### Notes
+
+- **505** Infesta cf. 680 et quae narrat Kooten ad nostrum versum; hic autem infestus maluit.
+- **511** quantas — movebat Hoeufft quantis — monebat Higt, Kooten.
+- **512** detulit Schrader, Higt.

@@ -1,0 +1,17 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 1011 | Caestibus adversos cunctos superavit Epeus |  |
+| 1012 | Et disco fortis Polypoetes depulit omnes |  |
+| 1013 | Merionesque arcu ; tandem certamine misso |  |
+| 1014 | In sua castra redit turbis comitatus Achilles. |  |
+
+### Codices
+
+- **1011** aduersos LVC aduersis ceteri || epeos EL ephebos FC ephebus ceteri.
+- **1012** fortis LC forti ceteri || polibetes omnes.
+- **1013** que omis. E, add. m 2.
+- **1014** Ad T || concomitatus (con rubro lineam. eras.) T || turbam E m 2 || achillem D.
+
+### Notes
+
+- **1011** adversos cunctos] adversum Euryalum Baehrens in not.

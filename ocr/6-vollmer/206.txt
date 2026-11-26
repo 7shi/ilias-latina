@@ -1,0 +1,40 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 922 | Φ 391 | sanctaque pugnarunt inter se numina divum. |  |
+| 923 |  | rursus agit Phrygias ingenti caede catervas |  |
+| 924 | 520 | horridus Aeacides bellique ardore resumpto |  |
+| 925 |  | funereas acies horrendaque proelia miscet, | 925 |
+| 926 |  | non illum vis ulla movet, non saeva fatigant |  |
+| 927 |  | pectora bellando; vires successus adauget. |  |
+| 928 | 528 | percussi dubitant trepida formidine Troes |  |
+| 929 |  | atque intra muros exhausta paene salute |  |
+| 930 | 607 | confugiunt portasque obiecto robore firmant. | 930 |
+| 931 | Χ 35 | unus tota salus in quo Troiana manebat |  |
+| 932 |  | Hector adest, quem non durae timor undique mortis, |  |
+| 933 | 38 | non patriae tenuere preces, quin obvius iret |  |
+| 934 |  | et contra magnum contendere vellet Achillem. |  |
+| 935 |  | quem procul ut vidit tectum caelestibus armis, | 935 |
+| 936 |  | [ante oculos subito visa est Tritonia Pallas] |  |
+| 937 | 136 | pertimuit clausisque fugit sua moenia circum |  |
+| 938 |  | infelix portis; sequitur Nereius heros. |  |
+| 939 | 199 | in somnis veluti, cum pectora terruit ira, |  |
+| 940 |  | hic cursu super insequitur, fugere ille videtur, | 940 |
+| 941 |  | festinantque ambo, gressum labor ipse moratur: |  |
+| — |  | . . . . . . . . . . . . . . . . . . . . |  |
+
+### Apparatus
+
+- **924** (H)orridus Ω, To- P
+- **926** fatigant Ω, -at cod. Virgil.
+- **927** bellando (-tum E) Ω, pugnando Lλ
+- **929** Atque Ω, Aut CE¹FLV | intra EGLN, int̃ CFV, inter PWMαβδφ
+- **930** Confugiunt Ω, Dum f- L, Eff- E² | obiecto Ω, obducto P
+- **931** tota Ω, tanta E
+- **932** adest Ωλ, abest αβδφ | non Ω, nec V | dur(a)e Ω, -ri Gφλ, -rum F, -us C, dir(a)e αβδ | mortis PW Helmstad. E³αβδφ, martis Gλ, matris CE¹FLMNV
+- **933** Non PW¹, Nec cett. | post 933 PW¹ dant versus 969. 970
+- **935** c(a)elestibus Ω, fugentibus (sic) M
+- **936** versum exhibent Ω, delevit Barth ut interpolatum ex v. 947
+- **937** om. E¹ | Pertimuit (-nuit M) PWGMN Helmstad. αβδ, Permetuit CE²FLV | clausisque Ω, -usq; P¹W¹L
+- **939** terruit (terret N²) ira Ω, terret imago Baehrens
+- **940** Hic Ω, Sic L | cursu ELMNW³, rursus PWCFGVαβδφ
+- **941** gressum (-u P) labor ipse (sic EGL Helmstad., ille PWCFV) Ω, gressusque laborque MN | post 941 opinor deesse minimum unum versum

@@ -1,0 +1,22 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 892 | 897 | XIX et XX. Talibus ornatus donis Thetideius heros |  |
+| 893 | 898 | In medias acies immani turbine fertur. |  |
+| 894 | 899 | Cui vires praebet casta cum Pallade Juno, |  |
+| 895 | 900 | Dantque animos juveni : videt hunc Cythereius heros | 900 |
+| 896 | 901 | Occurritque viro, sed non cum viribus aequis, |  |
+| 897 | 902 | Aeacidae nec compar erat; tamen ira coegit |  |
+| 898 | 903 | Conferre invictis juvenem cum viribus arma. |  |
+| 899 | 904 | Quem nisi servasset magnarum rector aquarum, |  |
+| 900 | 905 | Ut profugus Latiis Trojam repararet in arvis, | 905 |
+
+### Notes
+
+- **(cont.)** videtur hemistichium Virgilii, Aen. III, 64: « Caeruleis maestae vittis ». — Et de Parcis Catullus, in Epithal. Pel. p. 186 Voss. « At roseae niveo residebant vertice vittae ». Ed.
+- **898 (LL 893)** Immani turbine. Helmst. cum magno turbine. Hic versus in G. 2 perperam subjicitur versui 901.
+- **899 (LL 894)** Cum casta Pallade G. 1 et 2. Praebent G. 2.
+- **900 (LL 895)** Dant animos G. 1. Hunc contra Cythereius H.
+- **901 (LL 896)** Sed enim non viribus aequus H. Sic apud Maronem, Aen. V, 809, Neptunus dicit, « Pelidae forti Congressum Aeneam, nec Dis, nec viribus aequis ».
+- **902 (LL 897)** Perperam hic quatuor Mspti, item ed. vetus Lips. exhibent corpus erat. Helmst. tantum pro emendatione vel alia lectione aequus et G. 2 compar suprascriptum habet, quod edd. Torini et Spondani recte servarunt. Spondanus tamen transposuit voces Aeacidae nec erat compar, fortasse quia in compar erat peccatum contra metrum a librariis credebat. Sed observat ad hunc locum Barthius, Adv. p. 2809, auctorem corripuisse syllabam in compar, pro more sequioris latinitatis, quomodo Prudentius in Romano, « Meatus unus impar ad laudes Dei ». Et Avianus duobus locis similiter hanc corripuit, fab. XI, 5, « Dispar erat fragili et solidae concordia motus »; et fab. XVIII, 10: « Tantorum solus viribus impar erat ».
+- **904 (LL 899)** Rector aquarum, Neptunus, a quo servatum, et pugnae ereptum esse Aeneam, cum Achille congressum, refert Hom. XX, 325 seqq. et ipse Neptunus gloriatur apud Virg. Aen. V, 804 seqq.
+- **905 (LL 900)** Ut profugus laetis Trojam repararet in armis. Sic legunt editi omnes, et plerique scripti. Sed Barthius jam l. c. emendandum putavit in arvis, quod etiam margini adscriptum in cod. Helmst. reperio. Praeterea cl. Bondam. p. 173, pro laetis praeclare conjecit Latiis, quod sane necesse est ut substituatur, si arvis praeferendum est vulgato armis. Inclinasse huc scriptor codicis Helmstad. videtur, qui super voc. letis literam a scripsit. Sic et saepius loquitur Virgilius, quando Trojam illatam Latio dicit Aeneid. I, 6. Trojam in Italia restituendam Aen. III, 504, Ilium in Italiam portari Aen. I, 68. Et Ovidius, plane ut Noster, Fast. IV, 251: « Quum Trojam Aeneas Italos portaret in agros ». — Vide editionem nostram Ovidii, vol. VI, p. 251. Ed.

@@ -1,0 +1,38 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 47 | Vixque rogis superest tellus, vix ignibus arbor, |  |
+| 48 | Deerat ager tumulis. Jam noctis sidera nonae |  |
+| 49 | Transierant decimusque dies {{patefecerat}} orbem, |  |
+| 50 | Cum Danaum proceres in coetum clarus Achilles | 50 |
+| 51 | Convocat et causas hortatur pestis iniquae |  |
+| 52 | Edere Thestoriden. Tunc Calchas numina divum |  |
+| 53 | Consulit et causam pariter finemque malorum |  |
+| 54 | Invenit, effarique verens ope tutus Achillis |  |
+| 55 | Haec ait : « Infesti placemus numina Phoebi | 55 |
+| 56 | Reddamusque pio castam Chryseida patri, |  |
+| 57 | Si volumus Danai portus intrare salutis ». |  |
+| 58 | Dixerat; exarsit subito violentia regis; |  |
+| 59 | Thestoriden dictis primum compellat amaris |  |
+| 60 | Mendacemque vocat; tum magnum incusat Achillem | 60 |
+| 61 | Inque vicem ducis invicti convicia suffert. |  |
+| 62 | Confremuere omnes. Tandem clamore represso |  |
+| 63 | Cogitur invictos aeger dimittere amores |  |
+| 64 | Intactamque pio reddit Chryseida patri, |  |
+| 65 | Multaque dona super; quam cunctis notus Ulixes | 65 |
+| 66 | Impositam puppi patrias devexit ad arces |  |
+
+### Codices
+
+- **47** arbor] aer omnes (acer, ut videtetur Baehrensio, L).
+- **48** Degeral F || agri T || nonae sidera noclis S.
+- **50** Tum E L F V i\ C Tunc BG Dum M. || 5d casus G V A.
+- **52** tum IV V Y C.
+- **53** causas BG || laborum L.
+- **57** salutis] petitos A. || 89 primum dictis A dictis primo Y || amoris T acerbis A. || (50 tum F V M IV A T et S tunc ccteri. || 03 inui = tos si Baehr. cred., inuictus m 1 si Koot. L inuittos F in uiros C inuitus I) inuitos ceteri. || G5 super] simul A || quain] cum, sequitur ad decem litteras scHbendas spatium reliclum D || Ulixes] achilles A. II W ad oras T ad horas G.
+
+### Notes
+
+- **47** arbor Schrader, A. de Rooy (cf. Ovid. Met. VII, 613) aer Mueller aether veter. ed.
+- **50** Cum Higt.
+- **57** petitos Kooten (cf. Ovid. Met. VIII, 5).
+- **63** invictos Mueller invitos vulgo invisos — dis mittere Baehrens (qui invitis — dis m. in notis proposuit).

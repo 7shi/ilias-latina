@@ -1,0 +1,35 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 195 | 195 | Et tribus assumptis ratibus secat aequora Nireus, | 195 |  |
+| 196 | 196 | Tlepolemusque nouem Rhodius, quos uiribus acer |  |  |
+| 197 | 197 | Eumelus sequitur, minus una naue profectus |  |  |
+| 198 | 198 | Quam duxit Telamone satus Salaminius Aiax. |  |  |
+| 199 | 199 | At Prothous Magnes Tenthredone natus et una |  |  |
+| 200 | 200 | Euboeae magnis Elephenor finibus ortus | 200 |  |
+| 201 | 201 | Dulichiusque Meges, animisque insignis et armis, |  |  |
+| 202 | 202 | Aetola de gente Thoas Andraemone natus, |  |  |
+| 203 | 203 | Hi quadragenas omnes duxere carinas. |  |  |
+| 204 | 204 | Et bis sex Ithaci naues sollertia duxit; |  |  |
+| 205 | 205 | Quem sequitur totidem ratibus Telamonius Aiax, | 205 |  |
+| 206 | 206 | Egregia uirtute potens; simul horrida Guneus |  |  |
+| 207 | 207 | Ire bis undenis tendebat in arma carinis. |  |  |
+| 208 | 208 | Idomeneus et Meriones, Cretaeus uterque, |  |  |
+| 209 | 209 | Bis quadragenis muniti nauibus ibant. |  |  |
+
+### Apparatus
+
+- **195—198** post 202 poni uult Schenkelius (potius ingrata uocis aequora repetitio eliminanda scribendo 195 secuit freta)
+- **195** ex Syme Wernsdorfius (ab Sume Schenkelius) | Nireus Bondamus et Higtius: teucer 0
+- **196** Tlepolemusque Barthius: Triptolemusq; fere 0 (= triptolim. B Neptolem. [triptolom. m. 2] E Striptolom. FL Triptolom. V) | rodius 0 (redius B)
+- **197** Eumelus L m. 1: Eumenelus ceteri (Hum. E, sed corr. m. 2, -nulus M -neleus B, N m. 1, L ex corr.) | profectus uulgo: prouectus 0
+- **198** thelamone EFMN (hic thal.) | salaminius B, L ex corr., V: telamonius (suprascr. m. 2 salimius) E thelamonius F salamonius N salmonius M
+- **199** At Prothous Bondamus: Astropus 0 (-fus L -pus suprascr. h B Ostrophus, m. 2 suprascr. Astropus, E) | Magnes Schraderus et Higtius: magno 0, nisi quod et magno M a (et m. 2 suprascr.) magno E | thethoredone L et (testoride m. 2 suprascr.) E tec̄thorede B thaetore done F testoride N de c̄dine M thesthorede V
+- **200** Euboea ae B Euboea ac EFM Euboea et M Eubous ac V Euboee (e ult. ex corr.) a = L; num in ac latet ec (ex Bondamus) ? | helpenor 0 (elp. N belp. M)
+- **201** animis = (supra ras. qui q; m. 2) E ani = = (mis supra ras., om. que) L
+- **202** Ethola 0 | andremone 0
+- **203** Hii et duxure E
+- **204** itachi E
+- **205** ratibus totidem thel. E
+- **206** Guneus Bondamus: phineus 0 (fineus BL -meus N -ne suprascr. os M)
+- **207** tendebat Kootenus: temptabat 0
+- **208** Idemeneus et merienes E

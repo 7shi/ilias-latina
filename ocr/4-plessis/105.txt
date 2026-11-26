@@ -1,0 +1,25 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 529 | Hinc pugnat patriae columen Mavortius Hector, |  |
+| 530 | Illinc Tydides : sternuntur utrimque virorum | 530 |
+| 531 | Corpora per campos et sanguine prata rigantur. |  |
+| 532 | Pugnat bellipotens casta cum Pallade Mavors |  |
+| 533 | Ingentemque movet clipeum; quem sancta virago |  |
+| 534 | Egit et extrema percussum cuspide caedit, |  |
+| 535 | Attonitumque simul caelum petere ipsa coegit; | 535 |
+| 536 | Hic ille aethereo queritur sua vulnera regi |  |
+| 537 | Saucius et magni genitoris jurgia suffert. |  |
+
+### Codices
+
+- **529** Hic B Huic Y || culmen LY E m 2 lumen EAB || mavortius] fortissimus R.
+- **530** Illic Y Illuc F || utrumque R.
+- **533** sacra EY (Quem ad Martem, non ad clipeum, Kooten jure refert).
+- **534** ledit R cedit L caedit ceteri.
+- **535** appetere MN petit L illa R ipsa ceteri.
+- **536** Illic Y Sic ille S || etherio EL.
+
+### Notes
+
+- **534** Aegide et Suringar, Wernsdorf.
+- **535** ipsa] inde Baehrens.

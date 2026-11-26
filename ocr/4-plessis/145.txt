@@ -1,0 +1,45 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 990 | Pectora, quem possem discerptum more ferarum, | 990 |
+| 991 | Si sineret natura, meis absumere malis? |  |
+| 992 | Te vero tristesque ferae cunctaeque volucres |  |
+| 993 | Diripient, avidosque canes tua viscera pascent. |  |
+| 994 | Haec ex te capient Patrocli gaudia manes, |  |
+| 995 | Si capiunt umbrae ». Dum talia magnus Achilles | 995 |
+| 996 | Ore truci jactat, vitam miserabilis Hector |  |
+| 997 | Reddidit. Hunc animi nondum satiatus Achilles |  |
+| 998 | Deligat ad currum pedibusque exsanguia membra |  |
+| 999 | Ter circum muros victor trahit : altior ipsos |  |
+| 1000 | Fert domini successus equos. Tum maximus heros | 1000 |
+| 1001 | Detulit ad Danaos foedatum pulvere corpus. |  |
+| 1002 | Laetantur Danai, plangunt sua funera Troes. |  |
+
+### Below the text
+
+| Verse | Text | Printed |
+|---|---|---|
+| 1003 | Et pariter raptum deflent cum funere corpus | 1003 |
+
+jam seclusit Mueller.
+
+### Codices
+
+- **990** discerptum EMN direptum ceteri E m 2 (direptum et discerptum Y).
+- **991** te absumere FVMN.
+- **992** tristemque FVE m 2 rapidaeque A.
+- **993** auidique omnes || pascant E lingent A.
+- **994** Hoc ex se Y.
+- **995** sapiunt G.
+- **997** Reddit LV m 1 Reddit et F Ditet I || animus — achillis Y animo — iniquo I.
+- **998** Perligat (Al supra per m 2 E).
+- **999** altius MN ex corr. alcius G.
+- **1000** deest in S || cum I tunc C.
+- **1001** Retulit E.
+- **1002** deflent et plangunt Y plangunt ceteri || funera EGM corpora ceteri, et ita CD (funera et corpora Y).
+- **1003** sic Y nisi quod captum, non raptum habet || raptum] corpus MN campos I captos ceteri (captum E m 2) || corpus] mestos LFVI mesto D mesti GC.
+
+### Notes
+
+- **993** avidos corr. van Dorp.
+- **1002** vulnera Baehrens.
+- **1003** Et p. captos d. c. f. muros vulgo c. f. tristi Mueller corpus d. c. f. raptum Baehrens.

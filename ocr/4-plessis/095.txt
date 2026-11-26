@@ -1,0 +1,20 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 382 | In vultus ruit ille suos calidumque cruorem |  |
+| 383 | Ore vomit stratusque super sua palpitat arma. |  |
+| 384 | Sanguine Dardanii manabant undique campi, |  |
+| 385 | Manabant amnes passim ; pugnatur ubique, | 385 |
+| 386 | Ardet et immixtis amborum exercitus armis, |  |
+| 387 | Et modo Trojanis virtus, modo crescit Achivis, |  |
+| 388 | Laetaque per varios petitur victoria casus. |  |
+
+### Codices
+
+- **383** Euomit ore L m 1. || 38i madescunt MN.
+- **385** pugnabat B pugna = = (bat supra ras.) L.
+- **386** Ardet et immixtis] Immixtis ardet amborum C Inmixtus ambor. ardet V — ardens IV — uel ardet in marg. F It mixtus ambor. ardens D Inmixtis ardens ambor. ceteri. || totam versum uncis inclusit Baehrens.
+- **387** modo uirtus crescit MX A.
+
+### Notes
+
+- **385-386** pugnatur ubique, Ardet et immixtis scripsi pugnabat ubique Immixtis ardens vulgo pugnatur ubique [Inm. ardens, etc.] Baehrens qui v. 386 spurium habere videtur.

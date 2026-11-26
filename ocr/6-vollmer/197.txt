@@ -1,0 +1,42 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 767 | Μ 287 | saxa volant, subeunt acta testudine Troes |  |
+| 768 | 469 | ascenduntque aditus et postes viribus intrant. |  |
+| 769 |  | turbati fugiunt omnes † in castra Pelasgi |  |
+| 770 | 470 | et scandunt puppes; instat Troiana iuventus | 770 |
+| 771 |  | telaque crebra iacit: resonat clamoribus aether. |  |
+| 772 | Ν 43 | Neptunus vires Danais animumque ministrat: |  |
+| 773 |  | pugna ingens oritur, furit istinc hostis et illinc. |  |
+| 774 | 387 | Idomenei dextra cadit Asius; Hector atrocem |  |
+| 775 | 185 | Amphimachum obtruncat nec non occumbit in armis | 775 |
+| 776 | 428 | Anchisae gener Alcathous, quem fuderat ense |  |
+| 777 |  | magnanimus ductor Rhytieus; tum fervidus hasta |  |
+| 778 | 518 | Deiphobus ferit Ascalaphum mergitque sub umbras. |  |
+| 779 | Ξ 388 | Hector ubique ferox violento pectore saevit, |  |
+| 780 | 412 | quem saxo ingenti percussum maximus Aiax | 780 |
+| 781 |  | depulit et toto prostratum corpore fudit. |  |
+| 782 | 425 Ο 11 | concurrit Troiana manus iuvenemque vomentem |  |
+| 783 | 434 | sanguineos fluctus Xanthi lavere fluentis. |  |
+| 784 |  | inde iterum ad pugnam redeunt, fit maxima caedes |  |
+| 785 |  | amborum et manat tellus infecta cruore. | 785 |
+| 786 | 450 | Polydamas valido Prothoënora percutit ictu, |  |
+
+### Apparatus
+
+- **767** acta G ex Verg. Aen. 2, 441. 9, 505, facta Ω
+- **768** et portis (-tas L, postis Vollmer) uiribus instant (intrant error apud Kootenum) Ω
+- **769** T. f. o. Ω, O. t. f. PW | in Ω, iam Baehrens, per Vollmer
+- **770** puppes Ω, turres M¹N¹ | instat PWλ, urg(u)et cett.
+- **772** u. d. Ω, d. u. B
+- **773** illinc Ω, -ic B¹F¹
+- **774** Idomenei (-onei M) dextra CFGMRVαβδ, Dextra (que add. edd.) idomenei (idum- P¹W¹BE¹) PWBELNλ | asius Ω, iffirus G
+- **775** Amphimac(h)um (-crum CFGV, -umq; EMN) obtruncat Ω, Truncat et amfigrachum B¹ | occumbit Ω, proc- BG
+- **776** fuderat Ω, subderat B
+- **777** om. L | Rhythieus van Kooten, ret(h)eus Ω, ire theus CF¹ | tum BCFGMN, tunc PW, cum V, dum R, om. E¹
+- **778** Deiphobus C¹δφλ, Deiph(o)ebus vel Deif- Ω | asc(h)alaphum Ω, -cel- CFGLV, ascelopum R | umbras (-is E³, -a CFV) Ω, undas PW¹B
+- **779** ubique (q; om. LR) Ω, deinde N | ferox Ω, ferus PW | s(a)euit Ω, seruit F¹, sedat V
+- **781** Depulit Ω, Rep(p)ulit E¹LNR | prostratum Ω, -to E
+- **782** Concurrit Ω, Occ- E¹, Cucurrit B
+- **783** lauere Ω, -are FMN | fluentis PW, -to cett., -tos M; cf. Verg. Aen. 4, 143
+- **785** et manat (exm- LR) Ω, manat et E¹ | infecta (-facta L) Ω, infesta CFRV | cruore Ω, -rē L
+- **786** Polidamas (-madas E) Ω, Palidomas L, Prolidamas (-dim- W¹B)

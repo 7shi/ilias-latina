@@ -1,0 +1,42 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 808 | 808 | Qui modo turbabant Danaos animoque fremebant, |  |  |
+| 809 | 809 | Nunc trepidi fugiunt: fugientibus imminet ille |  |  |
+| 810 | 810 | Proturbatque ferox acies uastumque per agmen | 810 |  |
+| 811 | 811 | Saeuit et ingenti Sarpedona uulnere fundit |  |  |
+| 812 | 812 | Et nunc hos cursu nunc illos praeterit ardens |  |  |
+| 813 | 813 | Praeliaque horrendi sub imagine uersat Achillis. |  |  |
+| 814 | 814 | Quem postquam socias miscentem caede cateruas |  |  |
+| 815 | 815 | Turbantemque acies respexit feruidus Hector, | 815 |  |
+| 816 | 816 | Tollit atrox animos uastisque inmanis in armis |  |  |
+| 817 | 817 | Occurrit contra magnoque haec increpat ore: |  |  |
+| 818 | 818 | 'Huc age nunc conuerte gradum, fortissime Achilles: |  |  |
+| 819 | 819 | Iam nosces, ultrix quid Troica dextera possit |  |  |
+| 820 | 820 | Et quantum in bello ualeat fortissimus Hector. | 820 |  |
+| 821 | 821 | Nam licet ipse suis Mauors te protegat armis, |  |  |
+| 822 | 822 | Inuito tamen haec perimet te dextera Marte'. |  |  |
+| 823 | 823 | Ille silet spernitque minas animosaque dicta, |  |  |
+| 824 | 824 | Ut quem mentitur uerus credatur Achilles, |  |  |
+| 825 | 825 | Tunc prior intorquet collectis uiribus hastam | 825 |  |
+| 826 | 826 | Dardanides, quam prolapsam celere excipit actu |  |  |
+| 827 | 827 | Patroclus redditque uices et mutua dona; |  |  |
+| 828 | 828 | Quod clipeo excussum uiridi tellure resedit. |  |  |
+
+### Apparatus
+
+- **808** animosq; L animisq; MN
+- **810—812** abscissi in G
+- **810** Perturb. FL (E m. 2) | ferax L
+- **811** Saeuit ς: Sternit 0 Feruit L. Muellerus | ingentem F | fudit ELN
+- **812** cursu 0: curru ς | pr(a)eterit FLV: proterit ceteri
+- **817** hunc BGV hec uerba incr. L
+- **818** age nunc uulgo: age huc 0 | Achille Santenius
+- **819** quid — dextera in ras. E | troica codd. praeter E troię et L troia praebentes | poscit LN
+- **820** in bello, ita 0 | possit BFGV
+- **821** Iam FV | ille E
+- **823** Illiscilet sternitq; L
+- **824** Atq; ment. L
+- **825** prius G primum V
+- **826** celere (in celer corr.) B: celeri 0, quod ob metricas rationes in celer mutauit F. Froehdius | actu scripsi: ictu 0 (astu B hictu L)
+- **post 827** addunt M Obicit et saxum ingenti cum pondere missum, N Obicit et saxum cum ingenti ≡ pondere magnum, E mg. m. 2 Uiribus extortis telum contorsit in hostem Obicit et saxum multo cum pondere missum (in L uersus a m. 2 inter lineas additus iterum est erasus)
+- **828** Quam — excussam B

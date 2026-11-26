@@ -1,0 +1,15 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 1044 | 1049 | Adlevat a terra , corpusque exsangue parenti |  |
+| 1045 | 1050 | Reddidit Hectoreum : post haec sua dona reportat | 1050 |
+| 1046 | 1051 | In patriam Priamus , tristesque ex more suorum |  |
+| 1047 | 1052 | Comparat exsequias , supremaque funera ducit. |  |
+| 1048 | 1053 | Tunc pyra construitur, quo bis sex corpora Graium |  |
+| 1049 | 1054 | Quadrupedesque adduntur equi, currusque, tubaeque. |  |
+
+### Notes
+
+- **(cont.)** pressi hic leg. precibus motus grandaevus Achilles; sed viri docti, qui Homeristam nostrum excusserunt, Barthius, Adv. p. 2810, et ad Stat. t. III, p. 394, Dorpius in Observ. p. 134, Dussenius in Prodr. p. 45, viderunt monueruntque legendum esse precibus grandaevi (sc. Priami) motus Achilles. Et hoc ipsa res docet. Malo tamen grandaevum scribere et ad sequens adlevat referre.
+- **1050 (LL 1045)** Post haec sua dona reportat. Barthius ad Stat. l. c. dubitat, an haec sana sint. Minime enim Achillem apud Homerum dona advecta reddidisse Priamo, sed aperte testari munerum ergo ei reddere cadaver Hectoris; atque hinc scribere vult: sua dona reportat Achilles, It patriam Priamus. Ego vero in ea re non haerendum censeo, et per dona ipsum corpus Hectoris, donatum Priamo, puto intelligi.
+- **1053 (LL 1048)** Pro Tunc pyra construitur G. 2 quasi pro interpretatione ponit Tunc ignis et rogus struitur. — Qua bis sex legunt vulgatae, sed quo Lutatius in Statii edd. quod rectius videtur. — Corpora Troum legunt omnes editi, et, qui cum iis fere semper conspirat, cod. A. sed corpora Graium MS reliqui, quos habeo, et sic citavit Lutatius, in schol. Stat. Barthius tamen ad Statium, t. III, p. 395, Lutatii lectionem sollicitat, et Troum omnino corpora, non Graecorum, cum Hectore cremata esse contendit. Magna religione putat cautum fuisse antiquis, ne hostes uni busto inferrentur: cadavera Graecorum non adfuisse Priamo, quum constet Graecos sua studiosissime ad sepulturam recuperasse; viva autem corpora adhiberi non potuisse sine magno iracundiae Achillis in Priamum ingratum periculo. Et sane auctor ea in re relationem Homeri de funeratione Hectoris egressus est, et narrationem suam ad aliam Homeri de Patrocli rogo Il. XXIII, 171, aut ad illam Maronis de inferiis Pallanti datis Aen. XI, 80 seq. composuisse videtur. Interim lectio ea corpora Graium, quae optimis codicibus confirmatur, minime repudianda a Barthio erat, et si quid in ea falsi est, ipsius auctoris error, non librariorum est: neque Barthii rationes, ob quas Troum legendum censet, omnes probare possum. — Lectio corpora Graium etiam a Schradero defenditur, Observationum lib. I, c. 5, pag. 61. Ed.
+- **1054 (LL 1049)** Quadrupedes vulgati et scripti, sed Lutatius in Statii edd. quadrupedesque, quod tenendum putavi. — Adduntur eis vulgatae, adduntur equi H. et G. 1: et sic citat Lutatius. Quadrupedes adducuntur G. 2. — Quod addit currusque tubasque esse addita in pyram, id plane alienum ab Homero videtur, et fortasse e Virgilio intempestive tra-

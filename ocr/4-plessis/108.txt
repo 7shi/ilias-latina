@@ -1,0 +1,26 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 565 | Hectoris Andromache parvumque ad pectora natum | 565 |
+| 566 | Astyanacta tenet ; cujus dum maximus heros |  |
+| 567 | Oscula grata petit, subito perterritus infans |  |
+| 568 | Convertit timidos materna ad pectora vultus |  |
+| 569 | Terribilemque fugit galeam cristamque micantem. |  |
+| 570 | Utque caput juvenis posito detexerat aere, | 570 |
+| 571 | Protinus infantem geminis amplectitur ulnis |  |
+| 572 | Attollensque manus « Precor, o pater optime » dixit, |  |
+| 573 | Ut meus hic, pro quo tua numina natus adoro, |  |
+| 574 | Virtutes patrias primis imitetur ab annis ». |  |
+
+### Codices
+
+- **566** tenens MN (et L ita ut ns ex corr. sit) || heros] Hector EMN.
+- **567** grata] praua F parua ceteri.
+- **569** cristamque minantem vel menantem Y cristamque comantem R F V N S T cristasque comantes ceteri.
+- **570** Atque et E et h m 1.
+- **572** precor o precor F rector precor V precor iupiter B.
+- **573** Ut meus] Unicus B Ul nis L V || munera Y.
+
+### Notes
+
+- **567** grata conjeci cara Baehrens in textu (vel pura in notis) parva vulgo.
+- **569** cristasque comantes Kooten, Mueller, Baehrens (ex Aen. III, 468).

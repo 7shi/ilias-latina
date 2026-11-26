@@ -1,0 +1,38 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 549 | Iliades subeunt : festis altaria sertis |  |
+| 550 | Exornant caeduntque sacras de more bidentes. | 550 |
+| 551 | Dumque preces Hecube supplex ad templa Minervae |  |
+| 552 | Pro caris genetrix natis et conjuge fundit, |  |
+| 553 | Interea Glaucus stricto decernere ferro |  |
+| 554 | Cum Diomede parat nomenque genusque roganti, |  |
+| 555 | Quis sit et unde satus, magnis cum viribus hastam | 555 |
+| 556 | Mittere temptabat, temptanti Aetolius heros |  |
+| 557 | « Quo ruis? » exclamat « quae te, scelerate, furentem |  |
+| 558 | Mens agit imparibus mecum concurrere telis? |  |
+| 559 | Hospitis arma vides, Veneris qui vulnere dextram |  |
+| 560 | Perculit et summo pupugit certamine Martem. | 560 |
+| 561 | Pone truces animos infestaque tela coerce ». |  |
+| 562 | Post haec inter se posito certamine pugnae |  |
+| 563 | Commutant clipeos inimicaque proelia {{linquunt}}. |  |
+| 564 | Colloquium petit interea fidissima conjunx |  |
+
+### Codices
+
+- **549** festisque MN.
+- **550** habet L in marg. m 1 post v. 546 || de more cod. Helmest. ex more L in marg. ad templa ceteri Baehrensiani Y || bidentes] minerue FM.
+- **551** omis. F V, add. in marg. ml E; uerba cumque — supplex in ras. L || Dumque] Ipsa S || hecube L in ras. hecuba ceteri (eccuba B).
+- **552** genetrix X genitrix ceteri.
+- **555** Quis sit B Qui sit ceteri Bachrensiani (ex Ous corr. F) || satus] ferat YCI) omnes Baehrcnsiani (fuerat F) foret ceteri.
+- **558** consurgere R.
+- **559** Militis R.
+- **560** pupugit fere omnes poposcit R (purus B ita ut r et s ex corr. sint).
+- **562** hoc Y.
+- **563** inuisa Km-2 inita S || lincunt L iunguntE mutant B linqunt Em2 cum ccteris || Lib. VI l R in marg. etomnes Bachrensiani practerM.
+
+### Notes
+
+- **551** Hecabe Mueller.
+- **555** Quis sit et unde satus scripsi Quis sit et unde foret edit. veter. Quis sit et unde, ferox Mueller. Quis sit et unde, ferus Baehrens. Quis sit quidve ferat Weytingh (Cf. Aen. II, 74; sed ferat e versu praecedenti, parat, in nostrum irrupisse valde suspicor).
+- **560** pupugit restituit Baehrens repulit veter. edit. pepulit Kooten, Mueller.
+- **564** Liber VII Mueller.

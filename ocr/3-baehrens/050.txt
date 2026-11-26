@@ -1,0 +1,37 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 788 | 788 | Boeotumque Acamas Promachum, quem sternit atrocis |  |  |
+| 789 | 789 | Penelei dextra; inde cadit Priameia pubes. |  |  |
+| 790 | 790 | Acrius adsurgunt Troes; at Achaica turba | 790 | XV |
+| 791 | 791 | [Instaurantque manus, cedit Pelopea iuuentus] |  |  |
+| 792 | 792 | Pulsa metu uallumque et muros aggere saeptos |  |  |
+| 793 | 793 | Transiliunt, alii fossas uoluuntur in ipsas. |  |  |
+| 794 | 794 | Aduolat interea Danaum metus impiger Hector. |  |  |
+| 795 | 795 | Confugiunt iterum ad classes Agamemnonis alae | 795 |  |
+| 796 | 796 | Atque inde aduersis propellunt uiribus hostem. |  |  |
+| 797 | 797 | Fit pugna ante rates; saeuit Mauortius Hector |  |  |
+| 798 | 798 | Et poscit flammas totamque incendere classem |  |  |
+| 799 | 799 | Apparat: huic ualidis obsistere uiribus Aiax, |  |  |
+| 800 | 800 | Stans prima in puppi, clipeoque incendia saeua | 800 |  |
+| 801 | 801 | Sustinet et solus defendit mille carinas. |  |  |
+| 802 | 802 | Hinc iaciunt Danai robustae cuspidis hastas, |  |  |
+| 803 | 803 | Illinc ardentes taedas Phryges undique iactant: |  |  |
+| 804 | 804 | Per uastos sudor pugnantum defluit artus. |  |  |
+| 805 | 805 | Non ualet ulterius cladem spectare suorum | 805 | XVI |
+| 806 | 806 | Patroclus subitoque armis munitus Achillis |  |  |
+| 807 | 807 | Prouolat et falsa conterret imagine Troas. |  |  |
+
+### Apparatus
+
+- **788** Betheumq; uel Boetheumq; codd. (Betheneumq; E m. 2), corr. Bondamus | achamas 0 | promachumq; sternit 0 (-chumq; quoque st. E -chumq; quem st. N -chumq; ≡ st. G -cum st. B) | atrocis BL (ut uid.): atrocē (ult. litt. in ras.) E atrocem ceteri
+- **789** Poenaelie L Penelię V -lie G
+- **790** adsurg. L: assurg. ceteri (insurg. MN) | at V: ad BF et EMN (& in ras. G); quid L praebeat dinosci nequit (7 = et, si recte uidi) | achaica FL: achaia ceteri | turba scripsi: bella 0
+- **791** om. 0, add. E mg. m. 2 (pelopeia); unde inclusi
+- **793** fossas — ipsas MN: fossa (-sa ≡ F) — ipsa ceteri
+- **795** Effugiunt E hic et post 815, ubi hunc u. repetit (unde Et fugiunt conicias) | agamennolis (m supra l m. 2) E | saeuit] se L
+- **796** hostes G
+- **797** ad naues (ante rates suprascr. m. 2) E
+- **799** hinc EFM
+- **804** Sudor per fessos (sed punctis a m. 1 appositis p f. s. corr.) E
+- **Lib. XVI** XVI EL, XV FV, om. reliqui
+- **807** Prouolat B (E m. 1 corr.): Prouocat EL Aduolat ceteri (Auolat F) et E m. 2 | consternit L (unde consternat Kootenus) | troias E

@@ -1,0 +1,44 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 728 | 728 | Cognouere uiri, fauces mucrone recluso |  |  |
+| 729 | 729 | Pertundunt iuueni: post haec tentoria Rhesi |  |  |
+| 730 | 730 | Intrant atque ipsum somno uinoque sepultum | 730 |  |
+| 731 | 731 | Obtruncant spoliantque armis fusosque per herbam |  |  |
+| 732 | 732 | Exanimant socios; tum tristi caede peracta |  |  |
+| 733 | 733 | Praeda umeros onerant, multo candore nitentes |  |  |
+| 734 | 734 | Thracas equos rapiunt, quos nec praecederet Eurus |  |  |
+| 735 | 735 | Nec posset uolucri cursu superare sagitta. | 735 |  |
+| 736 | 736 | Inde iterum Argolicas primae sub tempore lucis |  |  |
+| 737 | 737 | Ad classes redeunt, quos Nestoris excipit aetas |  |  |
+| 738 | 738 | Ac recipit portis. postquam sua castra tenebant, |  |  |
+| 739 | 739 | Facta duci referunt: laudat Pelopeius heros, |  |  |
+| 740 | 740 | Fessaque iocundae tradunt sua membra quieti. | 740 |  |
+| 741 | 741 | Lux exorta uiros in pristina bella remisit, |  | XI |
+| 742 | 742 | Instaurantque animos recreato milite pugnae |  |  |
+| 743 | 743 | Dardanidum Danaumque duces: uolat undique nubes |  |  |
+| 744 | 744 | Telorum et ferro ferrum sonat, undique flictu |  |  |
+| 745 | 745 | Inter se strident mucrones: instat utrimque | 745 |  |
+| 746 | 746 | Densa acies, mixtusque fluit cum sanguine sudor. |  |  |
+| 747 | 747 | Tandem feruenti Danaum rex concitus ira |  |  |
+| 748 | 748 | Antiphon ingenti prostratum uulnere fudit |  |  |
+
+### Apparatus
+
+- **728** reclusas G
+- **729** Pertundunt scripsi: Detrudunt 0 (-dant B) Detruncant ς Diffindunt L. Muellerus | iuuenis BFGV (E m. 2) | temptoria regis MN (Rhaesi om. B)
+- **730** Instant E, corr. m. 2
+- **731** Optr. G | armis scripsi: uiros 0 (om. B) | herbas E
+- **732** tum, sic 0 (tristi tum B)
+- **733** hum. codd. praeter L | malim multo et
+- **734** Thracas uulgo: Traces 0 (Tracis G)
+- **735** uolucris MN
+- **736** iterum] quidem E | primo E m. 2 | tempora BN
+- **737** excipit MN: accipit ceteri (suscipit L)
+- **740** Fusaq; L
+- **Lib. XI** librum XI hic incipiunt EL, X BFV (om. GMN)
+- **741** Luxit terra L
+- **743** Dardanium (i in E m. 1 suprascr.) 0, corr. ed. Fanensis
+- **744** Telorumq; MN | uerba et ferrum — 746 acies habent gesta Bereng. II 272—74 | et FMNV: om. BEGL | ferrum ferro BMN gesta Bereng. | flictu scripsi: mixtis 0 gesta Ber. (saltim mixti)
+- **745** stridens E | mucronibus 0 gesta Ber., correxi | utriq; L
+- **746** intusq; fluit MN
+- **748** Antiphonem (-thifonem E) 0, corr. Kootenus | fūdit E solus

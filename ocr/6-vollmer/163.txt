@@ -1,0 +1,40 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 89 | Α | numina, summe parens: ulciscere meque meumque |  |
+| 90 |  | pignus ab Atrida. quodsi permittitur illi, | 90 |
+| 91 |  | ut flammas inpune mei violarit Achillis, |  |
+| 92 |  | turpiter occiderit superata libidine virtus.' |  |
+| 93 | 517 | Iuppiter haec contra 'tristes depone querelas, |  |
+| 94 |  | magni diva maris, mecum labor iste manebit. |  |
+| 95 | — | tu solare tui maerentia pectora nati'. | 95 |
+| 96 |  | dixit, at illa leves caeli delapsa per auras |  |
+| 97 | 532 | litus adit patrium gratasque sororibus undas. |  |
+| 98 | 539 | offensa est Iuno 'tantum'que ait, 'optime coniunx, |  |
+| 99 |  | Doride nata valet, tantum debetur Achilli, |  |
+| 100 |  | ut mihi, quae coniunx dicor tua quaeque sororis | 100 |
+| 101 |  | dulce fero nomen, dilectos fundere Achivos |  |
+| 102 |  | et Troum renovare velis in proelia vires? |  |
+| 103 |  | haec ita dona refers nobis? sic diligor a te?' |  |
+| 104 |  | talibus incusat dictis irata Tonantem |  |
+| 105 |  | inque vicem summi patitur convicia regis. | 105 |
+| 106 | 571 | tandem interposito lis Ignipotente resedit |  |
+| 107 | — | conciliumque simul genitor dimittit Olympi | 107 |
+| 109 | 602 | et dapibus divi curant sua corpora largis. | 109 |
+| 108 | 605 | interea sol emenso decedit Olympo: | 108 |
+| 110 |  | inde petunt thalamos iucundaque dona quietis. | 110 |
+
+### Apparatus
+
+- **89** meque meumque Ω, om. P¹, item meumque om. W¹
+- **90** Pignus Higt, Corpus Ω
+- **91** uiolarit PWCDFVE²L², uiolaret BE¹GL¹MN
+- **92** Turpiter eqs. totum versum hic habent in ordine PWDN, omiserunt in ordine B¹CE¹F¹G¹L¹MV, in margine post v. 91 suppleverunt E¹B²F²L², post 96 in contextu dat M; inter 91 et 95 scripserat G¹ duos versus, tres substituit G²; F² in margine addidit: Turpiter illius uirtus prostrata iacebit
+- **93** haec (PWCF, huic BDELMNV) contra Ω, huic dixit BV; cf. 271. 988
+- **96** leues Ω, leuis E¹LN¹V; cf. Verg. Aen. 11, 595
+- **100** coni. dicor tua Ω, decor t. c. E
+- **101** Dulce fero nomen Ω, N. d. fero B
+- **103** h(a)ec ita Ω, haecine Higt, haec tu Wernsdorf
+- **106** Ignipotente Higt, omnipotente Ω; cf. v. 862
+- **107. 109. 108** sic versus transposui, 108. 107. 109 voluit ordinari Higt, 109. 108. 107 L. Müller, 107. 109. 110. 108 Havet
+- **107** Conciliumque Ω, Cons- BCFLMNV | olympi Ω, -po EL¹
+- **109** dapibus diui (-um M) curant sua corpora largis BCDEFGLMNV, dapibus largis c. s. c. diui PW

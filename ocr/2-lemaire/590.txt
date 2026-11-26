@@ -1,0 +1,27 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 752 | 755 | Acrior acoepto fugientem Antenore natum | 755 |
+| 753 | 756 | Persequitur, traxitque ferox cum vulnere poenas. |  |
+| 754 | 757 | Hector tunc pugnae subit acri concitus ira |  |
+| 755 | 758 | Priamides, mox perculsos agit undique Graios, |  |
+| 756 | 759 | Nec Paris hostiles cessat prosternere turmas, |  |
+| 757 | 760 | Eurypylique femur contento vulnerat arcu. | 760 |
+| 758 | 761 | XII. Incumbunt Troes, fugiunt in castra Pelasgi |  |
+| 759 | 762 | Yiribus exhaustis, et vastis undique firmant |  |
+| 760 | 763 | Obicibus muros ; tum saxo Martius Hector |  |
+| 761 | 764 | Perfringit portas, ferrataque robora laxat. |  |
+| 762 | 765 | Irrumpunt aditus Phryges, atque in limine primo | 765 |
+
+### Notes
+
+- **(cont.)** se habuit. Postquam Agamemnon Iphidamanta interfecerat, frater ejus Coon natu major, mortem fratris valde dolens, et forte adstans Agamemnoni, brachium ejus medium hasta percutit: at illum fratris corpus abstrahentem mox Agamemnon interficit. Hinc cl. Bondamius corrigit Vis fratris dextram gladio ferit: quod ille tamen et sic concise nimis et obscure dictum putat. Dorpius vero mavult Hic frater pro tum vel tunc, firmatque lectionem suam codicis Leid. auctoritate. Ego ducibus Msptis sic malim: Hinc frater regis dextram ferit: nam adpositum gladio supervacuum et contra Homerum est, qui hasta percussisse scribit.
+- **755 (LL 752)** Antenore natum, nempe Coonem, fratrem Iphidamantis.
+- **756 (LL 753)** Traxitque ferox cum vulnere poenas, h. e. Agamemnon vulneratus licet, ferox poenas continuavit, vel exercere perrexit, in Coone. Traxit ... graves cum sanguine poenas Helmst. Phrasin petiisse videtur ex hoc Virgilii, Aen. V, 785: « Non media de gente Phrygum exedisse nefandis Urbem odiis satis est, poenam traxisse per omnes Relliquias ».
+- **758 (LL 755)** Mox perculsos agit: sic edd. Tor. et Sp. MS H. percussos G. 1 et 2, A. et ed. Lips. idem in utroque Leidensis bibliothecae codice esse testatur Burmannus sec. ad Anthol. Lat. t. I, pag. 81, ubi et solennem hanc permutationem esse, pluribus exemplis probat. Vid. Bentl. ad Hor. Epod. XI, v. 3. Ego hoc loco perculsos praefero.
+- **759 (LL 756)** Turmas et turbas scribit G. 2.
+- **760 (LL 757)** Verberat arcu H.
+- **761 (LL 758)** Fugiunt per castra H.
+- **762 (LL 759)** Firmant Obicibus. Ut supra, versu 683, « portas objecto robore firmant ».
+- **763 (LL 760)** Saxo Mavortius Hector legunt vulgatae. Ego scribere volui tum saxo Martius, quia sic consequentia planior est, et praeeunt scripti mei: cum saxo Martius Hector H. et G. 1: tum saxo Martius vel maximus G. 2. Barthius ad primum versum Thebaidos in hoc et sequente versu observat auctorem literis a et r frequenter junctis asperitatem soni in re horrida quaesisse.
+- **764 (LL 761)** Laxat et frangit G. 2.
+- **765 (LL 762)** Limine et lumine G. 2.

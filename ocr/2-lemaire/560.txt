@@ -1,0 +1,30 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 382 | 382 | In vultus ruit ille suos, calidumque cruorem |  |
+| 383 | 383 | Ore vomit, stratusque super sua palpitat arma. |  |
+| 384 | 384 | Sanguine Dardanii manabant undique campi , |  |
+| 385 | 385 | Manabant amnes passim , pugnabat ubique | 385 |
+| 386 | 386 | Immixtis ardens amborum exercitus armis , |  |
+| 387 | 387 | Et modo Trojanis virtus, modo crescit Achivis , |  |
+| 388 | 388 | Laetaque per varios petitur victoria casus. |  |
+| 389 | 389 | V. Sed postquam Danaum longe cedentia vidit |  |
+| 390 | 390 | Agmina Tydides, tumidumque increscere Martem, | 390 |
+| 391 | 391 | In medias acies, qua plurimus imminet hostis, |  |
+| 392 | 392 | Irruit, et versas prosternit caede phalanges, |  |
+| 393 | 393 | Huc illuc ensemque ferox hastamque coruscat. |  |
+| 394 | 394 | Bellica Pallas adest, flagrantiaque ignibus arma |  |
+| 395 | 395 | Adjuvat, atque animos juveni viresque ministrat | 395 |
+| 396 | 396 | Ille, boum veluti viso grege saeva leaena, |  |
+
+### Notes
+
+- **(cont.)** aut ignoravit. — Usurpavit tamen Ovidius in materia tenui proprie eam partem corporis designans, Art. Am. III, 273: « Conveniunt tenues scapulis analectides altis ». Et hoc verbo Claudian. usus est. Ed.
+- **383** Stratusque super sua palpitat arma. Tale est Virgilii, Aen. X, 488: « Corruit in vulnus: sonitum super arma dedere ».
+- **385** Pugnabat; pro quo pugnatur exhibet L. perperam.
+- **389** Hic postquam vulgatae. Sed postquam H. et G. 2, quod praetuli. A. longe tendentia.
+- **390** Tumidumque increscere Martem: formatum fortasse ex hoc Maronis, Aen. IX, 687: « Tum magis increscunt animis discordibus irae ».
+- **391** Vulgatae legunt eminet hostis: sanam lectionem imminet Dussenius, p. 24, e conjectura, et cl. Dorpius, p. 119, e cod. Lugd. Bat. restituit, cui suffragatur cod. Helmst. et ed. L.
+- **392** Adversas prosternit habent edd. Substitui et versas, quod et aptius est, et in cod. Lugd. Bat. legitur, testante Dorpio.
+- **393** Huc illuc volat ense ferox Torinus et Spond. dederunt. Huc illuc ensemque ferox H. et G. 2; enseque ferox hastaque A. et L. hastamque retorsit G. 2 perperam.
+- **394** Bellica Pallas adest. Haec sumpta ex Ovidio, Met. V, 47: « Bellica Pallas adest, et protegit aegide fratrem, Datque animos ». — Flagrantia ignibus arma dat Diomedi ex Homero, V, 4, qui Palladem dicit ignem assiduum in ejus galea et clypeo radiare fecisse: Δαῖέ οἱ ἐκ κόρυθός τε καὶ ἀσπίδος ἀκάματον πῦρ. Et inf. v. 467, Noster de Diomede: flagrantibus irruit armis.
+- **396** Saeva leaena. Comparationem leonis in greges irruentis saepius usurpat Virgilius, ut Aen. IX, 339 seq. et X, 723 seqq. Homerus quidem Diomedis impetum fluvio tor-

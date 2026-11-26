@@ -1,0 +1,45 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 704 | 704 | Carpebant, uenit ecce Dolon, quem Troia pubes |  |  |
+| 705 | 705 | Miserat, ut Danaum sollerti pectore uires | 705 |  |
+| 706 | 706 | Perspiceret sensusque ducum plebisque referret. |  |  |
+| 707 | 707 | Quem procul ut uidit socius Diomedis Ulixes, |  |  |
+| 708 | 708 | Abdiderunt occultantes sua corpora furtim |  |  |
+| 709 | 709 | Post densos frutices, dum spe percussus inani |  |  |
+| 710 | 710 | Tros Eumediades cursu praecederet illos, | 710 |  |
+| 711 | 711 | Ne facile oppressus gressum in sua castra referret. |  |  |
+| 712 | 712 | Post ubi transierat fidens animoque manuque, |  |  |
+| 713 | 713 | Prosiluere uiri iuuenemque euadere cursu |  |  |
+| 714 | 714 | Conantem capiunt ferroque manuque minantur. |  |  |
+| 715 | 715 | Ille timore pauens 'uitam concedite' dixit: | 715 |  |
+| 716 | 716 | 'Hoc unum satis est; quodsin perstatis in ira, |  |  |
+| 717 | 717 | Quanta ex morte mea capietis praemia laudis? |  |  |
+| 718 | 718 | At si cur ueniam tacitis exquiritis umbris: |  |  |
+| 719 | 719 | Maxima Troia mihi currum promisit Achillis, |  |  |
+| 720 | 720 | Si uestras cepisset opes. haec dona secutus | 720 |  |
+| 721 | 721 | In dubios casus, coram quod cernitis ipsi, |  |  |
+| 722 | 722 | Infelix cecidi. nunc uos per numina diuum, |  |  |
+| 723 | 723 | Per mare, per Ditis fluctus obtestor opaci, |  |  |
+| 724 | 724 | Ne rapere hanc animam crudeli caede uelitis. |  |  |
+| 725 | 725 | Haec pro concessa referetis dona salute: | 725 |  |
+| 726 | 726 | Consilium Priami totam remque ordine gentis |  |  |
+| 727 | 727 | Expediam Phrygiae'. postquam quid Troia pararet |  |  |
+
+### Apparatus
+
+- **704** dolon GL: delon ceteri
+- **705** solerter L
+- **706** Aspic. B Prospic. MN
+- **708** Abdiderant (Add. L) 0, corr. Heinsius
+- **709** perculsus E (corr. m. 2) G confixus B
+- **710** Tros Eumedides Schraderus (Eumediades L. Muellerus): Troius eumenides 0 (Troianus iuuenis E Eumenides troi = = lus V)
+- **711** oppressum MN | in BGV: om. EL ad MN (gressus in castra F)
+- **712** transierant fidi L
+- **714** rapiunt E | manuque e u. 712 ? (inmane ?)
+- **716** quodsin scripsi: quod (sed m. 2) si = = E sic (om. quod) L quodsi ceteri | iram MN
+- **718** At B: Aut 0 | sicut L
+- **719** promittit GV
+- **720** fregisset Kootenus
+- **721** quod L: quos ceteri (cum B)
+- **723** fructus E, corr. m. 1
+- **726** Priami totam remque scripsi: uobis priami totam remq; L priami uobis remq; BMN priami regis remq; FGV priami remq; omnem ex E

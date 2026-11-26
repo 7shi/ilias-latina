@@ -1,0 +1,42 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 48 | 48 | Derat ager tumulis. iam noctis sidera nonae |  |  |
+| 49 | 49 | Transierant decimusque dies patefecerat orbem, |  |  |
+| 50 | 50 | Cum Danaum proceres in coetum clarus Achilles | 50 |  |
+| 51 | 51 | Conuocat et causas hortatur pestis iniquae |  |  |
+| 52 | 52 | Edere Thestoriden. tunc Calchas numina diuum |  |  |
+| 53 | 53 | Consulit et causam pariter finemque malorum |  |  |
+| 54 | 54 | Inuenit; effarique uerens ope tutus Achillis |  |  |
+| 55 | 55 | Haec ait: 'infesti placemus numina Phoebi | 55 |  |
+| 56 | 56 | Reddamusque pio castam Chryseida patri, |  |  |
+| 57 | 57 | Si uolumus Danai portus intrare salutis'. |  |  |
+| 58 | 58 | Dixerat; exarsit subito uiolentia regis: |  |  |
+| 59 | 59 | Thestoriden dictis primum compellat amaris |  |  |
+| 60 | 60 | Mendacemque uocat; tum magnum incusat Achillem | 60 |  |
+| 61 | 61 | Inque uicem ducis inuicti conuicia suffert. |  |  |
+| 62 | 62 | Confremuere omnes. tandem clamore represso |  |  |
+| 63 | 63 | Cogitur inuisos aeger dismittere amores |  |  |
+| 64 | 64 | Intactamque pio reddit Chryseida patri, |  |  |
+| 65 | 65 | Multaque dona super; quam cunctis notus Ulixes | 65 |  |
+| 66 | 66 | Inpositam puppi patrias deuexit ad arces |  |  |
+| 67 | 67 | Atque iterum ad Danaum classes sua uela retorsit. |  |  |
+| 68 | 68 | Protinus infesti placantur numina Phoebi. |  |  |
+| 70 | 69 | Non tamen Atridae Chryseidis excidit ardor: |  |  |
+
+### Apparatus
+
+- **48** Deerat 0 (Degeŕat F) | nonae om. E m. 1
+- **50** Cum Higtius: Tum EFLNV Tunc BG Dum M
+- **51** casus GV
+- **52** thestodiden E t(h)estoridē plerique (-dem M) | tum NV | chalcas EV calcas L chalchas BG
+- **53** causas BG | laborum L
+- **57** salutis] petitos Kootenus
+- **59** T(h)estoridē 0 | dictis primum 0: primum dictis uulgo | cōpellit B (L, ut uid.)
+- **60** tum FMNV: tunc ceteri
+- **61** conuitia BEF
+- **63** inuisos — dis mittere (uel inuitis — dis m.) scripsi: inuitos — dimittere 0, nisi quod inuittos F inui = tos L, quod faueret L. Muelleri commento inuictos, nisi uerbum per se parum aptum iam u. 61 praecederet
+- **64** Chryseida reddere Fanensis
+- **66** deuertit L, corr. m. 1 | ad horas G
+- **67** classes danaum BV
+- **post 68** solus G m. rec. in marg. addit: Et prope consumptae uires redduntur Achiuis, quem uersum uulgo receptum eieci
+- **69** atridi FGM | criseidis (cres.) EFGMNV, -dis ex -des m. 1 corr. L criseidos B

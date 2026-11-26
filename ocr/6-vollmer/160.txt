@@ -1,0 +1,40 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 15 | Α | invisosque dies invisaque tempora noctis | 15 |
+| 16 |  | egit et assiduis implevit questibus auras. |  |
+| 17 |  | postquam nulla dies animum maerore levabat |  |
+| 18 |  | nullaque lenibant patrios solacia fletus, |  |
+| 19 |  | castra petit Danaum genibusque affusus Atridae |  |
+| 20 |  | per superos regnique decus miserabilis orat, | 20 |
+| 21 |  | ut sibi causa suae reddatur nata salutis. |  |
+| 22 |  | dona simul praefert. vincuntur fletibus eius |  |
+| 23 | 22 | Myrmidones reddique patri Chryseida censent. |  |
+| 24 |  | sed negat Atrides Chrysenque excedere castris |  |
+| 25 |  | despecta pietate iubet; ferus ossibus imis | 25 |
+| 26 |  | haeret amor spernitque preces damnosa libido. |  |
+| 27 | 33 | contemptus repetit Phoebeia templa sacerdos |  |
+| 28 |  | squalidaque infestis maerens secat unguibus ora |  |
+| 29 |  | dilaceratque comas annosaque tempora plangit. |  |
+| 30 |  | mox ubi depositi gemitus lacrimaeque quierunt, | 30 |
+| 31 |  | Fatidici his sacras compellat vocibus aures: |  |
+| 32 | 37 | 'quid coluisse mihi tua, Delphice, numina prodest |  |
+| 33 | — | aut castam multos vitam duxisse per annos? |  |
+| 34 |  | quidve iuvat sacros posuisse altaribus ignes, |  |
+| 35 | — | si tuus externo iam spernor ab hoste sacerdos? | 35 |
+| 36 | — | en, haec desertae redduntur dona senectae? |  |
+| 37 | — | si gratus tibi sum, sim te sub vindice tutus. |  |
+| 38 | — | aut si qua, ut luerem sub acerbo crimine poenas, |  |
+| 39 | — | inscius admisi, cur o tua dextera cessat? |  |
+
+### Apparatus
+
+- **17** leuabat Ω, leuauit PWB
+- **22** praefert Ω, profert Mαβδ
+- **29** tempora Ω, pectora EM; at cf. Φ 33 κεφαλήν
+- **31** Fatidici his Higt, Fatidicis (Va- E¹G; -us N¹) Ω, Fatidici VW² | compellat PWCEF, compellit BD¹GLMNV | aures Ω, aras G, aras vel aures E
+- **32** delphice numina αβδ, numina delphice (vel delf-) Ω
+- **33** Aut Ω, Et E | multos uitam BE, uitam multos PWCDFGLMNV
+- **35** Si Ω, Sic M
+- **37** Si gr. t. s. Ω, Si (Sic N) t. s. gr. GN | sim Ω, sum N, si M | uindice WDEV, iudice PB¹CFGLMN
+- **38** Aut (Au B) Ω, At D | qua ut PW¹E¹L¹N¹, quam ut B¹CFVE²L², quas ut DW², quas (om. ut) M, quid ut GN² | p(o)enas PWDE¹GM, p(o)enam BCFNV, poena an -as incertum L¹
+- **39** admisi (amm- LV) WBCELNVP²G², admissi P¹FM, amisi DG¹

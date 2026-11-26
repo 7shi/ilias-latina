@@ -1,0 +1,22 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 855 | 860 | Fortiaque arma Thetin supplex rogat : illa relictis | 860 |
+| 856 | 861 | Fluctibus, auxilium Vulcani protinus orat, |  |
+| 857 | 862 | Excitat Aetnaeos calidis fornacibus ignes |  |
+| 858 | 863 | Mulciber, et validis fulvum domat ignibus aurum. |  |
+| 859 | 864 | Mox effecta refert divinis artibus arma, |  |
+| 860 | 865 | Et donat Thetidi : quae postquam magnus Achilles | 865 |
+| 861 | 866 | Induit, in clypeum vultus convertit atroces. |  |
+| 862 | 867 | Illic Ignipotens mundi caelaverat axem, |  |
+| 863 | 868 | Sideraque, et [liquidas redimitas undique Nymphas. |  |
+| 874 | 869 | Fecerat et mira liquidas Nereidas arte, |  |
+| 864 | 870 | Oceanum ] terras , et euntem Nerea circum , | 870 |
+
+### Notes
+
+- **861 (LL 856)** Auxilii fulgari vitiose G. 2.
+- **862 (LL 857)** Aetnaeos ignes hic nominat Homerista Virgilium imitans, Aen. VIII, v. 419 seqq. non Homerum, qui Aetnam flagrantem et Vulcani in ea officinam ignorat. Sic apud Reposianum de Concub. Martis et Veneris, v. 163, Vulcanus, ut vincula illigandis adulteris fabricet, « Antra furens Aetnaea petit ».
+- **864 (LL 859)** Mox effecta refert: sic H. G. 1 et 2. Vulgatae cum A. Mox effecta ferens.
+- **865 (LL 860)** Vulgatae Evolat ad Thetidem, quod minime aptum est Vulcano, qui claudus describitur ab Homero. — Et propterea tardipes Deus vocatur a Catullo, Carm. 31. Ed. — Hinc G. 1 Advolat et Thetis, quod metro adversatur: et G. 2 duplicem lectionem exhibet more suo, Et donat Thetidi, simul supra Et volat ad Thetidem, quomodo et Helmst. Prius convenientissimum et a me receptum est.
+- **867 (LL 862)** Illic Ignipotens, i. e. Vulcanus. Vid. quae diximus ad vers. 105. Pro axem malim axes, quod est in G. 2. Arcem scribit H. Videtur respicere Ovid. Metam. XIII, 110: « Nec clypeus vasti caelatus imagine mundi ». Verba sequentium versuum, quae uncis inclusimus, delenda sunt ut spuria: quod demonstravimus Excursu secundo.
+- **870 (LL 864)** Terras, et cinctum Nerea circum, sic omnes editi cum MS G. 2, qui tamen et tinctum addit, absurde. Guelf. 1 quidem, A. et L. habent terris et cinctum, quod tamen admitti nequit, quum et terras, ut distinctam partem universi, hic nominare necesse sit, et Nereus, h. e. mare, terris cinctus dici nequeat, qui contra cingit terras. Sic Ovid. Met. II, 6, quem Noster sine dubio respexit: « Aequora caelarat medias cingentia terras ». Priscianus, initio Perieges. « Oceanum, tellus quo cingitur aequore tota ». Et conf. quae diximus ad Lucilii Aetnam, v. 93. Propterea et Nostri dictio cinctum Nerea circum suspecta videri potest. Barthius l. c. legi vult et euntem Nerea, quod sane probo, et quia melius nihil novi, in textum recepi. Potest tamen cinctus circum mutato sensu ab auctore positum esse pro circumductus vel circumfusus, atque adeo τῷ cinctum

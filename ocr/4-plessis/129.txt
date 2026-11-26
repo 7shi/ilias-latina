@@ -1,0 +1,33 @@
+Book heading: XVI.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 805 | Non valet ulterius cladem spectare suorum | 805 |
+| 806 | Patroclus subitoque armis munitus Achillis |  |
+| 807 | Provolat et falsa conterret imagine Troas. |  |
+| 808 | Qui modo turbabant Danaos animisque fremebant, |  |
+| 809 | Nunc trepidi fugiunt : fugientibus imminet ille |  |
+| 810 | Proturbatque ferox acies vastumque per agmen | 810 |
+| 811 | Saevit et ingenti Sarpedona vulnere fundit |  |
+| 812 | Et nunc hos curru, nunc illos praeterit ardens |  |
+| 813 | Proeliaque horrendi sub imagine versat Achillis. |  |
+| 814 | Quem postquam socias miscentem caede catervas |  |
+| 815 | Turbantemque acies respexit fervidus Hector, | 815 |
+
+### Codices
+
+- **(cont.)** Lib. XVI EL XV FV om. cet.
+- **806** munitus] immitis I protectus Y.
+- **807** Prouolat BI (— et aduolat Y) Preuolat S Prouocat EL Auolat F Aduolat ceteri || consternit L || troias E.
+- **808** animisque MN animosque LI animoque ceteri || v. 810-812 abscissi in G ; 810-814 desunt in I.
+- **810** Perturbat LE m 2 FAY || ferax L aciem YS.
+- **811** Saeuit A Pergit S Sternit ceteri || ingentem F || fudit ELN.
+- **812** curru A cursu ceteri || pr(a)eterit LFVY proterit ceteri.
+- **813** Taliaque AS.
+- **815** aciem I || conspexit A.
+
+### Notes
+
+- **808** animisque e codd. monacensibus scripsi; idem jam Higt conjecerat; quod nec Kootenio displicebat.
+- **811** Fervit Mueller.
+- **812** cursu Baehrens.

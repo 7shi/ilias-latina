@@ -1,0 +1,41 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 577 | 577 | Protinus in medium procedit maximus Hector |  |  |
+| 578 | 578 | Graiorumque duces inuictis prouocat armis. |  |  |
+| 579 | 579 | Nec mora: continuo fraudis commentor Ulixes |  |  |
+| 580 | 580 | Et ferus Idomeneus et notus gente paterna | 580 |  |
+| 581 | 581 | Meriones Graiumque simul dux acer Atrides |  |  |
+| 582 | 582 | Aiacesque duo clari et speciosus in armis |  |  |
+| 583 | 583 | Eurypylus magnoque Thoas Andraemone natus |  |  |
+| 584 | 584 | Quique manum Ueneris uiolauit uulnere tristi |  |  |
+| 585 | 585 | Procedunt; aberat nam Troum terror Achilles | 585 |  |
+| 586 | 586 | Et cithara dulci durum lenibat amorem. |  |  |
+| 587 | 587 | Ergo ubi deiectis auratam regis Atridae |  |  |
+| 588 | 588 | Sortibus in galeam magnus processerat Aiax, |  |  |
+| 589 | 589 | Principio iactis committunt praelia telis, |  |  |
+| 590 | 590 | Mox rigidos stringunt enses et fortibus armis | 590 |  |
+| 591 | 591 | Decernunt partesque oculis rimantur apertas |  |  |
+| 592 | 592 | Et modo terga petunt, duros modo fortibus ictus |  |  |
+| 593 | 593 | Depellunt clipeis; ingens ad sidera clamor |  |  |
+| 594 | 594 | Tollitur et uastis inpletur uocibus aether. |  |  |
+| 595 | 595 | Non sic setigeri exacuunt feruoribus iras | 595 |  |
+| 596 | 596 | Pectoribusque fremunt uastis, modo dentibus uncis |  |  |
+| 597 | 597 | Alterni librant cladis et uulnera miscent: |  |  |
+
+### Apparatus
+
+- **(cont.)** (in om. M certamine scribens; in N hic u. a m. rec. additus) | est m. 2 in L additum
+- **577** processit MN
+- **580** Ac in At corr. F (Et mgo) At V Icferus B | idum. m. 1 E | notus] iunctus Weytinghius
+- **582** duo clari et scripsi: duo claris 0 (duos V clarisq; L duris MN) duo et claris L. Muellerus
+- **583** Euripulus B, E m. 2
+- **585** aberat iam ex aberant nam corr. E | troium E | achillis E a m. 1 add.
+- **586** durum — amorem Kootenus: diuum — amores 0 duros — amores ed. Fanensis
+- **587** deiectus BE delectis L
+- **588** pr(a)ecesserat FV
+- **589** iactis (tis ex corr.) L: iaculis E iacula B iaculans ceteri | committunt EL: mittunt B committit ceteri | telis] missis E (et pr. miscent B)
+- **591** apertis 0, corr. Schraderus et Higtius
+- **594** implentur (n deleta) E
+- **595** stridoribus Sterkius; an frendoribus ?
+- **596** fremunt Kootenus: petunt 0 ruunt L. Muellerus | modo; num mox ?
+- **597** Alterniq; V Alternos E m. 2 | uibrant F | cladis scripsi: gladios 0 ictus Wakkerus | praelia MN | totum u. inclusit Wernsdorfius

@@ -1,0 +1,38 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 316 | Γ | et secum in thalamos defert testudine cultos. |  |
+| 317 | 383 | ipsa dehinc Helenam muris accersit ab altis |  |
+| 318 |  | Dardanioque suos Paridi deducit amores. |  |
+| 319 |  | quem tali postquam conspexit voce locuta est |  |
+| 320 | 428 | 'venisti, mea flamma, Paris, superatus ab armis | 320 |
+| 321 |  | coniugis antiqui? vidi puduitque videre, |  |
+| 322 |  | arreptum cum te traheret violentus Atrides |  |
+| 323 |  | Iliacoque tuos foedaret pulvere crines. |  |
+| 324 |  | nostraque (me miseram) timui ne Doricus ensis |  |
+| 325 |  | oscula discuteret; totus mihi mente † relicta | 325 |
+| 326 |  | fugerat ore color sanguisque reliquerat artus. |  |
+| 327 |  | quis te cum saevo contendere suasit Atrida? |  |
+| 328 |  | an nondum vaga fama tuas pervenit ad aures |  |
+| 329 |  | de virtute viri? moneo, ne rursus inique |  |
+| 330 |  | illius tua fata velis committere dextrae.' | 330 |
+| 331 |  | dixit, tum largis perfudit fletibus ora. |  |
+| 332 | 438 | tristis Alexander 'non me superavit Atrides, |  |
+| 333 |  | o meus ardor' ait, 'sed castae Pallados ira. |  |
+| 334 |  | mox illum nostris succumbere turpiter armis |  |
+| 335 |  | aspicies aderitque meo Cytherea labori.' | 335 |
+
+### Apparatus
+
+- **316** Et Ω, At C, Ad F, Ac V | cultos Guelf. 76, 3 Extr. 2°, custos PW¹CDFV, cũptos W², comptos MNαβδ, tutos E¹, ///tus L¹, cinctos L², tectos E²B³ (B¹ n. l.); cf. Ov. met. 2, 737
+- **317** accersit PWVB², arccersit (sic) E¹, arcessit CDFLMNE²
+- **318** suos Ω, suo L
+- **319** Quem (Que L) t. p. c. v. l. e. Ω, Quem postquam conspexit tali uoce l. e. B
+- **323** que om. B¹F¹L¹ | tuos Ω, tue L¹ | puluere Ω, crimine N¹
+- **325** discuteret PWBL², disiiceret EL¹, discideret CDFV, diuideret MN | totus Ω, toto EL | mihi Ω, om. M¹N | relicta Ω, relictęa floril. Philipp., relictae A. de Rooy, reuincta Baehrens; an rigenti?
+- **326** color Ω, calor MNE²
+- **327** te PWB¹C, tibi DEFLMNVB³ | contendere suasit (s. c. E¹) DLE²B³, cont. iussit PWB¹CFMNV; cf. v. 547 | atrida Ω, -de E¹
+- **328** An PWB¹E², Aut CDFLMNV, Et E¹ | uaga fama Ω, fama uagas E¹
+- **329** inique EFLMN, iniquę PWBCDV
+- **331** perfudit PWB¹E, perfundit CDFLB³, profundens MNV
+- **333** ardor Ω, amor W¹ | cast(a)e PWBL², caut(a)e CDFL¹MNVE², causte E¹ | palladis Ω, commodis L¹
+- **335** Aspicies Ω, -res M, -re res N¹ | aderitque (que om. M) meo (mea E, nostro B¹) Ω, aderit modo V

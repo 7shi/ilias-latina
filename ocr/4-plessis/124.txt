@@ -1,0 +1,38 @@
+Book heading: XII.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 758 | Incumbunt Troes, fugiunt in castra Pelasgi |  |
+| 759 | Viribus exhaustis et vastis undique firmant |  |
+| 760 | Obicibus muros. Tum saxo Martius Hector | 760 |
+| 761 | Perfringit portas ferrataque robora laxat. |  |
+| 762 | Irrumpunt aditus Phryges atque in limine primo |  |
+| 763 | Restantes sternunt Grajos valloque catervas |  |
+| 764 | Deturbant, alti scalas in moenia poscunt |  |
+| 765 | Et jaciunt ignes : praebet victoria vires. | 765 |
+| 766 | De muris pugnant Danai turresque per altas |  |
+| 767 | Saxa volant, subeunt acta testudine Troes |  |
+| 768 | Ascenduntque aditus et totis viribus instant. |  |
+| 769 | Turbati fugiunt omnes, en, castra Pelasgi |  |
+| 770 | Et scandunt puppes ; urguet Trojana juventus | 770 |
+| 771 | Telaque crebra jacit : resonat clamoribus aether. |  |
+
+### Codices
+
+- **(cont.)** Lib. XII EL XI FV omis. cet.
+- **760** cum ELGS || martius vel maximus Y.
+- **762** limine et lumine Y.
+- **763** Perstantes Y graias S.
+- **764** Proturbant EY Perturbant A || in] ad MNA || poscunt ELMN ponunt ceteri, E m 2.
+- **766** turresque] pubesque L omis. B.
+- **767** fracta Y.
+- **768** totis] portas L portis ceteri.
+- **769** in omnes.
+- **770** turres MNA || instat S.
+
+### Notes
+
+- **762** aditu Mueller.
+- **765** praebet] geminat veter. edit., Wernsdorf, Kooten.
+- **768** portis defendit Wernsdorf in not.
+- **769** en scripsi hinc Wakker jam Baehrens.

@@ -1,0 +1,44 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 650 | Θ | ut nitidum Titan radiis patefecerat orbem, | 650 |
+| 651 | 2 | convocat in coetum superos Iovis et monet, armis |  |
+| 652 |  | ne contra sua dicta velint contendere divi. |  |
+| 653 |  | ipse per aethereas caeli delabitur auras |  |
+| 654 |  | umbrosisque simul consedit montibus Idae: |  |
+| 655 | 52 | inde acies videt Iliacas dextraque potenti | 655 |
+| 656 | 69 | sustinet auratas aequato pondere lances |  |
+| 657 |  | fataque dura Phrygum casusque expendit Achivum |  |
+| 658 |  | et Graium clades gravibus praeponderat armis. |  |
+| 659 |  | interea Danaos ingenti concitus ira |  |
+| 660 | 216 | Priamides agit et totis gravis imminet armis, | 660 |
+| 661 |  | unum quippe decus Phrygiae; turbantur Achivi |  |
+| 662 |  | Doricaque ingenti complentur castra tumultu. |  |
+| 663 | 227 | hortatur socios murisque inclusus Atrides |  |
+| 664 |  | languentes animos iuvenum in certamina firmat. |  |
+| 665 | 254 | princeps Tydides ardentibus emicat armis | 665 |
+| 666 |  | per medios\<que> hostes immani turbine fertur. |  |
+| 667 |  | hic illi occurrit fatis Agelaus iniquis, |  |
+| 668 |  | telum immane manu quatiens, quem maximus heros |  |
+| 669 |  | occupat et duro medium transverberat ense. |  |
+| 670 |  | hinc Phrygas Aiacis vastis protectus in armis | 670 |
+| 671 | 266 | Teucer agit spargitque leves in terga sagittas. |  |
+
+### Apparatus
+
+- **650** Vt Ω, At M, Aut N, Et E¹L, t R | nitidum (-is N) titan radiis Ω, nitidum (-is M) radiis titan LM
+- **651** iouis et Ω, iuppiter N² | armis (L¹ erasa) Ω, omnes L², orbem G² (G¹ n. l.)
+- **652** Ne Ω, Nec BCL
+- **653** delabitur Ω, dil- PCFGE²
+- **654** id(a)e Ω, ille B¹
+- **655** Inde Ω, Unde B¹, nde R
+- **656** (a)equato Ω, -to in R¹
+- **658** armis (masc.) Ω, ulnis C. Schenkl
+- **660** agit Ω, ait et g supra i R, adit C | armis Ω i. copiis; cf. ex. gr. Ov. met. 7, 865
+- **663** murisque BCFMN, muris PWEGLRV
+- **664** Languentes BCFLMNRV, -esque PWEG | iuvenum (-es C¹) Ω, dura R | certamina Ω, -ne B¹M
+- **665** titides (atrides BMN², N¹ n. l.) ardentibus emicat armis BCEFGLMNRV Helmstad., tytides fulgens ard. armis PW
+- **666** mediosque E, medios (-as B¹C¹) Ω | turbine Ω, pondere P(W¹) cf. 893
+- **667** Hic Ω, Tunc MN | occurrit (fertur occ- F¹) fatis Ω, fatis occurrit R | Agelaus Bondam, egeus (-ens B¹C¹) Ω
+- **669** ense (-en C¹) Ω, asta B¹
+- **670** Hinc PBCEGRVW²N², Hic W¹FMN¹, Hin L | frigas E³, friges Ω | protectus Ω, contentus B
+- **671** agit

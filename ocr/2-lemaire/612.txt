@@ -1,0 +1,22 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 991 | 996 | Si sineret natura, meis absumere malis. |  |
+| 992 | 997 | Te vero tristesque ferae cunctaeque volucres |  |
+| 993 | 998 | Diripient , avidique canes tua viscera pascent. |  |
+| 994 | 999 | Haec ex te capient Patrocli gaudia Manes, |  |
+| 995 | 1000 | Si capiunt umbrae». Dum talia magnus Achilles | 1000 |
+| 996 | 1001 | Ore truci jactat, vitam miserabilis Hector |  |
+| 997 | 1002 | Reddidit : hunc animo nondum satiatus Achilles |  |
+| 998 | 1003 | Deligat ad currum , pedibusque exsanguia membra |  |
+| 999 | 1004 | Ter circum muros victor trahit : altius ipsos |  |
+
+### Notes
+
+- **(cont.)** tius, Theb. VIII, 755 seq. plura hujus infandae immanitatis exempla ex historia congessit Barthius l. c. Pro discerptum H. legit dereptum; G. 1, A. et L. direptum; G. 2 utrumque direptum et discerptum.
+- **996 (LL 991)** Pro absumere Helmst. consumere.
+- **998 (LL 993)** Canes tua viscera pascent. Hoc parum latinum cl. Dorpius, p. 132, sic emendandum putat: avidosque canes tua viscera pascent, sicut Ovid. in Ib. 194: « Hic inconsumpto viscere pascet avem ». Et sane τὸ pascere activa significatione pro vorare apud bonos scriptores vix occurrit, compositum tamen depascere occurrit apud Colum. VII, 5, et in scriptore, qualis hic est, verba omnia ad meliorem usum vix possunt exigi. Igitur hic ampliandum censeo.
+- **999 (LL 994)** Hoc ex se capient G. 2.
+- **1000 (LL 995)** Si sapiunt G. 1, quod ineptum est. Forte hoc adumbratum ex illo Virg. Georg. IV, 489: « Ignoscenda quidem, scirent si ignoscere Manes ». Calpurn. VIII, 38: « Si sentire datur post fata quietis ».
+- **1002 (LL 997)** Hunc animi H. et animus ... Achillis G. 2. Ad verba nondum satiatus recordor epigrammatis, quod exstat Anthol. Lat. lib. I, 94, et de tractu Hectoris inscribitur: « Funere turbat equos necdum satiatus Achilles, Hector et exanimis funere turbat equos ». In quo epigrammate offendor voce turbat, quod falso dictum putabit, si quis nostrum epitomatorem conferat. Nam hic non turbatos vel consternatos equos Achillis, sed potius superbius altiusque incessisse ob Hectoris funus dicit v. 1005. Hinc fortasse pro turbat legendum tardat exemplo Statii in Achill. I, 88: « modo crassa exire vetabit (Achilles) Flamina, et Hectoreo tardabit funere currus ».
+- **1003 (LL 998)** Deligat ad currum H. et G. 1, quod praetuli vulgato Adligat.
+- **1004 (LL 999)** Ter circum muros victor trahit. Hic Noster iterum Homerum non ex Homero, sed ex Virgilio reddidit, qui Aen. I, 483, ait: « Ter circum Iliacos raptaverat Hectora muros »; sed Homerus ipse ad currum adligatum ter circa Patrocli tumulum, non Trojae moenia, tractum ab Achille scribit. Alii poetae veteres Graeci et Latini raptum circa moenia tradunt, sed de numero ternario silent. Vid. Ovid. Metam. XII, 591, et in Ib. 336. Solum poetarum, qui hoc tradat post Virgilium, esse auctorem Iliados latinae observat Baylius, Diction. article

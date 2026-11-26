@@ -1,0 +1,27 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 901 | Augustumque genus claris submitteret astris, |  |
+| 902 | Non pulcrae gentis nobis mansisset origo. |  |
+| 903 | Inde agit Aeacides infesta cuspide Teucros |  |
+| 904 | Ingentemque modum prosternit caede virorum, |  |
+| 905 | Sanguinis Hectorei sitiens; at Dardana pubes | 905 |
+| 906 | Confugit ad Xanthi rapidos perterrita fluctus |  |
+| 907 | Auxiliumque petit divini fluminis; ille |  |
+| 908 | Instat et in mediis bellatur gurgitis undis. |  |
+| 909 | Ira dabat vires; stringuntur sanguine ripae |  |
+| 910 | Sparsaque per totos volvuntur corpora fluctus. | 910 |
+
+### Codices
+
+- **901** committeret armis A.
+- **902** clarae omnes || Post 902 E addit Ni se proriperet curruque innisus abiret.
+- **905** sitiens] cedens L.
+- **906** Effugit E.
+- **908** A ≡ statque et in (d in ras.) L || pugnatur FVG pugnabat A.
+- **909** Era L Terra S || uires omnes cunctis (uires m 1 suprascr.) E || tinguntur FGMNE m 2.
+
+### Notes
+
+- **901** claris] caeli Wernsdorf (cf. ibid.)
+- **902** pulcrae (cf. ibid.) carae Baehrens.
+- **908** pugnatur edit. veter.

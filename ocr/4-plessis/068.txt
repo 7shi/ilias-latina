@@ -1,0 +1,21 @@
+List of manuscripts (not in the text layer; transcribed from the page
+image).
+
+| Siglum | Manuscript |
+|---|---|
+| E | Erfurtanus. |
+| L | Leidensis. |
+| F | Florentinus. |
+| V | Venetus. |
+| M | Monacensis 19463. |
+| N | Monacensis 19462. |
+| B | Britannicus. |
+| G | Guelferbytanus primus. |
+| Y | Guelferbytanus secundus. |
+| R | Burmannianus. |
+| A | Vossianus. |
+| I | Virgilianus. |
+| S | Santenianus. |
+| T | Bruxellensis. |
+| C | Parisiensis 8413. |
+| D | Parisiensis 14909. |

@@ -1,0 +1,37 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 691 | Ι 307 | nec Danaum capit aure preces nec munera regis |  |
+| 692 |  | ulla referre cupit; non illum redditus ignis |  |
+| 693 |  | aut intacta suo Briseis corpore movit: |  |
+| 694 | 657 | irrita legati referunt responsa Pelasgis |  |
+| 695 | 712 | et dapibus curant animos lenique sopore. | 695 |
+| 696 |  | alterius tenebrae tarde labentibus astris |  |
+| — |  | . . . . . . . . . . . . . . . . . . . . |  |
+| 697 | Κ 253 | restabatque super tacitae pars tertia noctis, |  |
+| 698 |  | cum Danaum iussu castris Aetolius heros |  |
+| 699 |  | egreditur sociumque sibi delegit Vlixem, |  |
+| 700 |  | qui secum tacitae sublustri noctis in umbra | 700 |
+| 701 |  | scrutetur studio, quae sit fiducia Troum |  |
+| 702 |  | quidve agitent quantasve parent in proelia vires. |  |
+| 703 |  | dumque iter horrendum loca pernoctata paventes |  |
+| 704 | 314 | carpebant, venit ecce Dolon, quem Troia pubes |  |
+| 705 |  | miserat, ut Danaum sollerti pectore vires | 705 |
+| 706 |  | perspiceret sensusque ducum plebisque referret. |  |
+| 707 | 340 | quem procul ut vidit socius Diomedis Vlixes, |  |
+
+### Apparatus
+
+- **(cont.)** at thetius (-cius B¹E³) PWB¹E³L², at thetideius R, at t(h)etideus FL¹VC²B³, at tideus C¹, at thetides MN, at Thessalus L. Müller; cf. 892
+- **692** referre cupit (capit B¹C¹) Ω, fere (ferre L) cepit LR, fere accepit E¹, ferus cepit Helmstad. | non Ω, nec enim G
+- **693** corpore Ω, in c. MN
+- **694** pelasgis Ω, -gi B¹
+- **696** Alterius PWB Helmstad. E³, Vlt- CE¹FGLMNV, Iterius R | tenebrae Ω, noctis E³ | tarde GMN Helmstad., tardis PWBCEFLRV | labentibus Ω, fulg- B¹ | post 696 unum versum excidisse opinor (Transierant . . .)
+- **697** Restabatque Ω, -antque MN²V
+- **698** Cum (um R) Ω, Tum L¹ | iussu BCEFGLMNRV, iussis PW Helmstad. | et(h)olius Ω, euth- PW¹, et eth- V, oethelius B¹
+- **699** Egreditur (-egi- L) Ω, Aggr- E | sociumque Ω, -usque B¹
+- **700** sublustri Ω (cf. Verg. Aen. 9, 373), -is B, -str(a)e E¹L
+- **702** parent Ω, habeant E
+- **703** Dumque Ω, Cumque EL | (h)orrendum Ω, -umque V | pernoctata LR, pernotata PWCE¹FMNB³, per nocturna B¹ Helmstad., per secreta G, per nota V, per non nota Baehrens; cf. Ov. met. 14, 122
+- **704** ecce dolon (sed dolon in ras. G²) GLR, ecce delon BCEFMNV Helmstad., eumenides PW ex 710 | troia Ω, troiana N
+- **705** om. E¹ | sollerti Ω, -ter L
+- **706** Perspiceret CEFGLRV, Prosp- MNB³, Asp- PWB¹ | plebisque Ω, plerisque LR

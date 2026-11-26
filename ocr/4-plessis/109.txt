@@ -1,0 +1,31 @@
+Book heading: VII.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 575 | Haec ait, et portis acies petit acer apertis; | 575 |
+| 576 | Una deinde Paris. Postquam ad certamina ventum est, |  |
+| 577 | Protinus in medium procedit maximus Hector |  |
+| 578 | Grajorumque duces invictis provocat armis. |  |
+| 579 | Nec mora : continuo fraudis commentor Ulixes |  |
+| 580 | Et ferus Idomeneus et notus gente paterna | 580 |
+| 581 | Meriones Grajumque simul dux acer Atrides |  |
+| 582 | Ajacesque duo, claris speciosus in armis |  |
+| 583 | Eurypylus magnoque Thoas Andraemone natus |  |
+| 584 | Quique manum Veneris violavit vulnere tristi |  |
+| 585 | Procedunt; aberat nam Troum terror Achilles | 585 |
+
+### Codices
+
+- **(cont.)** Lib. VII omis. omnes; cf. ad v. 563.
+- **575** acies] bellum E.
+- **576** in certamina omnes Baehrensiani quod cermina R || est m 2 add. L, non agnoscit R.
+- **577** processit Mi\.
+- **582** duo claris fere omnes (duos V clarisque L duris Mi\).
+- **583** magnus Y.
+- **585** aberat iam cx aberant nam corr. E.
+
+### Notes
+
+- **576** in certamina Baehrens.
+- **580** notus] junctus Weytingh.
+- **582** Ajacesque duo, claris scripsi Ajacesque duo et claris Mueller Ajacesque duo clari et Baehrens.

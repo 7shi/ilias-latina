@@ -1,0 +1,21 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 870 | 876 | Quantum et Luna cava lustraret lampade terras. |  |
+| 871 | 877 | Addideratque freto sua numina, Nerea magnum, |  |
+| 872 | 878 | Oceanumque senem , nec eumdem Protea semper, |  |
+| 873 | 879 | Tritonesque feros, et amantem Dorida fluctus. |  |
+| 875 | 880 | Terra gerit silvas, horrendaque monstra ferarum, | 880 |
+| 876 | 881 | Fluminaque et montes, cumque altis oppida muris, |  |
+| 877 | 882 | In quibus exercent leges animosaque jura |  |
+| 878 | 883 | Certantes populi : sedet illic aequus utrique |  |
+
+### Notes
+
+- **(cont.)** Luna. Vulgata lectio quantum vel in orbe mearet valere in tantum potest, ut vel positum sit pro et, ex more sequioris latinitatis (videatur Pervig. Ven. v. 53), et corrigatur quanto vel in orbe mearet Luna, h. e. quantum orbem Luna cursu conficiat; quomodo Lucilius in Aetna, vs. 228: « Solis scire modum et quanto minor orbita Lunae est, Haec brevior cur bissenos cita pervolet orbes, Annuus ille meet ». Sed altius adhuc vulnus in versu latet. Nam Lucifero et Hespero, deinde Luna, nominatis, cur Solem tacet, qui praecipue nominandus erat, et cum Luna, ut in Lucilii adductis versibus, in ipsoque Homero, Il. XVIII, 484, quem hoc loco exprimit auctor, factum est, conjungendus? Valde igitur suspicor, illud vel, quod in vulgatis exstat, ortum esse ex voce Sol, adeoque juvantibus scriptis, qui quantus habent, legendum esse: quantus Sol orbe mearet, Quantum et Luna cava lustraret lampade terras; ut orbi Solis, qui semper plenus est, opponatur cava lampas Lunae. Nam sequente versu vulgati habent Luna cava et nitida lustraret; et G. 1 Quantum et cornuta lustraret. Praeterea G. 2 caelum pro terras.
+- **877 (LL 871)** Addideratque fretis H. fortis G. 2, vitiosissime.
+- **878 (LL 872)** Vertentem Protea semper perperam legunt excusi. Barthius quidem, p. 2808, ἀρχαϊσμὸν elegantem esse dicit pro verso vel vertibili, sed melius omnino Mspti omnes, quibus utor, nec eumdem Protea semper. Hoc etiam ed. Basil. Torini in margine notat.
+- **879 (LL 873)** Tritonesque feros. Feri nominantur, quia ex parte belluam referunt, et pisces pro pedibus habent. Sic ferum et semiferum Tritona appellat Claud. de Nupt. Hon. 138 et 145. Post hunc versum G. 1 et 2 repetunt, ut in Excursu dixi, versum 869, « Fecerat et liquidas mira Nereidas arte ». Omittitur vero hic in H. cod. et Lips. ed.
+- **880 (LL 875)** Terra gerit silvas. Hoc et sequente versu respexisse et paene expressisse hos Ovidii videtur, Met. II, 15: « Terra viros, urbesque gerit, silvasque, ferasque, Fluminaque, et Nymphas, et caetera numina ruris ».
+- **881 (LL 876)** Cumque altis oppida muris. G. 2 his verbis superscribit aliam lectionem vocibus tantum diversam cumque altis moenibus urbes.
+- **882 (LL 877)** Animosaque jura. Hoc scitissime dictum putat Barthius, Adv. p. 2809, quia vitiis longe potentioribus opponunt sese.
+- **883 (LL 878)** Aequus utrisque H. G. 1 et 2. In edd. est utrique, nempe in unaquaque caussa actori et reo.

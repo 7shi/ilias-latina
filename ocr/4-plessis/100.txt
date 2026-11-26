@@ -1,0 +1,39 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 444 | Cominus hunc gladio, jaculo ferit eminus illum. |  |
+| 445 | Inde premit Polyidon Abantaque cuspide forti | 445 |
+| 446 | Et notum bello Xanthum vastumque Thoonem. |  |
+| 447 | Post hos infestus Chromiumque et Echemona telo |  |
+| 448 | Proturbat celeri pariterque ad Tartara mittit. |  |
+| 449 | Tu quoque Tydidae prostratus, Pandare, dextra |  |
+| 450 | Occidis, infelix, accepto vulnere turpi, | 450 |
+| 451 | Dextera qua naris fronti conjungitur imae. |  |
+| 452 | Dissipat et cerebrum galeae cum parte revulsum |  |
+| 453 | Ossaque confossi spargit Tydeius ensis. |  |
+| 454 | Jamque manum Aeneas simul et Calydonius heros |  |
+| 455 | Contulerant jactisque inter se cominus hastis | 455 |
+| 456 | Undique rimabant inimico corpora ferro, |  |
+| 457 | Et modo cedebant retro, modo deinde coibant. |  |
+| 458 | Postquam utrique diu steterant nec vulnera magnus |  |
+
+### Codices
+
+- **445** polydona omnes || athamanta Y.
+- **446** thoantem E m 2 M N S toantem Y oloantum R t(h)oantum ceteri.
+- **447** infestus R infestum A infestos ceteri || cronium E R V B cronum L cordium M cormum N cornum F cretonum A || scemona, stemona omnes.
+- **448** Perturbat E m 2 F V B.
+- **449** deest in R || pindare E (corr. in li MN) (uel pandare suprascr. Y) pandere L V.
+- **450** turpi] xpi R tristi ceteri.
+- **453** confossi RB (et L ex corr. m 2) confossa ceteri (cum galea Y) || tytydius (i ex corr.) L tytidius (in tydeus corr.) E titideius R thitydeius (uel thitieus) Y titideus ceteri.
+- **454** Cumque S Tumque RB Tuncque Y Tunc A || jactisque] iactis omnes.
+- **456** rimabantque inimico viscera MN || inimico] inuincto S.
+- **457** reddebant R.
+- **458** utrimque L S uterquc E FB Y || steterat E Y || magna R manus S.
+
+### Notes
+
+- **445-446** Polyidon, Thoonem Bondam (Iliad. V, 148, 152).
+- **447** infestos Mueller, Baehrens. — Chromium, Echemona Bondam (Iliad. V, 159-160).
+- **450** turpi ego ex Burmann. cod. tristi vulgo.
+- **453** Tydeius Heinsius.
+- **455** jactisque Kooten.

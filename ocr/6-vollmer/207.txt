@@ -1,0 +1,36 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 942 | Χ | alternis poterant insistere coepta periclis, |  |
+| 943 |  | nec requies aderat: timor † undique concitat iras. |  |
+| 944 | — | spectant de muris miseri sua fata parentes |  |
+| 945 | — | pallentemque vident supremo tempore natum | 945 |
+| 946 |  | [quem iam summa dies suprema luce premebat]. |  |
+| 947 | 226 | huic subito ante oculos similis Tritonia fratri |  |
+| 948 |  | occurrens iuvenem simulato decipit ore, |  |
+| 949 |  | nam cum Deiphobi tutum se credidit armis, |  |
+| 950 | — | transtulit ad Danaos iterum sua numina Pallas. | 950 |
+| 951 | 273 | concurrunt iactis inter se comminus hastis |  |
+| 952 |  | invicti iuvenes: hic vastis intonat armis, |  |
+| 953 |  | ille hostem validum nequiquam umbone repellit |  |
+| 954 | — | alternisque ferox mutat congressibus ictus. |  |
+| 955 | — | sudor agit rivos, ensem terit horridus ensis. | 955 |
+| 956 | — | collatusque haeret pede pes et dextera dextrae. |  |
+| 957 |  | hastam iam manibus saevus librabat Achilles | 958 |
+| 958 |  | inque virum magnis emissam viribus egit; | 957 |
+| 959 | 274 | quam praeterlapsam vitavit callidus Hector. |  |
+| 960 | 289 | exclamant Danai. contra Priameius heros | 960 |
+
+### Apparatus
+
+- **942** Alternis (-rius E¹M, -rus L) Ω | poterant Ω, properant Higt | intellego: et Hector et Achilles de vita periclitabantur
+- **943** Nec Ω, Hec PW¹ | undique concitat iras Ω, hinc, hinc c. ira Baehrens | post 943 addidit W³ Ambo festinant, unum sed fata vocabant
+- **945** Pallentemque Ω, Pallantesque P¹ | tempore Ω, funere P
+- **946** om. N¹ | versum spurium iudico, additum ut supr. temp. explicetur
+- **947** subito Ω, -oque CF¹V
+- **949** Nam Ω, Iam G | cum FNV, tum PWCEGMαβδφ, tunc Lλ, dum volgo | deiphebi fere Ω | credidit armis Ω, credit (-didit N¹) in armis LMNαβδφ
+- **953** om. E¹ | nequiquam PWGV, -quic- CFLMN
+- **954** ferox mutat Ω, feros uitant Baehrens | post 954 in marg. add. Helmstad.²: Indignatur eum sibi posse resistere achilles
+- **958** Hastam quam eqs et 957 Inq; uirum hoc ordine habet solus L, 957. 958 ordinant PWMN, 958 omiserunt CEFGV Helmstad.; pro versu 958 in contextu ante v. 957 habet E hunc: Interea ualidam thetidius extulit hastam; eundem post 956 ante 957 et 958 dat ed. λ; in edd. αβδ legitur alius Tunc heros dextra vibravit Nereus hastam et sequitur in α v. 958, in βδ v. 957
+- **958** iam Baehrens, quam PWLMN | s(a)euus LMN, saeuis PWλ
+- **957** emissam uiribus egit (astam F) Ω, emisit uiribus hastam G Helmstad. E³
+- **959** Quam pr(a)eter (propter αβδ) Ω, Quem propter L

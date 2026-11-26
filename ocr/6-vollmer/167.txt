@@ -1,0 +1,34 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 178 | Β | it ter tricenis munitus in arma carinis. |  |
+| 179 | 517 | at Schedius virtute potens et Epistrophus ingens, |  |
+| 180 |  | gloria Myrmidonum, saevi duo robora belli, | 180 |
+| 181 |  | longa quaterdenis pulsarunt aequora proris. |  |
+| 182 | 740 | et bis vicenas Polypoetes atque Leonteus |  |
+| 183 |  | instruxere rates oneratas milite forti. |  |
+| 184 | 564 | Euryalus Sthenelique decus et fortis in armis |  |
+| 185 | 567 | Tydides valido pulsarunt remige pontum: | 185 |
+| 186 |  | bis quadragenas onerarunt milite puppes. |  |
+| 187 | 512 | Ascalaphusque potens et Ialmenus, acer uterque, |  |
+| 188 |  | ter denas valido complerunt remige naves. |  |
+| 189 | 527 | et bis vicenas Locrum fortissimus Aiax |  |
+| 190 | 736 | instruxit puppes totidemque Euhaemone natus. | 190 |
+| 191 | 685 | quos iuxta Graium durus comitator Achilles |  |
+| 192 |  | cum quinquaginta materna per aequora vectus |  |
+| — |  | . . . . . . . . . . . . . . . . . . . . |  |
+
+### Apparatus
+
+- **178** It ter L², Est ter (Ester C et L¹ ut vid.) Ω, Est cum B, Ter cum E, It cum E²
+- **179** At Schedius φ, Ascedius PWB¹EGL¹, Assedius CFL², Archesius D, Archedius M, Ascredius N, Tascedius V | epistropus (-phus E) Ω
+- **181** Longa quaterdenis αβδφ, Longaque ter (cum P) denis Ω, Grandia terdenis E
+- **182** polipoętes M, polibetes (-bitus N) fere Ω | leont(h)eus EL, leontheu P (W¹ n. l.), leontes vel -tas cett.
+- **183** (h)oneratas NVB², ornatas WB¹CDE¹FLM, armatas PE²; cf. v. 186. 214
+- **184** Euryalus Bondam, Surripilus (-ulus M, Tu- E¹, Du- V) Ω, Eurypilus C, Euripilus (-ulus N) LN | Sthenelique C. Schenkl, stenelusque (stel- corr. in sten- P²) PDLV, stelenusque WBCEFMN | decus CDFL¹M et W¹ ut vid., decons V, decens L²W³, duces PB¹NE², simul E¹
+- **185** Titides (Tith- P, Tyt- D) Ω hic et passim | pontum Ω, fluctus E, fructus M, puppes (ex 186) L¹
+- **186** Bis L¹φ, His N, Bisque EL², Hi WBDFV, Hii PCM | (h)onerarunt Ω, ornarunt M; cf. ad v. 183
+- **187** Ialmenus φ, iamenus L², t(h)almenus WV, talineus P, thalamenus (et postposuit D) DE¹, thalam̃s (om. et) L¹, t(h)almeus CF, talamonius N¹, talamus (om. et) M, talamon B¹
+- **189** locrum Ω, locorum F, lucrum M, teucrum D
+- **190** om. V | Eu(h)aemone Bondam, euchenore Ω
+- **191** Quos Ω, Quas P | graium Ω, grais MV, grauis et W³ | durus Ω, murus L² ex Ov. met. 13, 281 | comitator P (et W¹ ut vid.) Guelf. 76, 3 Extr. 2° et λ, -tur cett.
+- **192** post 192 nulla in codd. lacuna; deest versus in quo legebatur Puppibus vel simile et verbum primarium

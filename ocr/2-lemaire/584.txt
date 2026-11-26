@@ -1,0 +1,23 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 686 | 688 | IX. Attoniti Danaum proceres discrimine tanto |  |
+| 687 | 689 | Nec dapibus relevant animos, nec corpora curant, |  |
+| 688 | 690 | Sed miseri sua fata gemunt : mox hoste repulso | 690 |
+| 689 | 691 | Legatos mittunt, dextramque hortantur Achillis, |  |
+| 690 | 692 | Ut ferat auxilium miseris. Thetideius heros |  |
+| 691 | 693 | Nec Danaum capit aure preces, nec munera regis |  |
+| 692 | 694 | Ulla referre cupit : neque enim illum redditus ignis |  |
+| 693 | 695 | Aut infacta suo Briseis corpore movit. | 695 |
+| 694 | 696 | Irrita legati referunt responsa Pelasgis : |  |
+| 695 | 697 | Hinc dapibus curant animos lenique sopore. |  |
+| 696 | 698 | X. Altera transierat tarde labentibus astris. |  |
+
+### Notes
+
+- **690 (LL 688)** Mox hoste repulso. Sic scripti impressique legunt, sed corrigendum videtur mox hoste repulsi. Vid. Excursus primus ad calcem hujus carminis.
+- **691 (LL 689)** Dextramque hortantur Achillis. Dextram hoc loco fidem designare observat Barthius, p. 2807, qui praeterea multis locis Veterum adductis probat, dextram invicem datam esse in amicitiae signum, favoris et clementiae; item praebitione dextrae promissiones mutuas factas, pacem compositam et foedera icta. Quae omnia, satis nota, hic repetere longum est. Unum et alterum affero. Valer. Flacc. II, 639, de Cyzico: « Ut videt, ipse ultro primus procurrit ad undas, Miraturque viros, dextraque amplexus et haerens Incipit ». Idem libro III, 14: « manibusque datis junxere nepotes », h. e. perpetuum foedus in omnem posteritatem fecerunt (sed ibi Gronovius vult penates). Prosper libro de Ingrat. « An dextram, pacis palmam, dare te pudet hosti ». Hoc nostri Homeristae loco per dextram, ut mea quidem fert opinio, non modo fides et amicitia Achillis, sed et fortitudo et vis bellica notatur.
+- **692 (LL 690)** Auxilium Danais G. 2: haud dubie ex glossa. Theteius heros ed. Tor. alii adhuc corruptius. Thetideius, nempe Thetidis filius, legendum esse vidit Dussenius, pag. 36, idque aliis locis Nostri recte ponitur, ut vs. 897, 943 et 962. Et hoc loco G. 1 Thitideius.
+- **694 (LL 692)** Ulla ferus cepit H. Nec enim illum redditus e G. 2 reddidi, quum vulgatae habeant non illum redditus.
+- **695 (LL 693)** Briseis de corpore movit L.
+- **697 (LL 695)** Hinc dapibus dedi ex G. 2: alii legunt Et dapibus curant. Huic versui alium subjungit G. 2: « Per conversa poli quum tertia pars superesset »: quod additamentum et glossema male natum esse, e versu 699 perspicere est.
+- **698 (LL 696)** Valde corrupti hic et sequens versus exstant in libris. Vulgatae legunt Alterius noctis tarde labentibus astris. Guelf. 1: Ulterius tenebrae tarde. Helmst. et G. 2: Alterius tenebrae: idem G. 2 et L. tardis labentibus, et A. armis pro astris. Quoniam hic novae rei, non altera quidem, sed eadem nocte gestae, ut ex Homero apparet, nar-

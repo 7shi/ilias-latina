@@ -1,0 +1,40 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 369 | Inque hostem cecidit, namque ictus in inguine Leucus. |  |
+| 370 | Concidit infelix prostratus vulnere tristi | 370 |
+| 371 | Et carpit virides moribundis dentibus herbas. |  |
+| 372 | Impiger Atrides casu commotus amici |  |
+| 373 | Democoonta petit teloque adversa trabali |  |
+| 374 | Tempora transadigit vaginaque horridus ensem |  |
+| 375 | Eripit; ille suis moriens resupinus in armis | 375 |
+| 376 | Concidit et terram moribundo vertice pulsat. |  |
+| 377 | Jamque Amarynciden saxi dejecerat ictu |  |
+| 378 | Pirous Imbrasides dederatque silentibus umbris; |  |
+| 379 | Dumque avidus praedae juvenem spoliare parabat, |  |
+| 380 | Desuper hasta venit dextra librata Thoantis, | 380 |
+| 381 | Perque viri scapulas annosaque pectora transit. |  |
+
+### Codices
+
+- **369** tunc ictus in RSB (et ita E m 2) cadit ictus in L cadit cinctus E transfixit in MNY (et ita, sed in supra lin. N) transfixit et (in marg. uel in) F transfixum A || leuchon EY laucon B leuton A leucon ceteri.
+- **370** tristi MN forti ceteri.
+- **371** gemibundus A moribundus ceteri.
+- **373** Demononta Y Demophonta ceteri.
+- **374** transadigit LRY transadiit IVB transegit MNA (E, egit in ras.).
+- **376** Corruit S || gemibundus A moribundus ceteri.
+- **377** Inque marum egeum R Immani aegaeum A Inmanem egeum MNT (itaque corr. L m 2) Inque mare egeum ceteri.
+- **378** Pirous] Impiger omnes || imbrasides L umbrasides, umbrisiles fere ceteri (imbras, i supra a E).
+- **380** uibrata E m 2 || tonantis A.
+- **381** annosaque L R A animosaque S per annosa N pannosa M II tempora RB limpora MX tempore S.
+
+### Notes
+
+- **369** namque ictus in inguine Leucus Schrader (— Leucos Mueller) transfixitque inguine Leucon Baehrens.
+- **370** tristi Baehrens restituit.
+- **371** moribundis Higt.
+- **372** Impiger Aeolides Higt. Impiger ast Itachus Weytingh Hinc Laertiades Bondam.
+- **373** Democoonta Bondam (Iliad. IV, 499).
+- **376** Occidit Wernsdorf, Kooten. — moribundo Dussen (cf. Metam. V, 83 et XII, 118).
+- **377** Jamque Amarynciden Schrader (Iliad. IV, 517).
+- **378** Pirous Schrader (ibid. 520).
+- **381** animosa Kooten, Mueller praetulerunt.

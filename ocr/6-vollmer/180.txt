@@ -1,0 +1,34 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 434 | Ε 76 | Eurypylus gladio venientem Hypsenora fundit |  |
+| 435 |  | et pariter vita iuvenem spoliavit et armis. | 435 |
+| 436 | 95 | parte alia volitat sinuoso Pandarus arcu |  |
+| 437 |  | Tydidenque oculis inmensa per agmina quaerit. |  |
+| 438 |  | quem postquam Troum sternentem corpora vidit, |  |
+| 439 |  | horrida contento derexit spicula cornu |  |
+| 440 |  | et summas umeri destringit acumine partes. | 440 |
+| 441 |  | tum vero ardescit iuvenis Calydonius ira |  |
+| 442 | 136 | in mediasque acies animosi more leonis |  |
+| 443 | 144 | fertur et Astynoum magnumque † Hyperona fundit: |  |
+| 444 |  | comminus hunc gladio, iaculo ferit eminus illum. |  |
+| 445 | 148 | inde premit Polyïdon Abantaque cuspide forti | 445 |
+| 446 | 152 | et notum bello Xanthum vastumque Thoonem. |  |
+| 447 | 160 | post hos infestos Chromiumque et Echemmona telo |  |
+| 448 |  | proturbat celeri pariterque ad Tartara mittit. |  |
+| 449 | 290 | tu quoque Tydidae prostratus, Pandare, dextra |  |
+| 450 |  | occidis, infelix, accepto vulnere tristi, | 450 |
+
+### Apparatus
+
+- **(cont.)** uastis L. Müller: Phegeumque (Pregeumq; BCE¹L¹, Pregeiumq; F, Pergeumq; MN, Pregneum quoq; V) megestus (-eus L², mestus V) uastisque (que om. E) Ω
+- **434** Euripilus (-phil- MN, -rupil- L) CEFLMNVW², Eripides (Eur- B) PW¹B | uenientem BLE³W²αβδ, uehementem PW¹CE¹FV, uetuentem MN; cf. v. 288 | Hypsenora Bondam, (h)erpedona Ω | fundit (-at W¹) PWCFLV, fudit BEMN
+- **435** uita iuuenem PWELMN, iu. uita (-ã V) BCFV
+- **436** uolitat Ω, -ant E¹, -ans MN | pandarus Ω, pind- EMN; cf. v. 239
+- **439** direxit (dil- M) Ω
+- **440** distringit Ω, -xit B¹MNW², destrinxit E¹ | acumine Ω, arundine B¹
+- **442** que PWBMNL², om. CEFL¹V
+- **443** Astynoum Bondam, astrondam (PW¹) vel astronium fere Ω | que Ω, quoque B³ | Hypirona Bondam, hypenora (hype- P) Ω, erpenora V, alpenora MN | in Hyp. tendit L. Müller, ut Hyp. vidit Wakker melius
+- **445** Polyidon Bondam, polidona Ω | Thoonem Bondam, t(h)oantem (-tum BCE¹FV) Ω
+- **447** infestos (-us N¹) Ω; sprevi infesto; cf. v. 505 | Chromiumque Bondam, cronumque PW¹L, croniumque BEVW², cornumque CF, cormumque N, cordiumque M | et Echemona Bondam, et stemona (stre- P, te- B) Ω
+- **448** Proturbat E¹LMN, Pert- PWBCFVE²
+- **449** titidae (tyt- PL) Ω, -dis B | pandare (pind- E¹MN, pandere P¹CFLVB²) dextra Ω, uulnere forti B¹

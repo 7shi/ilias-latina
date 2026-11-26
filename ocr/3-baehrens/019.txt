@@ -1,0 +1,43 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 157 | 157 | Postera lux tacitas ut primum dispulit umbras |  |  |
+| 158 | 158 | Et nitidum Titan radiis caput extulit undis, |  |  |
+| 159 | 159 | Protinus armari socios iubet acer Atrides |  |  |
+| 160 | 160 | Et petere Iliacos instructo milite campos. | 160 |  |
+| 161 | 161 | Vos mihi nunc, Musae (quid enim non ordine nostis?), |  |  |
+| 162 | 162 | Nomina clara ducum clarosque referte parentes |  |  |
+| 163 | 163 | Et dulces patrias: nam sunt haec munera uestra. |  |  |
+| 164 | 164 | Dicamus, quot quisque rates ad Pergama duxit, |  |  |
+| 165 | 165 | Et coeptum peragamus opus, sitque auctor Apollo | 165 |  |
+| 166 | 166 | Aspiretque libens operi per singula nostro. |  |  |
+| 167 | 167 | Peneleus princeps et bello Leitus acer |  |  |
+| 168 | 168 | Arcesilaus atrox Prothoenorque Cloniusque |  |  |
+| 169 | 169 | Boeoti decies quinas egere carinas |  |  |
+| 170 | 170 | Et tumidos ualido pulsarunt remige fluctus. | 170 |  |
+| 171 | 171 | Inde Mycenaeis Agamemnon moenibus ortus, |  |  |
+| 172 | 172 | Quem sibi delegit bellatrix Graecia regem, |  |  |
+| 173 | 173 | Centum egit plenas armato milite puppes. |  |  |
+| 174 | 174 | Et bis tricenis Menelai nauibus ardor |  |  |
+| 175 | 175 | Insequitur totidemque ferox Agapenoris ira. | 175 |  |
+| 176 | 176 | Quos iuxta fidus sollerti pectore Nestor |  |  |
+| 177 | 177 | Consilioque potens gemina cum prole suorum |  |  |
+| 178 | 178 | It ter tricenis munitus in arma carinis. |  |  |
+
+### Apparatus
+
+- **157** tantas L | depulit 0, corr. Higtius
+- **158** = tulit L; num ectulit ?
+- **160** constructo N armato E; totum u. ex 128 praue repetitum puto
+- **161** Incipit lib. IIII in spatio uacuo L | Nunc (Vos m. 2 suprascr.) E
+- **162** parentes 0: penates uulgo
+- **163** nomina (munera m. 1 suprascr.) E
+- **164** quas (as ex corr., et quot m. 1 suprascr.) L
+- **165** peragimus (a supra i m. 1) E
+- **167** Penelaus (e supra a m. 2) E | Leitus Bondamus: lercius BEFN laertius LM lertius G ler=tius (ler ex corr.) V
+- **168** Archesilaus fere 0 | protenorq; BG: pr(a)etenorq; FLV protenor (om. que) MN et proteuir (nor supra uir m. 2) E | cloniusq; FLV: claniusq; (d supra cl. m. 2) E clonioq; B clonius (atq; add. m. 2) G didoniusq; M cremusq; N
+- **169** Boetes 0 (Boeti =, i ex corr. L); Boeoti Kootenus Boeotas Wernsdorfius
+- **170** remige ex ermige corr. E
+- **171** agamennon EFL -menon MN
+- **174** trigenis BL
+- **177** suorum est E
+- **178** It ter L: Est ter FGMNV Est cum B Ter (It m. 2 suprascr.) cum E

@@ -1,0 +1,39 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 922 | 922 | Sanctaque pugnarunt inter se numina diuum. |  |  |
+| 923 | 923 | Rursus agit Phrygias ingenti caede cateruas |  |  |
+| 924 | 924 | Horridus Aeacides bellique ardore resumpto |  |  |
+| 925 | 925 | Funereas acies horrendaque praelia miscet. | 925 |  |
+| 926 | 926 | Non illum uis ulla mouet; non saeua fatigat |  |  |
+| 927 | 927 | Pectora pugnando; uires successus adauget. |  |  |
+| 928 | 928 | Percussi dubitant trepida formidine Troes |  |  |
+| 929 | 929 | Aut intra muros exhausta paene salute |  |  |
+| 930 | 930 | Defugiunt portasque obiecto robore firmant. | 930 |  |
+| 931 | 931 | Unus tota salus in quo Troiana manebat |  | XXI |
+| 932 | 932 | Hector adest, quem non durae timor undique mortis |  |  |
+| 933 | 933 | Nec patriae tenuere preces, quin obuius iret |  |  |
+| 934 | 934 | Et contra magnum contendere uellet Achillem. |  |  |
+| 935 | 935 | Quem procul ut uidit tectum caelestibus armis, | 935 |  |
+| 936 | 936 | [Ante oculos subito uisa est Tritonia Pallas] |  |  |
+| 937 | 937 | Praemetuit clausisque fugit sua moenia circum |  |  |
+| 938 | 938 | Infelix portis; sequitur Nereius heros. |  |  |
+| 939 | 939 | In somnis ueluti, cum pectora terret imago, |  |  |
+| 940 | 940 | Hic cursu super insequitur, fugere ille uidetur, | 940 |  |
+| 941 | 941 | Festinantque ambo; gressum labor ipse moratur: |  |  |
+
+### Apparatus
+
+- **(cont.)** quia FV quo MN ne G tandem (del. m. 2) quod E | ictibus G: ignibus 0 (om. E, add. m. 2) imbribus L. Muellerus
+- **926** mouit L; tenet E m. 2 | fatigat ς: fatigant 0 fatiscunt L. Muellerus
+- **927** pugnando L: bellando ceteri (-ntum E) | succensus E, corr. m. 2
+- **929** Aut EFLV: Atque ceteri (E m. 2) | inter FMNV
+- **930** Defugiunt ego: Dum fugiunt L ≡ffugiunt (ff in ras., Con suprascr. m. 2) E Confugiunt ceteri Aufug. Muellerus
+- **XXI** EL, XX F, om. reliqui
+- **931** tanta E
+- **932** nec V | duri G durum F | mortis ς: matris 0 (o supra a m. 2 E martis G)
+- **936** ex 647 interpolatum eiecit Barthius
+- **937** m. 1 in marg. E | Praemetuit L. Muellerus: Permetuit 0 (Pertimuit GMN)
+- **938** erasus in G
+- **939** p. terret imago scripsi: p. terruit ira 0 pes tardatur ituro (frustratur iturum) Eldikius pectore ferbuit ira L. Muellerus
+- **940** Sic L | cursu] rursus F
+- **941** gressusq; laborq; mor. MN | ipse] ille FV

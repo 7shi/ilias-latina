@@ -1,0 +1,35 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 518 | 518 | Orsilochumque ferit, quorum post funera uictus |  |  |
+| 519 | 519 | Paphlagonum ductor Menelai concidit armis, |  |  |
+| 520 | 520 | Antilochique Mydon; post hos Iouis inclita proles | 520 |  |
+| 521 | 521 | Sarpedon subiit funestaque praelia miscet. |  |  |
+| 522 | 522 | Quem contra infelix non aequis dimicat armis |  |  |
+| 523 | 523 | Tlepolemus magno satus Hercule, sed neque uires |  |  |
+| 524 | 524 | Hunc seruare patris nec tot potuere labores, |  |  |
+| 525 | 525 | Quin caderet tenuemque daret de corpore uitam. | 525 |  |
+| 526 | 526 | Saucius, egreditur medio certamine belli |  |  |
+| 527 | 527 | Sarpedon, fraudisque subit commentor Ulixes |  |  |
+| 528 | 528 | Et septem iuuenum pulcherrima corpora fundit. |  |  |
+| 529 | 529 | Hinc pugnat patriae columen Mauortius Hector, |  |  |
+| 530 | 530 | Illinc Tydides: sternuntur utrimque uirorum | 530 |  |
+| 531 | 531 | Corpora per campos et sanguine prata rigantur. |  |  |
+| 532 | 532 | Pugnat bellipotens casta cum Pallade Mauors |  |  |
+| 533 | 533 | Ingentemque mouet clipeum, quem sancta uirago |  |  |
+| 534 | 534 | Egit et extrema percussum cuspide caedit |  |  |
+
+### Apparatus
+
+- **518** Tersilocumq; 0 (Tors. B Thers. L Thersilochumq; E), corr. Bondamus | pro funere BFV | uictus B (sic): uictor 0
+- **519** Paflagonum B: Paflagonem 0 (Plasf. MN falagonum E m. 2 suprascr.) | condidit EFL (corr. m. 2) V
+- **520** Antilocumq; (-chumq; E) milon 0, corr. Bondamus
+- **521** subiit funestaq; prelia B: in bella subiit funestaq; E (cf. u. seq.) = = bella = = = = funestaq; praelia L (bellum corr. m. 2) in bella funesta prelia MN bellumq; & funera praelia F bellum funestaq; prelia V; apparat glossam in bella additam ad subiit turbarum fuisse causam
+- **522** Prelia quem contra non equis uiribus audet E latius serpente interpolatione
+- **523** Str = = tolomus B Sriptolemus (Triptolomus corr. m. 1) E Striptolopus F Striptolemus L Triptolomus MN Triptolemus V; corr. Bondamus
+- **525** tenuem (q; add. m. 2) E tenuem daret et B
+- **527** fraudis subiit E
+- **528** fudit EN
+- **529** Hic B | pu. pat. columen FMNV: pu. pat. culmen L pu. pat. lumen B pat. pu. lumen (culmen m. 2) E
+- **530** Illic (n suprascr.) L, E m. 2 Illuc F
+- **533** sacra E; locum misere foedatum sic fere restituerim secundum Homerum: Ingentemque egit pinum, quam s. u. Mouit (= submouit); Aegide pro egit Wernsdorfius, Oenidae pro egit et Schenkelius
+- **534** percussit F percussus V perculsum ς | cedi = = L laedit ς; laesit Kootenus

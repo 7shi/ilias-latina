@@ -1,0 +1,40 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 371 | 371 | Et carpit uirides moribundus dentibus herbas. |  |  |
+| 372 | 372 | Impiger Atrides casu commotus amici |  |  |
+| 373 | 373 | Democoonta petit teloque aduersa trabali |  |  |
+| 374 | 374 | Tempora transadigit uaginaque horridus ensem |  |  |
+| 375 | 375 | Eripit; ille suis moriens resupinus in armis | 375 |  |
+| 376 | 376 | Concidit et terram moribundo uertice pulsat. |  |  |
+| 377 | 377 | Iamque Amarynciden saxi deiecerat ictu |  |  |
+| 378 | 378 | Pirous Imbrasides dederatque silentibus umbris; |  |  |
+| 379 | 379 | Dumque auidus praedae iuuenem spoliare parabat, |  |  |
+| 380 | 380 | Desuper hasta uenit dextra librata Thoantis, | 380 |  |
+| 381 | 381 | Perque uiri scapulas annosaque pectora transit. |  |  |
+| 382 | 382 | In uultus ruit ille suos calidumque cruorem |  |  |
+| 383 | 383 | Ore uomit stratusque super sua palpitat arma. |  |  |
+| 384 | 384 | Sanguine Dardanii manabant undique campi, |  |  |
+| 385 | 385 | Manabant amnes passim; pugnatur ubique | 385 |  |
+| 386 | 386 | [Inmixtis ardens amborum exercitus armis] |  |  |
+| 387 | 387 | Et modo Troianis uirtus, modo crescit Achiuis, |  |  |
+| 388 | 388 | Laetaque per uarios petitur uictoria casus. |  |  |
+| 389 | 389 | Hic postquam Danaum longe cedentia uidit |  | V |
+
+### Apparatus
+
+- **371** cf. Gesta Ber. II 213 | moribundis Higtius
+- **372** Atridae loco cum Vlixem nominet Homerus, Hinc Laertiades Bondamus Imp. Aeolides Higtius Imp. ast Ithacus Weytinghius coniecere
+- **373** Democoonta Bondamus: Demophonta 0 (-phoonta E V -phota B)
+- **374** Timpora 0, corr. E m. 2 | transadigit L: transadiit BFV transegit MN (hic e ex corr.) et (egit in ras.) E | uaginaq; et F uagina et V
+- **376** moribundo Dussenus: moribundus 0 gemibundus ς
+- **377** Iamque Amarynciden Schraderus: Inq; mare egeum 0 (Inmanē egeum MN, itaque corr. L m. 2)
+- **378** Pirous Schraderus: Impiger 0 | imb = asides L: umbratides (s supra t) E umbrasides FV umbrisiles N imbrisiles M, rasura in B | umbras (i supra a) E
+- **380** uibr. E m. 2
+- **381** pannosa M per annosa N; animosaque ς | timpora MN tempora B
+- **383** Euomit ore L m. 1
+- **384** dardanei EMN dardanai L m. 1 V | madescunt M N
+- **385** pugnatur 0: pugna = = (bat supra ras.) L pugnabat B
+- **386** uncis seclusi (Amb. inm. ard. M Inmixtus amb. ard. N; ardet V, F mgo)
+- **387** traianis E | modo uirtus MN
+- **Lib. V** fere 0 (om. M)
+- **389** Sic L (corr. m. 2) N

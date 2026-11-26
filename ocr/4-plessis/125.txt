@@ -1,0 +1,24 @@
+Book heading: XIII.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 772 | Neptunus vires Danais animumque ministrat. |  |
+| 773 | Pugna ingens oritur, furit istinc hostis et illinc. |  |
+| 774 | Idomenei dextra cadit Asius; Hector atrocem |  |
+| 775 | Amphimachum obtruncat, nec non occumbit in armis | 775 |
+| 776 | Anchisae gener Alcathous, quem fuderat ense |  |
+| 777 | Magnanimus ductor Rhythieus; tum fervidus hasta |  |
+| 778 | Deiphobus ferit Ascalaphum mergitque sub umbras. |  |
+
+### Codices
+
+- **(cont.)** Lib. XIII EL XII FV omis. cet.
+- **773** Pugnant ignes L.
+- **774** Idomenei dextra FVG Y Idonei dextra M Dumenei dextra A Dextra idomenei ceteri (idum., idom., ydom.).
+- **777** omis. L || ret(h)eus fere omnes tideus A || hastis A ira S.
+- **778** Amphimacumque obtruncat MN Amphimac(h)rum obtruncat FVG Truncat et amfigrachum B || procumbit BG incumbit S.
+
+### Notes
+
+- **774** Dextraque Idomenei Baehrens.
+- **777** Rhythieus Kooten in not. Cretum Wernsdorf.

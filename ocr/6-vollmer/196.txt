@@ -1,0 +1,40 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 749 | Λ 122 | Pisandrumque simul fratremque ad bella ruentem |  |
+| 750 | 221 | Hippolochum; post hos gladio petit Iphidamanta. | 750 |
+| 751 |  | hic frater dextram iaculo ferit; ille dolore |  |
+| 752 |  | acrior accepto fugientem Antenore natum |  |
+| 753 |  | persequitur traxitque ferox cum vulnere poenas. |  |
+| 754 | 284 | Hector tum pugnae subit acri concitus ira |  |
+| 755 |  | Priamides et percussos agit undique Graios; | 755 |
+| 756 | 369 | nec Paris hostiles cessat prosternere turmas |  |
+| 757 | 583 | Eurypylique femur contento vulnerat arcu. |  |
+| 758 |  | incumbunt Troes, fugiunt in castra Pelasgi |  |
+| 759 |  | viribus exhaustis et vastis undique firmant |  |
+| 760 | Μ 453 | obicibus muros; tum saxo Martius Hector | 760 |
+| 761 |  | perfringit portas ferrataque robora laxat. |  |
+| 762 | 468 | inrumpunt aditus Phryges atque in limine primo |  |
+| 763 |  | restantes sternunt Graios valloque catervas |  |
+| 764 |  | deturbant, alii scalas in moenia poscunt |  |
+| 765 |  | et iaciunt ignes: auget victoria vires. | 765 |
+| 766 |  | de muris pugnant Danai † puppesque per altas: |  |
+
+### Apparatus
+
+- **749** Pisandrumque βδ, T(h)es(s)andrumque (-anumq; MN) Ω
+- **750** et s. ut supra dant PW Helmstad. B³E³G² et edd. αβδφλ, nisi quod Hypolitum (Hippolochum β) et fere amphidamanta (Iph- Heinsius) exhibent; pro Hic fratris (PW) dant βδ verum Hic frater, at Hinc fratris Helmstad.¹ B³E³φ, Hic regis G² Helmstad.²; loco duorum versuum hunc unum habent B¹CE¹FG¹LMNRV: (H)yp(p)olitum post hos gladio ferit ille dolore (-em L)
+- **751** iaculo Vollmer, gladio Ω
+- **753** Persequitur Ω, Pros- LMN | ferox Ω, ferrorum L, simul BR
+- **754** tum Ω, tunc PW | subit Ω, sub ingenti M | acri concitus W²E²B³ Helmstad. αβδ, acriq; (q; om. B¹) incitus Ω (E¹ erasa), acri quoque (que N²) concitus MN²
+- **755** ut supra Ω (egit G); Pr. agit et perc. u. Gr. M
+- **756** Nec Ω, Haud C
+- **757** contento (-tu B¹) Ω, cum toto P
+- **758** Troes Ω, Tr. et V
+- **759** ex(h)austis Ω, -sto L | uastis (fa- M) Ω, factis L
+- **760** tum Ω, cum EGLR | martius vel -cius Ω, mauortius vel -cius MVN²αβδ | hector Ω, heros V
+- **761** Perfringit Ω, Perfregit B¹, Perstringit CLRV Helmstad.
+- **762** limine Ω, -te W¹B¹
+- **763** ualloque Ω, muroque PW
+- **764** Deturbant Ω, Prot- E | in Ω, ad MN | poscunt PW¹ELMNR, ponunt BCFGV Helmstad. W²E³
+- **765** auget PW, praebet B¹CEFGLMNRV, geminat B³; cf. v. 494
+- **766** puppesque PW¹ Helmstad.¹ αβδ, pubesque L, postesque R, om. B¹, turresque CEFGMNVW²B³ Helmstad.²; cf. v. 770

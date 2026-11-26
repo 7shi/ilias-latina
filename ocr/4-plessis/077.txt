@@ -1,0 +1,39 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 124 | « Rex Danaum Atride, vigila et mandata Tonantis, |  |
+| 125 | Quae tibi missa simul delatus ab aethere porto. | 125 |
+| 126 | Accipe : cum primum Titan se emerserit undis, |  |
+| 127 | Fortibus arma jube socios aptare lacertis |  |
+| 128 | Et petere Iliacos instructo milite campos. » |  |
+| 129 | Dixit et has repetit per quas modo venerat auras. |  |
+| 130 | Interea lucem terris dedit ignea lampas. | 130 |
+| 131 | Convocat attonitus visis Pelopeius heros |  |
+| 132 | In coetum proceres remque omnibus ordine pandit. |  |
+| 133 | Cuncti promittunt socias in proelia vires |  |
+| 134 | Hortanturque ducem ; quorum rex fortia dictis |  |
+| 135 | Pectora collaudat, grates agit omnibus aequas. | 135 |
+| 136 | Hic tum Thersites, quo non deformior alter |  |
+| 137 | Venerat ad Trojam linguave protervior, ultra |  |
+| 138 | Bella gerenda negat patriasque hortatur ad oras |  |
+| 139 | Vertere iter; quem consiliis illustris Ulixes |  |
+| 140 | Correptum dictis sceptro percussit eburno. | 140 |
+| 141 | Tunc vero ardescit conceptis litibus ira : |  |
+
+### Codices
+
+- **125** iussa omnes \\ delapsus M.
+- **126** se emerserit MR Y emergerit T emerserit ceteri.
+- **128** armato S.
+- **131** uisis EMIV iussis ceteri Baehrensiani.
+- **135** cuiaudas (s in ras. »/2) L collaudansRS T|| grales LFT gratesque ceteri.
+- **136** llic tunc FVJV Naec cum IS hinc tunc T ]| nec E m 2 suprascr. I X (G si Koot. ered.)
+- **137** linguaue G lingua = = (nec m 2 supra lin. praefixit.) E nec lingua FVMJi ^= lingua (que m 2 add.) L || lingua nec pronior I || (versus deest in B) || ultra] ullus I alter ceteri.
+- **138** patriasquc omis. que LFVB.
+- **140** eburno (uel neo m 1 suprascr.) L. II 111 Tunc E Tum eeteri (G?).
+
+### Notes
+
+- **126** se emerserit Kooten emerserit ceteri.
+- **134** duces (nominativ. plur.) Baehrens.
+- **135** grates agit Wernsdorf gratesque agit vulgo.
+- **137** protervior, ultra Bergk, Baehrens protervior alter vulgo procacior alter Mueller.

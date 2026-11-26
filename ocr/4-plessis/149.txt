@@ -1,0 +1,37 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 1027 | Affusus genibus tendens ad sidera palmas |  |
+| 1028 | Haec ait : « O Grajae gentis fortissime Achilles, |  |
+| 1029 | O regnis inimice meis, te Dardana solum |  |
+| 1030 | Victa tremit pubes, te sensit nostra senectus | 1030 |
+| 1031 | Crudelem nimium : nunc sis mihi mitior, oro, |  |
+| 1032 | Et patris afflicti genibus miserere precantis |  |
+| 1033 | Donaque quae porto miseri pro corpore nati |  |
+| 1034 | Accipias ; si nec precibus nec flecteris auro, |  |
+| 1035 | In senis extremis tua dextera saeviat annis : | 1035 |
+| 1036 | Saltim saeva pater comitabor funera nati. |  |
+| 1037 | Non vitam mihi nec magnos concedere honores, |  |
+| 1038 | Sed funus crudele peto : miserere parentis |  |
+| 1039 | Et pater esse meo mitis de vulnere disce. |  |
+| 1040 | Hectoris interitu vicisti Dardana regna, | 1040 |
+| 1041 | Vicisti Priamum : sortis reminiscere victor |  |
+
+### Codices
+
+- **1027** Effusus GC Adfusus D.
+- **1028** Hoc L || gentis fortiss.] fortiss. gentis AI fortiss. miles Y.
+- **1030** sentit S.
+- **1031** mihi mitior I mitissimus ceteri (mittissimus D) || Post hunc v. leg. in A : Exaudi si digna precor si quidquam pietatis habes, fortissime achilles || Pande meo et lacrimis orbi miserere parentis || Regisque afflicti precibus miserere precantis || Donaque etc. — Eadem habentur in I, praeterquam quod hic exhibet : Pande modo et afflicti genibus, omissis verbis miserere precantis (Kooten).
+- **1032** afflictis VG affusi C adfusi D || genibus] rebus ex corr. G || Post hunc v. E m 2 addit Insuper hoc aurum tibi quod pro corpore dono.
+- **1036** Saltim EFGD || conabor L.
+- **1037** Nec AD Ne V Sic I || uitamque mihi FV || concedere LGA concede EHINCD cede FV concedis E m 2 I Y || labores E.
+- **1038** peto A uelis S mei G meum ceteri (totum versum omis. D) || precantis E m 2 A.
+- **1039** pectore AD corpore ceteri.
+
+### Notes
+
+- **1028** Achille Santen.
+- **1031** mihi mitior e cod. Virgil. recepi; et ita Kooten in textu.
+- **1036** Saltim Baehrens Saltem vulgo — scaeva Baehrens.
+- **1037-8** concedis honores Sed funus crudele mei Mueller concede favores Sed f. cr. mei Baehrens. — Stet vulnus crudele meum ! Barth.
+- **1039** patris vel precor Schenkl — vulnere Mueller funere vulgo.

@@ -1,0 +1,41 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 749 | 749 | Pisandrumque simul fratremque ad bella ruentem |  |  |
+| 750 | 750 | Hippolochum; post hos gladio petit Iphidamanta. | 750 |  |
+| 751 | 751 | Hic regis dextram frater ferit; ille dolore |  |  |
+| 752 | 752 | Acrior accepto fugientem Antenore natum |  |  |
+| 753 | 753 | Persequitur traxitque ferox cum uulnere poenas. |  |  |
+| 754 | 754 | Hector tum pugnae subit acri concitus ira |  |  |
+| 755 | 755 | Priamides et percussos agit undique Graios; | 755 |  |
+| 756 | 756 | Nec Paris hostiles cessat prosternere turmas |  |  |
+| 757 | 757 | Eurypylique femur contento uulnerat arcu. |  |  |
+| 758 | 758 | Incumbunt Troes, fugiunt in castra Pelasgi |  | XII |
+| 759 | 759 | Uiribus exhaustis et uastis undique firmant |  |  |
+| 760 | 760 | Obicibus muros, tum saxo Martius Hector | 760 |  |
+| 761 | 761 | Perfringit portas ferrataque robora laxat. |  |  |
+| 762 | 762 | Inrumpunt aditus Phryges atque in limine primo |  |  |
+| 763 | 763 | Restantes sternunt Graios ualloque cateruas |  |  |
+| 764 | 764 | Deturbant, alii scalas in moenia poscunt |  |  |
+| 765 | 765 | Et iaciunt ignes: praebet uictoria uires. | 765 |  |
+| 766 | 766 | De muris pugnant Danai turresque per altas |  |  |
+| 767 | 767 | Saxa uolant, subeunt acta testudine Troes |  |  |
+| 768 | 768 | Ascenduntque aditus et totis uiribus instant. |  |  |
+
+### Apparatus
+
+- **749** Pisand. Bondamus: T(h)esand. LFV T(h)essand. BEG (Thesanūq; MN)
+- **750** Hippolochum Bondamus: Hypolitum L Yppolytum E, (h)ip(p)olitum fere ceteri | petit Iphidamanta Heinsius: petit amphidomanta E m. 2 suprascr. petit āphidamantē G m. 2 in ras., ferit ille dolore E ceterique omnes (cfr. u. seq.)
+- **751** om. codd., add. E m. 2, G m. 2 | Hic regis G m. 2: Hinc fratris E m. 2 | frater ferit Santenius: gladio ferit E et G m. 2 (Hic frater regis d. f. Kootenus)
+- **752** fatum L
+- **753** Prosequitur LMN | ferox] simul B graues ς | malim e uulnere (cum sanguine ς)
+- **754** acri concitus in ras. E: acriq; incitus ceteri (acri inc. B acriq; concitus N m. rec. corr. acri quoque concitus M)
+- **757** Euripiliq; 0 (Euriph. MN Euripuliq; B)
+- **Lib. XII** XII EL, XI FV, om. ceteri
+- **758** troies E
+- **759** exausto et factis L
+- **760** tum] cum EGL
+- **762** aditu L. Muellerus
+- **764** Proturbant E | in] ad MN | ponunt BFGV (E m. 2)
+- **766** pubesq; per L (turresque om. B)
+- **767** acta G: facta 0 | troies E
+- **768** totis uulgo: portis 0 (portas L portas uiribus intrant ς)

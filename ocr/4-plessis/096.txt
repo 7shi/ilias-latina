@@ -1,0 +1,31 @@
+Book heading: V.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 389 | Hic postquam Danaum longe cedentia vidit |  |
+| 390 | Agmina Tydides tumidumque increscere Martem. | 390 |
+| 391 | In medias acies, qua plurimus imminet hostis, |  |
+| 392 | Irruit et versas prosternit caede phalanges |  |
+| 393 | Huc illuc ensemque ferox hastamque coruscat. |  |
+| 394 | Bellica Pallas adest flagrantiaque ignibus arma |  |
+| 395 | Adjuvat atque animos juveni viresque ministrat. | 395 |
+| 396 | Ille, boum veluti viso grege saeva leaena, |  |
+| 397 | Quam stimulat jejuna fames, ruit agmina contra |  |
+| 398 | Et prostrata necat vesano corpora dente : |  |
+| 399 | Sic ruit in medios hostes Calydonius heros, |  |
+| 400 | Virginis armigerae monitis et numine tutus. | 400 |
+
+### Codices
+
+- **(cont.)** Lib. V fere omnes (omis. M).
+- **389** Sic L (sed hm2 suprascr. i NRS Sed Y.
+- **392** prosternat R.
+- **393** ferox tunc ense coruscat et asta M f. ense o cor. et asta X enseq; f. astaque F ex corr. erasis virgulis, et A || cruentat E m 2 retorsit Y. || 39i fulgentia A
+- **398** in fine ferro A.
+- **400** tecmine tutus (suprascr. uel numine diue) F munere S || Virginis et nomen monitis occiugere tutus A.
+
+### Notes
+
+- **389** Sed Wernsdorf praetulit.
+- **396** Ille] Atque Baehrens Inde Kooten in not.
+- **400** armiferae Kooten, jam Wernsdorf suspicatus erat.

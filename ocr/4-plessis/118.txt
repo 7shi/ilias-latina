@@ -1,0 +1,38 @@
+Book heading: IX.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 686 | Attoniti Danaum proceres discrimine tanto |  |
+| 687 | Nec dapibus relevant animos nec corpora curant, |  |
+| 688 | Sed miseri sua fata gemunt. Jam, nocte recepti, |  |
+| 689 | Legatos mittunt dextramque hortantur Achillis, |  |
+| 690 | Ut ferat auxilium miseris. Thetideius heros | 690 |
+| 691 | Nec Danaum capit aure preces nec munera regis |  |
+| 692 | Ulla referre cupit; non illum redditus ignis |  |
+| 693 | Atque intacta suo Briseis corpore movit: |  |
+| 694 | Irrita legati referunt responsa Pelasgis. |  |
+
+### Below the text
+
+| Verse | Text | Printed |
+|---|---|---|
+| 695 | Et dapibus curant animos lenique sopore | 695 |
+
+### Codices
+
+- **(cont.)** Lib. IX EL omis. cet.
+- **688** tamen hoste E sic hoste IV atque hoste B hosteque LF hostique S mox hoste ceteri (et ita CDT, in hoc autem hoste ex hosti rubr. lineam. corr.) || repulsi I repulso ceteri.
+- **690** miseris] Danais Y || thetideius A at thidideius G at thetidis M at thetius S attecius B tetidius (at teciius m 2 corr.) E t(h)etideus fere ceteri.
+- **691-732** in I desunt.
+- **692** ferre cepit L ferre accepit (corr. m 2) E || non] nec enim G.
+- **693** At S Aut ceteri.
+- **694** mandata S.
+- **695** Nec S.
+
+### Notes
+
+- **688** maesti Kooten — Jam nocte recepti scripsi mox hoste repulso vulgo tamen hoste repulso Baehrens.
+- **690** Nereius heros Kooten (cf. 938) at Thessalus heros Mueller.
+- **692** non] neque enim Wernsdorf.
+- **693** Atque Baehrens in not.
+- **695** Jam uncis inclusit Baehrens — Hi Weytingh.

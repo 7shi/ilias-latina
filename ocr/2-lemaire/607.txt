@@ -1,0 +1,18 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 938 | 943 | Infelix portis : sequitur Nereius heros. |  |
+| 939 | 944 | In somnis veluti , quum pectora terruit ira , |  |
+| 940 | 945 | Hic cursu super insequitur, fugere ille videtur, | 945 |
+| 941 | 946 | Festinantque ambo; gressum labor ipse moratur. |  |
+| 942 | 947 | Alternis poterant insistere coepta periclis, |  |
+| 943 | 948 | Nec requies aderat, timor undique concitat iras. |  |
+
+### Notes
+
+- **(cont.)** timuisse conspecto Achille armis fulgente, refert Hom. XXII, 136.
+- **943 (LL 938)** Sequitur Nereius heros H. et G. 2. Excusi habent Thetideius. Infra, v. 980, idem Nereius dicitur: et Saleius, Carm. in Pis. v. 164, eo nomine utitur. In G. 1 hic versus erasus et deletus est, caussa non adparente.
+- **944 (LL 939)** Insomnis et insolita notat G. 2. Hic versus aliter, ac edd. habent, distinguendus et cum sequentibus conjungendus, comparationem continet, ab Homero, Iliad. XXII, 199 seqq. et Virgilio, Aen. XII, 908, usurpatam, cum somniantibus, qui sibi videntur alterum currendo vel consequi, vel fugere, nec tamen sopore pressi et languidi quidquam proficiunt. Videtur Noster utriusque locum respexisse, et partim imitari voluisse, sed non adsequutus est.
+- **945 (LL 940)** Edd. legunt Hic rursus super insequitur. Barthius l. c. recte vidit legendum esse Hic cursu; sed adhuc mendosum videtur super insequitur. Igitur lego cum Helmst. Hic cursu superum sequitur, vel insequitur, et superum intelligo de eo, qui prior et cursu superior est, quique fugere videtur.
+- **946 (LL 941)** Gressum labor ipse moratur. Sic scribendum Barthius l. c. docet et codd. H. et G. 1 ostendunt, quum vulgatae habeant labor ille, et G. 2 perperam gressu labor ille movetur. Videtur auctor exprimere voluisse sententiam Maronis in eadem comparatione, Aeneid. XII, 909: « nequidquam avidos extendere cursus Velle videmur, et in mediis conatibus aegri Succidimus ».
+- **947 (LL 942)** Alternis poterant insistere coepta. Sic scriptum est in edd. et G. 1. Caeteri paullo mutant. Alterius H. et G. 2. Alternis poterant ut sistere A. et L. Insistere coepta hic significat fugam persequi, instare cursu, ut Virg. viam insistere dixit Georg. III, 164. Tum vero τὸ poterant et versu seq. aderat minime convenit loco, et, si quid video, legendum est Alternis properant insistere coepta periclis, h. e. properant uterque persequi, quem coeperunt, cursum, alternis periculis, modo hoc, modo illo periclitante, aut periculum alterius sperante.
+- **948 (LL 943)** Nec requies aderat, furor undique concitat iras. Sic legit ed. Tor. Sed timor undique H. G. 1. A. et L. quod rectius est. Nempe dum heroes utrique timent, ne alter ab altero superetur, hic timor in iis iram acuit et contentionem auget. Guelf. 2 profert concipit iras, quod non magni facio. In priore autem hemistichio legendum puto « Nec requies datur, et timor undique concitat iras ». Et fortasse respexit Noster fugam Daphnes, Apolline persequente, ab Ovidio descriptam, Metam. I, 539: « Sic Deus et virgo

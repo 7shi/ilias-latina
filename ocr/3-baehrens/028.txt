@@ -1,0 +1,43 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 331 | 331 | Dixit, tum largis perfudit fletibus ora. |  |  |
+| 332 | 332 | Tristis Alexander 'non me superauit Atrides, |  |  |
+| 333 | 333 | O meus ardor' ait, 'sed castae Palladis ira. |  |  |
+| 334 | 334 | Mox illum nostris succumbere turpiter armis |  |  |
+| 335 | 335 | Aspicies, aderitque meo Cytherea labori.' | 335 |  |
+| 336 | 336 | Post haec amplexu per mutua corpora iuncto |  |  |
+| 337 | 337 | Incubuit membris Cygneidos; illa soluto |  |  |
+| 338 | 338 | Accepit flammas gremio Troiaeque suasque. |  |  |
+| 339 | 339 | Interea toto Menelaus in agmine Troum |  |  |
+| 340 | 340 | Quaerit Alexandrum uictorque huc fertur et illuc. | 340 |  |
+| 341 | 341 | Quem frater socias acuens in bella cateruas |  |  |
+| 342 | 342 | Adiuuat et forti pulsos Phrygas increpat ore |  |  |
+| 343 | 343 | Seruarique iubet leges Helenamque reposcit. |  |  |
+| 344 | 344 | Cumque inter sese proceres certamen haberent, |  | IIII |
+| 345 | 345 | Concilium omnipotens habuit regnator Olympi, | 345 |  |
+| 346 | 346 | Foederaque intento turbauit Pandarus arcu, |  |  |
+| 347 | 347 | Te, Menelae, petens; laterique uolatile telum |  |  |
+| 348 | 348 | Incidit et tunicam ferro squamisque rigentem |  |  |
+| 349 | 349 | Dissecat: excedit pugna tremebundus Atrides |  |  |
+| 350 | 350 | Castraque tuta petit; quem doctus ab arte paterna | 350 |  |
+| 351 | 351 | Paeoniis curat iuuenis Podalirius herbis; |  |  |
+| 352 | 352 | Atque iterum in caedes horrendaque praelia uisit. |  |  |
+
+### Apparatus
+
+- **331** Dixit tum 0: Dixerat et uulgo | perfudit BE: perfundit FL profundens MNV
+- **333** castę B, et (s ex u m. 1 corr.) L: cau=te E caut(a)e ceteri | commodis, m. 2 suprascr. palladis, L
+- **335** Aspiceres M, N m. 1 | cytharea (cith.) ELMN
+- **336** amplexu BL (E m. 2): amplexus EFV (-xis M -sus, s ult. eras., N) | pectora Higtius | iuncto E m. 2: iunctis 0 (-ti= L)
+- **337** Incumbit MN | cigneidos (suprascr. m. 1 cineidus) E cineidos BMNV cyneidus F cycneidos (cneid m. 2 in ras.) L
+- **341** Cui L
+- **342** friges (phriges, phryges) 0
+- **Lib. IIII** fere 0 (om. MN)
+- **344** Cumq; LMN: Dumque ceteri
+- **345** Concilium L, et (s supra c m. 2) E: Consilium ceteri (-mq; MN) | num post 345 nonnulla interciderunt?
+- **346** pindarus MN
+- **347** telum L (E m. 2 suprascr.): ferrum ceteri
+- **348** suamisq; E
+- **349** Discidit F; num dissicit? | tremeb. EMN: gemeb. ceteri
+- **351** Peoniis 0 (= eoniis L): Poenais B Poenis V
+- **352** incedens E | uisit scripsi: uictor ELFV,

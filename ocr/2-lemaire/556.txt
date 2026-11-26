@@ -1,0 +1,29 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 345 | 345 | Concilium omnipotens habuit regnator Olympi; | 345 |
+| 346 | 346 | Foederaque intento turbavit Pandarus arcu, |  |
+| 347 | 347 | Te, Menelae, petens, laterique volatile telum |  |
+| 348 | 348 | Incidit, et tunicam ferro squamisque rigentem |  |
+| 349 | 349 | Dissecat : excedit bello gemebundus Atrides, |  |
+| 350 | 350 | Castraque tuta petit; quem doctus ab arte paterna | 350 |
+| 351 | 351 | Paeoniis curat juvenis Podalirius herbis, |  |
+| 352 | 352 | Atque iterum in caedes horrendaque praelia mittit. |  |
+| 353 | 353 | Armavit fortes Agamemnonis ira Pelasgos, |  |
+| 354 | 354 | Et dolor in pugnam cunctos communis agebat. |  |
+| 355 | 355 | Bellum ingens oritur, multumque Utrimque cruoris | 355 |
+| 356 | 356 | Funditur, et totis stemuntur corpora campis, |  |
+| 357 | 357 | Inque vicem Troumque cadunt Danaumque catervae : |  |
+| 358 | 358 | Nec requies datur ulla viris, sonat undique Mavors, |  |
+
+### Notes
+
+- **(cont.)** non satis digna poetico stylo videtur, et quae sequente versu occurrit, concilium habuit, insuavis repetitio est. Nec ista satis defendi videtur versu Nasonis, Met. XIII, 159: « Ergo operum quoniam nudum certamen habetur ».
+- **346** Foedera turbavit, pro quo G. 2 perperam turpavit exhibet. Virgilius verbo confundere usus est, Homericum συγχέειν aptius exprimens, Aen. V, 496: « Pandare, qui quondam jussus confundere foedus, In medios telum torsisti primus Achivos ».
+- **347** Volatile telum ex Virg. Aen. IV, 71, et Ovid. Metam. VII, 841. Volatile ferrum praeferunt H. et G. 2.
+- **349** Dissecat H. et G. 2, quod praetuli vulgato Desecat. Verbum dissecare hac in re minus usitatum aliis poetis, qui rumpere et lacerare solent adhibere. Vid. Virg. Aeneid. XII, 98; Ovid. Met. XII, 117.
+- **350** Et sua castra petit H. quod fere melius est.
+- **351** Guelf. 2 Podalirius simul et Chirurgicus exhibet, quod est glossa librarii. — Paeoniis herbis ex Virgilii Aen. VII, 769. Podalirium hic nominat Noster curantem vulnus Menelai, sed Homerus Machaonem, IV, 193. — Podalirii mentio supra videatur, v. 217. Ed.
+- **352** Atque iterum in caedes ..... mittit. Virg. de Aenea, post sanatum ejus vulnus, Aen. XII, 429: « atque opera ad majora remittit ». G. 2 mendose Atque iterum incedens: nisi velis inde corrigere, Atque iterum incedentem horrenda in praelia mittit; sed hoc fere barbarum est.
+- **354** Et dolor in pugnam. Sic Virg. Aen. VIII, 500: « quos justus in hostem Fert dolor, et merita incendit Mezentius ira ».
+- **355** Multumque cruoris utrimque exhibet G. 2.
+- **356** Sternuntur corpora campis. Virg. Aen. II, 364: « Plurima perque vias sternuntur inertia passim Corpora ».

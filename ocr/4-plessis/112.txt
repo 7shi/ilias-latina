@@ -1,0 +1,44 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 611 | Sed magno saxi jactu petit; at ferus Ajax |  |
+| 612 | Ingentem clipeo septemplice reppulit ictum |  |
+| 613 | Et juvenem saxo percussum sternit eodem. |  |
+| 614 | Quem levat exceptum Grais inimicus Apollo, |  |
+| 615 | Integrat atque animum ; jam rursus ad arma coibant | 615 |
+| 616 | Stringebantque iterum gladios, cum fessus in undas |  |
+| 617 | Coeperat igniferos Titan immergere currus |  |
+| 618 | Noxque subire polum : juxta mittuntur utrimque |  |
+| 619 | Qui dirimant a caede viros; nec segnius illi |  |
+| 620 | Deponunt animos. Tum bello maximus Hector | 620 |
+
+### Below the text
+
+| Verse | Text | Printed |
+|---|---|---|
+| 621 | « Quae te terra virum, qui te genuere parentes? | 621 |
+| 622 | Viribus es proles generosa atque inclita » dixit. |  |
+| 623 | At contra referre parat Telamonius Ajax : |  |
+| 624 | « Hesione de matre vides Telamone creatum; |  |
+| 625 | Nobilis est domus et fama generosa propago ». | 625 |
+| 626 | Hector ut Hesionae nomen casusque recordat : |  |
+
+### Codices
+
+- **611** ac S u (=ut) B.
+- **612** Ingentis clipe = (o supra ras.) L repulit L R N M N depulit A Y reppulit ceteri.
+- **614** et 615 absunt ab I.
+- **615** Integrat atque E Integrat ac Y Integratque (que supra lin. L) ceteri || ad] in E A.
+- **616** Stringebantque E m 2 A Stringebant ceteri || cum fusus S confossus I || undis IY.
+- **617** cursus AI.
+- **618** utrosque omnes.
+- **619** segnius] sanguinis I.
+- **621** es] o I.
+- **623** Et L || conferre E narrare A || paret L.
+- **624** Exiona AI Hesiona, Esiona ceteri.
+- **625** omis. R || Pro 624, 625, 626 leguntur in R seqq. : || Non ait indignor genus egregium memorare || Qui patre sum telamone satus patria salamina || Lactauit frigii quem filia laomedontis.
+- **626** exionae AI esione, asione fere ceteri || recordat L, et G qui hic iterum incipit recordans ceteri.
+
+### Notes
+
+- **618** utrimque Weytingh.
+- **621-626** interpolatos sensit Kooten.

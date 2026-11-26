@@ -1,0 +1,39 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 849 | 849 | Mox ubi depositi gemitus lacrimaeque quierunt, |  |  |
+| 850 | 850 | 'Non inpune mei laetabere caede sodalis, | 850 |  |
+| 851 | 851 | Hector' ait, 'magnoque meo, uiolente, dolori |  |  |
+| 852 | 852 | Persolues poenas atque istis uictor in armis, |  |  |
+| 853 | 853 | In quibus exultas, fuso moriere cruore.' |  |  |
+| 854 | 854 | Post haec accensus furiis decurrit ad aequor |  |  |
+| 855 | 855 | Fortiaque arma Thetin supplex rogat: illa relictis | 855 |  |
+| 856 | 856 | Fluctibus auxilium Uulcani protinus orat. |  |  |
+| 857 | 857 | Excitat Aetnaeos calidis fornacibus ignes |  |  |
+| 858 | 858 | Mulciber et ualidis fuluum domat ictibus aurum. |  |  |
+| 859 | 859 | Mox effecta refert diuinis artibus arma; |  |  |
+| 860 | 860 | Euolat inde Thetis. quae postquam magnus Achilles | 860 |  |
+| 861 | 861 | Induit, in clipeum uultus conuertit atroces. |  |  |
+| 862 | 862 | Illic Ignipotens mundi caelauerat arcem |  |  |
+| 863 | 863 | Sideraque et liquido redimitum lumine Olympum, |  |  |
+| 864 | 864 | Omnes et terras et cinctum Nerea circum; |  |  |
+| 865 | 865 | Astrorumque uices dimensaque tempora noctis, | 865 |  |
+| 866 | 866 | Quattuor et mundi partes, quantum Arctus ab Austro |  |  |
+
+### Apparatus
+
+- **849** fortasse ex u. 30 interpolatus | deposite L deposuit F (mg. ł depositi) depulsi G | gemitus MN: questus ceteri e u. priore (an luctus ?)
+- **851** magnasque MN | dolore E (corr. m. 2) GMN
+- **852** ictor istis L
+- **853** moriente E, corr. m. 2
+- **855** thetis F (in hoc s punctata) LV
+- **857** ethneos plerique codd. (atheneos L)
+- **858** Mulcifer 0 | calidis E | ictibus Kootenus: ignibus 0
+- **859** refert] ferens E m. 2
+- **860** Euolat 0: Aduolat G Deuolat aut Auolat L. Muellerus | inde thetis in ras. (ad thetin m. 2) E: et thetli (uel thedi) L et thetis ceteri (ergo thetis gauisa in tētibus armis Obtulitq; nato B); Et donat thetidi ς; malim Euhanti Thetidi
+- **861—63** abscissi in G
+- **863** sq. interpolatos putat Kootenus | liquido redimitum lumine Olympum scripsi: liquidas (-dis FLV) redimitas undique nymphas 0 liquido redimitas lumine Nymphas Santenius (at his infra demum est locus)
+- **post 863** 0 habet hunc uersum Fecerat et mira liquidas Nereidas arte (liq. mira MN; mire BEGV mirę F; nereidos BEGLV; arces BEGV arce L arcę F; arte corr. E m. 2): cf. 873
+- **864** Omnes et (ac) terras scripsi: Oceanum terris (in t. E m. 2) 0 | et 0: sed E om. L | nereia L
+- **865—67** habent Gesta Bereng. I 108—110
+- **865** Astror. EG: Annor. ceteri, Gesta Bereng.
+- **866** arctus E (o supra u m. 2) G Gesta Bereng. artos B arcton V artus ceteri

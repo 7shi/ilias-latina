@@ -1,0 +1,37 @@
+Book heading: XV.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 790 | Acrius assurgunt Troes ; at Achaica turba | 790 |
+| 792 | Pulsa metu vallumque et muros aggere saeptos |  |
+| 793 | Transiliunt, alii fossas volvuntur in ipsas. |  |
+| 794 | Advolat interea Danaum metus impiger Hector. |  |
+| 795 | Confugiunt iterum ad classes Agamemnonis alae | 795 |
+| 796 | Atque inde adversis propellunt viribus hostem. |  |
+| 797 | Fit pugna ante rates; saevit Mavortius Hector |  |
+| 798 | Et poscit flammas totamque incendere classem |  |
+| 799 | Apparat; huic validis obsistit viribus Ajax, |  |
+
+### Below the text
+
+| Verse | Text | Printed |
+|---|---|---|
+| 791 | Instaurantque manus, cedit Pelopea juventus | 791 |
+
+### Codices
+
+- **(cont.)** Lib. XV L (E?) om. cet.
+- **790** adsurgunt L insurgunt MNY || at V ad FBY et EMN (et ita L si recte vidit Baehrens) || achaica LF dorica Y achaia ceteri || turba] bella omnes.
+- **791** add. mg. m 2 E omis. fere ceteri omnes || pelopeia E.
+- **793** fossas — ipsas MN fossis — ipsis A fossa ≡ — ipsa F fossa — ipsa ceteri.
+- **795** Effugiunt E.
+- **796** inde] etiam Y || aduersum A hostes G.
+- **797** ad naues (ante rates suprascr. m 2) E.
+- **798** Exposcit I.
+- **799** Apparat huic] Approperat I || huic] hinc EFM || obsistere I, Baehrensiani disistere L.
+
+### Notes
+
+- **790** insurgunt Mueller — turba Baehrens.
+- **791** jam seclusit Baehrens.
+- **799** obsistere praetulerunt Mueller et Baehrens.

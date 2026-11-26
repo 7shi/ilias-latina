@@ -1,0 +1,29 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 168 | 167 | Arcesilaus atrox, Prothoenorque, Cloniusque |  |
+| 169 | 168 | Boeotas decies quinas duxere carinas, |  |
+| 170 | 169 | Et tumidos valido pulsarunt remige fluctus. |  |
+| 171 | 170 | Inde Mycenaeis Agamemnon finibus ortus, | 170 |
+| 172 | 171 | Quem sibi delegit bellatrix Graecia regem, |  |
+| 173 | 172 | Centum egit plenas armato milite puppes : |  |
+| 174 | 173 | Et bis tricenis Menelai navibus ardor |  |
+| 175 | 174 | Insequitur, totidemque ferox Agapenoris ira. |  |
+| 176 | 175 | Quos juxta fidus solerti pectore Nestor, | 175 |
+| 177 | 176 | Consilioque potens, gemina cum prole suorum |  |
+| 178 | 177 | It ter tricenis munitus in arma carinis. |  |
+| 179 | 178 | At Schedius virtute potens et Epistrophus ingens |  |
+| 180 | 179 | Gloria Myrmidonum, saevi duo robora belli, |  |
+| 181 | 180 | Longa quater denis pulsarunt aequora proris. | 180 |
+| 182 | 181 | At bis vicenas Polypoetes atque Leonteus |  |
+
+### Notes
+
+- **167 (LL 168)** Arcesilaus atrox, etc. Sic scribenda nomina secundum Homerum, atque e vestigiis corruptae codicum scripturae. Vulgata habent Arcesilaus atrox, Clonius dux, atque Protenor. Guelf. 1: Archesilaus atrox, Protenorque Clonius atque; et in margine Protenor Colono usque. G. 2: Protenorque Didonius atque.
+- **168 (LL 169)** Boetes decies habent libri, sed ex Homero, Iliad. II, 510, legendum Boeotas vel Boeotum. Pro vulgato quinas duxere G. 1 et 2 egere habent.
+- **170 (LL 171)** Finibus ortus. G. 2, A. et L. moenibus.
+- **173 (LL 174)** Et bis ter denis A. et L. — Menelai ardor, id est, ardens Menelaus.
+- **176 (LL 177)** Gemina cum prole suorum. Quod Nestorem cum duobus filiis advenisse scribit, id non ex Homero habet, sed forte a Dictye Cret. qui lib. I, cap. 13: « Nestor cum Antilocho et Thrasymede, quos ex Anaxibia susceperat, supervenit ».
+- **177 (LL 178)** It cum ter denis munitus vitiose legit Ann. Bas. et Sp. Est ter tricenis G. 1. It ter tricenis G. 2, quod rectum est: nam Homerus, Iliad. II, 602, nonaginta naves ei tribuit.
+- **178 (LL 179)** Ascadius virtute vulgatae edd. habent. Ascedius ... Epistropus G. 1 et A. Ascanius G. 2, et Episgrofus ingens L. Haec omnia vitiosa. Legendum ex Homero, II, 517, At Schedius virtute potens et Epistrophus.
+- **180 (LL 181)** Grandia ter denis pulsarunt Ann. et vulg. habent. Sed Longaque ter denis G. 1; unde lego Longa quater denis. Nam Homerus l. c. quadraginta naves ponit. Ab hoc versu deficit cod. Guelf. 1 usque ad vers. 628.
+- **181 (LL 182)** Vulgatae legunt At bis vigenas Polybetes atque Leontes. G. 2 bis vicenas. L. atque Levittes. A. Lenotes. Sed Polypoetes atque Leonteus

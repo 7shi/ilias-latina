@@ -1,0 +1,29 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 601 | 603 | [Talis Priamides, simul Ajax fortis in armis] |  |
+| 602 | 604 | Tandem animis armisque furens Telamonius Ajax |  |
+| 603 | 605 | Insignem bello petit Hectora, quaque patebat | 605 |
+| 604 | 606 | Nuda viri cervix , fulgentem dirigit ensem. |  |
+| 605 | 607 | Ille ictum celeri praevidit callidus astu , |  |
+| 606 | 608 | Tergaque submisit, ferrumque umbone recepit , |  |
+| 607 | 609 | Sed levis extremas clypei perlabitur oras |  |
+| 608 | 610 | Ensis, et exiguo cervicem vulnere libat. | 610 |
+| 609 | 611 | Acrius adversum rursus consurgit in hostem |  |
+| 610 | 612 | Priamides, nec jam ferro Telamone creatum, |  |
+| 611 | 613 | Sed magno saxi jactu petit : at ferus Ajax |  |
+| 612 | 614 | Ingentem clypeo septemplice depulit ictum , |  |
+| 613 | 615 | Et juvenem saxo percussum sternit eodem. | 615 |
+| 614 | 616 | Quem levat exceptum Graiis inimicus Apollo, |  |
+| 615 | 617 | Integratque animum : jam rursus ad arma coibant, |  |
+
+### Notes
+
+- **603 (LL 601)** Talis Priamides. Et hic versus expungendus est, a ludimagistro adpositus, qui putabat praecedens simile hanc applicationem poscere. Sed comparatio v. 598 instituta ita formata est, ut ad antecedentia se referat, nullamque poscat apodosin. Indicium spurii versus etiam manca et abrupta ejus sententia est, et quod diversus vitioque maculatus exhibetur in codice Helmst. Talis Priamides fortisque Aeacides armis. Et possis quidem hic subjungere, qui supra abundabat, versum 597; sed tamen ambo sine detrimento orationis abesse possunt.
+- **604 (LL 602)** Animis telisque H. animis teloque G. 2.
+- **605 (LL 603)** Quaque petiti H. male.
+- **608 (LL 606)** Hic scripturam codicis H. sequi malui, quam editionum et A. quae submittit, et umbone repellit. Post hunc versum in G. 2 intruditur alius absurdus: Cedebat juveni paullum Mavortius heros, qui sane nil aliud, quam absonam interpretationem verborum praecedentium tergaque submisit prae se fert.
+- **609 (LL 607)** Perlabitur oras scribit H. quod rectius esse puto, quam quod editi habent, dilabitur.
+- **611 (LL 609)** Acrius in pugnam H. Actior in pugnam G. 2. Acrius in pugna A. Hinc forte scribendum est « Acrius impugnans, rursus consurgit in hostem ».
+- **614 (LL 612)** Ingentis clypei H. perperam: depulit ictum G. 2: vulgatae reppulit. Clypeo septemplice secundum Ovidium, qui Met. XIII, 2 ait, « clypei dominus septemplicis Ajax »; et ejusdem libri, v. 346: « frustra Telamone creatus Gestasset laeva taurorum tergora septem ». Virgilius, XII, 925, de Turno: « orasque recludit Loricae, et clypei extremos septemplicis orbes ».
+- **616 (LL 614)** Quem levat exceptum G. 2 et Annab. Vulgatae exemptum.
+- **617 (LL 615)** Integrat ac animum G. 2.

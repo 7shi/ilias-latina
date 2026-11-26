@@ -1,0 +1,46 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 219 | Altaque ter denis sulcarunt aequora proris. |  |
+| 220 | His ducibus Grajae Trojana ad litora puppes | 220 |
+| 221 | Bis septem venere minus quam mille ducentae. |  |
+| 223 | Tum pater ad Priamum mittit Saturnius Irim |  |
+| 224 | Quae doceat fortes venisse ad bella Pelasgos. |  |
+| 225 | Nec mora : continuo jussu capit arma parentis | 225 |
+| 226 | Priamides Hector totamque in proelia pubem |  |
+| 227 | Festinare jubet portisque agit agmen apertis. |  |
+| 228 | Cui fulgens auro cassis juvenile tegebat |  |
+| 229 | Omni parte caput, munibat pectora thorax, |  |
+| 230 | Et clipeus laevam, dextram decoraverat hasta | 230 |
+| 231 | Ornabatque latus mucro; simul alta nitentes |  |
+| 232 | Crura tegunt ocreae, quales decet Hectoris esse. |  |
+| 233 | Hunc sequitur forma melior quam fortior armis, |  |
+| 234 | Belli causa Paris, patriae funesta ruina |  |
+| 235 | Deiphobusque Helenusque simul fortisque Polites, | 235 |
+| 236 | Et sacer Aeneas, Veneris certissima proles, |  |
+| 237 | Archilochusque Acamasque ferox Antenore creti. |  |
+
+### Below the text
+
+| Verse | Text | Printed |
+|---|---|---|
+| 222 | Jamque citam appulerant classem camposque tenebant |  |
+
+spurium esse Mueller vidit.
+
+### Codices
+
+- **222** citam — classem E L cito — cl. IVI citi — cl. V scitae — cl. A cite — cl. ceteri (lamque illa appulerat classis camposque tenebat I.)
+- **223** Tum M Y Cum (G ex corr. in V.)
+- **225** petit Y
+- **226** totam iam I.
+- **231** Ornarat I.
+- **233** quam AL m 2 tum R S tunc ceteri (suprascr. m 1 non E) || fortis in armis omnes.
+- **236** gratissima Y.
+- **237** nati M X B.
+
+### Notes
+
+- **223** Cum Kooten, Baehrens.
+- **224** exisse Schenkl.
+- **230** clipeus laevam restituit Baehrens laevam clipeus vulgo.
+- **233** quam fortior armis correxit Havet non fortis in armis vulgo nec fortis in armis Baehrens quam fortibus armis Kooten in not. (cf. enim Verg. Aen. X, 735) non fortibus armis Schenkl.

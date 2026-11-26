@@ -1,0 +1,41 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 865 | Astrorumque vices dimensaque tempora noctis, | 865 |
+| 866 | Quattuor et mundi partes, quantum Arctus ab Austro |  |
+| 867 | Et quantum occasus roseo distaret ab ortu, |  |
+| 868 | Lucifer unde suis, unde Hesperus unus uterque |  |
+| 869 | Exoreretur equis, et quantus in orbe mearet |  |
+| — | \<Sol. . . . . . . . . . . . . . > | [869 bis] |
+| 870 | Luna cava et nitida lustraret lampade caelum; | 870 |
+| 871 | Addideratque fretis sua numina, Nerea magnum |  |
+| 872 | Oceanumque senem nec eundem Protea semper, |  |
+| 874 | Fecerat et liquidas mira Nereidas arte |  |
+| 873 | Tritonesque feros et amantem Dorida fluctus; |  |
+| 875 | Terra gerit silvas horrendaque monstra ferarum | 875 |
+| 876 | Fluminaque et montes cumque altis oppida muris, |  |
+| 877 | In quibus exercent leges animosaque jura |  |
+| 878 | Certantes populi; sedet illic aequus utrisque |  |
+| 879 | Judex et litem discernit fronte serena. |  |
+
+### Codices
+
+- **(cont.)** 865 Astrorum EG Annorum ceteri, et ita Gesta Bereng. quae 865-867 habent.
+- **866** arctus E (o supra u m 2) G, Gesta Bereng. arctous S artos B arcton V artus ceteri (aquilo I).
+- **867** omisit L m 1 || distaret] consistat Gesta Bereng.
+- **869** Exoriatur EL (in hoc corr. m 1) Exornatur A Exoriretur ceteri (Exoreretur Y, si Kootenio cred.) || aquis BAYS || et quantus G et quantus E quantumque S quantum quoque V et quantum ceteri || in ore L || micaret A.
+- **869 bis** Lacunam unius versus statuit Mueller, sic fere explendam Baehrensio auctore : Phoebus ut inferius fraterno curreret igni.
+- **870** Luna cava et nitida] Quantum et cornuta G || nitida] liquida A || caelum] terras S.
+- **871** nec] et I.
+- **873** cf. in apparatu 863.
+- **874** ferox S (feros ex ferox corr. E).
+- **876** cumque altis moenibus urbes superscript Y.
+- **877** annosaque M aniosaquc B de L non constat.
+- **878-879** sedet etc.] illic equus utrique iudex Considet ut litem discernat etc. I || lites A || decernit EB || serenus E.
+
+### Notes
+
+- **869** et quantus in] quantus Sol Wernsdorf.
+- **870** Quantum et luna cava lustraret Wernsdorf — caelum restituit Baehrens terras vulgo.
+- **875** lustra Baehrens in not.
+- **877** annosaque praetulerunt Mueller et Baehrens.
+- **879** severa Heinsius.

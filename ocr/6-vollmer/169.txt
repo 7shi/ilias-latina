@@ -1,0 +1,38 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 212 | Β 620 | Amphimachusque ferox et Thalpius, Elide nati, |  |
+| 213 | 622 | et clara virtute Polyxenus atque Diores, |  |
+| 214 |  | hi bis vicenas onerarunt milite puppes. |  |
+| 215 | 698. 704 | Protesilaus agit totidem fortisque Podarces | 215 |
+| 216 |  | instructas puppes, quot duxit Oileos Aiax. |  |
+| 217 | 718 | et septem Poeante satus tulit arma carinis. |  |
+| 218 | 732 | quem sequitur iuxta Podalirius atque Machaon, |  |
+| 219 |  | altaque ter denis sulcarunt aequora proris. |  |
+| 220 |  | his ducibus Graiae Troiana ad litora puppes | 220 |
+| 221 | — | bis septem venere minus quam mille ducentae. |  |
+| 222 | — | iamque citae appulerant classes camposque tenebant, |  |
+| 223 | 786 | cum pater ad Priamum mittit Saturnius Irin, |  |
+| 224 |  | quae doceat fortes venisse ad bella Pelasgos. |  |
+| 225 |  | nec mora, continuo iussu capit arma parentis | 225 |
+| 226 | 816 | Priamides Hector totamque in proelia pubem |  |
+| 227 |  | festinare iubet portisque agit agmen apertis. |  |
+| 228 | — | cui fulgens auro cassis iuvenile tegebat |  |
+| 229 | — | omni parte caput, munibat pectora thorax |  |
+| 230 | — | et clipeus laevam, dextram decoraverat hasta | 230 |
+| 231 | — | ornabatque latus mucro; simul alta nitentes |  |
+| 232 | — | crura tegunt ocreae, quales decet Hectoris esse. |  |
+| 233 | — | hunc sequitur forma melior, tunc fortis in armis, |  |
+
+### Apparatus
+
+- **212** et Ω, om. CDE, atque L² | Thalpius Bondam (Talphius φ), alpius M, alpinus PWCDEFLV, alipinus B¹, alpinor N
+- **214** Hi(i) Ω, His P¹ ut vid., Et M | (h)onerarunt Ω, ornarunt M; cf. ad v. 183 | pup(p)es Ω, naues DE¹L
+- **216** quot duxit MP², quos (quas CN²) duxit WBCDE¹FLNV, duxit quos P¹ Oileos Schrader, oileus Ω, oleus L¹, oleius E, oileius CF, olenius M
+- **217** peante L² ex Ov. met. 9, 233, ph(a)etonte (-ta D) Ω | tulit (dabit M) arma carinis Ω, dat in arma carinas E
+- **218** podalirius ELφ (ex Ovidio), polidarius (-ris F) Ω | machaon (-eon D) CDEL ex Vergilio Aen. 2, 263, met(h)eon PWBFV, mecheon M, metonta N
+- **219** sulcarunt Ω, pulsarunt BM
+- **222** cit(a)e (cito M, citi V) a. classes Ω, citam a. classem CEL: male versum eiecit L. Müller, male Baehrens funditus mutavit: auctor licentia poetica abutitur
+- **223** Cum Ω, Tum MV¹ | mittit BCDFLMNV, misit PWE
+- **225** capit Ω, petit E
+- **227** que Ω, om. DL¹M
+- **233** Hunc Ω, Tunc D | tunc fortis in Ω, non f. in E², quam f. in L², nec f. in Baehrens, quam fortior Havet

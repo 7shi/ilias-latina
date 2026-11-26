@@ -1,0 +1,44 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 476 | Hic alius rapido dejectus in aequora curru |  |
+| 477 | Proteritur pedibusque simul calcatur equorum; |  |
+| 478 | Atque alius volucri trajectus pectora telo |  |
+| 479 | Quadrupedis tergo pronus ruit; illius ense |  |
+| 480 | Dejectum longe caput a cervice cucurrit; | 480 |
+| 481 | Hic jacet exanimis fuso super arma cerebro : |  |
+| 482 | Sanguine manat humus, campi sudore madescunt. |  |
+| 483 | Emicat interea Veneris pulcherrima proles |  |
+| 484 | Densaque Grajorum premit agmina nudaque late |  |
+| 485 | Terga metit gladio funestaque proelia miscet. | 485 |
+| 486 | Nec cessat spes una Phrygum fortissimus Hector |  |
+| 487 | Sternere caede viros atque agmina vertere Grajum. |  |
+| 488 | Ut lupus in campis pecudes cum vidit apertis, |  |
+| 489 | Non actor gregis ipse comes, non horrida terret |  |
+| 490 | Turba canum; fremit esuriens et neglegit omnes | 490 |
+| 491 | In mediosque greges avidus ruit : haut secus Hector |  |
+| 492 | Invadit Danaos et territat ense cruento. |  |
+| 493 | Deficiunt Grajorum acies, Phryges acrius instant |  |
+| 494 | Attolluntque animos : geminat victoria vires. |  |
+| 495 | Ut vidit socios infesto cedere Marti | 495 |
+| 496 | Rex Danaum, sublimis equo volat agmina circum |  |
+
+### Codices
+
+- **476** Hic LB Hinc E Hinc FVMNYA || aequore S equone R || cursu || in aequore cursu Gesta Bereng.
+- **477** Conteritur E m 2 Prostratus F || calcatus Gesta Bereng.
+- **478** volucri] rapido MN || pectora B (L m 2 suprascr.) corpora ceteri Baehrensiani tempora Gesta Bereng.
+- **479** Cornipedis Gesta Bereng.
+- **480** Deiectumque caput longe R.
+- **481** Sic FV (L corr. m 2) || exanguis Y.
+- **484** Cunctaque F.
+- **487** atque] simul F || vertere] caedere S.
+- **488** campo — aperto S.
+- **489** actor AI auctor ceteri (auctor M pastor E m 2).
+- **490** premit omnes.
+- **493** Difficiunt R Diffugiunt MN.
+- **494** Extollunt L.
+- **495** marti R marte ceteri (hunc versum Y non habet).
+
+### Notes
+
+- **490** fremit Higt.

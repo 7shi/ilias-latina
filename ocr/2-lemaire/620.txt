@@ -1,0 +1,9 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 1069 | 1074 | Ipsa tuas depone lyras : ades, inclyta Pallas, |  |
+| 1070 | 1075 | Tuque fave, cursu vatis jam, Phoebe, peracto. | 1075 |
+
+### Notes
+
+- **1074 (LL 1069)** Quod lyras multitudinis numero dixit Noster, id non latinum esse pronuntiat Barth. Adv. LVIII, 14, p. 2753. Hoc equidem decidere non ausim. Illud potius adnoto, lyram vel chelyn non semper de lyrica poesi, sed et de alia, praesertim de epica, dici, ut a Statio, Silv. II, 2, 114: « Seu nostram quatit ille chelyn, seu dissona nectit Carmina »: heroicos et elegos versus significat. — Ades, inclyta Pallas, pro adsis. Ed.
+- **1075 (LL 1070)** Jam, Phoebe, peracto. His respicere videtur ad vers. 164, quo Phoebum invocaverat. Ed.

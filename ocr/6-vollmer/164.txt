@@ -1,0 +1,44 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 111 | Β 1 | nox erat et toto fulgebant sidera mundo |  |
+| 112 |  | humanumque genus requies divumque tenebat, |  |
+| 113 | 7 | cum pater omnipotens Somnum vocat atque ita fatur: |  |
+| 114 |  | 'vade age per tenues auras, lenissime divum, |  |
+| 115 |  | Argolicique ducis celeri pete castra volatu | 115 |
+| 116 |  | dumque tuo premitur sopitus pondere dulci, |  |
+| 117 |  | haec illi mandata refer: cum crastina primum |  |
+| 118 |  | extulerit Titana dies noctemque fugarit, |  |
+| 119 |  | cogat in arma viros incautumque occupet hostem.' |  |
+| 120 | 16 | nec mora, Somnus abit levibusque per aera pennis | 120 |
+| 121 |  | devolat in thalamos Agamemnonis: ille sopore |  |
+| 122 |  | corpus inundatum leni prostratus habebat. |  |
+| 123 |  | ad quem sic loquitur curarum operumque levator: |  |
+| 124 |  | 'rex Danaum Atrida, vigila et mandata Tonantis, |  |
+| 125 |  | quae tibi iussa simul delatus ab aethere porto, | 125 |
+| 126 |  | accipe: cum primum Titan se emerserit undis, |  |
+| 127 |  | fortibus arma iube socios aptare lacertis |  |
+| 128 |  | et petere Iliacos instructo milite campos.' |  |
+| 129 | 35 | dixit et has repetit per quas modo venerat auras. |  |
+| 130 | 48 | interea lucem terris dedit ignea lampas. | 130 |
+| 131 |  | convocat attonitus iussis Pelopeius heros |  |
+| 132 | 55 | in coetum proceres remque omnibus ordine pandit. |  |
+| 133 |  | cuncti promittunt socias in proelia vires |  |
+
+### Testimonia
+
+- **111** cf. Gesta Berengarii (PMA IV) 1, 127
+- **128** cf. Gesta Ber. 3, 37
+
+### Apparatus
+
+- **111** mundo CDFGMN¹, mundo vel celo L, c(a)elo PWBEVN² | cęlo f. s. toto E
+- **112** requies (-em E) diuumque BCDEFGLMNVP²W², diuum requiesque P¹ et ut vid. W¹ | tenebat Ω, -ant E, manebat M
+- **113** Cum B³ et Higt, Tum CDE¹FGMNV, Tunc PWB¹LE² | omnipotens (partim om͞ps) Ω, omnipudens FL
+- **114** lenissime (lin- C) PWBCFNL², leuissime (-que leu- M) DEGL¹MV
+- **115** Argolicique Ω, -umque M
+- **116** Dumque Ω, Cumque CF
+- **124** atrida PWB¹NVE²L², -de CDE¹FL¹MB², -des G
+- **125** iussa Ω (i. simul ac iussa sunt), missa λ volgo | delatus Ω, delapsus DM
+- **126** se emerserit PWMN², emerserit BCDEFGLN¹V; cf. Manil. 5, 198. Avien. periheg. 126 | undis Ω, undas E
+- **130** lucem terris Ω, terris lucem B
+- **131** iussis PWCDGLV, uisis EMN, iussit F, iussu B; cf. Verg. Aen. 3, 172

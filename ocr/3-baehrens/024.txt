@@ -1,0 +1,35 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 246 | 246 | Alcinooque sati Chromiusque atque Ennomus, ambo |  |  |
+| 247 | 247 | Florentes aetate uiri, quos Phorcus et ingens |  |  |
+| 248 | 248 | Ascanius sequitur, simul et Iouis inclita proles |  |  |
+| 249 | 249 | Sarpedon claraque satus tellure Pylaemen. |  |  |
+| 250 | 250 | His se defendit ducibus Neptunia Troia, | 250 |  |
+| 251 | 251 | Uicissetque dolos Danaum, ni fata fuissent. |  |  |
+| 252 | 252 | Iamque duae stabant acies fulgentibus armis, |  | III |
+| 253 | 253 | Cum Paris, exitium Troiae funestaque flamma, |  |  |
+| 254 | 254 | Armatum aduerso Menelaum ex agmine cernit |  |  |
+| 255 | 255 | Seque uelut uiso perterritus angue recepit | 255 |  |
+| 256 | 256 | Ad socios amens; quem postquam turpiter Hector |  |  |
+| 257 | 257 | Confusum terrore uidet, 'o dedecus' inquit |  |  |
+| 258 | 258 | 'Aeternum patriae generisque infamia nostri, |  |  |
+| 259 | 259 | Terga refers? at non dubitabas hospitis olim |  |  |
+| 260 | 260 | Expugnare toros, cuius nunc defugis arma | 260 |  |
+| 261 | 261 | Uimque times! ubi sunt artes, ubi cognita nobis |  |  |
+| 262 | 262 | Ludorum quondam uario in certamine mens est? |  |  |
+| 263 | 263 | Hic animos ostende tuos: nihil adiuuat arma |  |  |
+
+### Apparatus
+
+- **(cont.)** idem: poyorus B piereus FNV pigereus E (i supra alt. e m. 2) M pierius (utraque i ex corr.) L
+- **246** Alcinooque amicus Kooteni: Axinonoq; 0 (Ixinoneq; sed I et e ex corr. m. 2 L Anxinonoq; N Anxionoq; M Axionoq; F Hesione B) | cromiusq; N: croniusq; 0 | atque Kooteni amicus: et 0 | eunomus 0 (euomonus E, -uius M, -nus B, n in d corr. m. 2 L)
+- **247** phorcus (fortis suprascr. m. 2) E: forcus ceteri (fortis V mg.)
+- **249** Pylaemen scripsi: chorebus 0 (borelus E m. 2 suprascr.) Coroebus uulgo; sed neque hic ab Homero commemoratur et Pylaemenes iam solus restat non nominatus; inuexere illum librarii ex Vergilio; Pylaemen mutato paululum nomine, ut supra Chromius pro Chromis
+- **251** Uicissentq; EL | ni 0: nisi L solus
+- **Lib. III** fere codd. (om. MN)
+- **253** Cum EL (in hoc C fortasse ex corr.): Dum ceteri | exicium 0: excidium (sic M) m. 1 in exicium corr. E
+- **257** uidet (i supra e m. 2) E | o 0 (= o L): pro uulgo
+- **260** n̄ (suprascr. m. 1 n̄c) E
+- **261** artes Schenkelius: uires 0 (ortum e priore Uimque)
+- **262** uario in certamine E: uaria in certamina ceteri omnes | mens (m̄s) est scripsi: uis est 0 uirtus ς Higtius
+- **263** nil B | arma uulgo: armas L (qui tuo habet, ut s primitus ad hanc uocem possit pertinuisse) armis E ceterique

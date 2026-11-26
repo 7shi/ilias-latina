@@ -1,0 +1,16 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 1038 | 1043 | Sed funus crudele peto : miserere parentis , |  |
+| 1039 | 1044 | Et pater esse meo mitis de funere disce. |  |
+| 1040 | 1045 | Hectoris interitu vicisti Dardana regna, | 1045 |
+| 1041 | 1046 | Vicisti Priamum : sortis reminiscere victor |  |
+| 1042 | 1047 | Humanae, variosque ducum tu respice casus». |  |
+| 1043 | 1048 | His tandem precibus grandaevum motus Achilles |  |
+
+### Notes
+
+- **(cont.)** ctius Helmst. « Nec vitam mihi, nec magnos concedere honores, Sed funus crudele peto »; quae sane et consentanea priori orationi Priami, et apta personae Achillis sunt. Guelf. 1 scribit Non vitam mihi, caetera sunt eadem. Nec multum abludit G. 2: Non vitam mihi nec magnos concedis honores. Finxisse haec auctor videtur ex iis, quae occisi Pallantis pater dicit apud Virg. Aeneid. XI, 180: « Non vitae gaudia quaero, Nec fas, sed nato Manes perferre sub imos ».
+- **1043 (LL 1038)** Sed funus crudele peto scripsi duce cod. H. Crudele mei G. 1. Vulgatam lectionem posui ad vers. super. Hanc Barthius ad Stat. t. III, p. 394, ita emendare volebat: Stet vulnus crudele meum, h. e. ne pergas me ulterius vulnerare, tantopere hactenus laesum. Sed lectione, quam e cod. H. dedimus, nihil convenientius. Cui similis sententia Ovidii est, Met. IX, 179: « diris cruciatibus aegram Invisamque animam, natamque laboribus aufer, Mors mihi munus erit ». Extremo versu G. 2 variantes lectiones parentis et precantis ponit, quarum altera fortasse sumpta ex Virg. Aen. X, 598.
+- **1044 (LL 1039)** Meo de funere disce legunt vulgatae edd. Torini tamen ed. in margine notat de corpore, quod habent G. 1 et 2: sed de pectore H. In his fere difficilis electio. Barth. Adv. p. 2810 inhaeret vulgatae de funere, et putat Priamum se ipsum appellare funus post interemptum filium, ut cadaver Virgilius in Ciri anum quampiam. Ego praefero de corpore, quod et melioribus codicibus nititur, et stylo auctoris, qui corpus filium vocare solet. Confer. vers. 89 et 992.
+- **1046 (LL 1041)** Sortis reminiscere victor Humanae. Haud obscurum est, sententiam hanc adludere, ut alia multa auctoris nostri, ad verba Ovidii, Trist. III, 11, 67: « Humanaeque memor sortis, quae tollit eosdem, Et premit, incertas ipse verere vices ». Eadem verba ex Ovidio translata Ausonius in Periocha XXIV Iliados usurpat: Jupiter Thetidem mittit ad filium, cum mandatis ejusmodi, ut in defunctum saevire desistat, fatique hominum in exanimo hoste vereatur, ubi extrema verba, quae mendosa aut hiulca videntur, optime corrigi supplendo ex Ovidii verbis possunt, fatique hominum vices ... vereatur. Enimvero talis sententia, qualem hic auctor noster et Ausonius proferunt, nulla apud Homerum legitur, uti ad Ausonium dudum notarunt Mariangelus et Vinetus. Quae utriusque conspiratio quum in discessu ab Homero, tum in usurpanda sententia Ovidiana, utique memorabilis est, et fortasse unum utriusque scripti auctorem esse suspicari sinit.
+- **1048 (LL 1043)** Libri omnes scripti et im-

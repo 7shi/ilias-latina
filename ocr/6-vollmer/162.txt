@@ -1,0 +1,40 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 67 | Α 478 | atque iterum ad Danaum classes sua vela retorsit. |  |
+| 68 | 457 | protinus infesti placantur numina Phoebi |  |
+| 69 |  | et prope consumptae vires redduntur Achivis. |  |
+| 70 | 318 | non tamen Atridae Chryseidos excidit ardor: | 70 |
+| 71 |  | maeret et amissos deceptus luget amores. |  |
+| 72 |  | mox rapta magnum Briseide privat Achillem |  |
+| 73 |  | solaturque suos alienis ignibus ignes. |  |
+| 74 | 190 | at ferus Aeacides nudato protinus ense |  |
+| 75 |  | tendit in Atriden et, ni sibi reddat honestae | 75 |
+| 76 |  | munera militiae, letum crudele minatur |  |
+| 77 |  | nec minus ille parat contra defendere se ense. |  |
+| 78 | 194 | quod nisi casta manu Pallas tenuisset Achillem, |  |
+| 79 |  | turpem caecus amor famam liquisset in aevum |  |
+| 80 |  | gentibus Argolicis. contenta voce minisque | 80 |
+| 81 | 351 | invocat aequoreae Pelides numina matris, |  |
+| 82 |  | ne se Plistheniden contra patiatur inultum. |  |
+| 83 | 357 | at Thetis audita nati prece deserit undas |  |
+| 84 |  | castraque Myrmidonum iuxta petit et monet, armis |  |
+| 85 | 422 | abstineat dextram ac congressibus: inde per auras | 85 |
+| 86 | 497 | emicat aethereas et in aurea sidera fertur. |  |
+| 87 |  | tunc genibus regis sparsis affusa capillis |  |
+| 88 | 503 | 'pro nato veni genetrix en ad tua supplex |  |
+
+### Apparatus
+
+- **67** danaum classes CDEFGLMN, classes danaum PWBV
+- **69** versum exhibent PWBrux. 2718 Paris. 14909 Mon. 5594 Vind., om. cett. et αβδ
+- **70** atrid(a)e Ω, -di W¹CFGM | c(h)riseidis (-des L¹) Ω
+- **71** M(a)eret Ω, Heret P | deceptus PWE¹G, decom(p)tus B¹CDFLMN
+- **72** briseide (-da MN¹) Ω, c(h)riseide PC¹D¹
+- **75** at(h)riden WE, -em vel -ē cett.
+- **76** se ense PWBLV, sense G¹, ense N¹, sese CDEFM
+- **80** Gentibus WBEGMN, Mentibus PCD¹FLV | contenta L, contempta Ω
+- **82** Plistheniden Th. Bergk, plus thetis Ω
+- **83** At t(h)etis Ω, Et thetis E¹, Thetis et P¹ | nati prece Ω, prece nati PB
+- **84** s. Castraque myrmidonum iuxta petit et monet armis Abstineat dextram ac (dextre E¹) congressus (-ibus Th. Bergk) inde per auras PWE¹, Castraque mirmidonum pr(a)eteruolat inde (preceps uolat atque V) per auras BCDFGLMNVE²
+- **87** sparsis a. capillis Ω, sparsos a. (vel e.) capillos (-is M¹) E¹L¹M | affusa Ω, effusa CD¹E¹FM
+- **88** Pro Ω, A P | ueni Ω, uenio B¹L², uenit M²

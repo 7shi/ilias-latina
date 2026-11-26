@@ -1,0 +1,39 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 417 | Ut volucris, derepta sui cum corpora nati |  |
+| 418 | Accipitrem laniare videt, nec tendere contra |  |
+| 419 | Auxilium nec ferre suo valet anxia nato, |  |
+| 420 | Quodque potest, levibus plangit sua pectora pennis : | 420 |
+| 421 | Sic hostem Idaeus germani caede superbum |  |
+| 422 | Spectat atrox miseroque nequit succurrere fratri; |  |
+| 423 | Et nisi cessisset, dextra cecidisset eadem. |  |
+| 424 | Nec minus in Teucros armis furit alter Atrides |  |
+| 425 | Insequiturque acies et ferro funera miscet. | 425 |
+| 426 | Obvius huic fatis occurrit ductus iniquis |  |
+| 427 | Infelix Hodius, quem jactae cuspidis ictu |  |
+| 428 | Sternit et ingenti scapulas transverberat hasta. |  |
+| 429 | Hinc petit Idomeneus adversa ex parte ruentem |  |
+| 430 | Maeoniden Phaestum; cujus post funera laetus | 430 |
+| 431 | E Strophio genitum Stygias demittit ad umbras. |  |
+
+### Codices
+
+- **417** uolucer omnes Baehrensiani (uel cris supra cer m 2 E) || derepta Helmst. decepla FVBRA de = ta (p. in ras ut vid., cerp m 2 supra ras.) L decerpla M IV S discerta [m 2 in decerpta corr.) E.
+- **419** neque E L F V j| fato Y.
+- **420** sua corpora B || plaudit LF pulsat MN.
+- **423** ni FVBA (m 1 in nisi corr. E).
+- **427** rodius fere omnes || iacte R uastae ceteri.
+- **428** ingentes B || diuerberat Y translixerat E m 2.
+- **429** aduersa ex parte A ex aduersa p. R B de aduersa p. S aduersa parte ceteri.
+- **430** Meridione sutum EFVY Menioque R Merione, Myrione ceteri || pro funere FVB pro uulnere A. [| lecto B laetus ceteri (letus S).
+- **431** Et stropio R Et strepio B Istripio A Estrepio ccteri || dimittit plerique dimisit E m 2.
+
+### Notes
+
+- **417** derepta Wernsdorf, Baehrens discerpta — viscera Barth, Kooten, Mueller.
+- **424** acer veter. edit., Wernsdorf.
+- **425** vulnera id.
+- **427** Hodius Bondam (Iliad. V, 39). — jactae recepit Kooten (cf. Aen. X, 733) vasto Wernsdorf vastae vulgo.
+- **429** ferit Schrader, Kooten, Baehrens. — adversa parte vulgo.
+- **430** Maeoniden Phaestum Schrader (Iliad. V, 43). — laetus retinuit Mueller Atrides vulgo ab Higtio et Schradero.
+- **431** E Baehrens Et vulgo. — Strophio Schrader (Iliad. V, 49).

@@ -1,0 +1,30 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 1 | Α 1 ss. | Iram pande mihi Pelidae, Diva, superbi, |  |
+| 2 |  | Tristia quae miseris iniecit funera Grais |  |
+| 3 |  | Atque animas fortes heroum tradidit Orco |  |
+| 4 |  | Latrantumque dedit rostris volucrumque trahendos |  |
+| 5 |  | Illorum exsangues inhumatis ossibus artus. | 5 |
+| 6 |  | Confiebat enim summi sententia regis, |  |
+| 7 |  | † Protulerant ex quo discordia pectora turbas, |  |
+| 8 |  | Sceptriger Atrides et bello clarus Achilles. |  |
+| 9 | 8 | quis deus hos ira tristi contendere iussit? |  |
+| 10 |  | Latonae et magni proles Iovis. ille Pelasgum | 10 |
+| 11 |  | infestus regi pestem in praecordia misit |  |
+| 12 |  | implicuitque gravi Danaorum corpora morbo. |  |
+| 13 |  | nam quondam Chryses, sollemni tempora vitta |  |
+| 14 |  | implicitus, raptae flevit solacia natae |  |
+
+### Testimonia
+
+- **7** Ermenricus epist. ad Grimaldum (a. 850—55) Mon. Germ. hist. Epist. V 545, 24: E poetice corripitur apud Homerum in Iliade: Pertulĕrunt ex quo discordia pectora turmas
+
+### Apparatus
+
+- **TIT.** Bebii Italici poetae clarissimi epithome in quatuor viginti libros homeri iliados cod. Vind. lat. 3509 (saec. XV); Homeri liber vel Homerus Ω; Pindaro vel Pindaro Thebano adscribunt ς
+- **2** qu(a)e Hugo Trimbergensis et B²M²βδλ, quis PW¹, qui Ωαφ
+- **3** animas B²E²G²L²M²β, animos (-is L¹) Ω
+- **6** Confiebat Schrader et Higt, Conficiebat Ω
+- **7** Pertulerant (Prot- PW) ex quo Ω, Pertulerunt ex quo Ermenricus, Ex quo pertulerant Bς, Ex quo contulerant λ; versus incipiebat ab V littera, emendatio incerta: Versarant Döring, Volverunt Havet, Vt primum tulerant Baehrens | discordia pectora (Ermenricus) Ω, discordi pectore EDN² Vcorr. αβδ | turbas Havet, turmas (Ermenricus), pugnas (-am N, -is FV, -nę W²) Ω
+- **11** Infestus (χολωθείς) Brantsma, Infestam Ω | pestem i. amorem Chryseidos (v. v. 26) | praecordia (cf v. 25) Ω, praetoria male Schrader
+- **13** timpora uitta (uicta DM) BCDFGMN, tempore uit(a)e (uittę V) PW¹E¹L¹V

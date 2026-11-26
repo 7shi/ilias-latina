@@ -1,0 +1,43 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 288 | 288 | Ille uirum forti uementem reppulit ictu |  |  |
+| 289 | 289 | Seque gradu celeri recipit longeque frementem |  |  |
+| 290 | 290 | Hastam deinde iacit, quam deuitauit Atrides. | 290 |  |
+| 291 | 291 | Inque uicem misso fixisset corpora telo |  |  |
+| 292 | 292 | Praedonis Phrygii, ni uastum ferrea pectus |  |  |
+| 293 | 293 | Texisset lorica uiri septemplice tergo. |  |  |
+| 294 | 294 | Insequitur iuxta clamor; tum aduersus uterque |  |  |
+| 295 | 295 | Constitit et galeam galea terit et pede plantam | 295 |  |
+| 296 | 296 | Coniungit, stridetque mucro mucrone corusco. |  |  |
+| 297 | 297 | [Corpus collectum tegitur fulgentibus armis.] |  |  |
+| 298 | 298 | Non aliter fortes nitida de coniuge tauri |  |  |
+| 299 | 299 | Bella gerunt uastisque replent mugitibus auras. |  |  |
+| 300 | 300 | Utque diu rigido captabant corpora ferro, | 300 |  |
+| 301 | 301 | Tum memor Atrides raptae sibi coniugis instat |  |  |
+| 302 | 302 | Dardaniumque premit iuuenem mox ense rigente; |  |  |
+| 303 | 303 | Cedentemque retro dum desuper appetit hostem, |  |  |
+| 304 | 304 | Splendidus extremas galeae percussus ad oras |  |  |
+| 305 | 305 | Dissiluit mucro; gemuerunt agmina Graium. | 305 |  |
+| 306 | 306 | Tum uero ardescit, quamuis manus ense carebat, |  |  |
+| 307 | 307 | Et iuuenem arrepta prosternit casside uictor |  |  |
+| 308 | 308 | Ad sociosque trahit; et ni caligine caeca |  |  |
+
+### Apparatus
+
+- **289** uementem L. Muellerus: uenientem 0
+- **292** tinxisset (fix m. 2 suprascr.) E ficx. N | ferro B
+- **293** ni 0: nisi V ni, suprascr. m. 1 si, L | uasti f. pectus achiui E
+- **294** tunc uersus V (E m. 2)
+- **295** galea galeam E galeam terit galea MN
+- **296** Contingit m. 2 corr. L Contingens ex corr. B | stridetque] q; supra Un. m. 1 E, om. L
+- **297** spurium seclusit L. Muellerus
+- **298** de] pro MN
+- **299** auram E
+- **300** Utque Hoeufftius: Atque 0 Iamque Kootenus (qui et captarant) | rimabant MN; num recte (cf. 456)? | corpora 0: pectora L. Muellerus
+- **301** Tum E: Cum ceteri
+- **302** rigente, ita 0
+- **303** Cedentemque scripsi: Cedentem 0
+- **304** percussit FLV
+- **305** Desiluit B, et ita m. 1 ex Diss. corr. E, Disiluit MN
+- **306** Tum 0: Tum m. 2 in Tunc corr. E
+- **308** sociosque trahit et ni scripsi: sociosq; nisi traeret B socios tra(h)eretq; nisi ceteri (nisi in E) sociosque trahit; quem ni Kootenus (quod ni L. Muellerus) socios trahit et nisi tum Wernsdorfius. de producta in trahit ultima cf. 257 et 966

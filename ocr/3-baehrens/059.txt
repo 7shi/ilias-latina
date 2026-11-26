@@ -1,0 +1,44 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 962 | 962 | Nec successus adest; nam duro inflectitur auro |  |  |
+| 963 | 963 | Desiliitque mucro; gemuerunt agmina Troum. |  |  |
+| 964 | 964 | Concurrunt iterum collatis fortiter armis |  |  |
+| 965 | 965 | Inque uicem duros euitant cominus enses. | 965 |  |
+| 966 | 966 | Nec suffere ualet ultra iam sorte suprema |  |  |
+| 967 | 967 | Instantem Aeacidem defectus uiribus Hector; |  |  |
+| 968 | 968 | Dumque retrocedit fraternaque rebus in artis |  |  |
+| 969 | 969 | Respicit auxilia et nullam uidet esse salutem, |  |  |
+| 970 | 970 | Sensit adesse dolos: quid agat? quae numina supplex | 970 |  |
+| 971 | 971 | Inuocet? et toto languescunt corpore uires |  |  |
+| 972 | 972 | Auxiliumque negant; retinet uix dextera ferrum, |  |  |
+| 973 | 973 | Nox oculos inimica tegit nec subuenit ullum |  |  |
+| 974 | 974 | Defesso auxilium; pugnat moriturus et altos |  |  |
+| 975 | 975 | Corde petit gemitus. instat Nereius heros | 975 |  |
+| 976 | 976 | Turbatumque premit procul undique, tum iacit hastam |  |  |
+| 977 | 977 | Et medias rigida transfixit cuspide fauces. |  |  |
+| 978 | 978 | Exultant Danai, Troes sua funera maerent. |  |  |
+| 979 | 979 | Tum sic amissis infelix uiribus Hector |  |  |
+| 980 | 980 | 'En concede meos miseris genitoribus artus, | 980 |  |
+| 981 | 981 | Quos pater infelix multo mercabitur auro: |  |  |
+| 982 | 982 | Dona feres uictor. Priami nunc filius orat |  |  |
+| 983 | 983 | Te primus, dux ille ducum, quem Graecia solum |  |  |
+| 984 | 984 | Pertimuit: si nec precibus nec uulnere uicti |  |  |
+| 985 | 985 | Nec lacrimis miseri nec clara gente moueris, | 985 |  |
+| 986 | 986 | Afflicti miserere patris, moueat tua Peleus |  |  |
+
+### Apparatus
+
+- **963** Desiliit ≡ L Disiliitq; E: Disiluit MN Dissiluit reliqui (om. que)
+- **966** ualet iam L. Muellerus | ultro E m. 2 | iam sortē ≡ ≡ ≡ N sortemq; supremam reliqui
+- **967** Instantem (-temq; V) eacidem 0: Horruit instantem E (propter illud sortemq;) | defectus uulgo: defectis 0 defessis L. Muellerus
+- **971** heu pro et idem (in ς)
+- **974** Defesso ex Defenso (sic L) corr. m. 1 E | alto ≡ F (et ita Higtius)
+- **975** petit Kootenus: premit 0
+- **976** tum EMN: tunc ceteri
+- **978** merent L: deflent EFGV plangunt MN
+- **post 978** librum XVIIII incipit V
+- **979** Dum L
+- **980** En G: Et EL At F Nunc MON (Inquit. cede V)
+- **983** primus scripsi: priamus 0 (priami ex -mus corr. E)
+- **984** munere uicti F munere uictus GV (E m. 2)
+- **986** moneat MN

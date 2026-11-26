@@ -1,0 +1,16 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 595 | 598 | Non sic setigeri exacuunt fervoribus iras, |  |
+| 596 | 599 | Pectoribusque premunt vastis, modo dentibus uncis |  |
+| 598 | 600 | Fortia terga petunt, spumantque per ora vicissim : | 600 |
+| 599 | 601 | Fumiferae nubes, concretaque fulgura, et ignes |  |
+| 600 | 602 | Jactantur , magnoque implentur murmure silvae : |  |
+
+### Notes
+
+- **(cont.)** hunc versum, ex ipsa transpositione adparet. Eo quidem loco, quo eum codex Helmst. ponit, aptior videtur, ubi de Hectore et Ajace congressis adhuc sermo est, et gladios proprie accipere licet, sed tamen et ipse superfluus et male insertus est, quia vulnerum inflictorum meminit, de quibus demum post comparationem subjectam agere auctor voluit. Itaque tamquam suspectum sejunxi et uncinis inclusi.
+- **598 (LL 595)** Exacuunt fervoribus iras. Sic scripsi e vulgatis edd. MS Helmst. hunc versum mutat et uno altero auget: « Non sic setigeri rapidis fervoribus iras Exacuunt, silvas complentes murmure vasto ». Ego vero alterum ejicio, quia idem mox, fere ne verbis quidem immutatis, dicitur versu 602.
+- **599 (LL 596)** Libri quidem plures habent Pectoribusque petunt, sed ego premunt e versu sequente huc ducendum putavi, quod ibi legitur in vulgatis, et tamen minus convenit, quam hic pectoribus.
+- **600 (LL 598)** Editi habent Fortia terga premunt; ubi fortia terga dixit, quemadmodum paullo ante fortes clypeos. Scriptus tamen Helmst. duraque terga petunt; ubi dura etiam defendi usu poetarum potest, nisi forte copula que abundans istud minus genuinum indicet. Nam cur dura dicantur apri terga, explicat Virg. Georg. III, 256: « fricat arbore costas, Atque hinc atque illinc humeros ad vulnera durat ». Hinc ab Olympio, Laud. Hercul. 110, aper vocatur « duratus armos scopulis ».
+- **601 (LL 599)** Fumigerae habent editi: ego ex scripto H. dedi fumiferae, quia hoc vocabulum usitatum aliis est, istud ignotum. « Fumiferos ignes » vocat Virg. Aen. IX, 522; « fumificos mugitus » Ovid. Metam. VII, 114. Supra etiam apud Nostrum armigera Pallas dicebatur pro armifera. In reliquo versu multum variatur a librariis. In G. 2 supra scriptum est et crebri fulminis ignes, infra ignes et fulgura crebra. In Helmst. super erasis literis similia scripta sunt, quae difficulter leguntur. Ego propterea vulgatam lectionem non movi. Barthius vero l. c. adnotat, crasse hoc dictum ab auctore, quum fulgura et ignes ab apris exspirari dicat. Solent quidem ignes equis et tauris tribui a poetis (vid. Nemes. Cyneg. 255, et Petronii carm. de saga, vs. 11), fulmen etiam apro, sed hoc tamen illi moderatius faciunt, quam Noster. Ovidius, Met. VIII, 289, de apro Calydonio: « Fulmen ab ore venit, frondes adflatibus ardent »; et X, 550, « Fulmen habent acres in aduncis dentibus apri ».
+- **602 (LL 600)** Jactantur. Etiam hic interpolatus vel corruptus Helmst. qui scribit Implent (et supra Jactantur) implentur vicinae murmure silvae.

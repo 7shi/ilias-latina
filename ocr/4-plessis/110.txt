@@ -1,0 +1,42 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 586 | Et cithara dulci durum lenibat amorem. |  |
+| 587 | Ergo ubi dejectis auratam regis Atridae |  |
+| 588 | Sortibus in galeam magnus processerat Ajax, |  |
+| 589 | Principio jactis committunt proelia telis, |  |
+| 590 | Mox rigidos stringunt enses et fortibus armis | 590 |
+| 591 | Decernunt partesque oculis rimantur apertas |  |
+| 592 | Et modo terga petunt, duros modo fortibus ictus |  |
+| 593 | Depellunt clipeis; ingens ad sidera clamor |  |
+| 594 | Tollitur et vastis impletur vocibus aether. |  |
+| 595 | Non sic setigeri exacuunt fervoribus iras | 595 |
+| 596 | Pectoribusque fremunt vastis, mox dentibus uncis |  |
+| 598 | Fortia terga petunt spumantque per ora vicissim, | [598] |
+
+### Below the text
+
+| Verse | Text | Printed |
+|---|---|---|
+| 597 | Alterni librant gladios et vulnera miscent | 597 |
+
+ejecerunt Wernsdorf, Mueller; nihil hoc nisi glossema est.
+
+### Codices
+
+- **586** diuum — amores omnes, praeter S qui hunc versum ita cxhibet Et dulci cithara raptos lenibat amores.
+- **587** deiectis L deiectus EB.
+- **588** praecesserat FV.
+- **589** iactis (tis ex corr.) L (R?) iaculis EAS iacula B iaculans ceteri || mittunt B committit FVMN || telis] missis EA miscent B qui et praelia habet.
+- **591** decertant S || apertis omnes.
+- **592** premunt, modo diros S.
+- **593** Conpellunt R Expellunt S.
+- **596** fremunt] petunt omnes || mox] modo omnes.
+- **597** Alternos E m 2 AS || uibrant F || gladios] ictus A praelia MN.
+- **598** petunt RMN premunt ceteri (B supra ras.) || spumantque] que omis. MNS spumamque B.
+
+### Notes
+
+- **586** durum — amorem Kooten diros — amores Dussen duros — amores editio Fanensis.
+- **591** apertas corr. Schrader et Higt.
+- **596** fremunt Kooten ruunt Mueller — mox scripsi; jam Baehrens suspicatus erat (vide in ejusd. app. crit.)
+- **598** premunt Kooten, Mueller tremunt Baehrens — fera ora Baehrens.

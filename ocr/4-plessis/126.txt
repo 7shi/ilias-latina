@@ -1,0 +1,34 @@
+Book heading: XIV.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 779 | Hector ubique ferox violento pectore saevit, |  |
+| 780 | Quem saxo ingenti percussum maximus Ajax | 780 |
+| 781 | Reppulit et toto prostratum corpore fudit. |  |
+| 782 | Concurrit Trojana manus juvenemque vomentem |  |
+| 783 | Sanguineos fluctus Xanthi lavere fluento. |  |
+| 784 | Inde iterum ad pugnam redeunt, fit maxima caedes |  |
+| 785 | Amborum, et manat tellus infecta cruore. | 785 |
+| 786 | Polydamas valido Prothoenora percutit ictu, |  |
+| 787 | Archilochumque Antenoriden Telamonius Ajax, |  |
+| 788 | Boeotumque Acamas Promachum, quem sternit atrocis |  |
+| 789 | Penelei dextra ; inde cadit Priameia pubes. |  |
+
+### Codices
+
+- **(cont.)** Lib. XIV EL XIII FV om. cet.
+- **779** ubique] ubi L || corpore A || v. 780-797 in I desunt.
+- **781** Repulit ELN Depulit ceteri || prostrato E || fundit AI.
+- **782** Occurrit (Concurrit m 2) E || v. 783-785 abscissi in G.
+- **783** xantho A.
+- **785** et manat] exmanat L manat A manat ≡ E || infacta cruore L.
+- **786** perculit EVMN.
+- **787** Amphiloc(h)umque fere omnes.
+- **788** atrocis LB atrocem ceteri.
+
+### Notes
+
+- **782** Accurrit Mueller.
+- **783** fluentis edit. veter.
+- **787** Archilocum Bondam (Iliad. XIV, 462 sqq.).
+- **788-9** atroci Peneleus dextra Wernsdorf in not.

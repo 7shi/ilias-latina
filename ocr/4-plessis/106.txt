@@ -1,0 +1,28 @@
+Book heading: VI.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 538 | Interea magnis Acamantem viribus Ajax |  |
+| 539 | Interimit, vastumque capit Menelaus Adrastum |  |
+| 540 | Et rapit ad classes manibus post terga revinctis, | 540 |
+| 541 | Ut vivo ducat laetos ex hoste triumphos. |  |
+| 542 | Incumbunt Danai, cedit Trojana juventus |  |
+| 543 | Tergaque nuda tegit; sensit Mavortius Hector, |  |
+| 544 | Pro Danais pugnare deos validasque suorum |  |
+| 545 | Virginis armigerae subduci numine vires, | 545 |
+| 546 | Continuoque petit muros Hecubamque vocari |  |
+| 547 | Imperat et divae placari numina suadet. |  |
+| 548 | Protinus auratas innuptae Palladis arces |  |
+
+### Codices
+
+- **(cont.)** Lib. VI (omis. MN).
+- **540** post terga B p. t. g. R.
+- **541** uiuo ducat Y uiuo ducant ES uiuo deducant R ui deducant LNV (E m 2) ui dedecunt A (qui Et, non Ut habet) inde ducant B ducant auidi F.
+- **543** tegit] premit A.
+- **548** armatas omnes || intacte S Hos versus R sic exhibet : Protinus armatas innuptae palladis arces || Exornant cedesque sacras et templa mineruae || Iliades subeunt festis altaria sertis || Pro caris genitrix natis et coniuge fundit || Et ita in A, nisi quod versus secundus et tertius inter se locum mutaverunt (caedes — charis).
+
+### Notes
+
+- **545** armiferae Kooten.
+- **548** auratas Sterk arquatas Mueller in textu (vel ornatas in not.) elatas Baehrens.

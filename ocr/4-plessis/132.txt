@@ -1,0 +1,18 @@
+Book heading: XVII.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 836 | Vindicat exstincti corpus Telamonius Ajax |  |
+| 837 | Oppositoque tegit clipeo. Priameia pubes |  |
+| 838 | Laetitia exsultat, Danai sua funera maerent. |  |
+
+### Codices
+
+- **(cont.)** Lib. XVII EL XVI F omis. ceteri || v. 836-838 abscissi in G.
+- **836** extinctum AI.
+- **837** priamea L.
+- **838** uulnera MNB || deflent A || plangunt S.
+
+### Notes
+
+- **838** exsultant Kooten e deterior. cod. — sua] dum edit. veter.

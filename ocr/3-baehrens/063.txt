@@ -1,0 +1,39 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 1051 | 1051 | Haec super ingenti gemitu componitur Hector: |  |  |
+| 1052 | 1052 | Stant circum Iliades matres manibusque decoros |  |  |
+| 1053 | 1053 | Corrumpunt crines laniataque pectora plangunt |  |  |
+| 1054 | 1054 | (Illo namque rogo natorum funera cernunt), |  |  |
+| 1055 | 1055 | Tollitur et iuuenum magno cum murmure clamor | 1055 |  |
+| 1056 | 1056 | Flebilis: ardebat flamma namque Ilion illa. |  |  |
+| 1057 | 1057 | Inter quos gemitus laniato corpore coniunx |  |  |
+| 1058 | 1058 | Prouolat Andromache mediosque inmittere in ignes |  |  |
+| 1059 | 1059 | Se cupit Astyanacta tenens, quam maesta suarum |  |  |
+| 1060 | 1060 | Turba rapit comitum; contra tamen usque resistit, | 1060 |  |
+| 1061 | 1061 | Donec conlapsae ceciderunt robora flammae |  |  |
+| 1062 | 1062 | Inque leues abiit tantus dux ille fauillas. |  |  |
+| 1063 | 1063 | Sed iam siste gradum finemque inpone labori, |  |  |
+| 1064 | 1064 | Calliope, uatisque tui moderare carinam, |  |  |
+| 1065 | 1065 | Remis quam cernis stringentem litora paucis. | 1065 |  |
+| 1066 | 1066 | Iamque tenens portum metamque potentis Homeri, |  |  |
+| 1067 | 1067 | Pieridem comitata cohors, summitte rudentes; |  |  |
+| 1068 | 1068 | Sanctaque uirgineos lauro redimita capillos, |  |  |
+| 1069 | 1069 | Ipsa, tuas depone lyras, ades, inclita Pallas, |  |  |
+| 1070 | 1070 | Tuque faue cursu uatis iam, Phoebe, peracto. | 1070 |  |
+
+### Apparatus
+
+- **1051** Et super MN
+- **1053** Corrumpunt L. Muellerus: Aptūpurit L Abrumpunt ceteri (Arr. V) | corpora F | plaudunt GV
+- **1055** uulnere L
+- **1058** mediosque EL: medios ceteri | in BV, E et F m. 1 supra lin.: om. LMN (inmitteret M)
+- **1059** maesta Kootenus: iussa 0 | suarum L: suorum ceteri
+- **1060** comitum addidi: om. 0 (tristis add. ς) | contraq; tamen MN
+- **1063** labori ex -ris corr. E
+- **1064** Caliope MN Calliopeę L | carinas L, ut uid.
+- **1065** Quam (E: Quem ceteri cum E m. 2) cernis paucis stringentem litora remis (rhenus E, corr. m. 1) 0; propter parastichidem traieci remis; paucis in rauca mutauerim
+- **1066** Namq; FGL | tenet FG (E m. 2)
+- **1067** Pieridum 0, correxi
+- **1069** Ipsa (= era, scil. Calliope) 0: Musa Weytinghius
+- **1070** uatis 0: uates L uati ς
+- **Explicit** liber Homeri plerique subscribunt (E m. 2: Carminis homerus metam deponit ouanter, L Explicit, caret subscr. V)

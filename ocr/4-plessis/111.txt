@@ -1,0 +1,40 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 599 | Fumiferae nubes et crebri fulminis ignes |  |
+| 600 | Jactantur magnoque implentur murmure silvae. | 600 |
+| 602 | Tandem animis armisque furens Telamonius Ajax | [602] |
+| 603 | Insignem bello petit Hectora, quaque patescit |  |
+| 604 | Nuda viri cervix, fulgentem derigit hastam : |  |
+| 605 | Ille ictum celeri praevidit callidus astu | 605 |
+| 606 | Tergaque summisit ferrumque umbone repellit. |  |
+| 607 | Sed levis extremas clipei perlabitur oras |  |
+| 608 | Cuspis et exiguo cervicem vulnere libat. |  |
+| 609 | Acrius impugnans rursus consurgit in hostem |  |
+| 610 | Priamides nec jam ferro Telamone creatum, | 610 |
+
+### Below the text
+
+| Verse | Text | Printed |
+|---|---|---|
+| 601 | Talis Priamides similisque Aeacides armis | 601 |
+
+spurium agnovcre Schradcr et Higt.
+
+### Codices
+
+- **599** Fumiferas (e supra as m2) E Fumigere (g et alt. e ex corr.) L || et crebri Y E ?n2 co = ctaq B concrela M X concretaque ceteri || fulminis ignes YKm2 fulmina et ignes M X A fulgura in ignes V fulgura et ignes E fulguraque ignes L F B fulgureque ignes B.
+- **600** Iactant et A || implentur magno quoque E magno impl. sic F VB magno inpl. tum MX.
+- **602** animo MXS || armisque E teloque ceteri (lelo ex co?t.to2 L).
+- **603** paiescit L patebat E F M X petiuit BV petiit B.
+- **604** diripit VB dirigit ceteri || ensem omnes.
+- **605** omis. LBV, in marg. habent BFE (hic eius vice in textu hunc versum praebet : Cedebat iuueni paulum mauortius heros) || ictu F.
+- **607** delabitur A.
+- **608** Ensis omnes || librat A ledit S.
+- **609** Acrior MX Y (L ita ut or m L 2 ex corr. sit) Arlius A || upugnam B aduersum E in pugnam ceteri.
+
+### Notes
+
+- **599** spurium esse Weytingh, fortasse haud perperam, arbitratus est qui legere jussit : — spumaeque per ora vicissim Jactantur — Fumificae Kooten — Fumiferae nubes concretaque fulgura et ignes vulgo Fumiferae nubes concrescunt, fulgura et ignes Baehrens.
+- **604** derigit Baehrens — ensem Mueller.
+- **605** actu Baehrens.
+- **608** cuspis Mueller.

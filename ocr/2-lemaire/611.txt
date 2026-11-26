@@ -1,0 +1,31 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 975 | 980 | Corde premit gemitus : instat Nereius heros, | 980 |
+| 976 | 981 | Turbatumque procul premit undique; tunc jacit hastam, |  |
+| 977 | 982 | Et medias rigida transfixit cuspide fauces. |  |
+| 978 | 983 | Exsultant Danai, Troes sua funera deflent. |  |
+| 979 | 984 | Tum sic amissis infelix viribus Hector : |  |
+| 980 | 985 | « En concede meos miseris genitoribus artus , | 985 |
+| 981 | 986 | Quos pater infelix multo mercabitur auro : |  |
+| 982 | 987 | Dona feres victor. Priami nunc filius orat, |  |
+| 983 | 988 | Te Priamus, dux ille ducum, quem Graecia solum |  |
+| 984 | 989 | Pertimuit : si nec precibus, nec munere victus, |  |
+| 985 | 990 | Nec lacrymis miseri, nec clara gente moveris, | 990 |
+| 986 | 991 | Adflicti miserere patris : moveat tua Peleus |  |
+| 987 | 992 | Pectora pro Priamo , pro nostro corpore Pyrrhus ». |  |
+| 988 | 993 | Talia Priamides , contra quem durus Achilles : |  |
+| 989 | 994 | « Quid mea supplicibus tentas inflectere dictis |  |
+| 990 | 995 | Pectora? quem possem discerptum more ferarum, | 995 |
+
+### Notes
+
+- **(cont.)** meis veteribus H. G. 1, A. et L. Aberrat G. 2, et Auferre auxilium scribit.
+- **981 (LL 976)** Premit procul H. G. 1: turbatum procul hic dicit, quem alias proturbatum.
+- **982 (LL 977)** Transfixit quidem omnes libri mei, sed malim transfigit.
+- **984 (LL 979)** Tum sic G. 1: caeteri Tunc. Post hunc versum in G. 2 sequitur bellum emblema: « Achilles, si non mihi vis concedere vitam, En concede, etc. »
+- **985 (LL 980)** En concede meos: sic G. 1 et 2 cum edd. Nunc concede H. Dussenius mavult At concede, et de usu hujus particulae Heinsium egisse ait ad Ovid. Epist. XII, 1. Scripti veteres plerumque tales particulas notarum compendiis obscurant, ut raro vera constitui queat. Ego hoc loco fere malim Heu concede, quod a librariis sine adspiratione scriptum facile potuit migrare in En.
+- **987 (LL 982)** Dona refers H. filius oro habent vulgatae; sed multo melius tres scripti filius orat, ut simul referatur ad sequentia Te Priamus, quae bella est gradatio.
+- **989 (LL 984)** Nec vulnere victi H. quod, si de Hectore intelligatur, fere absonum est.
+- **991 (LL 986)** Moveat te Pelops vitiose G. 2.
+- **992 (LL 987)** Pro nostro pignore habent edd. sed multo melius nostro corpore H. G. 1, 2, et L. Nam corpus pro filio ponere solet Noster; vid. vs. 89.
+- **995 (LL 990)** Pectora? quem possem. Pro eo Barthius, comm. ad Stat. t. III, pag. 942, scribendum ait quem poscam, i. e. velim, optem, atque hoc verbis Homeri congruum putat Iliad. XXII, 346. Ad exemplum Tydei, caput et cerebrum Menalippi mordentis, quod refert Sta-

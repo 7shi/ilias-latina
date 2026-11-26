@@ -1,0 +1,32 @@
+Book heading: XI.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 741 | Lux exorta viros in pristina bella remisit, |  |
+| 742 | Instaurantque animos recreato milite pugnae |  |
+| 743 | Dardanidum Danaumque duces : volat undique nubes |  |
+| 744 | Telorum, ferro ferrum sonat, undique mixtis |  |
+| 745 | Inter se strident mucronibus : instat utrimque | 745 |
+| 746 | Densa acies, mixtusque fluit cum sanguine sudor. |  |
+| 747 | Tandem ferventi Danaum rex concitus ira |  |
+| 748 | Antiphon ingenti prostratum vulnere fudit |  |
+| 749 | Pisandrumque simul fratremque ad bella ruentem |  |
+| 750 | Hippolochum ; post hos gladio petit Iphidamanta. | 750 |
+
+### Codices
+
+- **(cont.)** Lib. XI EL X BFV omis. ceteri (liber octavus Edit. Fan.).
+- **741** Luxit terra L Nox exorta S || remittit S coegit T.
+- **743** Dardanium omnes (i in E m 1 suprascr.).
+- **744** Telorum ELBG Telorumque MN Telorum et ceteri || ferrum ferro A ferrum de ferro S (verba et ferro — 746 acies habent gesta Bereng II, 272-274).
+- **745** stridens E || utrique L.
+- **746** intusque fluit MN.
+- **748** Antiphonum A Anthifonem E Antiphonem ceteri || fudit A et omnes Baehrensiani praeter E (fūdit).
+- **749** T(h)esandrum, T(h)essandrum fere omnes.
+- **750** Hypolitum L Yppolytum E (h)ip(p)olitum fere ceteri || petit amphidomanta E m 2 suprascr. petit amphidamanta A petit amphidamantem G m 2 in ras. ferit ille dolore E et ceteri Baehrensiani (cf. v. seq.).
+
+### Notes
+
+- **744, 745** Telorum et vulgo, Baehrens mixtis — mucronibus] flictu — mucrones Baehrens.
+- **748** fudit Baehrens fundit ceteri.
+- **749, 750** Pisandrum, Hippolochum Bondam (Iliad. XI, 122).

@@ -1,0 +1,43 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 707 | Quem procul ut vidit socius Diomedis Ulixes, |  |
+| 708 | Abdiderunt occultantes sua corpora furtim |  |
+| 709 | Post densos fructices, dum spe percussus inani |  |
+| 710 | Tros Eumediades cursu praecederet illos, | 710 |
+| 711 | Ne facile oppressus gressum in sua castra referret. |  |
+| 712 | Post ubi transierat fidens animoque manuque, |  |
+| 713 | Prosiluere viri juvenemque evadere cursu |  |
+| 714 | Conantem capiunt ferroque manuque minantur. |  |
+| 715 | Ille, timore pavens, « Vitam concedite » dixit | 715 |
+| 716 | « Hoc unum satis est; quodsi perstatis in ira, |  |
+| 717 | Quanta ex morte mea capietis praemia laudis ? |  |
+| 718 | At si cur veniam tacitis exquiritis umbris : |  |
+| 719 | Maxima Troja mihi currum promisit Achillis, |  |
+| 720 | Si vestras cepisset opes. Haec dona secutus | 720 |
+| 721 | In dubios casus, coram quod cernitis ipsi, |  |
+| 722 | Infelix cecidi. Nunc vos per numina divum, |  |
+| 723 | Per mare, per Ditis fluctus obtestor opaci, |  |
+| 724 | Ne rapere hanc animam crudeli caede velitis. |  |
+| 725 | Haec pro concessa referetis dona salute : | 725 |
+| 726 | Consilium Priami remque omnem ex ordine gentis |  |
+
+### Codices
+
+- **708** Addiderant L Abdiderant ceteri.
+- **709** Per A (G?) || perculsus E (corr. m L 2),G progressus S confixus B.
+- **710** Troius eumenides omnes (Troianus iuuenis E Eumenides troi l= lus V).
+- **711** oppressuni M\ || gressum in sua] gressum sua EL gressum ad sua MiV gressus in F.
+- **712** transierant fidi L.
+- **714** rapiunt E.
+- **716** quod (sed m 2) si = E sic (omis. quod) L.
+- **717** praemia] munera Y.
+- **718** At B Aut fere ceteri || promittit GV.
+- **721** quod LS cum B quos ceteri.
+- **726** priami remque omnem ex EA priami uobis remque BNL priami regis remque FVG uobis priami totam remque L.
+
+### Notes
+
+- **708** pectora Mueller.
+- **710** Tros Schrader Eumediades Mueller Eumedides Schrader (Iliad. X, 314).
+- **716** quodsin Baehrens.
+- **726** Consilium Priami totam remque ord. g. Baehrens.

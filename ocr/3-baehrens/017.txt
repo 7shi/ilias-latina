@@ -1,0 +1,44 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 113 | 113 | Cum pater omnipotens somnum uocat atque ita fatur: |  |  |
+| 114 | 114 | 'Vade age per tenues auras, lenissime diuum, |  |  |
+| 115 | 115 | Argolicique ducis celeri pete castra uolatu; | 115 |  |
+| 116 | 116 | Dumque tuo premitur sopitus pondere dulci, |  |  |
+| 117 | 117 | Haec illi mandata refer: cum crastina primum |  |  |
+| 118 | 118 | Extulerit Titana dies noctemque fugarit, |  |  |
+| 119 | 119 | Cogat in arma uiros incautumque occupet hostem.' |  |  |
+| 120 | 120 | Nec mora: somnus abit leuibusque per aera pennis | 120 |  |
+| 121 | 121 | Deuolat in thalamos Agamemnonis: ille sopore |  |  |
+| 122 | 122 | Corpus inundatum leni prostratus habebat. |  |  |
+| 123 | 123 | Ad quem sic loquitur curarum operumque leuator: |  |  |
+| 124 | 124 | 'Rex Danaum Atride, uigila et mandata Tonantis, |  |  |
+| 125 | 125 | Quae tibi missa simul delatus ab aethere porto, | 125 |  |
+| 126 | 126 | Accipe: cum primum Titan emerserit undis, |  |  |
+| 127 | 127 | Fortibus arma iube socios aptare lacertis |  |  |
+| 128 | 128 | Et petere Iliacos instructo milite campos.' |  |  |
+| 129 | 129 | Dixit et has repetit per quas modo uenerat auras. |  |  |
+| 130 | 130 | Interea lucem terris dedit ignea lampas. | 130 |  |
+| 131 | 131 | Conuocat adtonitus uisis Pelopeius heros |  |  |
+| 132 | 132 | In coetum proceres remque omnibus ordine pandit. |  |  |
+| 133 | 133 | Cuncti promittunt socias in praelia uires |  |  |
+| 134 | 134 | Hortanturque duces; quorum rex fortia dictis |  |  |
+| 135 | 135 | Pectora conlaudat gratesque agit omnibus aequas. | 135 |  |
+| 136 | 136 | Hic tum Thersites, quo non deformior alter |  |  |
+| 137 | 137 | Venerat ad Troiam linguaue proteruior, ultra |  |  |
+
+### Apparatus
+
+- **113** Cum Higtius: Tum 0 (Tunc BL) | omp̄s plerique (omnipudens FL)
+- **114** leuissime codd. praeter BN (n L m. 2 supra ras.); aurasque corr. M
+- **119** incauctumq; E
+- **120** somnos E
+- **121** agamennonis EL
+- **124** danaū = = L | atride m. 1 in -da corr. EL atrida ceteri (atrides G)
+- **125** missa uulgo: iussa 0 | delapsus M
+- **126** tytan E (semper) | se emerserit M
+- **129** has m. 2 supra lin. L as B; malim hinc
+- **131** atton. codd. praeter M | uisis EMN: iussis ceteri (-sit F)
+- **134** duces scripsi: ducem 0
+- **135** cōlaudās (-s in ras. m. 2) L | grates (om. que) FL quorum grates V
+- **136** tunc FN V | thesidis (tersites m. 2 suprascr.) E thersitis V -tus L | non] nec V (E m. 2 suprascr.)
+- **137** linguaue G: lingua = = (nec m. 2 supra lin. praefixit) E nec lingua

@@ -1,0 +1,31 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 671 | 673 | Teucer agit , spargitque leves in terga sagittas : |  |
+| 672 | 674 | Gorgythiona ferum letali vulnere fundit. |  |
+| 673 | 675 | Mox alias acies petit, aurigamque superbi | 675 |
+| 674 | 676 | Hectoris obtruncat, quem saxo Troius heros |  |
+| 675 | 677 | Occupat, excussoque incautum proterit arcu. |  |
+| 676 | 678 | Ast illum fidi rapiunt de caede sodales, |  |
+| 677 | 679 | Prostratumque levant: ruit undique turbidus Hector, |  |
+| 678 | 680 | Adversasque acies infesta cuspide terret. | 680 |
+| 679 | 681 | Sed rursus Danai turbati caede suorum |  |
+| 680 | 682 | Concurrunt , iterumque leves in castra catervae |  |
+| 681 | 683 | Confugiunt , portasque objecto robore firmant. |  |
+| 682 | 684 | At Phryges obsidunt inclusos aggere Graios, |  |
+| 683 | 685 | Excubiisque premunt muros, flammisque coronant.  | 685 |
+| 684 | 686 | Caetera per campos sternit sua corpora pubes, |  |
+| 685 | 687 | Indulgentque mero, curas animosque resolvunt. |  |
+
+### Notes
+
+- **674 (LL 672)** Pro Corisiona, quod vulgatae habent, Gorgythiona legendum ex Hom. Iliad. VIII, 302, monuit cl. Bondamius l. c. et prope accedunt G. 1 et 2, Coriphiona legentes. Cretionaque satum H. et Carphiona ... fudit A.
+- **675 (LL 673)** Mox alias acies petit. Dussenius, p. 36, hic volebat refingere Mox alios ardens petit. Cl. de Rooy, Spic. crit. p. 98, mavult Mox alios acie petit, quod equidem praetulerim, si acie aliquem petere, de sagittis, quae hoc loco intelligendae, dici crederem. Tolerabilem potius lectionem vulgatam puto.
+- **676 (LL 674)** Quem, scil. Teucrum. Ed.
+- **677 (LL 675)** Excussumque externo proterit G. 1: extemplo proterit arcu G. 2: sed lectio vulgata praevalet, et excusso arcu significatur, arcum manibus Teucri excussum esse ictu lapidis ab Hectore conjecti.
+- **678 (LL 676)** Rapiunt a caede H. Phrasin illam habet Ovidius, Her. VI, 135: « Prodidit illa patrem: rapui de caede Thoanta ».
+- **680 (LL 678)** Invisa cuspide H. inversa G. 1 et 2. Infesta melius vulg.
+- **682 (LL 680)** Convertunt, iterumque G. 1 et 2; ad castra G. 2.
+- **683 (LL 681)** Objecto robore, pessulo roboreo objecto. Totus versus infra recurrit vs. 935. Conferatur etiam versus 762.
+- **684 (LL 682)** At Phryges obsident L. Inclusos occidunt aggere H.
+- **685 (LL 683)** Excubituque premunt muros flammisque coronant H. et G. 1. Ex his coronant recepi in textum, pro coruscant, quod in vulgatis est. Nam Virgilius, Aen. IX, 160: « Interea vigilum excubiis obsidere portas Cura datur Messapo, et moenia cingere flammis », nempe vigiliarum; et ibid. 380: « omnemque aditum custode coronant ».
+- **687 (LL 685)** Curas animosque. Videtur legendum esse curis animosque, vel curas animisque resolvunt.

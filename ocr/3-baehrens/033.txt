@@ -1,0 +1,36 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 432 | 432 | Meriones Phereclum uibrata perculit hasta, |  |  |
+| 433 | 433 | Pedaeumque Meges; tum uastis horridus armis |  |  |
+| 434 | 434 | Eurypylus gladio metuentem Hypsenora fundit |  |  |
+| 435 | 435 | Et pariter uita iuuenem spoliauit et armis. | 435 |  |
+| 436 | 436 | Parte alia uolitat sinuoso Pandarus arcu |  |  |
+| 437 | 437 | Tydidenque oculis inmensa per agmina quaerit. |  |  |
+| 438 | 438 | Quem postquam Troum sternentem corpora uidit, |  |  |
+| 439 | 439 | Horrida contento derexit spicula cornu |  |  |
+| 440 | 440 | Et summas humeri destrinxit acumine partes. | 440 |  |
+| 441 | 441 | Tum uero ardescit iuuenis Calydonius ira |  |  |
+| 442 | 442 | In mediasque acies animosi more leonis |  |  |
+| 443 | 443 | Fertur et Astynoum magnumque in Hypirona tendit: |  |  |
+| 444 | 444 | Cominus hunc gladio, iaculo ferit eminus illum. |  |  |
+| 445 | 445 | Inde premit Polyidon Abantaque cuspide forti | 445 |  |
+| 446 | 446 | Et notum bello Xanthum uastumque Thoonem. |  |  |
+| 447 | 447 | Post hos infestos Chromiumque et Echemona telo |  |  |
+
+### Apparatus
+
+- **432** Merionis puerum 0, corr. Schraderus | uibrata perculit idem: librata percutit 0
+- **433** Pedaeumque Meges Schraderus: Pregeumq; megestus 0 (Perg. MN Pregneu quoq; mestus V megestus, e supra tu, L) | tum uastis L. Muellerus: uastis E uastisque ceteri, unde uastis atque conieci | horrendus E m. 2
+- **434** Euripilus E (o supra alt. i) FV Eurupilus L Euriphilus MN -pides B | metuentem scripsi: uetuentem MN uenientem BL (E m. 2) uehementem EFV fugientem Higtius uementem L. Muellerus | Hypsenora Bondamus: (h)erpedona 0 (herp ceteris erasis et enora m. 2 suprascr. L elpenora m. 2 E) | fudit BEMN
+- **435** iuuenem uita BFV
+- **436** uolitant E, corr. m. 1 | pindarus EMN
+- **438** uibit (d supra b) E
+- **439** direxit 0, correxi
+- **440** distrinxit 0 (-git FLV, -guit E m. 1 suprascr.), corr. Higtius | arundine B
+- **441** Tum 0: Tunc uulgo
+- **442** medias (om. que) EFL m. 1 V | forte (suprascr. m. 1 more) E
+- **443** Astynoum Bondamus: astronium 0 (-naum L astranomū F) | in L. Muellerus: om. 0 | Hypirona Bondamus: hypenora E (el m. 2 supra hy) hyponora L hipenora F alpenora MN iponora B erpenora V | tendit L. Muellerus: fundit 0
+- **444** Comminus 0 (ut et infra)
+- **445** polidona 0 (pal. E m. 2), corr. Bondamus
+- **446** t(h)oantum 0 (-tem E m. 2 MN), corr. idem
+- **447** croniumq; BEV cronumq; L cordiumq; M cormumq; N cornumq; F | et stemona 0, corr. Bondamus utrumque

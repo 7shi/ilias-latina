@@ -1,0 +1,33 @@
+CONSPECTVS CODICVM
+
+| Siglum | Codex |
+|---|---|
+| A | Brüssel bibl. reg. 4344 saec. X: restant soli v. 1048—57; 1065—70 |
+| W | Valenciennes bibl. publ. 448 saec. X—XI |
+| P | Antwerpen mus. Plantin 89 saec. X—XI |
+| B | London Brit. Mus. 20963 saec. XII—XIII; v. 1—882 |
+| C | St. Claude bibl. mun. 2 saec. XI |
+| D | Prag bibl. univ. 1625 saec. XII; v. 1—337 |
+| E | Erfurt Amplon. 12° 20 saec. XI |
+| F | Florenz Laur. 68, 24 saec. XI |
+| G | Wolfenbüttel Extravag. 301 saec. XII—XIII; servati: v. 1—181 G¹, 626—651 G², 652—1070 G¹ |
+| L | Leyden bibl. univ. Voss. lat. 8° 89 saec. XI |
+| M | München lat. 19463 saec. XII |
+| N | München lat. 19462 saec. XII |
+| R | Regensburg bibl. Proske saec. X—XI; servati: v. 497—586, 648—906 |
+| V | Venedig lat. 497 saec. XII |
+
+editiones:
+
+| Siglum | Editio |
+|---|---|
+| α | s. l. a. 1477 |
+| β | Vgoleti a. 1492 |
+| δ | Antonii Denidel a. 1498 |
+| φ | Fanensis a. 1505 |
+| λ | Lipsiensis a. 1509 |
+
+Stemma (a diagram, described here): Ω divides into two branches.
+The first gives P (by a dotted line) and W.  The second divides into
+MN and a further branch, which divides in turn into R with EL, and
+into CF with V.

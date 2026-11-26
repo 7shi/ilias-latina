@@ -1,0 +1,35 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 179 | 179 | At Schedius uirtute potens et Epistrophus ingens |  |  |
+| 180 | 180 | Gloria Myrmidonum, saeui duo robora belli, | 180 |  |
+| 181 | 181 | Longa quaterdenis sulcarunt aequora proris. |  |  |
+| 182 | 182 | Et bis uicenas Polypoetes atque Leonteus |  |  |
+| 183 | 183 | Instruxere rates, ornatas milite forti. |  |  |
+| 184 | 184 | Euryalus Sthenelusque . . . . et fortis in armis |  |  |
+| 185 | 185 | Tydides ualido pulsantes remige fluctus | 185 |  |
+| 186 | 186 | Bis quadragenas onerarunt milite puppes. |  |  |
+| 187 | 187 | Ascalaphusque potens et Ialmenus, acer uterque, |  |  |
+| 188 | 188 | Ter denas ualido complerunt remige naues. |  |  |
+| 189 | 189 | Et bis uicenas Locrum fortissimus Aiax |  |  |
+| 190 | 190 | Instruxit puppes totidemque Euhaemone natus. | 190 |  |
+| 191 | 191 | Quos iuxta Graium murus comitatur Achilles, |  |  |
+| 192 | 192 | Cum quinquaginta materna per aequora uectus. |  |  |
+| 193 | 193 | Thessalici iuuenes Phidippus et Antiphus ibant |  |  |
+| 194 | 194 | Altaque ter denis sulcarunt aequora proris. |  |  |
+
+### Apparatus
+
+- **179** At Schedius Fanensis: Ascedius BEG et (in Assedius corr.) L Tascedius V Assedius F Archedius M Ascredius N | epistropus codd. praeter BE
+- **181** Longaq; terdenis (Grandia terd. E) 0, corr. Fanensis | sulcarunt ς: pulsarunt 0
+- **182 — 625** om. G
+- **182** uigenas BE | polipoetes M: polibetes 0 (-tas B -tus N) | leonteus L: leontheus E leontes FN leontas MV leuteus B
+- **183** honeratas NV o = atas (ner supra ras.) B | milite multo Schenkelius
+- **184** Euryalus Bondamus et Higtius: = urripulus (eripolus m. 2 suprascr.) E Surripilus FM (-pulus) Susripilus B Euripilus LN (-pulus) Durripilus V | stenelusq; LV: stelenusq; ceteri | inserunt simul E duces BN (E m. 2) decus FM decons V decens (ens ex corr.) L
+- **185** Titides EL m. 1 M | pulsantes scripsi: pulsarunt 0 | fluctus E (fructus M): pontum BFNV, et supra ras. m. 2 L
+- **186** Bis LN: Bisque E (q; suprascr. L m. 1) Hi FV Hii M In B | ornarunt M
+- **187** Ialmenus Fanensis: thalamenus in thelamus corr. E thalam̃s (m. 1 supscr. et iamenus, om. in textu et) L talamus (om. et) M talmeus F thalmenus V talamonius N talamon B
+- **189** uigenas BE
+- **190** Euaemone Bondamus (Euhaem. Muellerus): euchenore 0 (V om. 190)
+- **191** murus (m ex corr.) L: durus 0
+- **193** Thesal. LN | p(o)edippus 0 (poethpus B; h supra pe L) | antipus (h supra p) B: antimus (p supra m) E antipus NV antibus FL āphius M
+- **194** sulcarunt uulgo: pulsarunt 0

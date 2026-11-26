@@ -1,0 +1,15 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 842 | 846 | Palluit infelix juvenis, calor ossa reliquit; |  |
+| 843 | 847 | Membra simul lacrymans materno tersit amictu |  |
+| 844 | 848 | Deflens Aeacides tristi de caede sodalis, |  |
+| 845 | 849 | Unguibus ora secat, comptos in pulvere crines |  |
+| 846 | 850 | Deformat, scindit firmas de pectore vestes, | 850 |
+
+### Notes
+
+- **(cont.)** ror. G. 1 Tunc ut Pelide hic aures diverberat horror. G. 2 Pelidis aures diverberat horror. Barthius, Advers. p. 2752, diverberare aures rumorem pro idiotismo Nostri habet. Sed tamen alii similibus utuntur verbis. Apud Plaut. Amphitr. I, 1, 177: « vox aures verberat »; et Lucan. VII, 25, « tuba verberat aures ». — In fragmento Petronii, quod retulimus t. II, hujus op. p. 128: « subitis rumoribus oppida pulsat ». Ed. — Id. Satyr. cap. 68: « nullus sonus unquam acidior percussit aures meas ».
+- **847 (LL 843)** Vulgatae praeferunt Tristia membra simul materno nectit amictu; ubi τὸ tristia et nectit ineptum videtur. Helmst. G. 1 et 2 legunt: Membra simul lacrymans, quod recepi, et alterum e G. 1, materno tersit amictu, nisi forte melius texit. Sed materno amictu, i. e. a matre accepto, quod dicit Noster, id habet sine dubio ex aliorum poetarum locis, qui matres, dicunt, filiis suis, in bellum euntibus, vestes texuisse, ut de Lauso Virgil. Aen. XI, 818; de Atye Statius, Theb. VIII, 566, et de Parthenopaeo, Atalantae filio; idem, IX, 691, et fortasse de Achille idem alicubi dictum est. Sed hoc loco tamen maternae vestis non meminit Homerus.
+- **848 (LL 844)** Deflens Aeacides tristi de caede. Nescio, an prorsus adsentiendum sit Barthio l. c. qui deflere de caede pro idiotismo auctoris, et pro insolente adeo phrasi habet. Deflere eo sensu accipiendum, ut sit abunde flere, flendoque adimplere dolorem, quemadmodum declamare, defatigare, detonare et similia dicuntur; de caede autem ponitur pro ob vel propter caedem. Quin ipse versus tam male compositus atque iners apparet, ut malim totum ejicere, quum praesertim versu 852 prope idem dicatur. Quod G. 1 tristis de caede legit, id versum nihilo meliorem efficit.
+- **849 (LL 845)** Comptos in pulvere crines Deformat scripsi e G. 1, sine copula ad comptos; quam et editi omittunt. Morem pulvere se conspergendi in luctu non Judaeis solum, quod ex sacris literis notum, sed et Graecis Romanisque usitatum, quamquam rara ejus exempla, notat Bernartius ad Stat. Theb. III, 50, qui eum saepius tangit, praesertim Theb. VI, 30: « sed et ipse exsutus honore Vittarum nexu genitor, squallentiaque ora Sparsus, et incultam ferali pulvere barbam ». — Et conferatur Catullus in Epithal. Pel. p. 183, ed. Voss. « Canitiem terra atque infuso pulvere foedans ». Ed. — Verbo deformat etiam utitur Noster ad consuetudinem Veterum, qui informes maxime vocare solent ita pulvere conspersos. Statius l. c. « haustaque informis arena Questibus implet agros ». Et Cornelius Severus, de morte Ciceronis, v. 16: « Informes vultus sparsamque cruore nefando Canitiem ».
+- **850 (LL 846)** Scindit de pectore vestes. Hunc morem omnium gentium scin-

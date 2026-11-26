@@ -1,0 +1,30 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 458 | 458 | Postquam utrique diu steterant, nec vulnera magnus |  |
+| 459 | 459 | Qua daret infesto Tydides ense Videbat, |  |
+| 460 | 460 | Saxum ingens, medio quod forte jacebat in agro, | 460 |
+| 461 | 461 | Bisseni quod vix juvenes tellure levarent, |  |
+| 462 | 462 | Sustulit, et magno conamine misit in hostem. |  |
+| 463 | 463 | Ille ruit prostratus humi cum fortibus armis, |  |
+| 464 | 464 | Quem Venus aethereas genitrix delapsa per auras |  |
+| 465 | 465 | Accipit, et nigra corpus caligine condit | 465 |
+| 466 | 466 | Non tulit OEnides animo, nebulasque per ipsas |  |
+| 467 | 467 | Fertur, et in Venerem flagrantibus irruit armis, |  |
+| 468 | 468 | Et neque, quem demens ferro petat, inspicit ante, |  |
+| 469 | 469 | Caelestemque manum mortali vulnerat hasta. |  |
+| 470 | 470 | Icta petit caelum terris Cytherea relictis, | 470 |
+| 471 | 471 | Atque ibi sidereae queritur sua vulnera matri. |  |
+
+### Notes
+
+- **458** Postquam uterque diu steterat G. 2 et L.
+- **459** Qua dederat infesto A.
+- **461** Tellure levabant exhibent editiones vulg. Sed levarent legendum esse quum constructio grammatica poscit, tum auctoritas codicis Burmanni firmat, quam Dorpius jure adlegat. Meorum codd. Helmst. habet tellure moverent; G. 2 movebant. Caeterum et hanc ῥῆσιν fere totam aptavit sibi Noster e Virgilio, Aen. XII, 896 seqq. « Nec plura effatus, saxum circumspicit ingens, Saxum antiquum, ingens, campo quod forte jacebat: Vix illud lecti bis sex cervice subirent ». Homerus multo modestius de magnitudine saxi, quod Diomedes jaciebat, V, 303, saxum fuisse, quod viri duo hodierni aevi non ferrent.
+- **463** Prostratus humi H. reliqui humo.
+- **464** Dilapsa L. et A.
+- **465** Caligine texit H. condit et texit G. 2.
+- **466** Non tulit Eonides L. Enoides A. Ut elegantissimos versus sequentes laudandos censet Barthius, Adv. p. 2770 extr.
+- **467** Flagrantibus armis. Vid. not. ad versum 394.
+- **468** Ferro petit G. 2. Ferro secat A. Petat legendum est absque dubio.
+- **469** Vulnerat hasta scripsi pro vulgato ense, quod Homerus ita tradit, Il. V, 337, et duo codices mei, quamquam G. 2 simul ense pro variante ponit. Idem de se fatetur Diomedes apud Virg. Aeneid. XI, vs. 276: « quum ferro caelestia corpora demens Adpetii, et Veneris violavi vulnere dextram ». Et apud Ovid. Met. XV, 769, Venus de se: « Quam modo Tydidae Calydonia vulneret hasta ».
+- **471** Sidereo queritur sua vulnera Marti praeferunt scripti et impressi, sed monente cel. Dorpio, p. 122, libens reposui sidereae matri. Idemque jubet Homerus; qui quidem narrat, Venerem vulneratam a fra-

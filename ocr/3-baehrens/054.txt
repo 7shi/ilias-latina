@@ -1,0 +1,37 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 867 | 867 | Et quantum occasus roseo distaret ab ortu, |  |  |
+| 868 | 868 | Lucifer unde suis, unde Hesperus unus uterque |  |  |
+| 869 | 869 | Exoreretur equis, et quantus in orbe mearet |  |  |
+| — | — | . . . . . . . . . . . . . . . . . . . . |  |  |
+| 870 | 870 | Luna caua et nitida lustraret lampade caelum; | 870 |  |
+| 871 | 871 | Addideratque fretis sua numina, Nerea magnum |  |  |
+| 872 | 872 | Oceanumque senem nec eundem Protea semper, |  |  |
+| 874 | 873 | Fecerat et liquidas mira Nereidas arte |  |  |
+| 873 | 874 | Tritonesque feros et amantem Dorida fluctus; |  |  |
+| 875 | 875 | Terra gerit siluas horrendaque monstra ferarum | 875 |  |
+| 876 | 876 | Fluminaque et montes cumque altis oppida muris, |  |  |
+| 877 | 877 | In quibus exercent leges annosaque iura |  |  |
+| 878 | 878 | Certantes populi; sedet illic aequus utrisque |  |  |
+| 879 | 879 | Iudex et litem discernit fronte serena. |  |  |
+| 880 | 880 | Parte alia resonant castae paeana puellae | 880 |  |
+| 881 | 881 | Dantque choros molles; haec dextra tympana pulsat, |  |  |
+| 882 | 882 | Illa lyrae graciles extenso pollice chordas |  |  |
+| 883 | 883 | Percurrit septemque modis modulatur amoenis |  |  |
+
+### Apparatus
+
+- **867** om. L m. 1 | distaret] consistat Gesta Bereng.
+- **869** Exoriatur EL (in hoc corr. m. 1) Exoriretur ceteri | aquis B | quantus G: quantūs E quantum ceteri (quantum quoque, om. et, V); quantus Sol. o. m. Wernsdorfius | in ore L | lacunam unius uersus statuit L. Muellerus sic fere explendam Phoebus, ut inferius fraterno curreret igni
+- **870** c(a)elum 0: terras uulgo
+- **872** prothea 0
+- **873** hic om. codd. (cf. ad 863) praeter EL, qui eum ita ut exhibui iterum ponunt post 874, ante quem traieci (L fere euanidum habet)
+- **874** feros ex ferox corr. E | doria E, corr. m. 2
+- **875** Terreger̃ N Terga gerunt FM Tergager̃ (a ex corr.) V | malim lustra fer.
+- **877** annosaq; M: animosaq; ceteri (aniosaq; B), nisi quod de L non constat
+- **879** decernit BE | serenus E; seuera Heinsius
+- **880—83**, 85, 88 habent Gesta Bereng. I 64—69 (880 inmutatum)
+- **880** castum (suprascr. ł castę) F
+- **881** haec uulgo: et 0 Gesta Bereng. | dextra tympana uulgo: dextera timpana M timpana (tymp.) dextera ceteri, Gesta Bereng. | pulsant MN pulsant V
+- **882** Illa] Atque Gesta Bereng. | in hoc u. desinit B
+- **883** modis L: modos ceteri | modulantur E | amoenis ς: auenis 0 Gesta Bereng.; sed quid hic auenae? (his retentis septem illa Krafftius septemue Schenkelius)

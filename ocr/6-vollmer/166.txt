@@ -1,0 +1,42 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 155 | Β 442 | conciliumque simul dimittitur; arma parari | 155 |
+| 156 |  | dux iubet atque animos aptare et corpora pugnae. |  |
+| 157 | — | postera lux tacitas ut primum depulit umbras |  |
+| 158 | — | et nitidum Titan radiis caput extulit undis, |  |
+| 159 |  | protinus armari socios iubet acer Atrides |  |
+| 160 |  | et petere Iliacos instructo milite campos. | 160 |
+| 161 | 484 | vos mihi nunc, Musae (quid enim non ordine nostis?), |  |
+| 162 |  | nomina clara ducum clarosque referte parentes |  |
+| 163 |  | et dulces patrias: nam sunt haec munera vestra. |  |
+| 164 |  | dicamus, quot quisque rates ad Pergama duxit, |  |
+| 165 | — | et coeptum peragamus opus, sitque auctor Apollo | 165 |
+| 166 | — | aspiretque libens operi per singula nostro. |  |
+| 167 | 494 | Peneleus princeps et bello Leïtus acer |  |
+| 168 |  | Arcesilaus atrox Prothoënorque Cloniusque |  |
+| 169 |  | Boeoti decies quinas egere carinas |  |
+| 170 |  | et tumidos valido pulsarunt remige fluctus. | 170 |
+| 171 | 569 | inde Mycenaeis Agamemnon moenibus ortus, |  |
+| 172 |  | quem sibi bellatrix delegit Graecia regem, |  |
+| 173 |  | centum egit plenas armato milite puppes. |  |
+| 174 | 586 | et bis tricenis Menelai navibus ardor |  |
+| 175 | 609 | insequitur totidemque ferox Agapenoris ira. | 175 |
+| 176 | 601 | quos iuxta fidus sollerti pectore Nestor |  |
+| 177 |  | consilioque potens gemina cum prole suorum |  |
+
+### Apparatus
+
+- **155** Conciliumque WDEG, Cons- cett.
+- **156** aptare Ω, -ri G | corpora Higt, pectora Ω
+- **157** Postera Ω, Postea P¹N¹ | depulit Ω, dispulit Higt
+- **158** nitidum Ω, -dis LN¹ et G¹ ut vid.
+- **160** instructo Ω, constructo N, armato E; cf. v. 128
+- **161** Vos Ω, Nunc E
+- **163** munera Ω, munia D, nomina E¹
+- **164** quot (quod WM) Ω, quas L¹; P¹ n. l.
+- **167** P(o)eneleus (-laus E¹) Ω, Teleus D, Pene leo W¹P², Peleo P¹ | Leitus φ, I(a)ertius vel -cius Ω, Iortius P
+- **168** Archesilaus (-los CF) vel -isilaus Ω | protenorque (que om. MN) vel pr(a)etenorque Ω, et proteuir E¹ | cloniusque CDFG¹V, doniusque L¹, domusque PW² (W¹ n. l.), claniusque E¹, clonioque B¹, didoniusque M, cremusque N, clonius atque G²
+- **169** Boeoti van Kooten (Boeti L²), Boetes vel Boętes Ω; Boeotas Wernsdorf
+- **170** pulsarunt Ω, sulcarunt E¹; cf. v. 219
+- **172** bellatrix delegit PW, del. bell. cett.
+- **177** suorum Ω, suorum est (cf. v. 178) E, suet M

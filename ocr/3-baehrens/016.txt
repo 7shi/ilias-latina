@@ -1,0 +1,41 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 91 | 91 | Ut flammas inpune mei uiolarit Achillis, |  |  |
+| 92 | 92 | Turpiter occiderit superata libidine uirtus.' |  |  |
+| 93 | 93 | Iuppiter huic contra 'tristis depone querellas, |  |  |
+| 94 | 94 | Magni diua maris, mecum labor iste manebit. |  |  |
+| 95 | 95 | Tu solare tui maerentia pectora nati'. | 95 |  |
+| 96 | 96 | Dixit; at illa leuis caeli delapsa per auras |  |  |
+| 97 | 97 | Litus adit patrium gratasque sororibus undas. |  |  |
+| 98 | 98 | Offensa est Iuno 'tantum'que ait, 'optime coniunx, |  |  |
+| 99 | 99 | Doride nata ualet, tantum debetur Achilli, |  |  |
+| 100 | 100 | Ut mihi, quae coniunx dicor tua quaeque sororis | 100 |  |
+| 101 | 101 | Dulce fero nomen, dilectos fundere Achiuos |  |  |
+| 102 | 102 | Et Troum renouare uelis in praelia uires? |  |  |
+| 103 | 103 | Haec tu dona refers nobis? sic diligor a te?' |  |  |
+| 104 | 104 | Talibus incusat dictis irata Tonantem |  |  |
+| 105 | 105 | Inque uicem summi patitur conuicia regis. | 105 |  |
+| 106 | 106 | Tandem interposito lis Ignipotente resedit, |  |  |
+| 109 | 109 | Et dapibus diui curant sua corpora largis. | 109 |  |
+| 108 | 108 | Interea sol emenso decedit Olympo, | 108 |  |
+| 107 | 107 | Conciliumque simul genitor dimittit ab aula; | 107 |  |
+| 110 | 110 | Inde petunt thalamos iocundaque dona quietis. | 110 |  |
+| 111 | 111 | Nox erat et toto fulgebant sidera mundo |  | II |
+| 112 | 112 | Humanumque genus requies diuumque tenebat, |  |  |
+
+### Apparatus
+
+- **91** uiolarit FLV: uiolaret ceteri
+- **92** om. V, in marg. habent BEFL m. coaeua (92—94 in marg. m. aequali G), post 96 ponunt MN
+- **93** haec F | contra] dixit BGV (E m. 2) | tristis (e m. 1 supra i alt.) E: tristes ceteri | querelas 0
+- **96** leues libri, praeter E (in quo tamen -es corr. m. 1) et L
+- **98** tandēq; E | coniux libri praeter E (item u. 100)
+- **100** dicor tua coniunx E
+- **103** tu Wernsdorfius: ita 0
+- **105** conuitia EG
+- **106** seposito (se in ras) L | Ignipotente Higtius: omnipotente 0
+- **107** et 109 in 0 inter se locum mutare iussit L. Muellerus
+- **107** demittit E | ab aula uulgo: olimpo E, et L qui m. 1 corr. in olimpi, quod habent ceteri (holimpi B, olympi V a m. 2 add.); totum u. interpolatum habet Schenkelius
+- **II** Lib. mg. rtihr. E Explicit lib. I Incipit lib. II fere BFNV, om. GM, spatium in L
+- **111** cęlo — toto E toto — mundo († celo suprascr. m. 2) L toto — celo BV
+- **112** requiem — tenebant E

@@ -1,0 +1,30 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 879 | 884 | Judex, et litem discernit fronte severa. |  |
+| 880 | 885 | Parte alia castae resonant Paeana puellae , | 885 |
+| 881 | 886 | Dantque choros molles: haec dextra tympana pulsat, |  |
+| 882 | 887 | Illa lyrae graciles extenso pollice chordas |  |
+| 883 | 888 | Percurrit , septemque modos modulatur avenis. |  |
+| 884 | 889 | Carmina componunt mundi resonantia motum : |  |
+| 885 | 890 | Rura colunt alii, sulcant gravia arva juvenci, | 890 |
+| 886 | 891 | Maturasque metit robustus messor aristas, |  |
+| 887 | 892 | Et gaudet pressis immundus vinitor uvis. |  |
+| 888 | 893 | Tondent prata greges , pendent in rupe capellae. |  |
+| 889 | 894 | Hic intermedius stabat Mars aureus armis, |  |
+| 890 | 895 | Diva potens Atropos circa, reliquaeque sedebant | 895 |
+| 891 | 896 | Sanguineis moestae Clotho Lachesisque capillis. |  |
+
+### Notes
+
+- **884 (LL 879)** Et lites H. et G. 1. Pro fronte serena, quod in omnibus meis est, cl. Dorpius, p. 129, mavult severa, quod in cod. Leidensi legitur, et de judicibus usitatissimum est.
+- **885 (LL 880)** Resonant castae G. 1 et 2.
+- **886 (LL 881)** Et tympana dextera pulsat, G. 1: et dextra tympana G. 2: sed praeferenda lectio vulgata haec dextra, propter sequentia.
+- **887 (LL 882)** Extento pollice G. 1.
+- **888 (LL 883)** Septemque modis exhibent edd. sed modos tres mei Mspti, quod jam sine codicibus vidit Barthius, p. 2809, et in cod. Leidensi etiam se invenisse scribit Burmannus, Anthol. Lat. t. I, p. 51.
+- **889 (LL 884)** Motus G. 2 et A. Tangit Veterum opinionem de siderum harmonia, de qua egimus ad principium carminis Licentii ad August.
+- **890 (LL 885)** Versant gravia arva H.
+- **892 (LL 887)** Sic gaudet pressis invidus vinitor A. vitiose.
+- **893 (LL 888)** Pendent in rupe capellae. Cl. Dorpius, p. 130, praefert de rupe, quod in cod. Leidensi legit, et ex Virg. Ecl. I, 77, probat: « Non ego vos posthac viridi projectus in antro Dumosa pendere procul de rupe videbo ».
+- **894 (LL 889)** Hi tres versus valde interpolati mutatique in quatuor meis codicibus sunt, quorum variationes vix meliores textu vulgato deprehendo, nec omnes sine taedio referre possum: delectum tamen habebo. Guelf. 1 hic scribit mediis stabat: et G. 2 hunc versum absurde subjicit: « Quem circa Divi reliqui circumque sedebant ». De ipsa imagine his versibus exposita vid. Excursus tertius ad hujus carminis calcem.
+- **895 (LL 890)** Diva potens Atropos. Hunc versum ex Guelf. 1, quia comptior aptiorque aliis videbatur, retuli. Editi enim legunt Atropos hunc circum stabat, reliquaeque sorores. Helmst. Hunc Atropos circum Divae reliquaeque sedebant. Et G. 2 hunc versum ineptum subjicit: Postquam Diva potens reliquae circumque sedebant.
+- **896 (LL 891)** Sanguineis maestae. Adlusisse

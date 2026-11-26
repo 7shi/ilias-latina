@@ -1,0 +1,34 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 128 | 127 | Et petere Iliacos instructo milite campos ». |  |
+| 129 | 128 | Dixit et has repetit, per quas modo venerat, auras. |  |
+| 130 | 129 | Interea lucem terris dedit ignea lampas ; |  |
+| 131 | 130 | Convocat attonitus jussis Pelopeius heros | 130 |
+| 132 | 131 | In coetum proceres, remque omnibus ordine pandit |  |
+| 133 | 132 | Cuncti promittunt socias in praelia vires , |  |
+| 134 | 133 | Hortanturque ducem : quorum rex fortia dictis |  |
+| 135 | 134 | Pectora collaudat , grates agit omnibus aequas. |  |
+| 136 | 135 | Hic tum Thersites, quo non deformior alter | 135 |
+| 137 | 136 | Venerat ad Trojam , linguaque protervior alter, |  |
+| 138 | 137 | Bella gerenda negat, patriasque hortatur ad oras |  |
+| 139 | 138 | Vertere iter : quem consiliis illustris Ulysses |  |
+| 140 | 139 | Correptum dictis sceptro percussit eburno. |  |
+| 141 | 140 | Tunc vero ardescit conceptis litibus ira; | 140 |
+| 142 | 141 | Vix telis caruere manus, ad sidera clamor |  |
+| 143 | 142 | Tollitur, et cunctos pugnandi corripit ardor. |  |
+| 144 | 143 | Tandem solertis prudentia Nestoris aevo |  |
+
+### Notes
+
+- **(cont.)** 13, vs. 14: « Miles et armiferas aptat ad arma manus ».
+- **127 (LL 128)** Et petere Iliacos. Repetit hunc versum auctor infra v. 159, quod saepius facit ille Homeri ipsius, quem contrahit, exemplo.
+- **128 (LL 129)** Repetit, per quas descenderat, auras. Sic impressi; at rectius G. 1 et 2 per quas modo venerat, auras: atque haec manifesta est imitatio Ovidii, qui de Iride a Somno revertente, Met. XI, 632: « remeat, per quos modo venerat, arcus ».
+- **130 (LL 131)** Attonitus jussis. A. et L. attonitos.
+- **131 (LL 132)** Remque omnibus ordine pandit. Virg. Aen. III, 179.
+- **135 (LL 136)** Hinc tum A. quo nec deformior G. 1.
+- **136 (LL 137)** Venerat. Hic versus deest in Annabergensi.
+- **137 (LL 138)** Patrias hortatur vulgatae: patriasque G. 2. Dussenius, pag. 18, mavult ad arces legere, et provocat ad vers. 66, ubi tamen scriptos meliores habere oras notavimus.
+- **138 (LL 139)** Consiliis illustris Ulysses. Laudat hoc Barthius l. c. p. 2754, et pulchre non unum Homeri epitheton exprimere ait, quale est πολύμητις et πολυμήχανος, δῖος.
+- **140 (LL 141)** Tum vero G. 1. — Ardescit ira; sequitur Virgilium, Aen. IX, 66: « Ignescunt irae, duris dolor ossibus haeret ».
+- **142 (LL 143)** Pugnandi corripit ardor. G. 2 suscipit ardor; unde forte efficias suscitat, quo utitur Virg. Aen. V, 454: « Acrior ad pugnam redit, ac vim suscitat ira ».
+- **143 (LL 144)** Tandem solertis. G. 1 solerti. — Prudentia Nestoris aevo, i. e. Nestor aevo et experientia prudens. Per abstracta saepe solet Noster heroas

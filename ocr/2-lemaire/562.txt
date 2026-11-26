@@ -1,0 +1,27 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 410 | 410 | Eminet, et prodit scapulis pars altera fossis. | 410 |
+| 411 | 411 | Hunc ubi fundentem calidum de pectore flumen, |  |
+| 412 | 412 | Versantemque oculos, animamque per ora vomentem |  |
+| 413 | 413 | Conspexit frater, stricto celer advolat ense , |  |
+| 414 | 414 | Germanique cupit fatorum exsistere vindex. |  |
+| 415 | 415 | Sed neque vim saevi , nec fortia sustinet arma | 415 |
+| 416 | 416 | Tydidae , contraque tamen defendere tentat. |  |
+| 417 | 417 | Ut volucris , derepta sui quum corpora nati |  |
+| 418 | 418 | Accipitrem laniare videt, nec tendere contra, |  |
+| 419 | 419 | Auxilium nec ferre suo valet anxia nato, |  |
+| 420 | 420 | Quodque potest , levibus plangit sua pectora pennis ; | 420 |
+| 421 | 421 | Sic hostem Idaeus germani caede superbum |  |
+| 422 | 422 | Spectat atrox, miseroque nequit succurrere fratri. |  |
+
+### Notes
+
+- **410** Eminet, et prodit, etc. Sic Ovid. Metam. IX, 127: « terga sagitta Trajicit: exstabat ferrum de pectore aduncum »; et lib. V, 138: « Torquet in hunc hastam, media quae nare recepta Cervice exacta est, in partesque eminet ambas ». Hoc sensu emissum telum quod per alterum latus exit, dicitur a Gratio in Halieut. v. 62. — Vid. hujus op. t. I, part. 1, pag. 224. Ed.
+- **411** Calidum de pectore flumen. Virg. Aen. IX, 414: « Volvitur ille, vomens calidum de pectore flumen »; et lib. XI, 668: « Sanguinis ille vomens rivos cadit ».
+- **413** Stricto celer advolat. Helmst. celer extracto advolat.
+- **414** Cupit exsistere vindex. Haec phrasis Barthio barbarismum subolere videtur, Advers. LVIII, 14, et LIX, 1, p. 2770: et eodem modo verbo subsistere usos esse medii aevi scriptores, quodam loco Alboini presbyteri probat. Et sane languidum versum efficit ea dictio, qua prisci aevi poetae in universum abstinuisse videntur. Nec tamen propterea ad barbarismos referre velim, et fortan exsistere h. l. positum est pro exstare, eminere, conspicuum esse. De verbo subsistere certius est, id ad scholasticorum barbaram latinitatem pertinere. — Sed exsistere pro fieri vel esse videtur ab inferioris aetatis scriptoribus introductum. Nam sic Julius Exsuperantius: « Facile enim poterant exsistere proditores; quia egestas haud facile habetur sine damno ». Et Lactantius Plac. in Argum. Metam. Ovid. lib. VI, fab. 3: « Latona questa cum filiis, quod suarum injuriarum ultores non exsisterent ». Ed.
+- **415** Neque vim fortis nec fortia A. nec fortis sustinet G. 2.
+- **416** Quem tum contra defendere: sic videtur legere G. 2.
+- **417** Decepta sui H. et A. sic et G. 2, et simul defecta. Barthius, p. 2770, corrigit discerpta, adsentiente Dussenio, p. 20. Ego malui duce Helmst. derepta, nempe de nido matris.
+- **419** Anxia fato G. 2.
+- **420** Quodque potest levius G. 2.

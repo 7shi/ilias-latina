@@ -1,0 +1,39 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 684 | 684 | Cetera per campos sternunt sua corpora pubes |  |  |
+| 685 | 685 | Indulgentque mero curasque animosque resoluunt. | 685 |  |
+| 686 | 686 | Attoniti Danaum proceres discrimine tanto |  | VIIII |
+| 687 | 687 | Nec dapibus releuant animos nec corpora curant, |  |  |
+| 688 | 688 | Sed miseri sua fata gemunt. *tamen hoste repulso* |  |  |
+| 689 | 689 | Legatos mittunt dextramque hortantur Achillis, |  |  |
+| 690 | 690 | Ut ferat auxilium miseris. Thetideius heros | 690 |  |
+| 691 | 691 | Nec Danaum capit aure preces nec munera regis |  |  |
+| 692 | 692 | Ulla referre cupit; non illum redditus ignis |  |  |
+| 693 | 693 | Aut intacta suo Briseis corpore mouit: |  |  |
+| 694 | 694 | Irrita legati referunt responsa Pelasgis. |  |  |
+| 695 | 695 | [Et dapibus curant animos lenique sopore.] | 695 |  |
+| 696 | 696 | Ulterius tenebrae tarde labentibus astris |  | X |
+| 697 | 697 | Restabatque super tacitae pars tertia noctis, |  |  |
+| 698 | 698 | Cum Danaum iussu castris Aetolius heros |  |  |
+| 699 | 699 | Egreditur sociumque sibi delegit Ulixem, |  |  |
+| 700 | 700 | Qui secum tutae sublustri noctis in umbra | 700 |  |
+| 701 | 701 | Scrutetur studio, quae sit fiducia Troum |  |  |
+| 702 | 702 | Quidue agitent quantasue parent in praelia uires. |  |  |
+| 703 | 703 | Dumque iter horrendum loca per `non nota pauentes |  |  |
+
+### Apparatus
+
+- **684** sternit BG
+- **685** curasque Higtius: curas 0 (curāq; ita B unus) | animosq; m. 1 ex - moq; corr. E
+- **Lib. VIIII** librum VIIII hic incipiunt EL, om. ceteri
+- **688** miseri] maesti Kootenus | tamen hoste E mox hoste GMN atq; hoste B sic hoste V hosteque FL; inutilia coniecere; fortasse ortuque (uel Phoeboque) reducto
+- **690** Thetideius Dussenus: tetidius (at teciius m. 2 corr.) E at t(h)etideus fere ceteri (at theti = = us L attecius B at thidideius G at thedidis M); Nereius Kootenus at Thessalus L. Muellerus
+- **692** referre cupit codd., praeter E ferre accepit (corr. m. 2) et L ferre cepit (ref. capit B) | nec enim illum G
+- **693** malim Atque intacta
+- **695** inclusi (Hi pro Et Weytinghius)
+- **Lib. X** X Lib. E, Lib. VIIII BFV (om. ceteri)
+- **696** Alterius B Alterius noctis E m. 2; Altera transierat Wernsdorfius | tardis BELV (tard̃ F)
+- **699** Aggreditur E
+- **700** tutae scripsi: tacit(a)e 0 e u. 697 (tacito uulgo) | sublustre L sublustrę E sublustris B
+- **702** parent] habeant E
+- **703** Cumq; EL | per non nota scripsi: per notata 0 (noctata L nocturna B, E m. 2 secreta G -dumq; loca per nota V)

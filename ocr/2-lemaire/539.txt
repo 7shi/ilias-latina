@@ -1,0 +1,28 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 154 | 153 | Adsensere omnes, laudatur Nestoris aetas: |  |
+| 155 | 154 | Conciliumque simul dimittitur; arma parari |  |
+| 156 | 155 | Dux jubet, atque animos aptari et pectora pugnae. | 155 |
+| 157 | 156 | Postera lux tacitas ut primum depulit umbras , |  |
+| 158 | 157 | Et nitidum Titan radiis caput extulit undis, |  |
+| 159 | 158 | Protinus armari socios jubet acer Atrides, |  |
+| 160 | 159 | Et petere Iliacos instructo milite campos. |  |
+| 161 | 160 | Vos mihi nunc, Musae, quid enim non ordine nostis? | 160 |
+| 162 | 161 | Nomina clara ducum clarosque referte parentes, |  |
+| 163 | 162 | Et dulces patrias : nam sunt haec munera vestra. |  |
+| 164 | 163 | Dicamus, quot quisque rates ad Pergama duxit, |  |
+| 165 | 164 | Et coeptum peragamus opus, sitque auctor Apollo, |  |
+| 166 | 165 | Adspiretque libens operi per singula nostro. | 165 |
+| 167 | 166 | Peneleus princeps, et bello Leitus acer. |  |
+
+### Notes
+
+- **(cont.)** decimo demum anno nobis praedictus et constitutus labor est, quo Ilion capiamus. Fere tamen malim legere In decimum annum usque labor, i. e. laborandum nobis est. Vult enim in eum annum retardatum iri bellum, donec Ilion capiatur. Sic loqui solet Virgilius, ut Aen. IX, 155, « decimum quos distulit Hector in annum »; et XI, 289: « Hectoris Aeneaeque manu victoria Graium Haesit, et in decimum vestigia rettulit annum ».
+- **153 (LL 154)** Nestoris aetas, i. e. senilis prudentia, vel Nestor senex.
+- **155 (LL 156)** Rex jubet G. 2; idem aptare. Virg. Aen. X, 258: « sociis edicit, signa sequantur, Atque animos aptent armis: pugnaeque parent se ».
+- **156 (LL 157)** Tacitas ubi primum G. 2.
+- **157 (LL 158)** Et nitidus Titan radiis patefecerat orbem. Sic legunt edd. cum cod. A. qualis versus jam adfuit 49. Praetuli autem, quem MS. G. 1 et 2 offerunt: « Et nitidum Titan radiis caput extulit undis ».
+- **159 (LL 160)** Et petere. Repetitur versus 127. In G. 2 abest hic, et ponitur post 167, absurde.
+- **160 (LL 161)** Quid enim non ordine nostis? Similiter Maro, Aen. VII, 645, et IX, 529, « Et meministis enim, Divae, et memorare potestis ».
+- **165 (LL 166)** Adspiretque libens operi. Virg. Aen. IX, 525: « Vos, o Calliope, precor, adspirate canenti ». Ovid. Met. I, 3: « Di coeptis ... adspirate meis ». — Caeterum fere solennis omnibus ab Homero poetis epicis haec exercituum enumeratio. Adeundus inprimis illius felix imitator et aemulus, Virg. Aen. VII, 641; et inter recentiores, Torquato Tasso, Gerus. lib. c. I, st. 36. Ed.
+- **166 (LL 167)** Peneleus princeps, bello Laertius acer: sic exhibent vulgatae. Sed G. 1 et bello Lertius acer, ex quo legendum est Leitus acer, quia ab Homero Boeotiae versu 1 Πηνέλεως καὶ Λήϊτος junguntur. Ex hoc nomine librarii notiorem Laertium, i. e. Ulyssem perperam fecerunt.

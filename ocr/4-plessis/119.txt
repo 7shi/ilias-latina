@@ -1,0 +1,34 @@
+Book heading: X.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 696 | Ulterius tenebrae tarde labentibus astris [696] |  |
+| 697 | Restabatque super tacitae pars tertia noctis, |  |
+| 698 | Cum Danaum jussu castris Aetolius heros |  |
+| 699 | Egreditur sociumque sibi delegit Ulixem, |  |
+| 700 | Qui secum tacitae sublustri noctis in umbra | 700 |
+| 701 | Scrutetur studio, quae sit fiducia Troum |  |
+| 702 | Quidve agitent quantasve parent in proelia vires. |  |
+| 703 | Dumque iter horrendum loca per non tuta paventes |  |
+| 704 | Carpebant, venit ecce Dolon, quem Troia pubes |  |
+| 705 | Miserat, ut Danaum sollerti pectore vires | 705 |
+| 706 | Perspiceret sensusque ducum plebisque referret. |  |
+
+### Codices
+
+- **(cont.)** Lib. X E Lib. IX F V B omis. cet.
+- **696** Alterius Y S B E m 2 tenebrae] noctis E m2 || tardis ELBVYS (F?).
+- **698** Tum Y Cum iussu danaum S.
+- **699** Aggreditur E.
+- **700** sublustre L sublustre E sublustris B.
+- **702** Quid uel agunt Y || quantasue habeant E quantasque parant S.
+- **703** Cumque E L || non tuta] notata E F B M X noctata L nocturna E m2 A Y S B nota V secreta G.
+- **705** solerter L.
+- **706** Prospiceret M X A Conspiceret Y Aspiceret B (et S qui hunc versum supraponit post 702).
+
+### Notes
+
+- **696** Altera transierat Wernsdorf.
+- **697** super tacitae] malim soporiferae.
+- **700** tutae Baehrens.
+- **703** non tuta ego non nota Baehrens montana veter. edit. secreta Wernsdorf nocturna Kooten in not., Mueller.

@@ -1,0 +1,20 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 289 | 289 | Seque gradu celeri recipit, longeque frementem |  |
+| 290 | 290 | Hastam deinde jacit, quam devitavit Atrides, | 290 |
+| 291 | 291 | Inque vicem misso fixisset pectora telo |  |
+| 292 | 292 | Praedonis Phrygii, nisi vastum ferrea corpus |  |
+| 293 | 293 | Texisset lorica viri septemplice tergo. |  |
+| 294 | 294 | Insequitur juxta clamor, {{tum}} adversus uterque |  |
+| 295 | 295 | Constitit, et galea galeam terit, et pede plantam | 295 |
+
+### Notes
+
+- **(cont.)** Illud te rapuit regem non capio. In Homero auctore est, victorem omnia habiturum. Legam quae me Mox rapiet regem, quae ultro me rapiet in complexus suos, ut tu eam rapuisti. Tamen verius est, aliud quid latere, nec Homero stricte adhaeret semper hic scriptor, nec in eo quidquam tale; sed Jovem ipsum pugnam seu duellum iniens adloquitur Menelaus. Barth. Advers. LIX, 1. Et ego acumen, quod his verbis inesse debet, non intelligo: nec Barthii conjectura satis placet. Fortasse melius, quae me Mox capiet regem.
+- **289** Frementem hastam, quae emissa sonum dat, aera diverberans. Virgilius stridentem dicere solet, ut Aen. IX, 418; X, 645, 776. Nescio tamen an hic potius trementem legendum sit, quod idem usurpavit, Aen. XII, 94.
+- **290** Quamquam devitat A. L. Secundum Homerum, Il. III, 360, Paris Atridae hastam, non Atrides Paridis, declinavit. Et plura hujus pugnae diverse narrat Noster.
+- **291** Fixisset corpora ferro G. 2.
+- **292** Praedonis Phrygii. Frequens praedonis convicium in adulteros et raptores puellarum, sigillatim in Paridem, propter raptum Helenae, ut apud Stat. Achill. I, 45, et in Aeneam, propter Laviniam, apud Virg. Aeneid. VII, 362: « Perfidus alta petens, abducta virgine, praedo »; et Aen. XI, 484, ubi « Phrygius praedo » audit. Pluto ob raptum Proserpinae sic dicitur apud Ovid. Met. V, 521; Fast. IV, 591. Pro ferrea corpus H. et G. 2 legunt ferrea pectus.
+- **293** Septemplice tergo, quae septem coriis inducta et munita erat. Alias septemplices clypei heroibus tribui solent. Virg. Aen. XII, 925; Ovid. Met. XIII, 2 et 347.
+- **294** Dum adversus G. 2. Anton. de Rooy, Spicileg. crit. pag. 97, pro adversus forte substitui posse arrectus existimat, e Virg. Aen. V, 426: « Constitit in digitos extemplo arrectus uterque ». Sed ipse nihil mutandum suadet. Et sane arrectus caestu pugnantibus convenit, ut apud Maronem; non ferro invadentibus, ut hic. Sic apud Statium, Theb. I, 412: « tum vero erectus uterque Exsertare humeros, nudamque lacessere pugnam ».
+- **295** Constitit, et galea galeam ferit. Cl. Bondamius l. c. pag. 153 putat auctoris haec scribentis animo obversata esse haec Ovidiana, Met. IX, 43: « eratque Cum pede pes junctus: totoque ego pectore pronus, Et digitos digitis, et frontem fronte premebam ». Et sane hic, ut in aliis locis, apparet captata ab auctore occasio imitandi Ovidii, quum ipsa Homeri narratio talia non suggesserit.

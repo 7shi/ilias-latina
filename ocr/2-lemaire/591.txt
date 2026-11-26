@@ -1,0 +1,27 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 763 | 766 | Restantes sternunt Graios, valloque catervas |  |
+| 764 | 767 | Deturbant, alii scalas in moenia ponunt, |  |
+| 765 | 768 | Et jaciunt ignes : praebet victoria vires. |  |
+| 766 | 769 | De muris pugnant Danai, turresque per altas |  |
+| 767 | 770 | Saxa volant; subeunt acta testudine Troes, | 770 |
+| 768 | 771 | Ascenduntque aditus , et totis viribus instant. |  |
+| 769 | 772 | Turbati fugiunt linquentes castra Pelasgi, |  |
+| 770 | 773 | Et scandunt puppes; urget Trojana juventus , |  |
+| 771 | 774 | Telaque crebra jacit: resonat clamoribus aether. |  |
+| 772 | 775 | XIII. Neptunus vires Danais animumque ministrat : | 775 |
+| 773 | 776 | Pugna ingens oritur; furit istinc hostis et illinc, |  |
+| 774 | 777 | Idomenei dextra cadit Asius; Hector atrocem |  |
+
+### Notes
+
+- **766 (LL 763)** Perstantes sternunt G. 2.
+- **767 (LL 764)** Disturbant edd. deturbant H. et G. 1: proturbant G. 2.
+- **768 (LL 765)** Geminat victoria vires, quod edd. habent, adfuit supra v. 494: hic malui cum H. et G. scribere praebet victoria vires.
+- **769 (LL 766)** Pro turres Helmst. puppesque perperam.
+- **770 (LL 767)** Facta testudine edd. cum MS H. et fracta testudine G. 2; sed acta testudine rectius, quod G. 1 exhibet, et per conjecturam vidit cel. Dorpius, p. 126. Nempe hoc etiam Virgiliana imitatio subjicit, Aen. II, 441: « obsessumque acta testudine limen »; et IX, 505, « Accelerant acta pariter testudine Volsci ».
+- **771 (LL 768)** Pro Ascendunt A. exhibet Absconduntque aditus, non male: et portas viribus instant, H. et portis viribus instant G. 1 et 2, quae fortasse verior lectio, quod auctor viribus ponere simpliciter et sine adjectivo solet. Vid. vs. 512.
+- **772 (LL 769)** Fugiunt linquentes castra A. — Haec lectio verior esse videtur, quam fugiunt omnes in castra, quod habet Wernsdorf. et confirmatur a sequentibus; ideo hanc in textum recepi. Ed.
+- **773 (LL 770)** Urget Trojana, quod H. et G. 1 tenent, praetuli vulgato instat, quod modo adfuit.
+- **776 (LL 773)** Istic hostis et illic G. 1.
+- **777 (LL 774)** Idomenei dextra: sic posui e G. 1 et 2, pro eo quod vulgatae habent, Dextraque Idomenei. Pro cadit Asius G. 1 scribit cadit Iffirus, in quo monstro vocabuli nescio, an forte Imbrius lateat, quem primum in hoc conflictu a Teucro occisum narrat Homerus, Iliad. XIII, 171, atque adeo pro Idomenei nomine Teucer exstiterit in antiquis exemplaribus hoc modo: Jam Teucri dextra cadit Imbrius. Certe, qui hic prior Asius, et ante Amphimachum ab Hectore occisum, nominatur, eum Homerus multo post Amphimachum dicit interfectum, Iliad. XIII, 384. Neque vero Idomenei facinus in hac acie reticet Noster, et proxime Alcathoum, Anchisae generum, ab eo occisum memorat, quae caedes memorabilior fuit, quam ista Asii. Unde vix dubito, versum hunc, uti conjeci,

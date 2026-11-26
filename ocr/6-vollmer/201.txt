@@ -1,0 +1,36 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 844 |  | [deflens Aeacides tristi de caede sodalis] |  |
+| 845 | Σ 23 | unguibus ora secat comptosque in pulvere crines | 845 |
+| 846 |  | deformat: scindit † firmas de pectore vestes |  |
+| 847 | 317 | et super extincti prostratus membra sodalis |  |
+| 848 |  | crudeles fundit questus atque oscula figit. |  |
+| 849 |  | mox ubi depositi gemitus lacrimaeque quierunt, |  |
+| 850 | — | 'non impune mei laetabere caede sodalis, | 850 |
+| 851 | — | Hector' ait, 'magnoque meo, violente, dolori |  |
+| 852 | — | persolves poenas atque istis, victor, in armis, |  |
+| 853 | — | in quibus exultas, fuso moriere cruore.' |  |
+| 854 | — | post haec accensus furiis decurrit ad aequor |  |
+| 855 | — | fortiaque arma Thetin supplex rogat: illa relictis | 855 |
+| 856 | 148. 369 | fluctibus auxilium Vulcani protinus orat. |  |
+| 857 | 468 | excitat Aetnaeos calidis fornacibus ignes |  |
+| 858 |  | Mulciber et validis fulvum domat ictibus aurum. |  |
+| 859 | Τ 3 | mox effecta refert divinis artibus arma, |  |
+| 860 |  | evolat et Thetis. . . . . . . . . . . . . | 860 |
+
+### Apparatus
+
+- **(cont.)** ELMNRP²W²G²αβδφ, -mas PW¹, -mis CFV, -mas an -mis G¹ | materno Ω, -na W¹ ut vid. | nectit Ω, et n. CF, tersit G; an vestit ut membra sint Patrocli? v. cum 844 damnavit Higt
+- **844** Deflens Ω, Flens R | eacides Ω, -de L | tristis PWBCEFG, tristi LMNRVφλ, iusti αβδ
+- **845** com(p)tosque (que om. MVλ) in Ω, cultosque in Floril. Phillipp., captosque in αβδφ; cf. Verg. Aen. 12, 99 | scindit (-ens φ) firmas de Ω, scindit frn̄as (sine de) M, scinditque suas de βδ ex v. 1018; an maternas?
+- **848/49** sic dat E¹: Crudeles fundit questus lacrimeq. quierunt; explevit E³
+- **848** questus Ωφλ, fletus αβδ
+- **849** depositi Ω, -te LB¹, -suit CF¹, depulsi G | gemitus MNB³ (cf. v. 30), questus Ω | post 849 exhibet λ: Tristis ait iam iamque meo cruciabere ferro
+- **850** sodalis Ω, -li L
+- **851** magnoque Ω, -asque MNφ | dolori CFG¹ (N¹?) VE³L²αβδ, -re Ω
+- **852** Persolues Ω, -as N¹λ, ens L | uictor Ω; hyperbaton virgulis indicavi
+- **854** decurrit Ω, decedit B¹
+- **855** thetin PW¹E, -im RW², -ī BGMN, -is (s del. F) CFLV | illa Ω, ille P¹(W¹)F¹α
+- **858** Mulciber Bαβδ, -fer Ω | ualidis Ω, cal- E | ictibus van Kooten, ignibus Ω
+- **859** refert Ω, ferens W²B³E²
+- **860** Euolat (Adu- G) et thetis PW¹CFGMN¹V, Eu. et thetidi (thedi L) (E¹ n. l.) LRN², Eu. (Deu- φv) inde thetis E²φv, Eu. ad thetin E³, Euolat ergo thetis gauisa in (ni ss. B³) tentibus armis Obtulit et nato B; lacunam indicavi

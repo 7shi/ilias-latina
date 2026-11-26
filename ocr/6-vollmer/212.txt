@@ -1,0 +1,39 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 1038 | — | sed funus crudele meum: miserere parentis |  |
+| 1039 | — | et pater esse meo mitis de corpore disce. |  |
+| 1040 | — | Hectoris interitu vicisti Dardana regna, | 1040 |
+| 1041 | — | vicisti Priamum: sortis reminiscere victor |  |
+| 1042 | — | humanae variosque ducum tu respice casus'. |  |
+| 1043 | Ω 515 | his tandem precibus grandaevum motus Achilles |  |
+| 1044 |  | allevat a terra corpusque exsangue parenti |  |
+| 1045 |  | reddidit Hectoreum. post haec sua dona reportat | 1045 |
+| 1046 | 690 | in patriam Priamus tristesque ex more suorum |  |
+| 1047 | 777 | apparat exequias supremaque funera ducit. |  |
+| 1048 | 784 | tum pyra construitur, qua bis sex corpora Graium |  |
+| 1049 | — | quadrupedesque adduntur equi currusque tubaeque |  |
+| 1050 | — | cumque cavis galeis clipeique Argivaque tela. | 1050 |
+| 1051 | 787 | haec super ingenti gemitu componitur Hector: |  |
+| 1052 | — | stant circum Iliades matres manibusque decoros |  |
+| 1053 | — | abrumpunt crines laniataque pectora plangunt: |  |
+| 1054 | — | illo namque rogo natorum funera cernunt. |  |
+
+### Testimonia
+
+- **1048/50** ob rem affert Lactant. ad Stati Theb. 6, 121 (1 = Monac. 19482, 2 = Paris. 8063, 3 = Paris. 8064, 4 = Paris. 10317, 5 = Paris. 13046, 6 = Bamberg M IV 11, 7 = Monac. 6396)
+
+### Apparatus
+
+- **1038** meum Ω, mei G, peto Helmstad. Voss. | miserere (-are C) Ω, miseriq; M, mīs N
+- **1039** corpore Ω, pectore N, funere λ, vulnere L. Müller
+- **1043** precibus grandaevum motus van Dorp, precibus motus (pr. mores L, motus prec. MN) grand(a)euus Ω
+- **1044** parenti Ω, -tis L
+- **1045** Reddidit hectoreum Ω, Hęc reddit toreum C¹F | dona i. corpus Hectoris
+- **1046** In patriam (-ia L) Ω, It p. Barth, In p. it L. Müller | more Ω, morte PF¹
+- **1047** Apparat PW, Comp. cett. | supremaque Ω, extremaque PW
+- **1048** Tum Ω, Sum L, Tunc Lact. codd. 2. 3. 6, Nunc 1 | qua APWCFMVN²αβδφλ, quã G, quę E, quo LN¹ et Lact. codd.
+- **1049—1051** om. G¹
+- **1049** Quadrupedesque αβδφ et Lact. codd., Quadrupedes (om. que) Ωλ, Consequitur E | adduntur Ω et Lact. codd., traduntur E, aduitur L
+- **1050** Cumque cauis galeis clipeis (clipeique Jahnke) Lact. codd., Et clipei galeaeque cau(a)e (que add. CFV; leues Helmstad. et αβδ) Ω αβδφλ | argiuaque Ω, argutaque PWλ, robustaque Helmstad.
+- **1051** H(a)ec Ω, Et MN, Hac C¹ ut vid.
+- **1053** Abrumpunt (Ab- in ras. W¹) Ω, Arr- V, Aptũ purit L, Arripiunt αβδ | pectora AWEGLMNVλ, corpora PCFαβδ | plangunt Ω, plaudunt GV, tundunt λ; cf. ad v. 420

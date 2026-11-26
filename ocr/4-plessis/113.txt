@@ -1,0 +1,38 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 627 | « Absistamus » ait, « nam vis communis utrique »; | [627] |
+| 628 | Et prior Ajacem fulgenti munerat ense |  |
+| 629 | Inque vicem, quo se bellator cinxerat Ajax, |  |
+| 630 | Accipit insignem vario caelamine balteum. | 630 |
+| 631 | Post haec extemplo Danaum Troumque catervae |  |
+| 632 | Discedunt, caelumque tegit nox atra tenebris. |  |
+| 633 | Implentur dapibus largis Bacchique liquore |  |
+| 634 | Atque avidi placido tradunt sua corpora somno. |  |
+| 635 | Postera cum primum stellas Aurora fugarat, | 635 |
+| 636 | In coetum venere Phryges; tum maximus Hector |  |
+| 637 | Cum sociis memorans hesternae funera caedis |  |
+| 638 | Suadet ut invictis Helene reddatur Achivis |  |
+| 639 | Praedaque quae duros Menelai mulceat ignes. |  |
+| 640 | Idque placet cunctis. Tum saevo missus Atridae | 640 |
+| 641 | Pertulit Idaeus Troum mandata, neque ille |  |
+| 642 | Aut animum praedae aut dictis accommodat aures, |  |
+
+### Codices
+
+- **627** nam vis] sanguis omnes || utrique est MN.
+- **628** At AI Et ceteri || fulgenti] falcato (aurato. i. deaurato) E deaurato V aurato ceteri.
+- **630** miro E.
+- **631** hoc F et L hec ceteri (omis. G Postq; e B) || graium troumque R troum graiumque S troum danaumque ceteri.
+- **635-645** desunt in I.
+- **636** martius A.
+- **637** eternae MN externae R.
+- **638** Suasit E m 2 || elena, helena omnes.
+- **640** tunc — atridi R.
+- **642** aut dictis commodat R dictisue accommodat A uel dictis accommodat Y.
+
+### Notes
+
+- **627** nam vis Baehrens virtus Mueller — utrique est vulgo.
+- **628** fulgenti conjeci (e falcato in Erfurtano codice; aurato glossam esse ad fulgenti additam suspicor) falcato Mueller (Cf. Ovid. Met. I, 717) deaurato Baehrens. — Ajacemque prior aurato Wernsdorf, Kooten.
+- **631** Post haec restituit Baehrens posthac vulgo — Danaum Troumque scripsi Troum Danaumque ceteri.
+- **642** Aut animum precibus nec dictis porrigit aures veter. edit. (precibus ex prede, prece et porrigit e deterior. codd.) Aut animum praedae, dictis aut commodat aures Kooten in notis, quod non displicet.

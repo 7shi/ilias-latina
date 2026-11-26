@@ -1,0 +1,47 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 901 | 901 | Augustumque genus claris submitteret astris, |  |  |
+| 902 | 902 | Non carae gentis nobis mansisset origo. |  |  |
+| 903 | 903 | Inde agit Aeacides infesta cuspide Teucros |  |  |
+| 904 | 904 | Ingentemque modum prosternit caede uirorum, |  |  |
+| 905 | 905 | Sanguinis Hectorei sitiens; at Dardana pubes | 905 |  |
+| 906 | 906 | Confugit ad Xanthi rapidos perterrita fluctus |  |  |
+| 907 | 907 | Auxiliumque petit diuini fluminis; ille |  |  |
+| 908 | 908 | Instat et in mediis bellatur gurgitis undis. |  |  |
+| 909 | 909 | Ira dabat uires; stringuntur sanguine ripae |  |  |
+| 910 | 910 | Sparsaque per totos uoluuntur corpora fluctus. | 910 |  |
+| 911 | 911 | At Uenus et Phrygiae gentis tutator Apollo |  | XX |
+| 912 | 912 | Cogunt in Danaos Xanthi consurgere fluctus, |  |  |
+| 913 | 913 | Ut fera terribili miscentem praelia dextra |  |  |
+| 914 | 914 | Obruat Aeaciden: qui protinus undique totis |  |  |
+| 915 | 915 | Expatiatur aquis et uasto gurgite praeceps | 915 |  |
+| 916 | 916 | Uoluitur atque uirum torrentibus inpedit undis |  |  |
+| 917 | 917 | Praetardatque gradus; ille omni corpore saeuas |  |  |
+| 918 | 918 | Contra pugnat aquas aduersaque flumina rumpit |  |  |
+| 919 | 919 | Et modo disiectos umeris modo pectore uasto |  |  |
+| 920 | 920 | Propellit fluctus. quem longe prouida Iuno | 920 |  |
+| 921 | 921 | Asseruit, rabidae qua cederet ictibus undae. |  |  |
+
+### Apparatus
+
+- **(cont.)** letus m. 1 in -gis letis corr. E; Latiis Bondamus | armis 0, corr. Barthius
+- **901** Angustumq; MN
+- **902** Hec (non m. 2 suprascr.) E T≡L | carae Kootenus: clarae 0 e u. priore
+- **post 902** E addit Ni se proriperet curruq; innisus abiret
+- **903** adit E
+- **904** que om. L
+- **905** sitiens] cedens L
+- **907** Effugit E
+- **908** A≡statq; et in (d in ras.) L | pugnatur FGV
+- **909** Era L | uires 0: cunctis (uires m. 1 suprascr.) E e glossa | tinguntur FGMN (E m. 2)
+- **910** uoluitur L | corpora] sanguine EV (pectora E m. 2) | campos MN
+- **XX** EL, XVIII F XIIII (sic) V, om. ceteri
+- **911** Et L
+- **914** Irruat MN
+- **915** Expatiatur ed. Fanensis: Expediatur 0 (Imped. FG, E m. 2) | et ς: set uel sed 0 (qui E, corr. m. 2)
+- **916** Soluitur E (corr. m. 2) G | torquentibus i. armis MN
+- **917** Predaratq; E, corr. m. 2
+- **918** auersaq; flumine L | rupit E
+- **919** disiectos N: disiectis L diectos (e m. 2 supra di) E deiectos ceteri
+- **920** quem (sic) longe nā prouida L
+- **921** Asseruit 0: Admonuit E Seruauit V | rabidae ego: rapidae 0 | qua L:

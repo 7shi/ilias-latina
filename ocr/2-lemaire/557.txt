@@ -1,0 +1,24 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 359 | 359 | Telorumque volat cunctis de partibus imber. |  |
+| 360 | 360 | Occidit Antilochi rigido demissus ad umbras | 360 |
+| 361 | 361 | Ense Thalysiades, optataque lumina linquit. |  |
+| 362 | 362 | Inde manu forti Graiorum terga prementem |  |
+| 363 | 363 | Occupat Anthemione satum Telamonius Ajax , |  |
+| 364 | 364 | Et praedurato transfigit pectora telo. |  |
+| 365 | 365 | Purpuream vomit ille animam cum sanguine mixtam, | 365 |
+| 366 | 366 | Ora rigat moriens : tunc maximus Antiphus hastam |  |
+| 367 | 367 | Viribus adversum, conatus corpore toto, |  |
+| 368 | 368 | Torquet in Ajacem, telumque erravit ab hoste, |  |
+
+### Notes
+
+- **359** Volat cunctis de partibus imber: sic G. 2, quod praetuli vulgatae volant ex cunctis partibus imbres. Virg. Aen. XII, 283: « it toto turbida caelo Tempestas telorum, ac ferreus ingruit imber ». — Reciproca metaphora pharetratos imbres seu nubes dixit Avianus, fab. XLI, v. 16. Conf. Nostri v. 746. Ed.
+- **360** In vulgatis est Antilochus rigido demersus in umbras. Cod. A. magnas demersus in umbras. Guelf. 2: Stygias dimissus ad umbras. Unde demissus edidi, quod Virgilianum est, Aen. II, 398. Caeterum Antilochus vitiosum sit necesse est, quia e Graecis Antilochus, et hoc loco de Trojanorum caede sermo est. Recte igitur censuit Bondamius, pag. 154 emendans: « Occidit Antilochi rigido demersus in umbra Ense Thalysiades »; nempe Echepolus, ex Homeri Iliad. IV, 458. Idque confirmat cod. H. qui scribit Ense Thalacides. G. 2 Chalestiades.
+- **361** Vulgatae habent Ense Calestiadis. Vid. not. praeced. Lumina mittit G. 2.
+- **363** Amphione satum habebant vulgati et scripti, quod Bondamius ex Il. IV, 473, correxit Anthemione satum.
+- **364** Transfigit pectora reposui ex Helmst. et G. 2, quum praesertim Homerus hoc dicat, IV, 480. Vulgatae autem cum A. dederunt transfixit corpora. De praedurato telo nihil Homerus, sed adlusit forte auctor ad illud Virgilianum, Aeneid. VII, 524: « Stipitibus duris agitur sudibusve praeustis ». Ovid. Met. XII, 299, « sude figit obusta ».
+- **365** Purpuream vomit, etc. Versus Virgil. Aen. IX, 349. — Et in Anth. Lat. Burm. t. I, p. 45, Epith. Incertae, v. 8: « Nunc animam quoque tu purpuream vomeres ». Ed.
+- **366** Barthius, Advers. LIX, 1, legendum censet Ora riget moriens, quod non placet.
+- **367** Viribus adversis legunt cod. A. et edd. L. et T. at Helmst. et G. 2 adversam; unde corrigo adversum, idque refero ad Ajacem. — Viribus autem pertinet ad maximus. Sic loquitur Ovid. Met. XII, 116: « hastam Misit in adversum Lycia de plebe Menoeten ». Pro conatus suspicor legendum connixus corpore toto e Virgilio, Aen. V, 642, et X, 127. Pectore et corpore simul ponit G. 2.
+- **368** Pro in Ajacem Helmstad. in Aeacidem.

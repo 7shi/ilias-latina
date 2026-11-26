@@ -1,0 +1,32 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 655 | 657 | Inde acies videt Iliacas, dextraqiie potenti |  |
+| 656 | 658 | Sustinet auratas aequato pondere lances, |  |
+| 657 | 659 | Fataque dura Phrygum , casusque expendit Achivum , |  |
+| 658 | 660 | Et Graium clades gravibus praeponderat armis. | 660 |
+| 659 | 661 | Interea Danaos ingenti concitus ira |  |
+| 660 | 662 | Priamides agit, et totis gravis imminet armis, |  |
+| 661 | 663 | Unum quippe decus Phrygiae : turbantur Achivi, |  |
+| 662 | 664 | Doricaque ingenti complentur castra tumultu. |  |
+| 663 | 665 | Hortatur socios muris inclusus Atrides, | 665 |
+| 664 | 666 | Languentesque animos juvenum in certamina firmat. |  |
+| 665 | 667 | Princeps Tydides ardentibus emicat armis, |  |
+| 666 | 668 | Per mediosque hostes immani turbine fertur. |  |
+| 667 | 669 | Hic illi occurrit fatis Agelaus iniquis |  |
+| 668 | 670 | Telum immane manu quatiens, quem maximus heros, | 670 |
+| 669 | 671 | Occupat , et duro medium transverberat ense. |  |
+| 670 | 672 | Hinc Phrygas Ajacis vastis protectus in armis |  |
+
+### Notes
+
+- **(cont.)** simul legendum videtur super, quemadmodum hoc supra, vs. 65, cum simul permutatum est. Ed.
+- **657 (LL 655)** Inde videns aciem Iliacam H. Tum videt acies Iliacas G. 2.
+- **659 (LL 657)** Fataque dira H.
+- **661 (LL 659)** Conditus ira G. 2 mendose.
+- **662 (LL 660)** Totis super eminet armis edd. legunt, inepte: rectius totis gravis imminet H. G. 1: et totis imminet G. 2.
+- **664 (LL 662)** Ingenti explentur A. et L.
+- **667 (LL 665)** Ardentibus armis, ut supra v. 394, flagrantia arma dixit. Ed.
+- **668 (LL 666)** Cum magno turbine H.
+- **669 (LL 667)** Hinc illi L. Nomen Aegaeus supposititium hic in omnibus scriptis et excusis legitur, ut supra v. 377 et 405. Monente cl. Bondamio l. c. p. 164, hoc loco ponendus est Agelaus Phradmonides, quem hasta per tergum et pectus a Diomede trajectum Homerus memorat, Iliad. VIII, 258.
+- **671 (LL 669)** Ac duro medium G. 1, et medium diro H. Pro ense hic dicendum erat hasta, secundum Homerum, atque id fortasse in alio codice invenitur. Nam et aliis locis Nostri, ensem et hastam commutata a librariis vidimus.
+- **672 (LL 670)** Libri excusi legunt Hinc Phrygias acies vastis protectus. In iis verbis nemo facile mendum animadverteret, nisi boni codices id indicarent. Sed Helmst. et G. 1 clare produnt Hinc Phryges Ajacis. Quod verum esse Homerus ostendit, qui tradit, Teucrum Ajacis scuto protectum multos Trojanos sagittis interfecisse, Iliad. VIII, vs. 266: Τεῦκρος δ᾽ εἴνατος ἦλθε, παλίντονα τόξα τιταίνων. Στῆ δ᾽ ἄρ᾽ ὑπ᾽ Αἴαντος σάκεϊ Τελαμωνιάδαο· et v. 272: ὁ δέ μιν σάκεϊ κρύπτασκε φαεινῷ. Putem τὸ Phryges codicis mutandum in Phrygas, et pro in armis forte melius ab armis.

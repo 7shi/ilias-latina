@@ -1,0 +1,41 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 390 | 390 | Agmina Tydides tumidumque increscere Martem, | 390 |  |
+| 391 | 391 | In medias acies, qua plurimus imminet hostis, |  |  |
+| 392 | 392 | Inruit et uersas prosternit caede phalanges: |  |  |
+| 393 | 393 | Huc illuc ensemque ferox hastamque coruscat. |  |  |
+| 394 | 394 | Bellica Pallas adest flagrantiaque ignibus arma |  |  |
+| 395 | 395 | Adiuuat atque animos iuueni uiresque ministrat. | 395 |  |
+| 396 | 396 | Atque boum ueluti uiso grege saeua leaena, |  |  |
+| 397 | 397 | Quam stimulat ieiuna fames, ruit agmina contra |  |  |
+| 398 | 398 | Et prostrata necat uesano corpora dente: |  |  |
+| 399 | 399 | Sic ruit in medios hostes Calydonius heros, |  |  |
+| 400 | 400 | Virginis armigerae monitis et numine tutus. | 400 |  |
+| 401 | 401 | Conuersi dant terga Phryges; fugientibus ille |  |  |
+| 402 | 402 | Instat et exstructos morientum calcat aceruos. |  |  |
+| 403 | 403 | Dumque furit sternitque uiros, uidet ecce Daretis |  |  |
+| 404 | 404 | Aduerso stantes fremibundus in agmine natos, |  |  |
+| 405 | 405 | Phegeaque Idaeumque simul; quem cuspide Phegeus | 405 |  |
+| 406 | 406 | Occupat ante graui, sed uulnera depulit umbo, |  |  |
+| 407 | 407 | Uitatumque solo ferrum stetit: haut mora, totis |  |  |
+| 408 | 408 | Ingentem torquet Tydides uiribus hastam |  |  |
+| 409 | 409 | Transadigitque uiri pectus; pars cuspidis ante |  |  |
+| 410 | 410 | Eminet, et prodit scapulis pars altera fossis. | 410 |  |
+
+### Apparatus
+
+- **390** titides ELM (ut saepius abhinc) | mortem E, corr. m. 2
+- **391** hotis MN
+- **393** ferox tunc ense (f. ense q N) coruscat et asta MN (enseq; f. astaque F ex corr. erasis uirgulis) | cruentat E m. 2
+- **394** fraglantiaq; (r supra l m. 2) E
+- **396** Atque scripsi: Ille 0 ( = = =lleboum N Elleborum M) Inde Kootenus
+- **397** furit Arntzenius
+- **400** tecmine tutus (suprascr. ł numine diue) F
+- **402** exstructos E extructos BV: constructos (ex m. 2 supra con) L instructos FMN
+- **403** furit 0: ferit ς | Daretis Bondamus: danitis 0 (-t = = N doanus E m. 2 add. doantis B, erasum in L)
+- **404** Aduersos F | fremibundus scripsi: furibundus 0 (e u. priore corruptum)
+- **405** Phegeaque Higtius: Pregeum BE Praege = = um L Pregneum V Pregneumq; F = = egeumq; N Egeumq; M | ideumq; (yd. E) codd. | Phegeus Schraderus et Higtius: pr(a)eceps 0
+- **406** graui E et (erasa supra i uirgula s indicanti) L: grauis ceteri
+- **407** Uibratumq; E m. 2 | stat E, corr. m. 2
+- **409** Transadigitq; L (B ita ut g erasa sit): Transadiitq; EFV Transaegitq; (e m. 2 in ras.) N Transegitq; M
+- **410** Inminet L = = minet (Im m. 2 supra ras.) E Imm. FV | prodiit E | fossos E, corr. m. 2

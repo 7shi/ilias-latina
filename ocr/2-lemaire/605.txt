@@ -1,0 +1,31 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 910 | 915 | Sparsaque per totos volvuntur corpora fiuctus. | 915 |
+| 911 | 916 | At Venus et Phrygiae gentis tutator Apollo |  |
+| 912 | 917 | Cogunt in Danaos Xanthi consurgere fluctus , |  |
+| 913 | 918 | Ut fera terribili miscentem praelia dextra |  |
+| 914 | 919 | Obruat Aeacidem, qui protinus undique totis |  |
+| 915 | 920 | Impediatur aquis : sed vasto gurgite praeceps | 920 |
+| 916 | 921 | Volvitur, atque virum torrentibus impedit undis, |  |
+| 917 | 922 | Praetardatque gradus : ille omni corpore saevas |  |
+| 918 | 923 | Contra pugnat aquas , adversaque flumina rumpit , |  |
+| 919 | 924 | Et modo disjectos humeris, modo pectore vasto |  |
+| 920 | 925 | Propellit fluctus, quem longe provida Juno | 925 |
+| 921 | 926 | Adseruit, rapidae ne cederet ictibus undae: |  |
+| 922 | 927 | Sanctaque pugnarunt inter se numina Divum. |  |
+| 923 | 928 | Rursus agit Phrygias ingenti caede catervas |  |
+| 924 | 929 | Horridus Aeacides, bellique ardore resumpto |  |
+| 925 | 930 | Funereas acies horrendaque praelia miscet. | 930 |
+| 926 | 931 | Non illum vis ulla tenet , non saeva fatigant |  |
+
+### Notes
+
+- **919 (LL 914)** Pro obruat Guelf. 2 ponit obpluat, quod verbum non iniquum huic loco esset, si scriptoris alius usu probaretur.
+- **920 (LL 915)** Impediatur aquis, sed vasto: sic vulgati plerique et scripti. Lips. modo habet Impeditur, et Helmst. Expediatur aquis et vasto, quae lectio alteri contraria latens vitium prodit. Lego: Impetuosus aquis, et vasto, etc. Caussas emendationis expono in Excursu IV ad calcem hujus carminis.
+- **921 (LL 916)** Solvitur atque G. 1.
+- **922 (LL 917)** Praetardatque gradus est scriptura trium codd. Retardatque habet A. Praetenditque vulgati, minus recte. Statius, Thebaid. II, 671: « Tardatique gradus ». At verbum praetardo abesse video a lexicis.
+- **924 (LL 919)** Excusi cum cod. A. habent disjectis humeris. Scripsi disjectos, quia tres scripti mei praeferunt dejectos.
+- **925 (LL 920)** Perpellit fluctus G. 2.
+- **926 (LL 921)** In vulgatis legitur Admonuit, rapidae quo cederet. Helmst. Adseruit, rapidae, supra scripto admonuit. Sed rectius G. 1 Adseruit, rapidae ne cederet, i. e. sustentavit, confirmavit. Imbribus, ignibus, fluctibus undae G. 2. Juvit autem Juno Achillem, quod Vulcanum ejus in auxilium excitavit, ut fluvii ripas campumque incenderet.
+- **927 (LL 922)** Sanctaque pugnarunt, pro quo G. 1 Sacraque. Hoc versu auctor sane nimium breviter attingit rixas et praelia, quibus Dii Deaeque depugnant super Trojanis, Mars cum Minerva, Neptunus cum Apolline, Juno cum Diana apud Homerum, Iliad. XXI, v. 385-515.
+- **931 (LL 926)** Vis ulla movet G. 2.

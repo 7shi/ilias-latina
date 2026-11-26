@@ -1,0 +1,43 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 961 | Χ | vibratum iaculum Vulcania torquet in arma. |  |
+| 962 |  | nec successus adest, nam duro inflectitur auro |  |
+| 963 |  | dissiluit\<que> mucro: gemuerunt agmina Troum. |  |
+| 964 | — | concurrunt iterum collatis fortiter armis |  |
+| 965 | — | inque vicem duros evitant comminus enses. | 965 |
+| 966 |  | nec sufferre valet ultra iam sorte suprema |  |
+| 967 |  | instantem Aeaciden defectis viribus Hector; |  |
+| 968 | 294 | dumque retro cedit fraternaque rebus in artis |  |
+| 969 |  | respicit auxilia et nullam videt esse salutem, |  |
+| 970 | — | sensit adesse dolos: quid agat? quae numina supplex | 970 |
+| 971 | — | invocet? et toto languescunt corpore vires |  |
+| 972 | — | auxiliumque negant; retinet vix dextera ferrum, |  |
+| 973 | — | nox oculos inimica tegit nec subvenit ullum |  |
+| 974 | — | defesso auxilium; pugnat moriturus et alto |  |
+| 975 |  | corde premit gemitus. instat Nereius heros | 975 |
+| 976 |  | turbatumque premit procul undique, tunc iacit hastam |  |
+| 977 | 327 | et medias rigida transfixit cuspide fauces. |  |
+| 978 | — | exultant Danai, Troes sua vulnera deflent. |  |
+| 979 |  | tunc sic amissis infelix viribus Hector |  |
+| 980 | 338 | 'en concede meos miseris genitoribus artus, | 980 |
+| 981 |  | quos pater infelix multo mercabitur auro: |  |
+| 982 |  | dona feres victor. Priami nunc filius orat |  |
+
+### Apparatus
+
+- **961** Vibratum Ω, Librauit E¹
+- **962** nam Ω, iam M
+- **963** Dissiliitq; E, Desiliitq; L¹ ut vid., Dis(s)iluit (om. que) Ω
+- **964** collatis Ω, collectis PW
+- **966** iam sorte (-ē N) suprema (hoc add. N²) MN, sortemque supremam PWCEFGLV Helmstad. αβδφλ
+- **967** Instantem (-emq; V Helmstad., Stantemque PW¹) eacidem (-en φ) Ω, Horruit instantem E | defectis Ω, -tus Burmann
+- **968** Dumque Ω, Dum W¹, Tunc P | in ar(c)tis Ω, in aptis M, in armis N¹, inanis CF
+- **969. 970** hic omiserunt PW¹, exhibent post 933 | et Ω, om. PW
+- **971** Inuocet Ω, -cat PW² | et Ω, in E
+- **974** Defesso Ω, Defenso W¹E¹L | alto F², altos Ω; cf. Verg. Aen. 10, 464
+- **975** premit Ω, petit male van Kooten
+- **976** tunc Ω, tum MNE²
+- **977** transfixit Ω, -git CF
+- **978** uulnera PW, funera CEFGLMNV Helmstad. | deflent Ω, plangunt MN², merent L
+- **979** Tunc PWCMN, Tum EFGV, Dum L | post 979 in marg. addit F²: Pugnanti fatur proprium miserabile corpus
+- **980** En (WGαβδ, Et PEL, At CF, Nunc M Helmstad., O N) concede Ω, Inquit cede V

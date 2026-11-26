@@ -1,0 +1,38 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 191 | Quos juxta Danaum murus comitatur Achilles, |  |
+| 192 | Cum quinquaginta materna per aequora vectus. |  |
+| 193 | Thessalici juvenes Phidippus et Antiphus ibant |  |
+| 194 | Altaque ter denis sulcarunt aequora proris. |  |
+| 195 | Et tribus ab Sume ratibus secat aequora Nireus, | 195 |
+| 196 | Tlepolemusque novem Rhodius, quos viribus acer |  |
+| 197 | Eumelus sequitur, minus una nave profectus |  |
+| 198 | Quam duxit Telamone satus Salaminius Ajax. |  |
+| 199 | At Prothous Magnes Tenthredone natus et una |  |
+| 200 | Euboeae longis Elephenor finibus ortus | 200 |
+| 201 | Dulichiusque Meges, animisque insignis et armis, |  |
+
+### Below the text
+
+v. 198 eiciendum Wernsdorf ccnset.
+
+### Codices
+
+- **191** danaum murus R graium nmrus (m ex corr.) L graium durus ceteri.
+- **194** pulsarunt omnes.
+- **195** At A || ab Sume] assumtis, assumptis omnes || Mreus] teucer omnes.
+- **196** Triptolemus ( — lomus), Striptolemus (— lomus) plerique Neptolemus [corr. in Triptolom. m 2) E.
+- **197** Eumelus L m 1 Eumenelus ceteri (Et Menelaus R) || prouectus omnes Baehrensiani.
+- **198** salaminius] telamonius A (E suprascr. m 2 salimius) thelamonius F Y.
+- **199** At Prothous] Astropus ( — phus) omnes || magno omnes || testoride IV (E m 2 suprascr.) thestorede V.
+- **200** longis] magnis omnes (e versu praecedenti : Magnes) || Euboea ae R Euboea ac E F M Euboea et M Euboee (e ult. ex corr.) a = L Eubous ac V.
+- **201** animoque A animis = (supra ras. qui q; m 2) E ani = = (m:s supra ras.; omis. que) L.
+
+### Notes
+
+- **191** Danaum Kooten restituit Grajum vulgo (Ovid. Met. XIII, 281). — murus] ductor veter. edit., Wernsdorf.
+- **193** Num Thessalides?
+- **194** sulcarunt vulgo.
+- **195** ab Sume Schenkl ex Syme Wernsdorf jam in notis proposuerat, Kooten probabat; idem olim in mentem venerat Suringario, neque Santenio displicebat; cf. Iliad. II, 671. — secuit freta Baehrens in not. — Nireus Bondam, Higt (Iliad. II, 671 sqq.)
+- **196** Tlepolemus Barth (cf. Iliad. II, 653).
+- **199** At Prothous Bondam (ibid. 756). — Magnes Schrader, Higt (ibid.). — longis ego ex magnis Bondam (Martius Euboicis Wakker).

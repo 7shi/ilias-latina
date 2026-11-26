@@ -1,0 +1,46 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 983 | — | te primum, dux ille ducum, quem Graecia solum |  |
+| 984 | — | pertimuit: si, nec precibus nec munere victus, |  |
+| 985 | — | nec lacrimis miseri nec clara gente moveris, | 985 |
+| 986 |  | afflicti miserere patris: moveat tua Peleus |  |
+| 987 |  | pectora pro Priamo, pro nostro pignore Pyrrhus.' |  |
+| 988 | Χ 344 | talia Priamides; quem contra durus Achilles |  |
+| 989 |  | 'quid mea supplicibus temptas inflectere dictis |  |
+| 990 |  | pectora, quem possem direptum more ferarum, | 990 |
+| 991 |  | si sineret natura, meis absumere malis? |  |
+| 992 |  | te vero tristesque ferae cunctaeque volucres |  |
+| 993 |  | diripient, avidique canes tua viscera pascent. |  |
+| 994 | — | haec ex te capient Patrocli gaudia manes, |  |
+| 995 | — | si capiunt umbrae.' dum talia magnus Achilles | 995 |
+| 996 | 361 | ore truci iactat, vitam miserabilis Hector |  |
+| 997 |  | reddidit. hunc animi nondum satiatus Achilles |  |
+| 998 | 396 | deligat ad currum pedibusque exsanguia membra |  |
+| 999 | — | ter circum muros victor trahit: altius ipsos |  |
+| 1000 | — | fert domini successus equos. tum maximus heros | 1000 |
+| 1001 |  | detulit ad Danaos foedatum pulvere corpus. |  |
+| 1002 | 405 | laetantur Danai, plangunt sua funera Troes |  |
+| 1003 |  | et pariter captos deflent cum funere muros. |  |
+
+### Apparatus
+
+- **983** primum Vollmer, priamus Ω | solum Ω, sola L
+- **984** Pertimuit (-nuit M) Ω, Pret- W | munere uictus PWCFG¹VE³, uulnere uicti ELMN Helmstad. G²
+- **985** om. PW¹
+- **986** moueat Ω, moneat PMN | peleus Ω, pelex PW¹
+- **987** pignore volgo, pectore PWL, corpore CEFGMNVαβδφλ
+- **988** quem contra MN, contra quem Ω
+- **990** direptum Ω, discerptum E¹
+- **991** meis Ω, meis te CFNV
+- **992** tristesque Ω, -emque CFVE³
+- **993** Diripient Ω, -ant CF | auidique (-deque W¹) Ω, -dosque van Dorp | pascent Ω, -ant E¹, -unt M; N n. l.
+- **994** H(a)ec ex te capient Ω, hec c. ex te M, Excapient hec te N
+- **995** capiunt Ω, sapiunt GW²
+- **996** iactat Ω, -ant E¹F¹
+- **997** Red(d)idit Ω, Reddit LV¹, Reddit et CF, Perdidit N¹ | animi (-mis PW) Ω, -mo GN²
+- **998** Deligat Ω, Et ligat E¹, All- E³ | que Ω, om. LN
+- **999** altius PWGMN²αβδφ, altior CEFLVN¹λ | ipsos Ω, -is M
+- **1000** tum Ω, dum G, tunc PM
+- **1001** Detulit Ω, Ret- E, Att- P
+- **1002** plangunt Ω, deflent PW | funera WEGM, uulnera P, corpora CFLNV
+- **1003** captos deflent cum funere (mu- F¹) mestos (mesti G, tristi E¹, muros λ, teucri φ) Ω, captos deflent (debuit se flent) cum corpore

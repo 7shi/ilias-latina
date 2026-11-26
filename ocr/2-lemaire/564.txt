@@ -1,0 +1,31 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 434 | 434 | Eurypylus gladio venientem Hypsenora fundit, |  |
+| 435 | 435 | Et pariter juvenem vita spoliavit et armis. | 435 |
+| 436 | 436 | Parte alia volitat sinuoso Pandarus arcu, |  |
+| 437 | 437 | Tydidemque oculis immensa per agmina quaerit : |  |
+| 438 | 438 | Quem postquam vidit sternentem corpora Troum , |  |
+| 439 | 439 | Horrida direxit contento spicula cornu , |  |
+| 440 | 440 | Et summas humeri distrinxit acumine partes. | 440 |
+| 441 | 441 | Tunc vero ardescit juvenis Calydonius ira, |  |
+| 442 | 442 | In medias acies animosi more leonis |  |
+| 443 | 443 | Fertur, et Astynoum magnumque Hypenora fundit, |  |
+| 444 | 444 | Cominus hunc gladio, jaculo ferit eminus illum. |  |
+| 445 | 445 | Inde premit Polyidon Abantaque cuspide forti , | 445 |
+| 446 | 446 | Et notum bello Xanthum , vastumque Thoonem. |  |
+| 447 | 447 | Post hos infestus Chromiumque et Echemona telo |  |
+| 448 | 448 | Proturbat celeri, pariterque ad Tartara mittit. |  |
+
+### Notes
+
+- **434** Hypsenora scripsi, monente etiam Bondamio, p. 158, ex Homeri Iliad. V, 76. Edd. habebant Herpedona; et G. 2 Alpenora, Sarpedona conjunctim.
+- **436** Pindarus et Pandarus scribit G. 2. Famosus Pandarus arcu A.
+- **437** Adversa per agmina editi habent cum A. immensa H. et G. 2, quorum consensum sequutus sum.
+- **438** Guelf. 2 transpositis verbis: Troum sternentem corpora vidit.
+- **439** Contento direxit spicula idem.
+- **440** Distinxit acumine G. 2, A. et ed. L.
+- **443** Astynoum. Vett. edd. Ascroneum: et pro Hypenora edd. Alpenora. L. Apenora. A. magnum et Erpedona. Etiam hunc versum cum quatuor sequentibus dedimus, prout eos cel. Bondamius, pag. 158 seq. ductu Homeri, Iliad. V, 144-160, sanitati restituit.
+- **445** Vulg. Polydona Abanthaque. G. 2 Polydana Athamantaque.
+- **446** Et votum bello G. 2. Vastumque Thoantem vulg. Toantem G. 2 et L.
+- **447** Infestos G. 2. Croniumque et Scemona edd. vet. cum A.
+- **448** Proturbat pro vulgato perturbat scribendum esse bene monuit exemplisque probavit cl. Bondamius, p. 160. Nempe perturbat minus aptum atque infra vim teli est, cui tribuitur; proturbat autem idem est ac propulsat vel prosternit: idque similiter de telis usurpavit Virg. Aen. X, 801: « Telaque conjiciunt, proturbantque eminus hostem Missilibus », quo loco etiam perturbant in quibusdam codd. legi notavit Heynius. Sic telis missilibusque saxis hostem proturbare Livius dixit V, 47, et Lucilius in Aetna, v. 62: « validos tum Jupiter ignes Increpat, et jacto (sic ibi scripsi) proturbat fulmine montes »; et hoc loco perperam substitui perturbat, notavi ipse: idemque pluribus locis

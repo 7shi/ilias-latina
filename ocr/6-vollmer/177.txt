@@ -1,0 +1,42 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 373 | Δ 499 | Democoonta petit teloque adversa trabali |  |
+| 374 |  | tempora transadigit vaginaque horridus ensem |  |
+| 375 |  | eripit; ille suis moriens resupinus in armis | 375 |
+| 376 |  | concidit et terram moribundo vertice pulsat. |  |
+| 377 | 517 | iamque Amarynciden saxi deiecerat ictu |  |
+| 378 |  | impiger Imbrasides dederatque silentibus umbris: |  |
+| 379 |  | dumque avidus praedae iuvenem spoliare parabat, |  |
+| 380 | 527 | desuper hasta venit dextra librata Thoantis | 380 |
+| 381 |  | perque viri scapulas animosaque pectora transit. |  |
+| 382 |  | in vultus ruit ille suos calidumque cruorem |  |
+| 383 |  | ore vomit stratusque super sua palpitat arma. |  |
+| 384 |  | sanguine Dardanii manabant undique campi, |  |
+| 385 |  | manabant amnes passim; pugnatur ubique | 385 |
+| — |  | . . . . . . . . . . . . . . . . . . . . |  |
+| 386 |  | inmixtis ardens amborum exercitus armis |  |
+| 387 |  | et modo Troianis, modo virtus crescit Achivis |  |
+| 388 |  | laetaque per varios petitur victoria casus. |  |
+| 389 | Ε 1 | hic postquam Danaum longe cedentia vidit |  |
+| 390 |  | agmina Tydides tumidumque increscere Martem, | 390 |
+| 391 |  | in medias acies, qua plurimus imminet hostis, |  |
+
+### Apparatus
+
+- **373** Democoonta Bondam, demof- vel demoph- Ω | teloque Ω, telo tum V
+- **374** Timpora Ω | transadigit L et N¹ ut vid., transadiit P (W¹?) B¹C(E¹?)F¹V, transegit MW³E²B³N², transfigit F²; cf. v. 409 | uaginaque Ω, -que et C¹F, -na et V
+- **376** moribundo van der Dussen, -us Ω; cf. Ov. met. 5, 84
+- **377** Iamque Amarynciden Schrader, Inque mare (a)egeum BCEFL¹V, Inmanem egeum MNL², Post h(a)ec egeum PW Helmstad.
+- **378** Inpiger Ω, Piros Schrader | imbrasides L, umbrasides (-tides E¹, -dides C¹) PWCFEB² (B¹ n. l.), umbrasidem V, imbrisiles MN
+- **379** pr(a)edae Ω, pugnae P
+- **380** t(h)oantis Ω, ton- P¹F¹
+- **381** animosaque φ, annosaque (que om. E) Ω, pannosa M, per annosa N | pectora CEFLV, tempora (timp- MN) PWBMN Helmstad.
+- **382** calidumque Ω, -usque MN¹
+- **383** Ore uomit (-uit V) Ω, Euomit ore L¹ | que Ω, om. P¹
+- **384** manabant Ω, madescunt MN
+- **385** pugnatur CEFL¹MNVB³, pugnabat PWB¹L² post 385 lacunam significavi; nulla in codd.
+- **386** Inmixtis ardens (-ent V, -et F²) amborum Ω, Amborum i. ardens M, Inmixstis (-us N¹) amb. ardens N
+- **387** modo uirtus PMN, uirtus modo WBCEFLV
+- **389** Hic Ω, Sic CL¹NB³
+- **390** martem Ω, mortem E¹
+- **391** plurimus Ω, -is F¹, -um V

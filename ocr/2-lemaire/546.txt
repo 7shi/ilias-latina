@@ -1,0 +1,26 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 232 | 231 | Crura tegunt ocrea, quales decet Hectoris esse. |  |
+| 233 | 232 | Hunc sequitur forma melior, non fortis in armis, |  |
+| 234 | 233 | Belli caussa Paris, patriae funesta ruina, |  |
+| 235 | 234 | Deiphobusque , Helenusque simul, fortisque Polites, |  |
+| 236 | 235 | Et sacer Aeneas, Veneris certissima proles, | 235 |
+| 237 | 236 | Archilochusque, Acamasque ferox, Antenore nati: |  |
+| 238 | 237 | Nec non et proles generosa Lycaonis ibat |  |
+| 239 | 238 | Pandarus , et magn» virtutis Glaucus in armis , |  |
+| 240 | 239 | Amphionque, Adrastus, et Asius, atque Pylaeus. |  |
+| 241 | 240 | Ibat et Amphimachus, Nastesque, insignis uterque, | 240 |
+| 242 | 241 | Magnanimique duces Hodius et Epistrophus ingens, |  |
+| 243 | 242 | Euphemusque ferox, clarusque aetate Pyraechmes, |  |
+
+### Notes
+
+- **231 (LL 232)** Quales decet Hectoris esse. Formula Ovidiana, Met. II, 14: « facies non omnibus una, Non diversa tamen: qualem decet esse sororum ». Hunc et sequentes versus de Paride Barthius l. c. tamquam praeclaros et graves et omnem rem necessariam breviter complexos laudandos censet.
+- **234 (LL 235)** Fortisque Poletes vulgatae habent. Dorpius vero Observ. c. 14, p. 116, legendum arbitratur Polites, ut apud Homerum, II, 701: et ipsum hoc clare praefert G. 2.
+- **235 (LL 236)** Gratissima proles G. 2, quod fere malim.
+- **236 (LL 237)** Acamasque. Hom. II, 823; edd. vet. Athamasque.
+- **238 (LL 239)** Glaucus in armis. Hunc Homerus, II extr. cum Sarpedone Lyciorum duce conjungit, de quo Noster, infra v. 248.
+- **239 (LL 240)** Amphiusque Adrastus scribo ex Hom. II, 830; et Asius, ib. 838: idque agnoscere videtur antiqua Lips. cum A. Adrastus Kasius atque scribens: reliquae editiones habent Adrastus et Austius atque Phialtes: quem Phialten, quia neque Homeri catalogus, neque Dictys Cretens. II, 35, habet, ejus loco Pylaeum huc retuli; quem Homerus cum Hippothoo ex Larissa conjungit, II, 842, nec alio loco ab Nostro adductum vidi. Bondamius hunc et sequentes versus in Specim. Animadv. p. 77, se emendasse ait, Var. Lect. p. 150, quem tamen librum consulere non potui.
+- **240 (LL 241)** Amphimachus Nastesque de Caria, conjunguntur ab Homero, II, 870. Editi legunt Amphimachus Mariusque. A. Maciusque.
+- **241 (LL 242)** Hodius et Epistrophus filii Minoi Halizonum regis: sic Dictys, II, 35, et Homerus eosdem conjungit v. 856: editi habent Rhodius et Epistrophus.
+- **242 (LL 243)** Hunc et sequentes versus emendavit Bondamius l. c. p. 151, quem in plurimis sequor. Euphemus Ciconum dux, et Pyraechmes Paeonum, memorantur ab Homero, v. 846 et 848: et ad Euphemi nomen adludit scriptura vetustae Lips. Emphimusque ferox, quum reliquae corruptius legant Euphoriusque. A. Eriphimusque.

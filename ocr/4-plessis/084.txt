@@ -1,0 +1,31 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 238 | Nec non et proles generosa Lycaonis ibat |  |
+| 239 | Pandarus et magnae Glaucus virtutis in armis; |  |
+| 240 | Amphiusque et Adrastus et Asius atque Pylaeus. | 240 |
+| 241 | Ibat et Amphimachus Nastesque, insignis uterque, |  |
+| 242 | Magnanimique duces Hodiusque et Epistrophus ingens |  |
+| 243 | Euphemusque ferox clarusque aetate Pyraechmes; |  |
+| 244 | Cum quibus et Mesthles atque Antiphus et bonus armis |  |
+| 245 | Hippothous venere Acamasque et Pirous, \< ense | 245 |
+| — | Et virtute potens, animique Pylaemenis > una, | [245 bis] |
+
+### Below the text
+
+245 a librariis turpissime foedatum viri docti emendare temptaverunt : Kooten Kooteniique amicus quidam ignotus, Mueller, alii. Hic Pylaemenis mentio fuerit necesse est : nam e principibus Trojanis quos Homerus libro II memorat, is solus ab Italico nusquam laudatur. Unum versum periisse mihi certum est, qui librarios effugerit, fortasse litterarum similium causa; rimam, ut potui, explevi; ex lectione unius codicis D enci, verbum ense assumpsi.
+
+### Codices
+
+- **240** Amphionque omnes (que om. N) (Anfion L) || pylaeus] ai ji lates R = altes (epi supra ras.) L flaltes IV epliialtes ceteri.
+- **241** Ibat et LB Ibant et E Ibat F Ibant VMN A || nactesque E nactisque L natusque MB Bnaucius, nacius ceteri.
+- **242** rhodius A rodius ceteri || epistrophus B epistrofus (f ex corr.) L epistropeius E epistropus ceteri.
+- **243** Euphymus E Eufimus L Ephimus B Euphimus ceteri || pyragmes E pyragmon A piragmes ceteri.
+- **244** mnesteus E mesteus F (ut vid. L m 1) menesteus NB nestes M nesteus ceteri || antiphus E B A antipus ceteri.
+- **245** Ipodomus B Ippodeus F V C (e supra lin. m 1 L) Ipodeus MN Ypodeus R Ipodus A Ipodos (in — domus corr. m 2) E Ipotens M Yipodus T Et potus D || achamas D athamas, atamas ceteri || uenere (ante Acamas) plerique ue = = (nere m 1 supr. ras.) L uere B uectique A uete V (et omis. omnes) || athamasque ferox C (uenere vel quidquam simile nec C nec D habent) || pierius C A (utraque i ex corr. L) piereus F N V D pigereus E (i supra alt. e m 2 M) pereuis R peicorus T || enci D una ceteri.
+
+### Notes
+
+- **240** Amphius Bondam (Iliad. II, 830). Amphios Mueller. — Pylaeus Bondam (ibid. 842).
+- **241** Nastes Bondam (ibid. 870).
+- **242, 243, 244** Hodius, Pyraechmes, Mesthles Bondam (ibid. 856, 848. 864).
+- **245** Hippothous Kooten (ibid. 840) Hipp. Acamasque ivere Baehrens. — et Wernsdorf.

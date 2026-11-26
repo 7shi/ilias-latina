@@ -1,0 +1,41 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 769 | 769 | Turbati fugiunt omnes iam castra Pelasgi |  |  |
+| 770 | 770 | Et scandunt puppes; urguet Troiana iuuentus | 770 |  |
+| 771 | 771 | Telaque crebra iacit: resonat clamoribus aether. |  |  |
+| 772 | 772 | Neptunus uires Danais animumque ministrat. |  | XIII |
+| 773 | 773 | Pugna ingens oritur, furit istinc hostis et illinc, |  |  |
+| 774 | 774 | Dextraque Idomenei cadit Asius; Hector atrocem |  |  |
+| 775 | 775 | Amphimachum obtruncat, necnon occumbit in armis | 775 |  |
+| 776 | 776 | Anchisae gener Alcathous, quem fuderat ense |  |  |
+| 777 | 777 | Magnanimus ductor Rhythieus; tum feruidus hasta |  |  |
+| 778 | 778 | Deiphobus ferit Ascalaphum mergitque sub umbras. |  |  |
+| 779 | 779 | Hector ubique ferox uiolento pectore saeuit, |  | XIV |
+| 780 | 780 | Quem saxo ingenti percussum maximus Aiax | 780 |  |
+| 781 | 781 | Reppulit et toto prostratum corpore fudit. |  |  |
+| 782 | 782 | Concurrit Troiana manus iuuenemque uomentem |  |  |
+| 783 | 783 | Sanguineos fluctus Xanthi lauere fluento. |  |  |
+| 784 | 784 | Inde iterum ad pugnam redeunt, fit maxima caedes |  |  |
+| 785 | 785 | Amborum, et manat tellus infecta cruore. | 785 |  |
+| 786 | 786 | Polydamas ualido Prothoenora percutit ictu, |  |  |
+| 787 | 787 | Archilochumque Antenoriden Telamonius Aiax, |  |  |
+
+### Apparatus
+
+- **769** iā ego: in 0 hinc Wakkerus
+- **770** turres MN (corr. in utraque m. 2)
+- **Lib. XIII** XIII EL, XII FV, om. reliqui
+- **773** Pugnant ignes L
+- **774** Dextraque Idomenei uulgo: Dextra idumenei B Dextra idamenei E Dextra idomenti L Dextra idomenei N Idomenei (Idonei M) dextra ceteri
+- **775** Amphimac(h)rum FGV -macumq; EMN (Truncat et amfigrachum B) | procumbit BG
+- **776** alchatus (o supra tus m. 2) E
+- **777** om. L | ret(h)eus codd., corr. Kootenus
+- **778** Deifebus (-phebus, -phoebus) codd. | ascelap(h)um GFLV | umbra FV umbris E m. 2
+- **Lib. XIIII** XIIII EL, XIII FL, om. reliqui
+- **779** ubi L
+- **781** Repulit ELN: Depulit ceteri | prostrato E
+- **782** Concurrit 0: Occurrit (Conc. m. 2) E, unde Accurrit L. Muellerus
+- **783—85** abscissi in G
+- **785** et manat 0: exmanat L manat ≡ E | infacta cruorē L
+- **786** Polimadas E Palidomas L | prot(h)enora codd. (-tenera FV) | perculit EMNV
+- **787** Amphiloc(h)umq; fere 0, corr. Bondamus

@@ -1,0 +1,42 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 459 | Qua daret infesto Tydides ense videbat, |  |
+| 460 | Saxum ingens, medio quod forte jacebat in agro, | 460 |
+| 461 | Bis seni quod vix juvenes tellure levarent, |  |
+| 462 | Sustulit et magno conamine misit in hostem. |  |
+| 463 | Ille ruit prostratus humi cum fortibus armis; |  |
+| 464 | Quem Venus aethereas genetrix delapsa per auras |  |
+| 465 | Excipit, et nigra corpus caligine texit. | 465 |
+| 466 | Non tulit Oenides animis nebulasque per ipsas |  |
+| 467 | Fertur et in Venerem flagrantibus irruit armis |  |
+| 468 | Et neque quem demens ferro petat inspicit ante |  |
+| 469 | Caelestemque manum mortali vulnerat hasta. |  |
+| 470 | Icta petit caelum terris Cytherea relictis | 470 |
+| 471 | Atque ibi sidereae queritur sua vulnera matri. |  |
+| 472 | Dardanium Aenean servat Trojanus Apollo |  |
+| 473 | Accenditque animos iterumque ad bella reducit. |  |
+| 474 | Undique consurgunt acies et pulvere caelum |  |
+| 475 | Conditur horrendisque sonat clamoribus aether. | 475 |
+
+### Codices
+
+- **459** infesta MN.
+- **461** leuarent RYB (L m 2 suprascr.) mouerent Helmest. mouebant ceteri.
+- **463** humi E humo ceteri.
+- **464** aetherias L || dilapsa E (sed corr. m 2) B delaxa B.
+- **465** Accipit et omnes Accepitque I || tegit MN condit V (et, simul cum texit, Y).
+- **466** eonides plerique titides MN atrides I egides A || animos BSV (s eras. B) animo MN.
+- **468** sed neque EFMA Nec quoque V || ferro demens A || clemens B.
+- **469** letali A.
+- **470** Laesa B.
+- **471** sidereo (siderio Sl — marti omnes.
+- **472** Dardaniumque F M X B I ique in L eras.) curat A.
+- **473** praelia mittit F.
+- **475** horrendum Y.
+
+### Notes
+
+- **461** levarent] moverent Mueller, Baehrens (ex Metam. XII, 432; perperam, nam librarium semidoctum ex Ovidii versu verbum « moverent » huc transtulisse veri simile est).
+- **462** conisu (?) Baehrens in not.
+- **470** Laesa Kooten recepit.
+- **471** Sidereae matri Schrader, Higt, Van Dorp.

@@ -1,0 +1,39 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 1019 |  | heu tanto spoliata viro. ruit omnis in uno |  |
+| 1020 | — | Hectore causa Phrygum, ruit hoc defensa senectus | 1020 |
+| 1021 | — | afflicti miseranda patris. quem nec sua coniunx |  |
+| 1022 | Ω 189 | turbaque natorum nec magni gloria regni |  |
+| 1023 |  | oblitum tenuit uitae, quin iret inermis |  |
+| 1024 |  | et solum invicti castris se redderet hostis. |  |
+| 1025 | 483 | mirantur Danaum proceres, miratur et ipse | 1025 |
+| 1026 |  | Aeacides animum miseri senis; ille trementes |  |
+| 1027 | 478 | affusus genibus tendens ad sidera palmas |  |
+| 1028 | 486 | haec ait 'o Graiae gentis fortissime Achilles, |  |
+| 1029 |  | o regnis inimice meis, te Dardana solum |  |
+| 1030 |  | victa tremit pubes, te sensit nostra senectus | 1030 |
+| 1031 |  | crudelem nimium: nunc sis mitissimus, oro, |  |
+| 1032 |  | et patris afflicti genibus miserere precantis |  |
+| 1033 |  | donaque quae porto miseri pro corpore nati |  |
+| 1034 | — | accipias; si nec precibus nec flecteris auro, |  |
+| 1035 | — | in senis extremis tua dextera saeviat annis: | 1035 |
+| 1036 | — | saltem saeva pater comitabor funera nati. |  |
+| 1037 | — | nec vitam mihi nec magnos concedere honores |  |
+| — |  | . . . . . . . . . . . . . . . . . . . . |  |
+
+### Apparatus
+
+- **1019** Heu Ω, Ceu L
+- **1020** Hectore Ω, Pectore L | ruit hoc defensa Vollmer, fuit hoc defensa PV (W¹ funditus erasa), ruit et defensa CF, cecidit defessa (defecta NW²) EGLMN Helmstad. W²αβδφ, cecidit funesta λ
+- **1023** tenuit uit(a)e Ω, uite tenuit Nαβδφ | in(h)ermis Ω, in armis CFL
+- **1024** inuicti Ω, -is L | castris Ω, -a M, N periit | redderet Ω, reddite L, dederat MN
+- **1025** danaum Ω, -ai E¹
+- **1027** Affusus Ω, Eff- GC²E³
+- **1028** H(a)ec Ω, Hoc L | grai(a)e Ω, graiũ P
+- **1030** sensit Ω, sentit P
+- **1031** sis Ω, sic M | mitissimus Ω, mihi mitior cod. Virgil.; at cf. Ov. met. 14, 587
+- **1032** afflicti ELMNλ, -is PW¹CFGV, affusi W³αβδφ | miserere precantis (-tes W¹) Ω, mīſ parentis N (non M) | post 1032 add. E³: Insuper hoc aurum tibi quod pro corpore dono
+- **1034** si nec Ω, sin nec Barth
+- **1035** extremis Ω, -as F¹, -i V | annis Ω, armis CF
+- **1036** Saltem PWLMV (N n. l.), -im CEFG | comitabor Ω, conabor L
+- **1037** Nec PWM Helmstad. (N n. l.) λ, Ne V, Non CEFGLαβδφ | uitam (que add. CFNVG²) mihi nec (ñ M) magnos concedere (sic PWG¹L Helmstad. αβδφ, -de E¹MN, -dis E³, cede CFV, cedet G²) honores (labores E¹) Ω, iam uita mihi magnos concedit honores λ | post 1037 excidit versus ut opinor

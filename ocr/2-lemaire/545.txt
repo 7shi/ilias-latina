@@ -1,0 +1,30 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 217 | 216 | At septem Poeante satus tulit arma carinis, |  |
+| 218 | 217 | Quem sequitur juxta Podalirius atque Machaon, |  |
+| 219 | 218 | Altaque ter denis sulcarunt aequora proris. |  |
+| 220 | 219 | His ducibus Graiae Trojana ad litora puppes |  |
+| 221 | 220 | Bis septem venere minus, quam mille ducentae. | 220 |
+| 222 | 221 | Jamque citae adpulerant classes, camposque tenebant, |  |
+| 223 | 222 | Tunc pater ad Priamum misit Saturnius Irim, |  |
+| 224 | 223 | Quae doceat, fortes venisse ad bella Pelasgos. |  |
+| 225 | 224 | Nec mora, continuo jussu capit arma parentis |  |
+| 226 | 225 | Priamides Hector, totamque in praelia pubem | 225 |
+| 227 | 226 | Festinare jubet, portisque agit agmen apertis. |  |
+| 228 | 227 | Cui fulgens auro cassis juvenile tegebat |  |
+| 229 | 228 | Omni parte caput, munibat pectora thorax, |  |
+| 230 | 229 | Et laevam clypeus, dextram decoraverat hasta, |  |
+| 231 | 230 | Ornabatque latus mucro, simul alta nitentes | 230 |
+
+### Notes
+
+- **(cont.)** tus fuit, quantus Ajacis, sed tamen superfluus erit. Nam τὸ totidem versus 214 per se respicit ad bis vicenas praecedentis: et verba Instructas puppes repetita e versu 189 interpolatorem produnt. Caeterum G. 2 hic scribit quas rexit Doricus Ajax; Lips. Eolus Ajax; et A. duxit Eolius.
+- **216 (LL 217)** At septem Paeante satus. Sic legendum docuit Bondamius, Var. Lect. p. 146, i. e. Philoctetes, quem Homerus, II, 719, septem navibus praefuisse scribit. Et in hoc nomine multum variant libri. Bas. ed. Vetonte satus. G. 2 Et septem Pheronte satus. Lips. Ac septem Blutone satus. An. Plutone satus.
+- **217 (LL 218)** Polidarius atque Mathaon G. 2. Polidonius atque Methaon A. — Medici ambo erant, ambo Esculapio nati. Et Machaon memoratur Virg. Aen. II, 263. Ed.
+- **218 (LL 219)** Altaque ter denis. Idem versus supra 193. Amat Noster de eadem re eosdem vel similes versus facere, ipsius Homeri, quem compilat, exemplo.
+- **220 (LL 221)** Quam mille ducentae, h. e. MCLXXXVI naves: numerus ipsius Homeri est. Observante Barthio l. c. Dictys numerum navium ad Trojam venientium ponit 1117, Dares 1148. Anna Daceria ex Dictye naves Graecorum numerat 1153, e Darete 1140; scholiasten Euripidis in Oreste ait numerare 1155, Cedrenum 1148, Thucydidem atque Chrysostomum 1200.
+- **221 (LL 222)** Jamque citae G. 2. Vulgatae cito, minus eleganter.
+- **222 (LL 223)** Tum pater G. 2.
+- **224 (LL 225)** Petit arma G. 2.
+- **225 (LL 226)** Totamque in praelia pubem. Virgil. Aen. VII, 429: « armari pubem, portisque moveri Laetus in arma para ».
+- **226 (LL 227)** Portis ... agmen apertis. Virg. Aen. XII, 121: « pilataque plenis Agmina se fundunt portis ».

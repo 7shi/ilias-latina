@@ -1,0 +1,35 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 880 | Parte alia resonant castae paeana puellae | 880 |
+| 881 | Dantque choros molles; haec dextra tympana pulsat, |  |
+| 882 | Illa lyrae graciles extenso pollice chordas |  |
+| 883 | Percurrit septemque modis modulatur amoenis |  |
+| 884 | Stamina compositum mundi resonantia motum. |  |
+| 885 | Rura colunt alii, sulcant gravia arva juvenci | 885 |
+| 886 | Maturasque metit robustus messor aristas |  |
+| 887 | Et gaudet pressis immundus vinitor uvis; |  |
+| 888 | Tondent prata greges, pendent in rupe capellae. |  |
+| 889 | Haec inter nitidis stabat Mars aureus armis, |  |
+| 890 | Post quem diva potens belli; circaque sedebant | 890 |
+| 891 | Sanguineis maestae Clotho Lachesisque quasillis. |  |
+
+### Codices
+
+- **(cont.)** 880-883, 885, 888 habent Gesta Bereng. (I, 64-69), 880 immutatum.
+- **881** dextra Y dextera fere ceteri, Gesta Bereng. || pulsant MNS pulsant V.
+- **882** Ille S Atque Gesta Bereng. || extenta I in hoc versu desinit B.
+- **883** modis L nodis S modos ceteri || modulantur E || am(o)enis AI auenis ceteri, Gesta Bereng.
+- **884** Carmina omnes || componit LMN componunt ceteri || motus G motu FV mota E (de L non constat).
+- **888** pendentque Gesta Bereng.
+- **889** Hiis I || nitidis] mediis omnes (me ≡ us, di supra poesis ras. et mediis infra lin. E).
+- **890** Post quem diua potens reliquae circaque sedebant E de L non constat Quem diua poesis reliquae — FVMN (cum glossa « atropos » ad « diua » MN qui sedebat habent) Diua potens atropos circa reliquaeque — G Per quae diua parens circum reliquaeque A.
+- **891** capillis omnes.
+
+### Notes
+
+- **883** modis — amoenis restituit Baehrens modos — avenis vulgo.
+- **884** Stamina Baehrens — compositum Wakker, Baehrens Carmina componit vel componunt vulgo; totum versum spurium habet Mueller.
+- **888** de rupe van Dorp, Kooten.
+- **889** nitidis scripsi medius vulgo mediis retinuit Baehrens.
+- **890** belli Baehrens (diva potens Atropos junctaeque sedebant Mueller Atropos hunc circumstabat reliquaeque sorores Kooten).
+- **891** quasillis Baehrens cucullis Haupt, Mueller.

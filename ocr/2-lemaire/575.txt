@@ -1,0 +1,26 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 573 | 573 | Ut meus hic, pro quo tua numina, natus, adoro, |  |
+| 574 | 574 | Virtutes patrias primis imitetur ab annis». |  |
+| 575 | 575 | VII. Haec ait, et portis acies petit acer apertis : | 575 |
+| 576 | 576 | Una deinde Paris: postquam ad certamina ventum est, |  |
+| 577 | 577 | Protinus in medium procedit maximus Hector, |  |
+| 578 | 578 | Graiorumque duces invictis provocat armis. |  |
+| 579 | 579 | Nec mora, continuo fraudis commentor Ulysses, |  |
+| 580 | 580 | Et ferus Idomeneus, et notus gente paterna | 580 |
+| 581 | 581 | Meriones, Graiumque simul dux acer Atrides, |  |
+| 582 | 582 | Ajacesque duo clari , speciosus in armis |  |
+| 583 | 583 | Eurypylus, magnoque Thoas Andraemone natus, |  |
+| 584 | 584 | Quique manum Veneris violavit vulnere tristi, |  |
+| 585 | 585 | Procedunt : aberat nam Troum terror Achilles, | 585 |
+| 586 | 586 | Et dulci cithara dirum lenibat amorem. |  |
+
+### Notes
+
+- **573** Tua munera natus G. 2.
+- **574** Pro imitetur Anton. de Rooy, Spicil. crit. p. 97 conjicit miretur, ex imitatione Virgilii, Aen. VIII, 517: « tua cernere facta Adsuescat, primis et te miretur ab annis ». Ego vero magis aptum personae Hectoris patris, de filio loquentis, verbum puto imitetur, quam si dixisset miretur. Jactantius id verbum, ubi pater de semetipso loquitur. Ut vero imitetur se filius, id dignum patre monitum. Praeterea necessarium est verbum imitetur, quod addit patrias virtutes. Has imitari decet, mirari magis personam propter virtutes. Magis respicere scriptor illud dictum Virgilianum potuit, quo Aeneas filium hortatur, Aen. XII, 435: « Disce, puer, virtutem ex me, verumque laborem, Fortunam ex aliis ». — Caeterum, Schraderus, Emendat. c. 7, p. 141 observat, Virgilium aliosque mirari pro imitari frequentare, atque adeo librarios saepe mirari in imitari mutare, ut apud Propert. II, 23, 117: « Quod si tu Graias, sive es imitata Latinas », ubi quatuor codices habere dicit tuque es mirata Latinas. Ed.
+- **576** Ad certamina dedi ex H. in certamina edd. habent.
+- **579** Fraudis commentor. Homerico more ex versu 527 repetiit.
+- **582** Claris speciosus G. 2 et A. deleto commate.
+- **583** Magnusque Thoas G. 2. Andromone A. L.
+- **586** Scripti et impressi legunt Et dulci cithara Divum lenibat amores, quod quisque intelligit stare non posse, et facile adsentiet Dussenio, qui pag. 32 emendat dirum lenibat amorem, vel diros amores. Nam ipse Noster, supra, v. 25 ferum amorem dicebat, atque infra, v. 641 eadem fere dictione utitur: Praedaque, quae duros Menelai mulceat ignes. Hic vero imitatus videtur Maronem, qui Georg. IV, 464, de Orpheo: « Ipse cava solans aegrum testudine amorem ».

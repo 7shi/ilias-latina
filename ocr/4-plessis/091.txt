@@ -1,0 +1,22 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 334 | Mox illum nostris succumbere turpiter armis |  |
+| 335 | Aspicies, aderitque meo Cytherea labori. » | 335 |
+| 336 | Post haec amplexu per mutua corpora juncto |  |
+| 337 | Incubuit membris Cygneidos; illa soluto |  |
+| 338 | Accepit flammas gremio Trojaeque suasque. |  |
+| 339 | Interea toto Menelaus in agmine Troum |  |
+| 340 | Quaerit Alexandrum victorque huc fertur et illuc. | 340 |
+| 341 | Quem frater socias acuens in bella catervas |  |
+| 342 | Adjuvat et forti pulsos Phrygas increpat ore |  |
+| 343 | Servarique jubet leges Helenamque reposcit. |  |
+
+### Codices
+
+- **336** hoc Y j| amplexus EFVI amplexis M amplesus (s ult. eras.) N complexu S iuncto E m 2 iuncti = L iunctis ceteri.
+- **337** incumbit M X. II 3il Cui L (et ita R, sed quem in marg.)
+- **342** phryges, phriges, friges omnes.
+
+### Notes
+
+- **336** pectora Higt.

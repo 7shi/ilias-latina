@@ -1,0 +1,43 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 25 | 25 | Despecta pietate iubet; ferus ossibus imis | 25 |  |
+| 26 | 26 | Haeret amor, spernitque preces damnosa libido. |  |  |
+| 27 | 27 | Contemptus repetit Phoebeia templa sacerdos |  |  |
+| 28 | 28 | Squalidaque infestis maerens secat unguibus ora |  |  |
+| 29 | 29 | Dilaceratque comas annosaque pectora plangit. |  |  |
+| 30 | 30 | Mox ubi depositi gemitus lacrimaeque quierunt, | 30 |  |
+| 31 | 31 | Fatidici sacras compellat uocibus aras: |  |  |
+| 32 | 32 | 'Quid coluisse mihi tua numina, Delphice, prodest |  |  |
+| 33 | 33 | Aut castam multos uitam duxisse per annos? |  |  |
+| 34 | 34 | Quidue iuuat sacros posuisse altaribus ignes, |  |  |
+| 35 | 35 | Si tuus externo iam spernor ab hoste sacerdos? | 35 |  |
+| 36 | 36 | En, haec desertae redduntur dona senectae? |  |  |
+| 37 | 37 | Si gratus tibi sum, sim te sub uindice tutus. |  |  |
+| 38 | 38 | Aut si qua, ut luerem sub acerbo crimine poenam, |  |  |
+| 39 | 39 | Inscius admisi, cur o tua dextera cessat? |  |  |
+| 40 | 40 | Posce sacros arcus, in me tua derige tela: | 40 |  |
+| 41 | 41 | Auctor mortis erit certe deus. ecce merentem |  |  |
+| 42 | 42 | Fige patrem: cur nata luit peccata parentis |  |  |
+| 43 | 43 | Atque hostis duri patitur miseranda cubile?' |  |  |
+| 44 | 44 | Dixit; at ille sui uatis prece motus acerbis |  |  |
+| 45 | 45 | Luctibus infestat Danaos pestemque per omnes | 45 |  |
+| 46 | 46 | Inmittit populos: uulgus ruit undique Graium, |  |  |
+| 47 | 47 | Vixque rogis superest tellus, uix ignibus arbor, |  |  |
+
+### Apparatus
+
+- **26** speruitq; in spreuitq; m. 2 corr. L
+- **27** Contemptū FL Contemptu V Despectus E | phebea L m. 1, G
+- **29** anosq. L m. 1 | pectora EM: tempora ceteri (in B hoc et u. superioris pars maior legi nequit)
+- **31** Fatidicis 0 (Vatidicis EG), corr. ς | compellit (conp. M) BGLMN | aras † aures (hoc add. m. 1) E: aures ceteri omnes
+- **33** Et E (a corr., ut uid.) | multos uitam BE: uitam multos ceteri
+- **35** Sic M
+- **36** defectae ς
+- **37** Si (Sic N) t. s. gr. GN | sim] si M sum N | uindice EFV (B suprascr.): iudice ceteri
+- **38** Aut ex At corr. E | si qua ut Dussenus: si quā ut EFLV siquā = = (eras. ut) B si quas (om. ut) M siquid ut GN | p(o)enā 0: poenas GM
+- **39** amisi G m. 1 āmisi L ammisi V admissi FM | cur o om. in ras. L
+- **40** dirige 0, correxi
+- **42** quur V (ut saepe)
+- **44** Dixit at scripsi: Dixerat 0 | prece uatis motus N motus prece uatis B
+- **46** Imm. BEGV
+- **47** arbor Schraderus: aer 0 (acer L, ut uid.) aether uulgo

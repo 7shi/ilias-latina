@@ -1,0 +1,39 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 1030 | 1030 | Uicta tremit pubes, te sensit nostra senectus | 1030 |  |
+| 1031 | 1031 | Crudelem nimium: nunc sis mitis semel, oro, |  |  |
+| 1032 | 1032 | Et patris afflicti genibus miserere precantis |  |  |
+| 1033 | 1033 | Donaque quae porto miseri pro corpore nati |  |  |
+| 1034 | 1034 | Accipias; si nec precibus nec flecteris auro, |  |  |
+| 1035 | 1035 | In senis extremis tua dextera saeuiat annis: | 1035 |  |
+| 1036 | 1036 | Saltim scaeua pater comitabor funera nati. |  |  |
+| 1037 | 1037 | Non uitam mihi nec magnos concede fauores, |  |  |
+| 1038 | 1038 | Sed funus crudele mei: miserere parentis |  |  |
+| 1039 | 1039 | Et pater esse meo mitis de uulnere disce. |  |  |
+| 1040 | 1040 | Hectoris interitu uicisti Dardana regna, | 1040 |  |
+| 1041 | 1041 | Uicisti Priamum: sortis reminiscere uictor |  |  |
+| 1042 | 1042 | Humanae uariosque ducum tu respice casus'. |  |  |
+| 1043 | 1043 | His tandem precibus grandaeuum motus Achilles |  |  |
+| 1044 | 1044 | Alleuat a terra corpusque exsangue parenti |  |  |
+| 1045 | 1045 | Reddidit Hectoreum, post haec sua dona reportat. | 1045 |  |
+| 1046 | 1046 | It patriam Priamus tristisque ex more suorum |  |  |
+| 1047 | 1047 | Comparat exequias supremaque funera ducit. |  |  |
+| 1048 | 1048 | Tum pyra construitur, quo bis sex corpora Graium |  |  |
+| 1049 | 1049 | Quadrupedesque adduntur equi currusque tubaeque |  |  |
+| 1050 | 1050 | Et clipei galeaeque ocreaeque Argiuaque tela. | 1050 |  |
+
+### Apparatus
+
+- **1031** mitis semel scripsi: mitissimus 0 mihi mitior ς
+- **1032** afflictis GV; affixi Kootenus affusi Higtius | rebus ex corr. G | post hunc u. E m. 2 addit Insuper hoc aurum tibi quod pro corpore dono
+- **1036** Saltem codd. praeter EFG | scaeua scripsi: saeua 0 | pater supra lin. m. 1 E | conabor L
+- **1037** Non (Ne V) uitamq; mihi FV | concedere GL cede FV (concedis E m. 2) | fauores scripsi: labores E honores ceteri (E m. 2)
+- **1039** mei G: meum ceteri omnes | precantis E m. 2
+- **1040** pater corruptum? patris uel precor Schenkelius | uulnere L. Muellerus: corpore 0 (pectore N)
+- **1042** duum tu ceteris omissis L
+- **1043** precibus motus (pr. mores L motus precibus MN) grandeuus 0, corr. van Dorp
+- **1046** It p. Barthius: In p. 0 (In p. it L. Muellerus) | tristesque codd. praeter G
+- **1048—51** adfert Lactantius ad Statii Theb. VI 121 (Homerus in funere Hectoris dicit)
+- **1048** Tunc Lact. | quo L, Lact.: quę E qua ceteri
+- **1049** Quadrupedesque Lact.: Quadrupedes 0 (Consequitur traduntur E Quadrupedes aduitur ped, hoc ped expuncto, L)
+- **1050** ocreaeque scripsi: cau≡eq; F caueq; V (cau(a)e EGL Lact. cane MN | arg≡iag; N argiaq; M

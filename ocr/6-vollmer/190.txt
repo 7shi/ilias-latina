@@ -1,0 +1,44 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 631 | Η | post haec extemplo Troum Danaumque catervae |  |
+| 632 |  | discedunt caelumque tegit nox atra tenebris. |  |
+| 633 | 320 | implentur dapibus largis Bacchique liquore |  |
+| 634 | — | atque avidi placido tradunt sua corpora somno. |  |
+| 635 | — | postera cum primum stellas Aurora fugarat, | 635 |
+| 636 | 345 | in coetum venere Phryges; tunc maximus Hector |  |
+| 637 |  | cum sociis memorans hesternae funera caedis |  |
+| 638 |  | suadet ut invictis Helene reddatur Achivis |  |
+| 639 |  | praedaque quae duros Menelai mulceat ignes |  |
+| 640 |  | idque placet cunctis. tum saevo missus Atridae | 640 |
+| 641 | 381 | pertulit Idaeus Troum mandata; neque ille |  |
+| 642 |  | aut animum praedae aut dictis accommodat aures, |  |
+| 643 | — | ultro etiam castris Idaeum excedere iussit. |  |
+| 644 | 413 | paruit is monitis iterumque ad castra reversus |  |
+| 645 | — | Troiae contemptum duro se reddit ab hoste. | 645 |
+| 646 | 433 | interea Danai confusi caede suorum |  |
+| 647 |  | ingentes struxere pyras collectaque passim |  |
+| 648 |  | fortia tradiderunt sociorum corpora flammis; |  |
+| 649 | 441 | tum renovant vires et vallum robore cingunt. |  |
+
+### Testimonia
+
+- **635** = Gesta Ber. 3, 90 (fugaret)
+
+### Apparatus
+
+- **631** h(a)ec Ω, hoc CF, om. G², q; c B¹ | troum danaumque BCEFG²LMNVW², graium troumque P et W¹ ut vid.
+- **634** sua corpora somno Ω, suo opa m̃bro B¹
+- **635** Postera Ω, Postea B¹M | primum Ω, -mo L
+- **636** tunc PWCF, tum BEG²LMNV
+- **637** Cum Ω, Dum L | (h)estern(a)e Ω, eternae MN
+- **638** Suadet Ω, -sit E³ | ut Ω, om. M¹N, et B¹ | helena Ω
+- **639** qu(a)e Ω, om. G²L (G¹ n. l.) | mulceat Ω, mouerat G² (G¹ n. l.)
+- **640** tum Ω, tunc PW
+- **641** Pertulit (-cul- L) Ω, Protulit C
+- **642** aut dictis Ω, uel d. G² (G¹ n. l.) | accom(m)odat (ac- in ras. E²) Ω, com(m)odat CG² (G¹ n. l.)
+- **643** excedere Ω, cedere M¹N, que ecced. M²
+- **644** is PWB, his CEFG²LMN, hic N | reuersus Ω; 'in alt. v. cod. regressus' in L adnot. man. recens
+- **645** Troi(a)e Ω (dativus), Troica MNE²
+- **646** confusi Ω, -sa E¹L¹; at cf. v. 679 et H 426; confusi est 'maesti'
+- **648** tradiderunt Higt, -rant Ω
+- **649** Tum WBCFG²RV, Tunc PL, Dum E, Et MN | uires PWBCFG²V, fossas (-am L¹ ut vid.) ELMNR | robore Ω, -ra EN¹ | cingunt Ω, firmant G² (G¹ n. l.)

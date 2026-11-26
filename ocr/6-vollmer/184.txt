@@ -1,0 +1,38 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 513 | Θ 119 | pectus in aurigae stomachoque infigitur alto: |  |
+| 514 | — | ille ruens ictu media inter lora rotasque |  |
+| 515 | — | voluitur et vitam calido cum sanguine fundit. | 515 |
+| 516 | — | ingemit Aeneas curruque animosus ab alto |  |
+| 517 | Ε 542 | desilit et valido Crethona\<que> comminus ictu |  |
+| 518 |  | Orsilochumque ferit, quorum post funera victor |  |
+| — |  | . . . . . . . . . . . . . . . . . . . . |  |
+| 519 | 577 | Paphlagonum ductor Menelai concidit armis, |  |
+| 520 | 580 | Antilochique Mydon; post hos Iovis inclita proles | 520 |
+| 521 |  | Sarpedon bellum funestaque proelia miscet. |  |
+| 522 |  | quem contra infelix non aequis dimicat armis |  |
+| 523 | 628 | Tlepolomus magno satus Hercule, sed neque vires |  |
+| 524 |  | hunc servare patris nec tot potuere labores, |  |
+| 525 |  | quin caderet tenuemque daret de corpore vitam. | 525 |
+| 526 | 663 | saucius egreditur medio certamine belli |  |
+| 527 | 669 | Sarpedon, fraudisque subit commentor Vlixes |  |
+| 528 | 677 | et septem iuvenum pulcherrima corpora fundit. |  |
+| 529 | 680 | hinc pugnat patriae columen Mavortius Hector, |  |
+
+### Apparatus
+
+- **513** alto (-ter V) Ω, alte van Kooten, at cf. Verg. Aen. 9, 699
+- **514** ictu Ω, ictus PW¹
+- **515** fundit Ω, fudit E¹MN
+- **517** Crethonaque Higt, cret(h)eona (-tona B¹E¹) Ω
+- **518** Orsilochumque Bondam, T(h)ersiloc(h)umque (Tors- B, Thessi- E², -crumque R) Ω, Tersilicumq; P, Thersilchumq; E¹ | post funera Ω, pro funere BCFV; cf. v. 430 | uictor Ω, uictus B¹ | post 518 contra codd. lacunam indicavi; Aeneas evitavit Menelaum et Antilochon (E 571 ss.)
+- **519** Falagonum E³, Paflagonem (-nu B, Plasfag- MN) Ω | ductor menelai Ω, menelai ductorem PW | concidit BMNL², condidit Ω
+- **520** Antilochique Mydon Bondam, Antiloc(h)umque milon Ω
+- **521** Sarpedon bellum funestaq; pr(a)elia miscet PWVL², S. bellumq; et funera prelia miscet CF, S. in bella subit funestaq; p̃lia (p̃lia om. E) miscet EL¹R, S. in bella funesta prelia miscet MN, S. subiit funestaq. p̃lia miscet B
+- **522** ut supra Ω, Prelia quem contra non equis uirib. audet E
+- **523** Tlepolemus αβδ, Striptolomus (Sti- B, -lem- E¹LRW²) PWBE¹LR, -lopus CF, Triptolomus (-emus V) MNV
+- **524** Hunc Ω, Tunc P
+- **526** certamine Ω, cont- P
+- **527** fraudisq; (q; om. M¹) subit Ω, fraudis subiit E
+- **528** pulcherrima Ω, fortissima PW | fundit Ω (W¹ erasa), fudit EM¹N¹W²
+- **529** Hinc Ω, Sic B¹ | pugnat (-ant MN¹) patri(a)e columen (culmen L, lumen B¹) Ω, patrie pugnat lumen (s. s. culmen E³) E

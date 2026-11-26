@@ -1,0 +1,23 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 7 | 7 | Ex quo contulerant discordi pectore pugnas |  |
+| 8 | 8 | Sceptriger Atrides, et bello clarus Achilles. |  |
+| 9 | 9 | Quis Deus hos ira tristi contendere jussit? |  |
+| 10 | 10 | Latonae et magni proles Jovis. Ille Pelasgum | 10 |
+| 11 | 11 | Infestus regi pestem in praecordia misit, |  |
+| 12 | 12 | Implicuitque gravi Danaorum corpora morbo. |  |
+| 13 | 13 | Nam quondam Chryses solenni tempora vitta |  |
+| 14 | 14 | Implicitus, raptae flevit solatia natae, |  |
+| 15 | 15 | Invisosque dies invisaque tempora noctis | 15 |
+| 16 | 16 | Egit, et assiduis implevit questibus auras. |  |
+
+### Notes
+
+- **(cont.)** rii aliis in locis verba confieri et conficere saepe commutarunt. Verbum confiebat id graecum Homeri Διὸς δ᾽ ἐτελείετο βουλή optime exprimit, et similiter eo verbo utitur Virg. Aeneid. IV, 116: « nunc qua ratione, quod instat, Confieri possit, paucis, adverte, docebo ». Quo et Lucretius, III, 413: « Id quoque enim sine pernicie confiet eorum »; idem, IV, 292, « quoniam res confit utroque ».
+- **7** Cod. Guelf. 1 legit Pertulerant ex quo discordia pectora pugnas; Guelf. 2 Ex quo pertulerant. Sed sine dubio rectius est, quod caeterae habent Ex quo contulerant pugnas. Sic Virg. Aen. X, 146: « Illi inter sese duri certamina belli Contulerant ».
+- **9** Guelf. 1 et 2 legunt Quis Deus hos ira tristi, quod merito praefero caeterorum lectioni fato tristi. Nam si fatum hic nominare auctor voluit, non quaerere debuit quis Deus. Supra enim jam sententiam Jovis dixit, quae ipsum fatum est. Atque illud verba Homeri poscunt ἔριδι ξυνέηκε μάχεσθαι.
+- **10** Ille Pelasgum praeferunt G. 1 et 2, iste Pelasgum Lipsiensis antiqua et Basil. Torini.
+- **11** Infestam regi G. 1. Infestam regis Annab. Tor. et caet. sed legendum omnino est, quod Dussenius l. c. p. 4 bene vidit, Infestus regi pestem in praecordia misit. Hoc enim volunt verba Homeri, vs. 9, ὃ γὰρ βασιλῆϊ χολωθείς, et ipse auctor infra, v. 55, confirmat: « Haec ait: Infesti placemus numina Phoebi ». Juvat etiam Guelf. 1, qui dativum regi ponit. — Pestem in praecordia misit: nempe iram, quae ipsis esset pestifera. Sic apud Ovid. Metam. VIII, 791, Ceres de fame Erisichtoni immissa: « ea se in praecordia condat Sacrilegi scelerata jube ».
+- **12** Implicuit morbo. Sane ineleganter dictum, et magis offendit quod fere statim vs. 14 recurrit implicitus. Ed.
+- **13** Solenni tempora vitta Implicitus. Vittam nominat insigne sacerdotii capiti innexum, quo solenniter utendum erat in sacrificiis et ministeriis Apollinis, sicut Cereris sacerdos apud Ovid. Met. V, 110, dicitur « albenti velatus tempora vitta ». Hinc apparet mendosum esse quod G. 1 scribit, solenni tempore.
+- **15** Invisosque dies invisaque. G. 2 habet Infestosque dies, perperam. Dies noctesque conquestum esse

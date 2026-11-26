@@ -1,0 +1,38 @@
+Book heading: XXII.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 931 | Unus tota salus in quo Trojana manebat |  |
+| 932 | Hector adest, quem non durae timor undique mortis |  |
+| 933 | Nec patriae tenuere preces, quin obvius iret |  |
+| 934 | Et contra magnum vellet contendere Achillem. |  |
+| 935 | Quem procul ut vidit tectum caelestibus armis, | 935 |
+| 937 | Praemetuit clausisque fugit sua moenia circum |  |
+| 938 | Infelix portis; sequitur Nereius heros. |  |
+| 939 | In somnis veluti, cum pectora terruit ira, |  |
+| 940 | Hic cursu super insequitur, fugere ille videtur, | 940 |
+
+### Below the text
+
+| Verse | Text | Printed |
+|---|---|---|
+| 936 | Ante oculos subito visa est Tritonia Pallas | 936 |
+
+ex v. 947 interpolatum ejecerunt Barth, Kooten, Baehrens.
+
+### Codices
+
+- **(cont.)** Lib. XXI EL XX F omis. ceteri.
+- **931** tanta E.
+- **932** nec V || duri G durum F || mortis I martis G matris ceteri (o supra a m 2 E) || Hi duo versus ita leguntur in S : Hector adest unus in quo troiana manebat | Tota salus Quem non diri timor undique martis.
+- **933** patris S. || contendere uellet omnes
+- **937** m 1 in marg. E || Permetuit ELFVA I Pertimuit GMN (YS?).
+- **938** erasus in G.
+- **940** Sic L || cursu] rursus F.
+
+### Notes
+
+- **Lib. XXI** Mueller, Baehrens.
+- **934** vellet contendere scripsi cf. 327; contendere vellet vulgo.
+- **937** Praemetuit Mueller conjecit; recepit Baehrens.
+- **939** pectora terruit ira] pes tardatur ituro vel pes frustratur iturum Eldik pectore ferbuit ira Mueller pectora terret imago Baehrens.

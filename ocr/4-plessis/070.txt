@@ -1,0 +1,43 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 9 | Quis deus hos jussit ira contendere tristi ? |  |
+| 10 | Latonae et magni proles Jovis. Ille Pelasgum | 10 |
+| 11 | Infestus regi pestem in praecordia misit |  |
+| 12 | Implicuitque gravi Danaorum corpora morbo. |  |
+| 13 | Nam Chryses quondam, sollemni tempora vitta |  |
+| 14 | Implicitus, raptae flevit solacia natae |  |
+| 15 | Invisosque dies invisaque tempora noctis | 15 |
+| 16 | Egit et assiduis implevit questibus auras. |  |
+| 17 | Postquam nulla dies animum maerore levabat |  |
+| 18 | Nullaque lenibant patrios solacia fletus, |  |
+| 19 | Castra petit Danaum genibusque affusus Atridae |  |
+| 20 | Per superos regnique decus miserabilis orat, | 20 |
+| 21 | Ut sibi causa suae reddatur nata salutis. |  |
+| 22 | Dona simul praefert. Vincuntur fletibus ejus |  |
+| 23 | Myrmidones reddique patri Chryseida censent. |  |
+| 24 | Sed negat Atrides Chrysenque excedere castris |  |
+| 25 | Despecta pietate jubet ; ferus ossibus imis | 25 |
+| 26 | Haeret amor, spernitque preces damnosa libido. |  |
+| 27 | Contemptus repetit Phoebeia templa sacerdos |  |
+| 28 | Squalidaque infestis maerens secat unguibus ora |  |
+
+### Codices
+
+- **9** ira tristi contendere iussit omnes.
+- **10** proles magni B || illa B iste T.
+- **11** Infestam omnes || regis E m 2 T.
+- **12** Impleuitque B T.
+- **13** quondam crises vel chrises omnes || tempore uite ELml (uitte V).
+- **16** uocibus C
+- **17** plangore L solando (e vers. seq.) T leuauit B S T.
+- **19** effusus S affluxus I profusus G || atridis G.
+- **22** perfert S profert T. || precibus C.
+- **26** spreuitqueL m2A.
+- **27** Despectus E.
+- **28** infectis S.
+
+### Notes
+
+- **9** ira tristi contendere jussit vulgo (ego verba transtuli: cf. ap. nostr. v. 257, 308, 966; ap. Prop. IV, 1, 17 « Nulli cura fuit externos quaerere divos », et cet.
+- **11** Infestus Brantsma; cf. Iliad. I, 9 : βασιλῆϊ χολωθείς. — praetoria ab Higtio et Schradero receperunt Mueller et Baehrens.
+- **13** Chryses quondam scripsi.

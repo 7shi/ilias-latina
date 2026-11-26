@@ -1,0 +1,20 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 958 | 963 | Inque virum magnis emissam viribus egit; |  |
+| 959 | 964 | Quam praeterlapsam vitavit callidus Hector : |  |
+| 960 | 965 | Exclamant Danai. Contra Priameius heros | 965 |
+| 961 | 966 | Vibratum jaculum Vulcania torquet in arma , |  |
+| 962 | 967 | Nec successus adest, nam duro inflectitur auro : |  |
+| 963 | 968 | Dissiluit mucro : gemuerunt agmina Troum. |  |
+| 964 | 969 | Concurrunt iterum collatis fortiter armis, |  |
+| 965 | 970 | Inque vicem duros evitant cominus enses. | 970 |
+| 966 | 971 | Nec sufferre valet ultra , sortemque supremam |  |
+
+### Notes
+
+- **963 (LL 958)** Inque virum. Hunc versum codd. Helmst. et G. 1 cum priore, quem omiserant, contrahunt hoc modo: Inque vicem magnis emisit viribus hastam. Lips. vero ed. post viribus egit hunc inserit: Hastam, quam manibus saevis vibravit Achilles, quod manifestum glossema est.
+- **964 (LL 959)** Sequutus sum lectionem codicum H., G. 1, et ed. L. Caeteri legunt Quam post elapsam.
+- **967 (LL 962)** Inflectitur auro. Cl. de Rooy, p. 100, substituit aere, quia Virgil. Aen. II, 545: « quod protinus aere repulsum »; et Homerus, Iliad. III, 348, clypeo χαλκὸν tribuit. Sed propterea auro non movendum est. Nam sermo est de armis Vulcaniis, quae ex auro fabricata esse, Noster supra v. 863 dixit. Neque heroibus veteribus infrequens est clypeos auro caelatos gestare. Ovid. Metam. VIII, vs. 26: « Seu sumpserat auro Fulgentem clypeum, clypeum sumpsisse decebat ».
+- **968 (LL 963)** Dissiluit mucro. Paullo abruptum hoc videtur, ut fere suspicer, versum aliquem excidisse. Nam ante de jaculo vibrato sermo fuit, nunc de mucrone, i. e. ense. Et in Dissiluit exprimere quidem auctor videtur, quod Turno apud Virg. Aen. XII, 739, accidit: « postquam arma Dei ad Vulcania ventum est, Mortalis mucro, glacies ceu futilis, ictu Dissiluit ». At hic mucro, qui inflectitur auro, h. e. obtunditur, vel avertitur, non dici potest dissiluisse sc. in frusta, sed decidisse. Proinde parum abest, quin tuendam putem lectionem, quam sola ed. antiqua Lips. exhibet, Desiliit mucro, aut, quod propter connexionem melius foret, Desilit, vel Decidit et mucro. Sed hoc observasse contentus, quod alii codices non favent, nihil amplius tento.
+- **969 (LL 964)** Pro collatis H. collectis. G. 2 utrumque collatis et collectis.
+- **970 (LL 965)** Inque vicem strictos commutant legunt edd. Tor. et Sp. Sed commutare enses, pro mutuis se ictibus ensium ferire, merum Teutonismum esse censet Barthius, Adv. LVIII, 14, p. 2753. Etiam suspectum hoc visum Dussenio, qui mavult committunt l. cit. pag. 40. Sed scripti mei G. 1 et 2 legunt Inque vicem duros evitant cominus enses. H. A. et L. duros commutant. Teneo itaque duros evitant, et interpretor concurrentes ensibus diu ita digladiantur, ut ictus evitent invicem, nec vulnera accipiant. Post enim rursus cedit Hector et fugit. Possis etiam ad exemplar versus 959 le-

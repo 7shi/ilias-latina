@@ -1,0 +1,41 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 662 | 662 | Doricaque ingenti complentur castra tumultu. |  |  |
+| 663 | 663 | Hortatur socios muris inclusus Atrides |  |  |
+| 664 | 664 | Languentesque animos iuuenum in certamina firmat. |  |  |
+| 665 | 665 | Princeps Tydides ardentibus emicat armis, | 665 |  |
+| 666 | 666 | Per mediosque hostes inmani turbine fertur. |  |  |
+| 667 | 667 | Hic illi occurrit fatis Agelaus iniquis, |  |  |
+| 668 | 668 | Telum inmane manu quatiens, quem maximus heros |  |  |
+| 669 | 669 | Occupat et duro medium transuerberat ense. |  |  |
+| 670 | 670 | Hinc Phrygas Aiacis uastis protectus in armis | 670 |  |
+| 671 | 671 | Teucer agit spargitque leues in terga sagittas. |  |  |
+| 672 | 672 | Gorgythiona ferum letali uulnere fundit, |  |  |
+| 673 | 673 | Mox alias acies petit aurigamque superbi |  |  |
+| 674 | 674 | Hectoris obtruncat. quem saxo Troius heros |  |  |
+| 675 | 675 | Occupat excussoque extentum proterit arcu: | 675 |  |
+| 676 | 676 | Ast illum fidi rapiunt de caede sodales |  |  |
+| 677 | 677 | Prostratumque leuant. ruit undique turbidus Hector |  |  |
+| 678 | 678 | Aduersaque acies inuersas cuspide terret. |  |  |
+| 679 | 679 | Sic rursus Danai turbati caede suorum |  |  |
+| 680 | 680 | Conuertunt, iterumque leues in castra cateruae | 680 |  |
+| 681 | 681 | Confugiunt portasque obiecto robore firmant. |  |  |
+| 682 | 682 | At Phryges obsidunt inclusos aggere Graios |  |  |
+| 683 | 683 | Excubituque premunt muros flammisque coronant. |  |  |
+
+### Apparatus
+
+- **663** murisq; BFMN
+- **664** que om. FLMNV
+- **666** que E: om. ceteri | inmani = = E
+- **667** Tunc MN | Agelaus Bondamus: egeus 0 (egēs B)
+- **670** Hin L Hic FM | friges 0, -gas corr. E m. 2 | contentus B | ab armis Wernsdorfius
+- **671** spargit (q; add. m. 1) E sparsit L (agitq; leues torquetq; in t. F); spargensque Kootenus
+- **672** Corithiona fere 0 (Corint(h)iona FV; Cretheona E m. 2), corr. Bondamus | ferumq; l. u. fudit MN
+- **674** Pectoris E | troiius L troicus M (E m. 2)
+- **675** excussoq; LMN: excussumq; ceteri (q; om. F) | extentum scripsi: extento FGV (E m. 2) exteto B ex toto EL incautum MN
+- **676** Atq; MN | rapitur L
+- **678** Aduersaq; L: Aduersasq; ceteri | inuersas scripsi: inuersa 0 (inuiso [m. 2 in inuisa corr.] E uniuersa B) infesta uulgo
+- **679** om. B | Sic L. Muellerus: Sed (uel S;) 0
+- **681** portasque uulgo: portas 0
+- **683** Excubitoq; L (Excubiisq; E m. 2) | muros premunt MN

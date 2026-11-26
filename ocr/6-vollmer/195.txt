@@ -1,0 +1,45 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 729 | Κ | † detrudunt iuvenis: post haec tentoria Rhesi |  |
+| 730 | 470 | intrant atque ipsum somno vinoque sepultum | 730 |
+| 731 |  | obtruncant spoliantque virum fusosque per herbam |  |
+| 732 |  | exanimant socios; tum tristi caede peracta |  |
+| 733 |  | praeda umeros onerant, multo et candore nitentes |  |
+| 734 | 437 | Thraecis equos rapiunt, quos nec praecederet Eurus |  |
+| 735 |  | nec posset volucri cursu superare sagitta. | 735 |
+| 736 |  | inde iterum Argolicas primae sub tempore lucis |  |
+| 737 | 532 | ad classes redeunt; quos Nestoris accipit aetas |  |
+| 738 |  | ac recipit portis. postquam sua castra tenebant, |  |
+| 739 | — | facta duci referunt: laudat Pelopeius heros, |  |
+| 740 | — | fessaque iucundae tradunt sua membra quieti. | 740 |
+| 741 |  | lux exorta viros in pristina bella remisit, |  |
+| 742 |  | instaurantque animos recreato milite pugnae |  |
+| 743 | Λ 15. 55 | Dardanidum Danaumque duces: volat undique nubes |  |
+| 744 |  | telorum et ferro ferrum sonat, undique mixtis |  |
+| 745 |  | inter se strident mucronibus: instat utrimque | 745 |
+| 746 |  | densa acies mixtusque fluit cum sanguine sudor. |  |
+| 747 |  | tandem ferventi Danaum rex concitus ira |  |
+| 748 | 101 | Antiphon ingenti prostratum vulnere fudit |  |
+
+### Testimonia
+
+- **744** ferrum — 746 acies = Gesta Ber. 2, 272—4 (745 stridunt)
+
+### Apparatus
+
+- **729** Detrudunt (-ant B) Ω, Detrudunt Baehrens, Detruncant de Rooy; an Dirumpunt? Discindunt? | iuuenis PWCFGVE³, -ni E¹LMNR Helmstad. | r(h)esi Ω, regis M, regi N², om. B¹
+- **731** uirum cod. Santen., uiros Ω, om. B¹ | herbam Ω, -as BE
+- **732** tum (-nc P) tristi Ω, tristi tum B
+- **733** multo et PW¹, multo cett., multos B
+- **734** Tracis G, T(h)races Ω, Thracas φv (ex Stat. Theb. 6, 486); cf. Ov. met. 9, 194 | pr(a)ecederet eurus Ω, -et currus N¹, -re cursus M
+- **735** posset Ω, -it B¹M | uoluc(h)ri Ω, -cris MN | cursu Ω, eurus M
+- **736** iterum Ω, quidem E | tempore Ω, -ra B¹N
+- **737** accipit (i. audit) Ω, susc- LR, exc- MN
+- **739** Facta Ω, Fata PW¹ | duci Ω, ducis R, -it B¹
+- **740** Fessaque Ω, Fusaque L
+- **741** Lux exorta Ω, Luxit terra LR
+- **743** Dardanidum (-umque V) RVB³, -nium Ω
+- **744** Telorum Ω, -umque MN | et Ω et Gesta Ber., om. B¹GL, non E, nec MN | ferro ferrum Ω, ferrum ferro BCMN Gesta Ber. | mixtis Ω, -tus W¹
+- **745** strident (-ens E) Ω, -unt Gesta Ber. | utrimque (-umq; W¹M) Ω, utrique L
+- **746** mixtusque (mict- R) Ω, mitusq; N¹, intusq; M
+- **748** Antiphon van Kooten, Ant(h)iphonem vel -fonem Ω, -am L¹ | fudit Ω, fundit WE

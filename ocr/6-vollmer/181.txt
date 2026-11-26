@@ -1,0 +1,41 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 451 | Ε | dextera qua naris fronti coniungitur imae; |  |
+| 452 |  | dissipat et cerebrum galeae cum parte revulsum |  |
+| 453 |  | ossaque confossa spargit Tydeius ensis. |  |
+| 454 | 297 | iamque manum Aeneas simul et Calydonius heros |  |
+| 455 |  | contulerant: iactis inter se comminus hastis | 455 |
+| 456 | — | undique rimabant inimico corpora ferro |  |
+| 457 | — | et modo cedebant retro, modo deinde coibant. |  |
+| 458 | — | postquam utrique diu steterant nec vulnera magnus |  |
+| 459 | — | qua daret infesto Tydides ense videbat, |  |
+| 460 | 302 | saxum ingens, medio quod forte iacebat in agro, | 460 |
+| 461 |  | bis seni quod vix iuvenes tellure moverent, |  |
+| 462 |  | sustulit et magno conamine misit in hostem. |  |
+| 463 |  | ille ruit prostratus humi cum fortibus armis; |  |
+| 464 | 312 | quem Venus aethereas genetrix delapsa per auras |  |
+| 465 |  | accipit et nigra corpus caligine condit. | 465 |
+| 466 |  | non tulit Oenides animis nebulasque per ipsas |  |
+| 467 | 330 | fertur et in Venerem flagrantibus irruit armis |  |
+| 468 | — | et neque quem demens ferro petat inspicit . . . . . |  |
+| 469 | 336 | caelestemque manum mortali vulnerat hasta. |  |
+| 470 |  | icta petit caelum terris Cytherea relictis | 470 |
+
+### Apparatus
+
+- **451** Dextera PWCEB²L², Dextra FMNV, Dexter B¹, Dexta L¹
+- **452** Dissipat Ω, Dissecat P
+- **453** que Ω, om. M¹N | confossa Ω, -i BL² | spargit Ω, sparsit P | Tydeius Heinsius, titideus (-eius B¹, -ius E¹) fere Ω
+- **454** Iamque Ω, Tumque B, Tuncque VE³
+- **455** iactis Ω, iactisque van Kooten inutiliter, modo ante iactis distinguas cum αβ
+- **456** rimabant (que add. MN) Ω, rimantur C; cf. v. 300 | corpora Ω, uiscera MN
+- **458** utrique PW¹MNVB³, utrimque L, uterque B¹CEFW² steterant Ω, -at CEW²
+- **459** infesto Ω, -sta B¹MN
+- **460** quod Ω, qua B¹
+- **461** mouerent Pαβδ, -bant WCEFL¹MNV, leuarent BL²; cf. Verg. Aen. 12, 899
+- **463** humi PWE¹, humo BCFLMNVE³
+- **464** delapsa Ω, dil- PBE¹
+- **465** Accipit Ω, Exc- ex v. 614 Higt; at cf. Thes. I 311, 44 | nigra corpus Ω, c. n. P | condit PWV, texit BCEFL, tegit MN
+- **466** oenides βδφ, ęnides L², (a)eonides Ω, eolides B¹, titides N¹ animis CEFL; cf. Verg. Aen. 8, 256, -mo PWMB³N², -mos B¹N¹V
+- **468** Sed (Et BLN) neque Ω, Nec quoque V | inspicit armis (aruis PW¹V) PW¹CFVB³, insp. ante E¹LN, item sed ss. armis M¹, insp. hostem B¹E³
+- **469** (h)asta Ω, ense E

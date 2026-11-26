@@ -1,0 +1,44 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 847 | Et super exstincti prostratus membra sodalis |  |
+| 848 | Crudeles fundit questus atque oscula figit. |  |
+| 849 | Mox ubi depositi gemitus lacrimaeque quierunt, |  |
+| 850 | « Non impune mei laetabere caede sodalis, | 850 |
+| 851 | Hector, » ait « magnasque meo, violente, dolori |  |
+| 852 | Persolves poenas atque istis victor in armis, |  |
+| 853 | In quibus exsultas, fuso moriere cruore ». |  |
+| 854 | Post haec accensus furiis decurrit ad aequor |  |
+| 855 | Fortiaque arma Thetin supplex rogat : illa relictis | 855 |
+| 856 | Fluctibus auxilium Vulcani protinus orat. |  |
+| 857 | Excitat Aetnaeos calidis fornacibus ignes |  |
+| 858 | Mulciber et validis fulvum domat ictibus aurum. |  |
+| 859 | Mox effecta refert divinis artibus arma |  |
+| 860 | Et donat Thetidi. Quae postquam magnus Achilles | 860 |
+| 861 | Induit, in clipeum vultus convertit atroces. |  |
+| 862 | Illic Ignipotens mundi caelaverat arcem |  |
+
+### Below the text
+
+| Verse | Text | Printed |
+|---|---|---|
+| 863 | Sideraque et liquidas redimitas undique Nymphas | 863 |
+| — | Fecerat et mira liquidas Nereidas arte | [863 bis] |
+| 864 | Oceanum terris et cinctum Nerea circum. | 864 |
+
+### Codices
+
+- **(cont.)** 847 properatus L.
+- **849** deposuit F deputsi [vel depositi mg.) G.
+- **851** magnasque MN magnoque ceteri || dolore GMXAY (E corr. m 2).
+- **855** thetis LV thetys F theti I.
+- **858** Mulciber omnes Baehrensiani || calidis E ignibus omnes.
+- **859** refert] ferens E m 2 (AS?).
+- **860** Et donat Y Aduolat G Euolat ceteri || thetidi Y et thetidi I et thetli (vel thedi) L ad thetin E m 2 S et thetis FVGM N inde thetis in ras. E || v. 861-863 abscissi in G.
+- **862** axes Y.
+- **863** 863, 863 bis, 864 seclusit Mueller; ineptissimos versus 863 et 864 a librario quodam in margine scriptos esse opinor; versum 863 bis post 874 I exhibet, iterum ponunt EL; quem in eo fere loco, ut videbis, cum Baehrensio reposui.
+
+### Notes
+
+- **851** magnasque Wernsdorf, Kooten in not., Higt magnoque vulgo.
+- **858** ictibus Kooten.
+- **860** Et donat Thetidi Wernsdorf e Guelferbyt. secundo. Devolat inde Thetis editio Fanensis, Weytingh Devolat atque Thetis Mueller Evolat inde Th. Baehrens.

@@ -1,0 +1,30 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 616 | 618 | Stringebantque iterum gladios , quum fessus in undas |  |
+| 617 | 619 | Coeperat igniferos Titan immergere currus , |  |
+| 618 | 620 | Noxque subire polum : juxta mittuntur, utrosque | 620 |
+| 619 | 621 | Qui dirimant a caede viros, nec segnius illi |  |
+| 620 | 622 | Deponunt animos : tum bello maximus Hector : |  |
+| 621 | 623 | «Quae te terra virum, qui te genuere parentes? |  |
+| 622 | 624 | Viribus es proles generosa atque inclyta?» dixit. |  |
+| 623 | 625 | Contra haec dicta referre paratTelamoniusAjax: | 625 |
+| 624 | 626 | «Hesiona de matre vides Telamone creatum, |  |
+| 625 | 627 | Nobilis illa domus fama, et generosa propago». |  |
+| 626 | 628 | Hector ut Hesionae nomen casusque recordat, |  |
+| 627 | 629 | « Absistamus, ait, sanguis communis utrique»; |  |
+| 628 | 630 | Ajacemque prior aurato munerat ense, | 630 |
+| 629 | 631 | Inque vicem , quo se bellator cinxerat Ajax , |  |
+| 630 | 632 | Accipit insignem vario caelamine balteum. |  |
+
+### Notes
+
+- **(cont.)** Integrare, monente Barthio, Adv. p. 2807, pulchre est restituere in integrum, reficere; quemadmodum supra, v. 101, dixit: « Et Troum renovare velis in praelia vires ». Statius, Theb. VIII, 657: « bellum integrabat Enyo ». Seneca, Medea, v. 672: « semet dolor Accendit ipse, vimque praeteritam integrat ».
+- **618 (LL 616)** In undis G. 2.
+- **622 (LL 620)** Tum bello G. 2. Tunc A. et T.
+- **623 (LL 621)** Quae te terra viris A. mendose. Virg. Aen. I, 606: « qui tanti talem genuere parentes ».
+- **625 (LL 623)** Contra haec dicta: sic H. Mox sic contra referre G. 2. At contra referre parat A. et edd.
+- **627 (LL 625)** Nobilis haec domus et fama G. 2.
+- **628 (LL 626)** Torini et Spond. edd. legebant Hector et Hesionae ... recordans. Dussenius, pag. 34, suadet legere Hector at Hesionae. Sed MS Helmst. Hector ut Esionae nomen casusque recordat. Sic et Guelf. 1, qui in hoc v. pergit, cum A. et Lips. ant. Hector ut Esione ... recordans. Horum auctoritate malo ut et recordat amplecti. Illud enim orationis seriem bene fulcit, et recordat dignum est hoc poetastro, quem antiquatas verborum formas subinde usurpare, ex pluribus exemplis novimus. — Videantur quae supra adnotata sunt ad versum 456, et ad Nemesiani fragment. de Aucupio. Ed. — Caeterum Hesione, cujus hic mentio, Laomedontis Trojae regis filia fuit, quam Hercules ceto expositam liberavit; postea Troja capta Telamoni, qui primus murum conscenderat, uxorem dedit. Ovid. Metam. XI, 216 sqq.
+- **629 (LL 627)** Sanguis communis utrique G. 1 et 2. Vulgatae addunt est.
+- **630 (LL 628)** Et prior Ajacem H. G. 1 et L.
+- **632 (LL 630)** Accipit insignem. Haec lectio est codd. H. et G. 2, melior sane, quam reliquorum: « Accepit balteum vario caelamine sculptum »

@@ -1,0 +1,46 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 615 | 615 | Integrat atque animum; iam rursus ad arma coibant | 615 |  |
+| 616 | 616 | Stringebantque iterum gladios, cum fessus in undas |  |  |
+| 617 | 617 | Coeperat igniferos Titan inmergere currus |  |  |
+| 618 | 618 | Noxque subire polum: iuxta mittuntur, utrosque |  |  |
+| 619 | 619 | Qui dirimant a caede uiros; nec segnius illi |  |  |
+| 620 | 620 | Deponunt animos. tum bello maximus Hector | 620 |  |
+| 621 | 621 | ['Quae te terra uirum, qui te genuere parentes? |  |  |
+| 622 | 622 | Uiribus es proles generosa atque inclita' dixit. |  |  |
+| 623 | 623 | At contra referre parat Telamonius Aiax |  |  |
+| 624 | 624 | 'Hesione de matre uides Telamone creatum; |  |  |
+| 625 | 625 | Nobilis est domus et fama generosa propago'. | 625 |  |
+| 626 | 626 | Hector ut Hesionae nomen casusque recordat] |  |  |
+| 627 | 627 | 'Absistamus' ait, 'nam uis communis utrique est'; |  |  |
+| 628 | 628 | Et prior Aiacem deaurato munerat ense |  |  |
+| 629 | 629 | Inque uicem, quo se bellator cinxerat Aiax, |  |  |
+| 630 | 630 | Accipit insignem uario caelamine balteum. | 630 |  |
+| 631 | 631 | Post haec extemplo Troum Danaumque cateruae |  |  |
+| 632 | 632 | Discedunt, caelumque tegit nox atra tenebris. |  |  |
+| 633 | 633 | Inplentur dapibus largis Bacchique liquore |  |  |
+| 634 | 634 | Atque auidi placido tradunt sua corpora somno. |  |  |
+| 635 | 635 | Postera cum primum stellas Aurora fugarat, | 635 |  |
+| 636 | 636 | In coetum uenere Phryges; tum maximus Hector |  |  |
+| 637 | 637 | Cum sociis memorans hesternae funera caedis |  |  |
+
+### Apparatus
+
+- **615** Integrat atque E: Integrat et MN Integratq; (q; supra lin. L) ceteri | ad] in E
+- **616** Stringebant 0 (q; add. E m. 2); an Stringentes ?
+- **618** subire simul MN (polo ille m. 1, hic m. rec. suprascr.) | mittuntur utrimque Weytinghius, quod placet
+- **620** tum, ita 0
+- **621—626** interpolatos inclusit Kootenus
+- **622** es] o Santenus | generosa proles MN
+- **623** Et L | conferre E | paret L
+- **624, 23** ponit B
+- **624** Hesiona uel Esiona codd.
+- **625** om. B
+- **626** hic iterum incipit G | ut 0 (hic V, mgo ut): et uulgo | ut audiuit esionę n. c. r. MN (num Hesionae glossa est ?) | recordat GL: recordans ceteri
+- **627** nam uis scripsi: sanguis 0 uirtus L. Muellerus | est MN: om. ceteri
+- **628** deaurato V: aurato ceteri praeter E, qui falcato (aurato · i · deaurato suprascr. m. 2) praebet interpolate
+- **630** uario] miro E
+- **631** hec 0: et L hoc F om. G (Postq; e B) | extimplo BEG extinplo MN | troium E
+- **632** teget MN
+- **635** : cf. Gesta Bereng. III 90
+- **637** eternae MN

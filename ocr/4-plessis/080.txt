@@ -1,0 +1,38 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 177 | Consilioque potens gemina cum prole suorum |  |
+| 178 | It ter tricenis munitus in arma carinis. |  |
+| 179 | At Schedius virtute potens et Epistrophus ingens |  |
+| 180 | Gloria Myrmidonum, saevi duo robora belli, | 180 |
+| 181 | Longa quaterdenis sulcarunt aequora proris. |  |
+| 182 | Et bis vicenas Polypoetes atque Leonteus |  |
+| 183 | Instruxere rates, ornatas milite forti. |  |
+| 184 | Euryalus Sthenelusque duces et fortis in armis |  |
+| 185 | Tydides valido pulsarunt remige fluctus | 185 |
+| 186 | Bisque quadragenas onerarunt milite puppes. |  |
+| 187 | Ascalaphusque potens et Ialmenus, acer uterque, |  |
+| 188 | Ter denas valido complerunt remige naves. |  |
+| 189 | Et bis vicenas Locrum fortissimus Ajax |  |
+| 190 | Instruxit puppes totidemque Euhaemone natus. | 190 |
+
+### Codices
+
+- **177** suorum est E.
+- **178** It ter LY Ter (it m 2 suprascr.) E Est ter GFVMIV Est cum B.
+- **180** saeui et R.
+- **181** Longaque terdenis plerique Grandia terdenis E Altaque tridenis I jj sulcarunt I pulsarunt ceteri |j v. 182-62b desunt in G.
+- **183** o = ratas (ner supra ras.) B honeratas XV armatas A (armatas, ornatas, oneratas una exhibet Y, si Wernsd. cred.)
+- **184** Euripilus LX Surripilus fert ceteri duces E m 2 BXBSY decens (ens ex corr.) L decus FM decons V cileus A simul E.
+- **185** fluctus E Y fructus M ponlum FVNB (L supra ras. m 2).
+- **186** Bisque E (in L que suprascr. m 1) Ilii M lli FVR In B.
+- **187** iamenus suprascr. m 1 L telamus R talamonius N talamon B.
+- **190** euchenore plerique enthenore A.
+
+### Notes
+
+- **181** Longa quaterdenis Schrader.
+- **183** forti] multo Schenkl.
+- **184** Euryalus Bondam, Higt. — duces Kooten jure retinuit: cf. enim Iliad. II, 563 sqq. ἡγεμόνευε, et quem optime laudat Weytingh, Aeneid. II versum 261 « Thessandrus Sthenelusque duces » ferox Wernsdorf (lacunam significaverunt Mueller et Baehrens).
+- **185** pulsantes — fluctus Baehrens qui v. 186 bis, non bisque, scripsit. — pontum vulgo.
+- **187** acer, uterque Wernsdorf.
+- **190** Euaemone Bondam. Euhaemone Mueller (cf. Iliad. II, 736).

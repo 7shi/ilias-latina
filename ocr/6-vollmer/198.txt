@@ -1,0 +1,35 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 787 | Ξ 465 | Archelochumque Antenoriden Telamonius Aiax, |  |
+| 788 | 476 | Boeotumque Acamas Promachum, quem sternit atrocis |  |
+| 789 | 488 | Penelei dextra; inde cadit Priameia pubes | 789 |
+| 792 | Ο 1 | pulsa metu vallumque et muros aggere saeptos | 792 |
+| 793 |  | transiliunt, alii fossas volvuntur in ipsas. | 793 |
+| 794 | 279 | advolat interea Danaum metus impiger Hector: | 794 |
+| 790 | 306 | acrius insurgunt Troes ad Achaica bella, | 790 |
+| 795 | 343 | confugiunt iterum ad classes Agamemnonis alae | 795 |
+| 796 | 406 | atque inde adversis propellunt viribus hostem. |  |
+| 797 |  | fit pugna ante rates; saevit Mavortius Hector |  |
+| 798 |  | et poscit flammas totamque incendere classem |  |
+| 799 | 416 | apparat; huic validis obsistit viribus Aiax, |  |
+| 800 |  | stans prima in puppi, clipeoque incendia saeva | 800 |
+| 801 |  | sustinet et solus defendit mille carinas. |  |
+| 802 |  | hinc iaciunt Danai robustae cuspidis hastas, |  |
+| 803 | 743 | illinc ardentes taedas Phryges undique iactant: |  |
+
+### Apparatus
+
+- **(cont.)** PW²B | Prothoenora φv, prot(h)enora (-era FV) Ω | percutit PWBCFG² (G¹ n. l.) LN¹, -lit EMRVN²
+- **787** Archilocum (om. que) αβδ, Amphiloc(h)umque Ω | antenoriden Eφ, -dem Pβ, -dē (annor- M) Ω
+- **788** Boeotumque Bondam, B(o)et(h)eumque fere Ω | Promachum quem sternit Wernsdorf, promac(h)umque sternit CFLRV, -chumq: quoq; st. E, -chumq; // st. G, promacē prosternit (sternit P) PW, promac̃ (quoque add. B³) st. B, machumque prosternit MN | atrocis PWLN¹R (E¹G¹ non leguntur), atrocem BCFMVE²G²N²
+- **789** Penelei (Pelle- W¹) Ω, P(o)eneli(a)e CFLVG² (G¹ anceps), Lenelię R | dextra inde cadit Ω, dextraque c. F, dextra incumbit C
+- **790** post 794 relegavi Vollmer
+- **791** versum Instaurantque manus · cedit pelopeia uirtus (sic Mon. et λ, pubes Helmstad.², iuuentus E³) om. Ω, habent Monac. lat. 5594 et ed. λ in contextu et E³ Helmstad.² in margine
+- **792** uallumque (que om. P) Ω, ualloque CF¹
+- **793** fossas v. in ipsas PWMN, fossa v. in ipsa BCEFGLRV
+- **790** insurgunt PWMN Helmstad. B³αβδ, ass- vel adsurgunt (-ere F¹) B¹CEFGLRV | ad PWBCFV Helmstad. E³ (G¹ n. l.), et E¹LMNRG² | achaica Ω, achaia E¹CM¹N Helmstad. | bella Ω, belli R
+- **795** et hoc loco et post 815 exhibet E¹ | Confugiunt Ω, Eff- E bis
+- **796** hostem Ω, hostes GW²
+- **797** ante rates Ω, ad naues E¹
+- **799** huic Ω, hinc EFM | obsistit Mαβδ, obsistere (ins- CF, dis- L) Ω
+- **800** in Ω, om. B

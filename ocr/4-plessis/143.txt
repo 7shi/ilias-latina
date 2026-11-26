@@ -1,0 +1,41 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 957 | Hastam jam manibus saevus librabat Achilles |  |
+| 958 | Inque virum magnis emissam viribus egit; |  |
+| 959 | Quam praeterlapsam vitavit callidus Hector. |  |
+| 960 | Exclamant Danai. Contra Priameius heros | 960 |
+| 961 | Libratum jaculum Vulcania torquet in arma. |  |
+| 962 | Nec successus adest; nam duro inflectitur auro; |  |
+| 963 | Desiluit mucro; gemuerunt agmina Troum. |  |
+| 964 | Concurrunt iterum collatis fortiter armis |  |
+| 965 | Inque vicem duros evitant cominus enses. | 965 |
+| 966 | Nec sufferre valet ultra sortemque supremam |  |
+| 967 | Horruit instantem defectus viribus Hector; |  |
+| 968 | Dumque retrocedit fraternaque rebus in artis |  |
+| 969 | Respicit auxilia et nullam videt esse salutem, |  |
+| 970 | Sensit adesse dolos : quid agat? quae numina supplex | 970 |
+| 971 | Invocet? en toto languescunt corpore vires |  |
+| 972 | Auxiliumque negant; retinet vix dextera ferrum. |  |
+
+### Codices
+
+- **957** sic LMNA nisi quod quam pro jam habent Interea ualidam thetidius extulit hastam E totum versum omis. FVGSI.
+- **958** emisit uiribus hastam E m 2 GS emissam uiribus hastam F.
+- **959** Quem propter lapsam L.
+- **961** Libratum ≡ il ex Librauit corr. E Vibratum ceteri E m 2.
+- **962** deest in I.
+- **963** Desiliit ≡ L Disiliitque E Disiluit MA Dissiluit reliqui (Dissoluit A) || mucro] iaculum A.
+- **964** collectis AS collatis et collectis Y.
+- **965** evitant] exercent I commiscent A.
+- **966** ultro E m 2 || sortemque supremam] iam sorte suprema M iam sorte ≡ N fortemque supreme I.
+- **967** Horruit instantem E Instantem eacidem ceteri || defectis plerique defecit A.
+- **971** en] in Y et ceteri.
+
+### Notes
+
+- **957** jam Baehrens Interea validam Thetideius extulit hastam vulgo (Nereius Kooten).
+- **961** Libratum Mueller, Baehrens Vibratum vulgo.
+- **963** Dissiluit vulgo Desiliitque Baehrens.
+- **965** commutant veter. edit. committunt Dussen, probavit Kooten.
+- **966-67** jam ultra Mueller ultra jam sorte suprema Instantem Aeacidem Baehrens — defessis Mueller.
+- **971** en scripsi et vulgo in edit. veter.

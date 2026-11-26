@@ -1,0 +1,24 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 59 | 59 | Thestoridem dictis primum compellat amaris, |  |
+| 60 | 60 | Mendacemque vocat, magnumque incusat Achillem, | 60 |
+| 61 | 61 | Inque vicem ducis invicti convicia suffert. |  |
+| 62 | 62 | Confremuere omnes : tandem clamore represso |  |
+| 63 | 63 | Cogitur invitos aeger dimittere amores, |  |
+| 64 | 64 | Intactamque pio reddit Chryseida patri , |  |
+| 65 | 65 | Multaque dona super : quam cunctis notus Ulysses | 65 |
+| 66 | 66 | Impositam puppi patrias devexit ad arces, |  |
+| 67 | 67 | Atque iterum ad classes Danaum sua vela retorsit. |  |
+| 68 | 68 | Protinus infesti placantur numina Phoebi, |  |
+
+### Notes
+
+- **(cont.)** phrasin adhibuerit auctor, de eo non disceptabo, phrasis ipsa defendi potest. Intrare portum satis bonum et usitatum esse, nemo negaverit, et Virgilius Ovidiusque usurparunt. Et portus salutis ab eodem Ovidio est, qui Rem. amoris, v. 610: « Inque suae portu poene salutis erat ».
+- **59** Primum compellat. G. 2 habet primo compellit.
+- **60** Magnumque incusat: sic vulgatae. G. 1 melius te magnum incusat Achillem.
+- **61** Convicia suffert. Conferantur infra v. 104 et 537.
+- **62** Confremuere omnes. Cl. Bondamius observat esse hoc hemistichium Ovidii, Met. I, 199.
+- **63** Invitus legit G. 2, et A. e correctione: sed invitos amores, quod vulgatae habent, rectum, quia Chryseis invita erat apud Agamemnonem, et hic dicitur eam aeger dimittere. Propert. III, 20, 30: « Atridae magno quum stetit alter amor ».
+- **65** Multaque dona super. Pro super in Basileensis vel Torini margine scribitur simul, et G. 2 exhibet Meritaque dona simul. Dussenius probat τὸ simul, quippe Nostro et aliis poetis familiare. Nam supra, v. 22, Dona simul profert dixit, et Ovid. Met. XI, 136: « Bacchus peccasse fatentem Restituit, factique simul data munera solvit ». Sed hoc Ovidii versu meum exemplar legit « pactamque fidem, data munera, solvit ». Neque rationes sat graves esse videntur, quae τὸ simul praeferendum suadeant. — Cunctis notus Ulysses. At Dussenius mavult furtis notus, ingeniose hoc quidem, quod propter furta multum Ulysses a poetis celebratur, et a Nostro etiam fraudis commentor dicitur. Sed mutare vulgatum nondum audeo. In graeco πολύμητις dicitur Ulysses. Hoc vocabulum auctor Epitomes intellexisse videtur, quasi esset πολύμυθος vel πολύμνητος, de eo, qui multorum in ore est, vel de quo multae narrantur fabulae, quod adeo interpretari potuit cunctis notus.
+- **66** Devexit ad arces. G. 1 ad horas, i. e. oras, melius, quia de maritimo itinere sermo est. Ed.
+- **67** Sua vela retorsit. Ovid. Trist. I, 1, 84: « Semper ab Euboicis vela retorquet aquis ».

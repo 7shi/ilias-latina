@@ -1,0 +1,38 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 860 |  | . . . . . . . quae postquam magnus Achilles |  |
+| 861 | — | induit, in clipeum vultus convertit atroces. | 861 |
+| 862 | Σ 483 | illic Ignipotens mundi caelaverat arcem |  |
+| 863 |  | sideraque et liquidis redimitas undique nymphas | 863 |
+| 874 |  | [fecerat et mire liquidas Nereidos arces] | 874 |
+| — |  | . . . . . . . . . . . . . . . . . . . . |  |
+| 864 | 607 | Oceanum terris et cinctum Nerea circum | 864 |
+| 865 | — | annorumque vices dimensaque tempora noctis, | 865 |
+| 866 |  | quattuor et mundi partes, quantum Arctos ab Austro |  |
+| 867 | — | et quantum occasus roseo distaret ab ortu, |  |
+| 868 | — | Lucifer unde suis, unde Hesperus unus uterque |  |
+| 869 |  | exoreretur equis, et quantus in orbe mearet |  |
+| — |  | . . . . . . . . . . . . . . . . . . . . |  |
+| 870 |  | Luna cava et nitida lustraret lampade caelum; | 870 |
+| 871 | — | addideratque fretis sua numina: Nerea magnum |  |
+| 872 | — | Oceanumque senem nec eundem Protea semper, |  |
+| 873 | — | Tritonasque feros et amantem Dorida fluctus; |  |
+
+### Testimonia
+
+- **865—867** = Gesta Ber. 1, 108—110
+
+### Apparatus
+
+- **861** atroces Ω, -cem CF¹
+- **862** Illic Ω, Illinc B¹N¹ | ignipotens (igne- W¹) Ω, omnipotens P (L¹) R; cf. v. 106 | arcem Ω, orbem uel arcem P, axem λ, artem R, arte φ
+- **863** liquidis Ω, -das BEMW²C²N² | legendum nymphis . . . terras | post 863 exhibent v. 874 Ω
+- **874** mire vel -ę Ω, mira (liq. mira MN) GLMNRC² | nereidos (-eios R) Ω, -das CFGMN | arces PWE¹RV, arce BFL, arte CMN (G. n. l.)
+- **864** terris Ω, in terris E¹R | et Ω, om. L, sed ERN²
+- **865** Annorumque (Arm- PW¹R) Ω Gesta Ber., Astr- EG
+- **866** quantum Ω, -ta R | arctus E¹GR Helmstad. Gesta Ber., artus MN² (N¹ n. l.), arctos E²αβδφ, artos B, arcus L, ar(c)ton PW²CFV (W¹ n. l.)
+- **867** om. L¹ | occasus Ω, oceanus PW¹B | distaret Ω, rest- R, consistat Gesta Ber.
+- **868** suis Ω, uenit C
+- **869** Exoreretur Rαβδ, Exorir- Ω, Exoritur PL¹, Exoriatur E et Helmstad.² et λ | et quantus in E¹GR Helmstad., et quantum in PWBCFLMNE²αβδ, quantum quoque in V, quantus sol Wernsdorf | orbe Ω, ore L | post 869 unum deesse versum intellexit L. Müller qui supplevit: Phoebus, ut inferius fraterno curreret igni
+- **871** fretis Ω, freto P(W¹)Gλ, fretum et C, freti et F
+- **873** Tritonesque (Tyt- L) Ω | feros Ω, ferox P¹B¹E¹N¹

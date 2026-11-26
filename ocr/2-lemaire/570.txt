@@ -1,0 +1,26 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 514 | 514 | Ille ruens ictu media inter lora rotasque |  |
+| 515 | 515 | Volvitur, et vitam calido cum sanguine fundit. | 515 |
+| 516 | 516 | Ingemit Aeneas, curruque animosus ab alto |  |
+| 517 | 517 | Desilit, et valido Crethonem cominus ictu |  |
+| 518 | 518 | Orsilochumque ferit : quorum post funera victus |  |
+| 519 | 519 | Paphlagonum ductor Menelai concidit armis, |  |
+| 520 | 520 | Antilochique Mydon : post hos Jovis inclyta proles | 520 |
+| 521 | 521 | Sarpedon sequitur, funestaque praelia miscet. |  |
+| 522 | 522 | Quem contra infelix non aequis dimicat armis |  |
+| 523 | 523 | Tlepolemus, magno satus Hercule; sed neque vires |  |
+| 524 | 524 | Hunc servare patris, nec tot potuere labores, |  |
+| 525 | 525 | Quin caderet, tenuemque daret de corpore vitam. | 525 |
+| 526 | 526 | Saucius egreditur medio certamine belli |  |
+
+### Notes
+
+- **514** Media inter lora. Virg. Aen. XII, 468: « Aurigam Turni media inter lora Metiscum Excutit ».
+- **515** Claro cum sanguine praebet H. sed hoc ineptum, et calido probat Virg. Aen. IX, 414: « vomens calidum de pectore flumen »; et v. 422: « calido mihi sanguine poenas Persolves ».
+- **517** Vulgatae legunt et valido Cretheona. G. 2 valido Credonia. Ex Hom. Il. V, 542, legendum Crethona, quod quum metri ratio respueret, latinum casum Crethonem reposui.
+- **518** Orsilochum postulat Homerus l. c. vulgatae habent Tersilochum. In fine versus legunt excusi post funera victor, quod merito suspectum est. Barthius l. c. p. 2771, sub eo vocabulo latere putat nomen ductoris Paphlagonum, quod tamen, nempe Pylaemenis, metrum non capit; nec aliud ex Homero, Il. V, 576, huc trahi potest. Cl. Bondam. l. c. p. 162 conjicit mutandum esse in victus, quod sequor, quia melius non succurrit. Ludibria scriptionum, quibus vocem Paphlagonum hic corrumpunt scripti et excusi libri, non repeto.
+- **520** Antilochique Mydon: sic legendum esse ex Homero Bondamius monstravit. Excusi habent Antilochumque Mison. A. Amphilogumque. H. et G. 2 Milon.
+- **521** Sarpedon sequitur. Amplexus sum scripturam codicis Helmst. ut liquidissimam: caeterorum librorum lectiones interpolatione corruptae apparent. Ed. Tor. Sarpedon bello funesto praelia miscet. Codex G. 2: Sarpedon in bella subit funestaque miscet. A. et Lips. Sarpedon bella funestaque praelia miscet.
+- **523** Tlepolemus legendum esse ex Hom. Il. V, 628, apparet, quod et Bondamius vidit. Alias libri scripti et impressi habent Triptolemus.
+- **525** Tenuemque daret de corpore vitam, i. e. redderet spiritum. Tenuem vitam vocat ex mente eorum, quos Virgilius laudat Georg. IV, 223, qui animas quasque animantium particulas esse animae mundi dicebant, eoque redire per mortem. « Hinc, inquit l. c. Quemque sibi te-

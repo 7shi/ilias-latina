@@ -1,0 +1,37 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 576 | Η | una deinde Paris. postquam in certamina ventum est, |  |
+| 577 |  | protinus in medium procedit maximus Hector |  |
+| 578 | 55 | Graiorumque duces invictis provocat armis. |  |
+| 579 | 161 | nec mora: continuo fraudis commentor Vlixes |  |
+| 580 |  | et ferus Idomeneus et iunctus gente paterna | 580 |
+| 581 |  | Meriones Graiumque simul dux acer Atrides |  |
+| 582 |  | Aiacesque duo \<et> claris speciosus in armis |  |
+| 583 |  | Eurypylus magnoque Thoas Andraemone natus |  |
+| 584 |  | quique manum Veneris violavit vulnere tristi |  |
+| 585 | 229 | procedunt; aberat nam Troum terror Achilles | 585 |
+| 586 | Ι 186 | et cithara dulci † divum lenibat amores. |  |
+| 587 | Η 181 | ergo ubi deiectis auratam regis Atridae |  |
+| 588 |  | sortibus in galeam magnus processerat Aiax, |  |
+| 589 | 244 | principio iactis committunt proelia telis: |  |
+| 590 | — | mox rigidos stringunt enses et fortibus armis | 590 |
+| 591 | — | decernunt partesque oculis rimantur apertas |  |
+| 592 | — | et modo terga petunt, duros modo fortibus ictus |  |
+| 593 | — | depellunt clipeis; ingens ad sidera clamor |  |
+| 594 | — | tollitur et vastis impletur vocibus aer. |  |
+| 595 | 257 | non sic saetigeri exacuunt fervoribus iras | 595 |
+| 596 | — | pectoribusque petunt vastis, modo dentibus uncis | 596 |
+
+### Apparatus
+
+- **576** Vna Ω, Vnam PW | in certamina Ω, in (om. M) -ine PWMN² | procedit Ω, -ssit MN
+- **580** Et Ω, Aut C, Ac corr. in At F¹, At V, Ic B¹ | iunctus Weytingh, notus Ω
+- **582** duo et claris L. Müller, duo (duos V) claris (q; add. L, duris MN) Ω
+- **583** thoas Ω, troas PWB
+- **584** uulnere Ω, uerbere CF
+- **586** diuum l. amores Ω ex Verg. georg. 4, 347, duros l. amores αβδ, durum l. amorem van Kooten, damnum l. amoris conieci
+- **587** deiectis (-us BEF¹) Ω, delectis (-us C) CL | auratam (-um B) Ω, aeratam Weytingh
+- **588** Sortibus Ω, Po- P, Fo- E¹L¹ | processerat Ω, pr(a)ec- BCFV | post 588 in ordine habet B: Concurrunt aiax hectorque crudelis, plenius editio λ: Concurrunt armis Ayax crudelis et Hector.
+- **589** iactis (sic L²αβδ, iaculis EL¹, iaculant PW) committunt (-unt P² in ras.) pr(a)elia telis (missis E) PWEL, iaculans committit pr. telis CFMNV Helmstad., iacula mittunt et pr. miscent B
+- **591** apertas Schrader, apertis Ω
+- **594** uastis Ω, uotis CF¹ | aer PW, (a)et(h)er BCEFLMNV

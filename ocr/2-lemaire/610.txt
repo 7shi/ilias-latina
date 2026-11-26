@@ -1,0 +1,19 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 967 | 972 | Horruit instantem defectis viribus Hector. |  |
+| 968 | 973 | Dumque retro cedit, fraternaque rebus in arctis |  |
+| 969 | 974 | Respicit auxilia, et nullam videt esse salutem, |  |
+| 970 | 975 | Sensit adesse dolos : quid agat? quae numina supplex | 975 |
+| 971 | 976 | Invocet? et toto languescunt corpore vires |  |
+| 972 | 977 | Auxiliumque negant; retinet vix dextera ferrum, |  |
+| 973 | 978 | Nox oculos inimica tegit, nec subvenit ullum |  |
+| 974 | 979 | Defesso auxilium : pugnat moriturus et altos |  |
+
+### Notes
+
+- **(cont.)** gere: « Inque vicem duros commutant cominus ictus ». — Mutare ictus vel commutare enses eadem ratione dici videtur, qua apud Claudian. de Nupt. Hon. et Mar. v. 86, « permutare radios », nempe mutuos et transversos ictus vibrare et reddere. Enses et radii aeque stringunt se et stringuntur invicem, vibrant et repercutiunt, adeoque permutantur. Ed.
+- **972 (LL 967)** Horruit instantem legunt Tor. et Sp. et MS G. 2; sed Instantem Aeaciden G. 1, A. et L. Instantemque Aeacidem H. Hoc ex glossa irrepsisse videtur, quamquam nec illud Horruit satis placet. Fortasse utramque lectionem sic concilies: « sortemque supremam Horret in Aeacide ». Deinde pro defectis viribus Burmannus ad Anthol. Lat. I, p. 89, corrigit defectus.
+- **973 (LL 968)** Fraternaque fessus in armis. Haec lectio editionum vulgarium Dussenium pariter et Dorpium offendit. Ille pressus in armis vult, ut pressus hic talem denotet, quem in angustias compulsum hostis celeri gressu persequitur, et ad pugnam urget; probatque loco Virgilii, Aen. I, 471. Sed quod hic illata voce pressus exprimi voluit, id multo melius duce codice Leid. dedit cl. Dorpius, rebus in arctis scribens: quae formula sane frequens ab eo locis Claudiani, de IV Cons. Hon. 407, et in Eutrop. II, 354, probatur. Accedunt tres scripti mei, qui singuli exhibent rebus in artis, A. fraternaque in artis, omisso per errorem rebus, et Lips. vitiose rebus in armis.
+- **975 (LL 970)** Sentit adesse G. 2. — De formula quid agat? conferenda sunt quae notata sunt hujus op. t. II, El. XII, v. 37, p. 301. Et quemadmodum hic dicitur quae numina supplex Invocet? Sic supra Reposianus, v. 145: « Quod numen poscat? » Ed.
+- **976 (LL 971)** In toto languescunt scribunt edd. Tor. et Sp. cum G. 2; sed, quod caeteri libri veteres tenent H. G. 1, A. et L. et toto, id praeferendum putavi.
+- **979 (LL 974)** Defenso auxilium praeferunt edd. Tor. et Sp. sed vitium in ea lectione facile odorati sunt docti viri. Dussenius, pag. 42, deprenso emendat, et deprensum dici ait, qui ita inclusus tenetur et oppressus, ut omnis elabendi via praeclusa sit, additque locos Virg. Aen. VIII, 247; Catull. XXV, 15; Propert. II, 25. Certiorem emendationem, et ex mente auctoris necessariam, Dorpius, pag. 131, dedit, Defesso auxilium, codice Leidensi firmatam, et, quod addo, quatuor

@@ -1,0 +1,40 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 816 | Tollit atrox animos vastisque immanis in armis |  |
+| 817 | Ocurrit contra magnoque haec increpat ore : |  |
+| 818 | « Huc age nunc converte gradum, fortissime Achilles : |  |
+| 819 | Jam nosces, ultrix quid Troica dextera possit |  |
+| 820 | Et quantum in bello valeat fortissimus Hector. | 820 |
+| 821 | Nam licet ipse suis Mavors te protegat armis, |  |
+| 822 | Invito tamen haec perimet te dextera Marte ». |  |
+| 823 | Ille silet spernitque minas animosaque dicta, |  |
+| 824 | Ut quem mentitur verus credatur Achilles. |  |
+| 825 | Tunc prior intorquet collectis viribus hastam | 825 |
+| 826 | Dardanides, lapsam celeri quam decipit astu |  |
+| 827 | Patroclus redditque vices et mutua dona ; |  |
+| — | Obicit et saxum magno cum robore missum | [827 bis] |
+| 828 | Quod clipeo excussum viridi tellure resedit. |  |
+| 829 | Tunc rigidos stringunt enses et cominus arma |  |
+| 830 | Inter se miscent, donec Trojanus Apollo | 830 |
+
+### Codices
+
+- **817** Concurrit S || haec] hunc BGV hec uerba L.
+- **818** Huc age huc omnes (praeter A?)
+- **819** quid — dextera in ras. E || troia L troiae E || poscit LN.
+- **820** in omis. A || valeat] possit BGFV (et S in quo possit bello).
+- **821** Iam FVS || ille E.
+- **822** perimet haec tamen G.
+- **824** Atque mentitur L Vel quia mentitus I.
+- **825** Tum I || prius G primum V.
+- **826** quam prolapsam celeri excipit ictu omnes (perlapsam I).
+- **827 bis** ingenti cum pondere missum M cum ingenti ≡ pondere magnum E m 2 mg. multo cum p. missum A mg. L mg. (ante hunc v. legitur in L : Viribus extortis telum contorsit in hostem; et pro eo legebatur in A : Viribus et telum totis contorsit in hostem).
+- **828** Quam — excussam B.
+- **829** arma E armis ceteri, E m 2.
+
+### Notes
+
+- **818** Achille Santen.
+- **819** Troia Kooten, Mueller.
+- **826** lapsam celeri quam decipit astu scripsi quam prolapsam celer excipit ictu Mueller (celer ex Froehdii correct.) celere excipit actu Baehrens.
+- **827 bis** ejecerunt Mueller, Baehrens.

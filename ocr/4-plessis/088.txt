@@ -1,0 +1,43 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 283 | Quem contra paribus fulgens Menelaus in armis |  |
+| 284 | Constitit et « Tecum mihi sint certamina » dixit; |  |
+| 285 | « Nec longum nostra laetabere conjuge, quam te | 285 |
+| 286 | Mox rapuisse gemes, tantummodo Juppiter adsit. » |  |
+| 287 | Dixit et adversum se concitat acer in hostem. |  |
+| 288 | Ille virum forti venientem reppulit ictu |  |
+| 289 | Seque gradu celeri recipit longeque trementem |  |
+| 290 | Hastam deinde jacit, quam devitavit Atrides. | 290 |
+| 291 | Inque vicem misso fixisset corpora telo |  |
+| 292 | Praedonis Phrygii, ni vastum ferrea pectus |  |
+| 293 | Texisset lorica viri septemplice tergo. |  |
+| 294 | Insequitur clamor; tum vero adversus uterque |  |
+| 295 | Constitit et galeam galea terit et pede plantam | 295 |
+| 296 | Conjungit, stridetque mucro mucrone corusco. |  |
+| 298 | Non aliter fortes nitida de conjuge tauri |  |
+
+### Below the text
+
+| Verse | Text | Printed |
+|---|---|---|
+| 297 | Corpus collectum tegitur fulgentibus armis | 297 |
+
+spurium jam uncis secluserunt Mueller et Baehrens.
+
+### Codices
+
+- **284** sint Mi\BS sunt EFV (u cx corr. L).
+- **285** quae omnes.
+- **286** Mox rapuit regem ≡ L M. r. regem : B M. r. regem et fere ceteri.
+- **289** trementem A frementem ceteri.
+- **291** ferro BRY. || nisi V ni (si suprascr. m 1) L || nasti ferrea pectus achiui E.
+- **294** Insequitur clamor tum be u aduersus uterque R Insequitur iuxta clamor tum adversus uterque ceteri (tunc uersus E m 2 V).
+- **295** galea galeam E.
+- **296** contingit m 2 corr. L coniungens A contingens ex corr. B constringit S constringet Y convict R || stridetque Y (que m 1 supra lin E) stridet L.
+- **298** de] pro MN.
+
+### Notes
+
+- **285-286** quam te Mox rapuisse gemes Wakker quae te Mox raptum ire gemet Baehrens.
+- **288** vementem Mueller, Baehrens.
+- **294** Ita recte Kooten in notis, e cod. Burmanniano Ins. juxta cl.; tum adv. vulgo.

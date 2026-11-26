@@ -1,0 +1,30 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 1050 | 1055 | Et clypei, galeaeque graves, Argivaque tela. | 1055 |
+| 1051 | 1056 | Haec super ingenti gemitu componitur Hector. |  |
+| 1052 | 1057 | Stant circum Iliades matres, manibusque decoros |  |
+| 1053 | 1058 | Abrumpunt crines, laniataque pectora tundunt : |  |
+| 1054 | 1059 | Illo namque rogo natorum funera cernunt. |  |
+| 1055 | 1060 | Tollitur et juvenum magno cum murmure clamor | 1060 |
+| 1056 | 1061 | Flebilis , ardebat flamma namque Ilion illa. |  |
+| 1057 | 1062 | Inter quos gemitus laniato corpore conjux |  |
+| 1058 | 1063 | Advolat Andromache , mediosque immittere in ignes |  |
+| 1059 | 1064 | Se cupit, Astyanacta tenens, quam jussa suorum |  |
+| 1060 | 1065 | Tristis turba rapit : contra tamen usque resistit, | 1065 |
+| 1061 | 1066 | Donec collapsae ceciderunt robora flammae, |  |
+| 1062 | 1067 | Inque leves abiit tantus dux ille favillas. |  |
+| 1063 | 1068 | Sed jam siste gradum, finemque impone iabori, |  |
+
+### Notes
+
+- **(cont.)** ductum, qui Aen. VI, 232, de sepulcro Miseni: « Imponit suaque arma viro, remumque, tubamque ». Sed adnotavit Victor, de Orig. gent. Rom. cap. 9, eum locum Virgilii adlegans, auctore Homero, tubae usum Trojanis temporibus ignoratum fuisse.
+- **1055 (LL 1050)** Galeaeque graves habent ed. Tor. et Sp. cum G. 2: cavae G. 1, A. et L. leves H. argutaque tela vulg. robustaque H. Argivaque G. 1. Tor. ed. in marg. et schol. Lutat. Archiva, Archolica et Archuta G. 2.
+- **1056 (LL 1051)** Deponitur Hector H.
+- **1057 (LL 1052)** Stant circum Iliades. Eum morem Virgilius in funere Polydori et Pallantis, Aen. III, 65, et XI, 35, observatum hoc versu indicat: Stant circum Iliades crinem de more solutae. Igitur abrumpere crines, quod Noster usurpat, idem est ac Virgilii solvere crines.
+- **1058 (LL 1053)** Pectora plangunt H. et G. 2; plaudunt G. 1, tondunt A.
+- **1059 (LL 1054)** Natorum vulnera G. 2.
+- **1061 (LL 1056)** Flamma namque Ilion illa. Vid. vers. 338.
+- **1063 (LL 1058)** Provolat Andromache H. mediosque injicere L.
+- **1064 (LL 1059)** Quam visa suorum G. 2 et ed. Lipsiensis.
+- **1066 (LL 1061)** Ceciderunt undique flammae H. Virg. Aen. VI, 226: « Postquam collapsi cineres, et flamma quievit »: quae Noster robora flammae, nescio an alius quis dixerit: sed possunt etiam robora de lignis in pyram structis intelligi, quae igne consumpta in cinerem ceciderunt: ut de pyra Miseni etiam refert Maro, Aen. VI, 213: « pinguem taedis et robore secto Ingentem struxere pyram ».
+- **1068 (LL 1063)** Sed jam siste tenent tres Mspti, quos sequutus sum: excusi, minus bene, Tu jam siste. — Et pariter cecinit Sidonius Apollinaris, Carm. 2: « Siste, Camena, modos tenues, portumque petenti Jam placido sedeat mihi carminis anchora fundo ». Ed.

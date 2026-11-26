@@ -1,0 +1,28 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 708 | 710 | Abdiderunt occultantcs sua corpora furtim | 710 |
+| 709 | 711 | Post densos frutices, durn spe percussus inani |  |
+| 710 | 712 | Tros Eumedides cursu praecederet illos, |  |
+| 711 | 713 | Ne facile, oppressus, gressum in sua castra referret |  |
+| 712 | 714 | Post ubi transierat fidens animoque mauuque, |  |
+| 713 | 715 | Prosiluere viri, juveuemque evadere cursu | 715 |
+| 714 | 716 | Conantem capiunt, ferroque manuque minantur |  |
+| 715 | 717 | Ille timore pavens, ccYitam concedite, dixit, |  |
+| 716 | 718 | Hoc unum satis est : quod si perstatis in ira, |  |
+| 717 | 719 | Quanta ex morte mea capietis praemia laudis? |  |
+| 718 | 720 | At si, cur veniam tacitis, exquiritis, umbris, | 720 |
+| 719 | 721 | Maxima Troja mihi currum promisit Achillis, |  |
+| 720 | 722 | Si vestras cepisset opes : haec dona sequutus |  |
+| 721 | 723 | In dubios casus, coram quos cernitis ipsi, |  |
+
+### Notes
+
+- **710 (LL 708)** Abdiderant vulgatae, sed Abdiderunt legendum est.
+- **711 (LL 709)** Post densos frutices scripsi secundum Helmst. et G. 2; In densos excusi habent; Per densos G. 1: dum spe, quod G. 1 et H. habent, rectius putavi, quam vulgatum ut spe. Porro spe perculsus G. 1 legit, spe frustratus H. utrumque alienum puto. Aptissimum est, quod in vulgatis et in G. 2 exstat, spe percussus inani. Pariter Cicero, Tusc. V, 11: « quodcumque nostros animos probabilitate percussit, id dicimus ». — Sed mihi vix aliquem spe percuti dici posse videtur. Ed.
+- **712 (LL 710)** Vulgatae legunt Trojanus juvenis cursu, sed omnes scripti mei Troius Eumedides, quod Dolonem Eumedis filium significat, et ex Hom. Il. X, 314, et e Virg. Aen. XII, 346, sumptum est. Unde quidem Eumedides scribendum est, et quia Troius Eumedides adversatur metro, hinc corrigendum in codicibus est Tros Eumedides, quod posui. Trojanus juvenis e glossa est.
+- **714 (LL 712)** Fidens animo, Virgilianum Aen. II, 61.
+- **718 (LL 716)** Perstatis in ira. Ovidius, Pont. I, 4, 44: « Perstiterit laesi si gravis ira Dei ».
+- **719 (LL 717)** Munera laudis G. 2.
+- **720 (LL 718)** Aut si H. G. 2, et L.
+- **721 (LL 719)** Currum promittit Achillis G. 1. Hoc ipse Dolon Ulyssi narrat apud Homer. Iliad. X, 392. Virg. Aen. XII, 349 de Dolone: « Qui quondam, castra ut Danaum speculator adiret, Ausus Pelidae pretium sibi poscere currus ». Ovid. in Ib. 629: « Qualis equos pacto, quos fortis agebat Achilles, Acta Phrygi timido est, nox tibi talis eat ». Epigramma de Dolone in Anthol. Lat. I, 95: « Praemia magna Dolon, currum dum poscit Achillis, Prodidit ipse cadens munera magna Dolon ».
+- **722 (LL 720)** Si vestras cepisset opes. Cl. Ant. de Rooy, p. 98, corruptum hoc putat, et emendat Si vestras rescisset opes, quia missus erat Dolon, ut specularetur vires et opes Graecorum. Vid. supra, v. 707.

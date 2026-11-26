@@ -1,0 +1,36 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 827 | — | Patroclus redditque vices et mutua dona |  |
+| — |  | . . . . . . . . . . . . . . . . . . . . |  |
+| 828 | — | quod clipeo excussum viridi tellure resedit. |  |
+| 829 | — | tunc rigidos stringunt enses et comminus armis |  |
+| 830 |  | inter se miscent, donec Troianus Apollo | 830 |
+| 831 | Π 793 | mentitos vultus simulati pandit Achillis |  |
+| 832 |  | denudatque virum; quem bello maximus Hector |  |
+| 833 |  | pugnantem falsis postquam deprendit in armis, |  |
+| 834 | 820 | irruit et iuvenem nudato pectore ferro |  |
+| 835 | Ρ 125 | traicit et victor Vulcania detrahit arma. | 835 |
+| 836 | 132 | vindicat extincti corpus Telamonius Aiax |  |
+| 837 |  | oppositoque tegit clipeo. Priameia pubes |  |
+| 838 |  | laetitia exultat, Danai sua funera maerent. |  |
+| 839 | Σ 2 | interea iuvenis tristi cum pube suorum |  |
+| 840 |  | Nestorides in castra ferunt miserabile corpus. | 840 |
+| 841 | 22 | tunc † ut Pelidis aures diverberat horror; |  |
+| 842 |  | palluit infelix iuvenis, calor ossa reliquit. |  |
+| 843 | — | membra simul lacrimans materno † nectit amictu, |  |
+
+### Apparatus
+
+- **827** post 827 in contextu addunt Obicit et saxum ingenti (multo λ) cum (cum ing. N) pondere missum (magnum N) MN et Monac. 5594 et ed. λ; in margine vel inter versus (in contextu edd.): Atque ferox iaculum toto cum robore mittit W², Viribus extortis (et totis αβδφ) telum contorsit (-quet αβδφ) in hostem. Obicit et saxum multo cum pondere missum E³ et edd. αβδφ; Obicet et saxum multo cum pondere misit Helmstad.², Nan mittitq; (?) man pundre at m̃s (litterae paene oblitae sunt) L³
+- **828** om. R | Quod cl. excussum Ω, Quam cl. excussam B¹
+- **829** Tunc Ω, Nunc CF | armis Ω, arma E¹λ; cf. v. 263
+- **831** Mentitos Ω, Nutritos M
+- **832** que Ω, om. L | uirum Ω, utrum L
+- **834** et Ω, in R
+- **835** uictor PWBE³, uicto cett. | detra(h)it Ω, detulit CFG¹LVB³, traicit B
+- **836** Vendicat (Vind- RW²) Ω, Vindicet E¹ | post v. 837 habet ed. λ: Ingentes lacrimas gemitusque in corpore fudit
+- **838** funera CEFGL (N¹?) RVW²B³, uulnera P (W¹?) B¹MN
+- **839** pube Ω, plebe PW
+- **840** Nest(h)orides (-en N², -is E³) Ω, T(h)est(h)- PW¹ | ferunt B¹ELRN², fer// N¹, refert CFGVB³αβδφ, tulit M, gerit Wλ, gemit P | miserabile Ω, mira- FN
+- **841** Tunc (Hic EN², Hinc B, Nunc L) ut (om. L¹) pelidis (-des E¹ et W¹ ut vid., item φ, -d(a)e CFLMNαβδ, -de hic G) aures diuerberat horror (rumor diu. aures λ) Ω; duorum versuum fragmina?
+- **843** Membra Ω, Tristia membra (om. lacrimans) Bλ | lacrimans (-atis L)

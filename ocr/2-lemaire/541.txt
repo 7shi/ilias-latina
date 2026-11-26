@@ -1,0 +1,24 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 183 | 182 | Instruxere rates omatas milite forti. |  |
+| 184 | 183 | Euryalus, Sthenelusque ferox, et fortis in armis |  |
+| 185 | 184 | Tydides, valido pulsarunt remige pontum, |  |
+| 186 | 185 | Bisque quadragenas onerarunt milite puppes: | 185 |
+| 187 | 186 | Ascalaphusque potens, et Ialmenus acer, uterque |  |
+| 188 | 187 | Ter denas valido complerunt milite naves. |  |
+| 189 | 188 | At bis vicenas equitum fortissimus Ajax |  |
+| 190 | 189 | Instruxit puppes , totidemque Evaemone natus ; |  |
+| 191 | 190 | Quos juxta Graium ductor comitatur Achilles , | 190 |
+
+### Notes
+
+- **(cont.)** legendum esse patet ex Homeri Iliad. II, 740 et 745. Idque jam monstravit Bondamius, Specim. Animadv. cap. 13, p. 73, et Adr. van Dorp, Observat. c. 14, p. 133.
+- **182 (LL 183)** Ornatas milite est in vulgatis. Armatas, ornatas, oneratas una exhibet G. 2.
+- **183 (LL 184)** Eurypylus vel Euripelus, Euripolus, Sthenelusque constanter legunt scripti et impressi quos vidi. Sthenelusque duces G. 2. Stenedusque A. Vix tamen dubium est, quod cl. Bondamius, Specim. Animadv. p. 73, et Var. Lect. p. 146, probavit, pro Eurypylus ponendum esse Euryalus, quem ipsum Homerus, Iliad. II, 565, cum Sthenelo et Diomede conjungit. Et Dares Phryg. cap. 14: « Diomedes, Euryalus, Sthenelus ex Argis », navibus LXXX. Eurypylum contra, quem Homerus, v. 736, in ducibus Graecorum cum quadraginta navibus numerat, sed poetaster noster non nominasse videtur, Bondamius v. 189 adductum putat, quod ipsi ad eum versum notabimus.
+- **184 (LL 185)** Remige fluctus G. 2.
+- **185 (LL 186)** Hi quadragenas A. et L. sed Homerus octoginta naves iis tribuit; unde bis necesse est.
+- **186 (LL 187)** Et Ialmenus: sic rescripsimus ex Homero, Iliad. II, 512, qui hunc Ascalapho apponit. A. et vulgatae habent et Telamus. G. 2 potens Tolmenus.
+- **187 (LL 188)** Complerunt remige naves G. 2.
+- **188 (LL 189)** Bis vicenas fortes fortissimus G. 2; sane perperam.
+- **189 (LL 190)** Totidemque Abantore natus habent edd. L. et Tor. Sed Abantoris filium nullum in catalogo Homeri invenio. Cl. Bondamius, Var. lect. p. 146, Eurypylum, quem ab Homero inter duces nominatum apud Nostrum non invenit, hoc versu indicatum putat, ideoque sic scriptum esse conjicit: « Instruxit puppes, totidemque Evaemone natus ». Nam Eurypylus ab Homero v. 736 vocatur Εὐαίμονος ἀγλαὸς υἱός, et dicitur eumdem navium 40 numerum duxisse. Evaemonis et Opis filius vocatur etiam Hygino, fab. 94. Neque vero alium in toto catalogo reperio, qui aptius potuerit hoc loco memorari: et ad ejus nominis similitudem quodammodo accedit scriptura codicis Guelf. 2, qui totidemque inthenore, enthenore, anthenore conjunctim exhibet: et cod. A. habet ex tenore.
+- **190 (LL 191)** Graium ductor praecipuum bello, supremum fortitudine explicat Barthius, Advers. p. 2754. Sed

@@ -1,0 +1,23 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 103 | 102 | Haec ita dona refers nobis? sic diligor a te? » |  |
+| 104 | 103 | Talibus incusat dictis irata Tonantem , |  |
+| 105 | 104 | Inque vicem summi patitur convicia regis. |  |
+| 106 | 105 | Tandem interposito lis Ignipotente resedit, | 105 |
+| 107 | 106 | Conciliumque simul genitor dimittit ab aula. |  |
+| 108 | 107 | Interea sol immenso decedit Olympo, |  |
+| 109 | 108 | Et dapibus largis curant sua corpora Divi , |  |
+| 110 | 109 | Inde petunt thalamos jucundaque dona quietis. |  |
+| 111 | 110 | II. Nox erat et toto fulgebant sidera caelo, | 110 |
+| 112 | 111 | Humanumque genus requies Divumque tenebat; |  |
+
+### Notes
+
+- **102 (LL 103)** Haec ita dona refers nobis? sic diligor. Dussenius mavult Haeccine dona refers nobis? id est, talia dona. Hoc sane clarius et elegantius; vulgata lectio paullo durior. Ego tamen crediderim propius accedi ad scripturam vulgatae, si legamus Haec tu dona refers nobis? Caeterum forma hujus dicti plane expressa est ad orationem Veneris ad Jovem apud Virg. Aen. I, 253: « Hic pietatis honos? sic nos in sceptra reponis? »
+- **103 (LL 104)** Talibus incusat: e Virgilio, Aen. I, 410.
+- **105 (LL 106)** Interposito lis omnipotente legitur in omnibus manu exaratis et excusis libris, et Barthius, Adv. LVIII, 14, adnotat omnipotentem κατ᾽ ἐξοχὴν pulchre Jovem designare. Sed Dussenius l. c. p. 16, pulchre animadvertit ignipotente legendum esse, et Vulcanum intelligi. Hic enim intervenit Jovi et Junoni rixanti, et hortatu multisque poculis invitans parentes placavit, ad hilaritatemque convertit. Sic Hom. Iliad. I, 571: Τοῖσιν δ᾽ Ἥφαιστος κλυτοτέχνης ἦρχ᾽ ἀγορεύειν. Vulcanus autem a nostro auctore aliisque poetis vocatur Ignipotens. Infra, vs. 867: « Illic Ignipotens mundi caelaverat axem »; et Virgil. Aen. VIII, 414, « Haud secus Ignipotens, nec tempore segnior illo »: addendum illud Aen. X, 243: « clypeum cape quem dedit ipse Invictum Ignipotens, etc. » Ed.
+- **106 (LL 107)** Dimittit ab aula. Pro hoc ab aula perperam Olimpi legit G. 1. Vox ea errore librarii in hunc versum e sequente migravit.
+- **107 (LL 108)** Descendit Olympo hic legunt vulgatae, sed scriptus G. 1 et 2 melius decedit Olympo: nam hoc Virgilianum est Georg. I, 450: « emenso quum jam decedet Olympo ».
+- **108 (LL 109)** G. 1 et 2 Et dapibus Divi ... largis. Virgil. Aen. III, 510: « passimque in litore sicco Corpora curamus ».
+- **109 (LL 110)** Dona quietis. Virg. Aen. II, 369: « quies ... dono Divum gratissima serpit ». Ovid. Am. II, 9, 40: « et somnos praemia magna vocat ». Stat. Silv. V, 4, 2: « donis ut solus egerem, Somne, tuis ».
+- **110 (LL 111)** Nox erat. Breviorem hanc descriptionem noctis haurire potuit Noster e latioribus, quas habet Virgil. Aen. IV, 522 seqq. et VIII, 26 seq. — Sidera mundo legit G. 1.

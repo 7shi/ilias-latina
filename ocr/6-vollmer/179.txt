@@ -1,0 +1,41 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 413 | Ε 20 | conspexit frater, stricto celer advolat ense |  |
+| 414 |  | germanique cupit fatorum existere vindex. |  |
+| 415 |  | sed neque vim saevi nec fortia sustinet arma | 415 |
+| 416 |  | Tydidae contraque tamen defendere temptat. |  |
+| 417 | — | ut volucris, discerpta sui cum corpora nati |  |
+| 418 | — | accipitrem laniare videt nec tendere contra, |  |
+| 419 | — | auxilium neque ferre suo valet anxia nato |  |
+| 420 | — | quodque potest, levibus plaudit sua pectora pennis: | 420 |
+| 421 |  | sic hostem Idaeus germani caede superbum |  |
+| 422 |  | spectat atrox miseroque nequit succurrere fratri |  |
+| 423 |  | et, nisi cessisset, dextra cecidisset eadem. |  |
+| 424 | 38 | nec minus in Teucros armis furit † alter Atrides |  |
+| 425 |  | insequiturque acies et ferro funera miscet. | 425 |
+| 426 |  | obvius huic fatis occurrit ductus iniquis |  |
+| 427 |  | infelix Odius, quem vastae cuspidis ictu |  |
+| 428 |  | sternit et ingenti scapulas transverberat hasta. |  |
+| 429 | 43 | hinc petit Idomeneus adversa parte ruentem |  |
+| 430 |  | Maeoniden Phaestum; cuius post funera laetus | 430 |
+| 431 | 49 | et Strophio genitum Stygias demittit ad umbras. |  |
+| 432 | 59 | Meriones Phereclum librata percutit hasta, |  |
+| 433 | 69 | Pedaeumque Meges; tum vastis horridus armis |  |
+
+### Apparatus
+
+- **414** uindex Ω, uictor CF
+- **416** Tytid(a)e vel Tit- Ω, -dē E, -dis BL | que Ω, om. F¹L¹
+- **417** uolucris PWB Helmstad. E³, uolucer CE¹FLMNV | discerpta E¹, decerpta PWMNE³L², decepta BCFV Helmstad., degta L¹
+- **419** neque Ω, nec λ
+- **420** Quodque Ω, Quamque CF | plaudit (plangit E Helmstad. B³) sua Ω, sua pulsat MN
+- **423** nisi PWLMNB³, ni B¹CFV, ni corr. in nisi E¹
+- **424** alter Ω, ater E², acer E³B³αβδ, haec vera ut videtur coniectura
+- **425** que Ω, om. B¹NV¹ | funera Ω, uulnera B¹
+- **427** Hodius Bondam, r(h)odius Ω
+- **428** ingenti Ω, -tes B
+- **429** Hinc Ω, Hic W¹B¹L¹V¹ | idomeneus F, -eũ (-oũ M) Ω, -eũ ex BW²
+- **430** Maeoniden Phaestum Schrader, Meridone vel -dione (Merione BMNL²) satum (-us MN²) Ω | post funera Ω, pro funere BCFV; cf. 518 | l(a)etus Ω, Atrides Schrader
+- **431** Et Strophio Schrader, Et strepio PWB¹C, Estrepio E¹FLV, Estripio MN | demittit FW², dim- Ω
+- **432** Meriones PM², -nis WBCEFLM¹NV | Phereclum Schrader, puerum Ω | librata Ω, uibrata αβδ | percutit Ω, perculit Schrader
+- **433** Pedaeumque Meges Schrader, tum

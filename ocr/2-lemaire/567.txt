@@ -1,0 +1,27 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 472 | 472 | Dardanium Aenean servat Trojanus Apollo , |  |
+| 473 | 473 | Accenditque animos, iterumque ad bella reducit. |  |
+| 474 | 474 | Undique consurgunt acies, et pulvere caelum |  |
+| 475 | 475 | Conditur, horrendisque sonat clamoribus aether. | 475 |
+| 476 | 476 | Hic alius rapido dejectus in aequora curru |  |
+| 477 | 477 | Proteritur, pedibusque simul calcatur equorum; |  |
+| 478 | 478 | Atque alius volucri trajectus corpora telo, |  |
+| 479 | 479 | Quadrupedis tergo pronus ruit : illius ense |  |
+| 480 | 480 | Dejectum longe caput a cervice cucurrit; | 480 |
+| 481 | 481 | Hic jacet exanimis fuso super arma cerebro. |  |
+| 482 | 482 | Sanguine manat humus, campi sudore madescunt, |  |
+| 483 | 483 | Emicat interea Veneris pulcherrima proles, |  |
+| 484 | 484 | Densaque Graiorum premit agmina, nudaque late |  |
+| 485 | 485 | Terga metit gladio, funestaque praelia miscet. | 485 |
+
+### Notes
+
+- **(cont.)** tre Marte currum et equos petiisse, quibus perveheretur in caelum, ibi vero questam esse apud matrem Dionen, Iliad. V, 370: Ἡ δ᾽ ἐν γούνασι πῖπτε Διώνης δῖ᾽ Ἀφροδίτη Μητρὸς ἑῆς. Saepius confundi a librariis matris et Martis nomina, exemplo est Virg. Aen. IX, 584, ubi vulgares edd. Martis luco exhibent, sed Macrob. V, 18, matris legit, quo nomine equidem matrem Palicorum Thaliam, quae ibi colebatur, puto intelligi. Induxit fortasse librarios, quod apud alios poetas Martis quidem a Venere appellati, non item Diones matris, mentio fieret, ut apud Ovid. Rem. Am. 5: « Non ego Tydides, a quo tua saucia mater In liquidum rediit aethera Martis equis ».
+- **473** Reducit restitui e cod. Helmst. quum vulgati habent reduxit.
+- **475** Horrendumque sonat G. 2.
+- **476** Hinc alius G. 2.
+- **477** Conteritur est in editis: praetuli Proteritur, quod H. et G. 2 habent. Similiter Virgilii Aen. XII, 329: « Semineces volvit multos, aut agmina curru Proterit ».
+- **479** Quadrupedis tergo. Si equitantem intelligit auctor ob vulnus equo delabentem, scripsit contra sensum Homeri, et contra morem scriptorum belli Trojani, qui equites in bello ignorant, et heroes de curribus pugnantes produnt. Talis error etiam infra occurrit versu 496, ubi Agamemnon sublimis equo volat agmina circum. Potest quidem pro equitatione adduci locus Homeri, Il. X, 513; sed quia ἵππων ἐπεβήσατο dicit, videntur equi curru juncti commode posse intelligi. Wernsdorf. in Addendis.
+- **481** Hic jacet exsanguis G. 2. Similiter Virg. Aen. IX, 753: « Collapsos artus atque arma cruenta cerebro Sternit humi moriens ».
+- **485** Terga metit gladio. Dussenius in Prodr. p. 27 praefert petit gladio. Et sane hoc aptius videtur, siquidem Noster et inf. v. 594 scri-

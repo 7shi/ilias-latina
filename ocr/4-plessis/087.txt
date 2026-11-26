@@ -1,0 +1,41 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 264 | Nobilitas formae : duro Mars milite gaudet. |  |
+| 265 | Dum jaceas in amore tuo, nos bella geremus | 265 |
+| 266 | Scilicet et nostrum fundemus in hoste cruorem ! |  |
+| 267 | Aequius adversis tecum concurrat in armis |  |
+| 268 | Impiger Atrides : spectet Danaumque Phrygumque |  |
+| 269 | Depositis populus telis, vos foedere juncto |  |
+| 270 | Adversas conferte manus, decernite ferro. » | 270 |
+| 271 | Dixit ; quem contra paucis Priameius heros |  |
+| 272 | « Quid nimis indignis » inquit « me vocibus urgues, |  |
+| 273 | O patriae, germane, decus? nam nec mihi conjunx |  |
+| 274 | Pravaque luxuria est potior virtutis honore; |  |
+| 275 | Nec vires temptare viri dextramque recuso, | 275 |
+| 276 | Dummodo victorem conjunx cum pace sequatur. » |  |
+| 277 | Dicta refert Hector; placuit sententia Grais. |  |
+| 278 | Protinus accitur Priamus, sacrisque peractis |  |
+| 279 | Foedera junguntur; post haec decedit uterque |  |
+| 280 | Depositis populus telis, campusque patescit. | 280 |
+| 281 | Interea toto procedit ab agmine Troum |  |
+| 282 | Pulcher Alexander, clipeoque insignis et hasta. |  |
+
+### Codices
+
+- **265** geramus A I.
+- **266** fundemus R, Baehrcnsiani.
+- **267** concurret B A.
+- **269** juncto] uinctos R.
+- **270** Aduersi F || Post v. 270 Quis uestrum melius sit tanta coniuge dignus marg. ascript. LXet alia manu e vet. cod.R Vestram nunc elenam sumatquis rectius ipsam E m 2.
+- **274** Paruaque omnes (Par== uaque B).
+- **276** cum] in S.
+- **279** coniungunt S || hoc LY || descendit LFVY discedit Mi\B descendit in discedit m 1 corr. E.
+- **281** ab] in A.
+
+### Notes
+
+- **266** ut — fundamus edit. veter.
+- **267** concurret Baehrens.
+- **270** et cernite Higt.
+- **274** Pravaque Schrader, Kooten in not. Pronaque vulgo Privaque Wakker, Baehrens.
+- **279** decedit Brantsma (cf. Aen. V, 551).

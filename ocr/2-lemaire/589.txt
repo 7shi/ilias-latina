@@ -1,0 +1,28 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 738 | 741 | Ac recipit portis : postquam sua castra tenebant, |  |
+| 739 | 742 | Facta duci referunt; laudat Pelopeius heros, |  |
+| 740 | 743 | Fessaque jucundae tradunt sua membra quieti. |  |
+| 741 | 744 | XI. Lux exorta viros in pristina bella remisit, |  |
+| 742 | 745 | Instaurantque animos recreato milite pugnae | 745 |
+| 743 | 746 | Dardanidum Danaumque duces : volat undique nubes |  |
+| 744 | 747 | Telorum , et ferro ferrum sonat : undique mixtis |  |
+| 745 | 748 | Inter se strident mucronibus, instat utriroque |  |
+| 746 | 749 | Densa acies, mixtusque fluit cum sanguine sudor. |  |
+| 747 | 750 | Tandem ferventi Danaum rex concitus ira | 750 |
+| 748 | 751 | Antiphonem iagenti prostratum vulnere fundit, |  |
+| 749 | 752 | Pisandrumque simul , fratremque ad bella ruentem |  |
+| 750 | 753 | Hippolochum , post hos gladio petit Iphidamanta : |  |
+| 751 | 754 | Hinc frater regis dextram ferit , ille dolore |  |
+
+### Notes
+
+- **(cont.)** gesta observare et collaudare decet.
+- **745 (LL 742)** Instauratque G. 1.
+- **746 (LL 743)** Dardanium Danaumque legunt edd. Dussenius, p. 38, mutandum putat in Dardanidum. Sed et Dardanios appellare solet Virgilius: — Nubem telorum, si recte memini, Maro non dixit, nisi ex comparatione antecedente, Aen. XI, 808: « sic obrutus undique telis Aeneas nubem belli, dum detonet, omnem Sustinet ». — Sed densam telorum nubem dicit Marius Victor in carm. ad Salmon. v. 16. Vid. huj. Op. t. II, p. 163. Ed.
+- **747 (LL 744)** Pro mixtis suaserim legere strictis, quia versu tantum intercedente sequitur mixtusque.
+- **749 (LL 746)** In G. 2 post hunc versum perperam inseruntur 753 et 754.
+- **751 (LL 748)** Antiphonem. In Homero, Il. XI, 101, Antiphum et Isum, filios Priami, lego ab Agamemnone interfectos. Hunc nominare voluerit Homerista, an alium, adhuc dubito. Amphionem habet A.
+- **752 (LL 749)** Tessandrumque simul, et sequente versu Hippolytum legunt edd. pro quibus ponendum esse Pisandrum et Hippolochum ex Homero, Iliad. XI, vs. 122, adparet, et cl. Bondamius jam monuit.
+- **753 (LL 750)** Vulgo legitur petit Amphimodonta. G. 1 habet Aphidamantem, quod propius ad veram scripturam accedit. Nam Iphidamanta, Antenoris filium, hic restituendum ex Homeri Iliad. XI, 221, recte docuit Bondam. p. 169.
+- **754 (LL 751)** In MS G. 1 hic versus in serie omissus et a recentiore manu infra scriptus est hoc modo: Hic regis dextram gladio ferit, ille dolore. Hic propterea et correctus ab altera manu videtur. Nam vulgati libri habent Is fratris dextram gladio ferit. Guelf. 2 Hinc fratris, etc. et codex Leid. habere dicitur Hic fratris. Verba ea aut corrupta, aut ab ipso auctore nimis concise et obscure posita sunt. Ex Homeri narratione, Iliad. XI, 231 seqq. res ita

@@ -1,0 +1,34 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 432 | Meriones Phereclum vibrata perculit hasta, |  |
+| 433 | Pedaeumque Meges ; tum vastis horridus armis |  |
+| 434 | Eurypylus gladio venientem Hypsenora fundit |  |
+| 435 | Et pariter vita juvenem spoliavit et armis. | 435 |
+| 436 | Parte alia volitat sinuoso Pandarus arcu |  |
+| 437 | Tydidenque oculis immensa per agmina quaerit. |  |
+| 438 | Quem postquam Troum sternentem corpora vidit, |  |
+| 439 | Horrida contento derexit spicula cornu |  |
+| 440 | Et summas umeri destrinxit acumine partes. | 440 |
+| 441 | Tum vero ardescit juvenis Calydonius ira, |  |
+| 442 | In mediasque acies animosi more leonis |  |
+| 443 | Fertur et Astynoum magnumque in Hypirona tendit : |  |
+
+### Codices
+
+- **432** Merionis puerum omnes Baehrensiani (de ceteris, apud Kootenium, non liquet, nisi quod Memnonis A Mirismi S) || librata omnes || pertulit AS percuiit ceteri.
+- **433** Pregeumque megestus fcre omnes || tum vastis horridus armisj uastis horridus armis (horrendus m 2) E uastisque horridus armis ceteri || Prigimque petit megestus fortis in armis S.
+- **434** ueluentem M IV uehementem EFV (h)erpedona plerique lierp ; (enora m 2 supruscr.) L elpenora E m 2 sarpedona A alpenora, sarpedona conjunclim Y.
+- **435** iuuenem vita BFV.
+- **436** uiolat S || pindarus EMN (et, simul cum pandarus, Y) || (434 et 436 inter se locum mutaverunt in R).
+- **439** Horridaque extendo S || deiexit S direxit ceteri || specta R.
+- **440** distrinxit plerique — git L F V — guit E m 1 suprascr. percussit S.
+- **441** Tum omnes Baehrensiani Tunc ceteri (?).
+- **442** mediasque] medias EL»i 1 FVA (in hoc Per medias) || morileonis R forte leonis (more suprascr. m 1) E.
+- **443** astronium fere . omncs (astranomum F astonium R) || in omis. omnes || hypenora, hyponora fere oinnes alpenora M X || fundit omnes.
+
+### Notes
+
+- **432-433** Meriones Phereclum (Iliad. V, 59), vibrata perculit, Pedaeumque Meges (Iliad. V, 69), Schrader. — tum Mueller.
+- **434** metuentem Baehrens vementem Mueller fugientem Higt. — Hypsenora Bondam (Iliad. V, 76 sqq.).
+- **439** derexit Baehrens direxit vulgo.
+- **443** Astynoum, Hypirona Bondam (Iliad. V, 144). — in, tendit Mueller restituit.

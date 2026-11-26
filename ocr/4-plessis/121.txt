@@ -1,0 +1,35 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 727 | Expediam Phrygiae ». Postquam quid Troja pararet |  |
+| 728 | Cognovere viri, fauces mucrone recluso |  |
+| 729 | Diffindunt juveni : post haec tentoria Rhesi |  |
+| 730 | Intrant atque ipsum somno vinoque sepultum | 730 |
+| 731 | Obtruncant, spoliantque virum, fusosque per herbam |  |
+| 732 | Exanimant socios; tristi tum caede peracta |  |
+| 733 | Praeda umeros onerant, multo candore nitentes |  |
+| 734 | Thracas equos rapiunt, quos nec praecederet Eurus |  |
+| 735 | Nec posset volucri cursu superare sagitta. | 735 |
+| 736 | Inde iterum Argolicas primae sub tempore lucis |  |
+| 737 | Ad classes redeunt, quos Nestoris excipit aetas |  |
+| 738 | Ac recipit portis. Postquam sua castra tenebant, |  |
+| 739 | Facta duci referunt : laudat Pelopeius heros, |  |
+| 740 | Fessaque jocundae tradunt sua membra quieti. | 740 |
+
+### Codices
+
+- **728** Agnouere A || reclusas G.
+- **729** Diffindum] Detrudunt omnes (Detruncant A) || iuuenis FVBGE m2 A || posthoc A : ; temptoria regis Mi\ (Rhesi omis. B).
+- **730** uino somnoque S.
+- **731** uirum S uiros ceteri (omis. B) || herbas EAY.
+- **732** tristi tum B tum (vel tunc) tristi ceteri.
+- **734** Tracis G Trois I Traces ceteri || praecedere currus I.
+- **735** uolucris MN Y celeri S.
+- **736** Ab hoc versu quae leguntur usque ad v. 779 non apparent in I || iterum] quidem E || primo E m 2 || tempora BN.
+- **737** excipit MN suscipit L accipit ceteri.
+- **738** claustra A.
+- **740** Fusaque L.
+
+### Notes
+
+- **729** Diffindunt Mueller Pertundunt Baehrens Detrudunt servat Weytingh qui v. praecedenti legit mucronem fauce reclusum; — juvenis praetulit Wernsdorf.
+- **731** viros vulgo armis Baehrens.

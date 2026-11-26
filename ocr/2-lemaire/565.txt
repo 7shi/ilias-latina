@@ -1,0 +1,20 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 449 | 449 | Tu quoque Tydidae prostratus, Pandare, dextra |  |
+| 450 | 450 | Occidis infelix, accepto vulnere tristi, | 450 |
+| 451 | 451 | Dextera qua naris fronti conjungitur imae , |  |
+| 452 | 452 | Dissipat et cerebrum galeae cum parte revulsum , |  |
+| 453 | 453 | Ossaque confossi spargit Tydideus ensis. |  |
+| 454 | 454 | Jamque manum Aeneas simul et Calydonius heros |  |
+| 455 | 455 | Contulerant jactis inter se cominus hastis , | 455 |
+| 456 | 456 | Undique rimabant inimico pectora ferro, |  |
+| 457 | 457 | Et modo cedebant retro, modo deinde coibant. |  |
+
+### Notes
+
+- **(cont.)** Nostri, infra occurrentibus, monendum erit. — Ad Tartara ducit A.
+- **449** Prostratus Pindare; ut supra, hic Pandare G. 2.
+- **451** Qua naris fronti conjungitur imae. Mutuatum hoc esse videtur ab Ovidio, Met. XII, 315: « inter duo lumina ferrum, Qua naris fronti committitur, accipit, imae ».
+- **453** Ossaque confossa spargit legunt edd. cum A. et Barthius, Adv. p. 2770 extr. hoc eruditionis esse notat quod auctor in confossa syllabam longam fecerit ante literas sp; sed confossi potius leg. esse viderunt Dorpius et Dussenius ll. cc. idemque exstare in cod. MS Burmanni testantur, cui ego adjungere codicem Helmst. possum. Aliter tamen G. 2: Ossaque cum galea spargit Thitydeius vel Thitieus ensis.
+- **454** Jamque manum Aeneas simul et Calydonius. Sic scripsi, ductu codicis Helmst. et G. 2. Nam Torini ed. cum cod. A. scabrum versum exhibet: Jamque manus Aeneas et Calydonius heros. Lips. etiam vitiose Jamque Aeneas simul manus et Calydonius heros.
+- **456** Undique rimabant. Sic omnes scripti et excusi, quos vidi. Hoc tamen verbum activa forma in nobiliore poeta reperiri vix puto. Sed indicium hoc est sequioris aevi, quo formae istae verborum dudum obsoletae revocari in usum solebant. — Exemplum aliud vidimus, contemplaverit, in fragmento Nemes. de aucupio, v. 3; hujus op. t. I, p. 182. Ed. — Caeterum verborum rimabant pectora ferro sensus est, speculabantur et tentabant, qua parte vel quo loco vulnus infligerent adversario; idque magis declarat versus 458, tum versu 593 eadem formula plenius repetitur. — Sed fortasse legendum est limabant, i. e. stringebant, terebant, vel libabant, quod occurrit versu 610. Ed. — Hinc apparet, inepta et ab interpolatione profecta esse verba, quibus cod. Helmst. hunc versum fulcit: Undique rimabant inimicaque corpora fundunt: sed G. 2 legit corpora ferro. Similiter Saleius Bassus in carm. ad Pisonem, v. 171: « Et nunc vivaci scrutaris pectora dextra, Nunc latus adversum nec opino percutis ictu ». — Luculentius hunc rimandi et observandi actum describere videtur sane Silius, XIII, 163: « At non idem animus Rutulo; spectatur, et omni Corpore perlustrat, qua sit certissima ferro In vulnus via, nunc vibrat, nunc comprimit hastam, etc. » Ed.

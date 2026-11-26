@@ -1,0 +1,37 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 942 | 942 | Alternis poterant insistere coepta periclis, |  |  |
+| 943 | 943 | Nec requies aderat: timor hinc, hinc concitat ira. |  |  |
+| 944 | 944 | Spectant de muris miseri sua fata parentes |  | XXII |
+| 945 | 945 | Pallentesque uident tum primum cedere natum, | 945 |  |
+| 946 | 946 | Quem iam summa dies suprema luce premebat. |  |  |
+| 947 | 947 | Huic subito ante oculos similis Tritonia fratri |  |  |
+| 948 | 948 | Occurrens iuuenem simulato decipit ore. |  |  |
+| 949 | 949 | Nam dum Deiphobi tutum se credidit armis, |  |  |
+| 950 | 950 | Transtulit ad Danaos iterum sua numina Pallas. | 950 |  |
+| 951 | 951 | Concurrunt iactis inter se cominus hastis |  |  |
+| 952 | 952 | Inuicti iuuenes: hic uastis intonat armis, |  |  |
+| 953 | 953 | Ille hostem ualidum nequicquam umbone repellit; |  |  |
+| 954 | 954 | Alternisque feros uitant congressibus ictus. |  |  |
+| 955 | 955 | Sudor agit riuos, ensem terit horridus ensis, | 955 |  |
+| 956 | 956 | Conlatusque haeret pede pes et dextera dextrae. |  |  |
+| 957 | 957 | Hastam iam manibus saeuus librabat Achilles |  |  |
+| 958 | 958 | Inque uirum magnis emissam uiribus egit; |  |  |
+| 959 | 959 | Quam praeterlapsam uitauit callidus Hector. |  |  |
+| 960 | 960 | Exclamant Danai. contra Priameius heros | 960 |  |
+| 961 | 961 | Libratum iaculum Uulcania torquet in arma. |  |  |
+
+### Apparatus
+
+- **942** Alterus L Alterius E (corr. m. 2) M | properant uel perstant Higtius; prius puto uerum, sed ut restet adhuc emendandum periclis; totum u. spurium putat L. Muellerus
+- **943** timor hinc hinc c. ira scripsi: timor undique c. iras 0 (furor pro timor uulgo nihilo melius)
+- **XXII** EL, XXI F XVIII V, om. reliqui
+- **945** Pallentemq; 0, correxi | tum primum cedere scripsi: supremo (suppr.) tempore 0 extremo tempore ς, quo non tollitur inepta cum u. seq. tautologia
+- **946** om. N, add. mg. m. rec. | premebant E
+- **949** Iam G | dum ς: tum EGM tunc L cum ceteri | deiphebi 0 | credit in armis LMN (cre≡dit N)
+- **953** om. E, add. m. 2 mg. | hastam et ualido Kootenus
+- **954** feros uitant scripsi: ferox mutat 0 feros mutant ς
+- **957** sic LMN (nisi quod pro iam, quod posui, quam habent): om. FGV Interea ualidam thetidius extulit hastam E (quod interpolationis arguit absonum interea)
+- **958** emisit u. hastam G (E m. 2) u. hastam F quoque
+- **959** Quem propter lassam L
+- **961** Libratum (m. 1 ex -uit corr.) E: Uibratum ceteri (E m. 2)

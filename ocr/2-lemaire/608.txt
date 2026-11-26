@@ -1,0 +1,30 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 944 | 949 | Spectant de muris miseri sua fata parentes , |  |
+| 945 | 950 | Pallentemque vident supremo tempore natum, | 950 |
+| 946 | 951 | Quem jam summa dies extrema luce premebat. |  |
+| 947 | 952 | Hinc subito ante oculos similis Tritonia fratri |  |
+| 948 | 953 | Occurrens juvenem simulato decipit ore. |  |
+| 949 | 954 | Nam dum Deiphobi tutum se credidit armis, |  |
+| 950 | 955 | Transtulit ad Danaos iterum sua numina Pallas. | 955 |
+| 951 | 956 | Concurrunt jactis inter se cominus hastis |  |
+| 952 | 957 | Invicti juvenes : hic vastis intonat armis; |  |
+| 953 | 958 | Ille hostem validum nequidquam umbone repellit, |  |
+| 954 | 959 | Alternisque ferox mutat congressibus ictus. |  |
+| 955 | 960 | Sudor agit rivos, ensem terit horridus ensis, | 960 |
+| 956 | 961 | Collatusque haeret pede pes, et dextera dextrae. |  |
+| — | 962 | Interea validam Thetideius extulit hastam , |  |
+
+### Notes
+
+- **(cont.)** est: hic spe celer, illa timore. Qui tamen insequitur, pennis adjutus amoris Ocior est, requiemque negat, tergoque fugacis Imminet ».
+- **951 (LL 946)** Summa dies suprema luce: sic editi. Sed hoc ταυτολόγως et parum eleganter dictum est, praesertim voce suprema bis posita: scriptus A. tamen habet extrema luce, quod malo: aut, si vis, lege Quem jam summa dies fatorum lege premebat.
+- **952 (LL 947)** Huic subito edd. Hinc subito habent H. et G. 1, quod aptius est. Oculos visa est Tritonia Pallas A. et Lips.
+- **954 (LL 949)** Nam nunc edd. Nam dum H. quod praetuli caeteris. Jam tum G. 1. Nam tunc Lips.
+- **956 (LL 951)** Hastis et armis G. 2.
+- **957 (LL 952)** Intonat armis dictio Virgiliana, Aen. XII, 700.
+- **958 (LL 953)** Nequidquam umbone repellit, ut Virg. Aeneid. II, 545: « rauco quod protinus aere repulsum, Et summo clypei nequidquam umbone pependit ».
+- **959 (LL 954)** Mutat congressibus ictus, i. e. congrediens ictus aliter atque aliter infert. Alterni congressus sunt, quos significat Naso, Metam. IX, 42: « Digredimur paullum, rursumque ad bella coimus ». In margine codicis Helmst. hic versus adponitur: « Indignatur eum sibi posse resistere Achilles ».
+- **960 (LL 955)** Sudor agit rivos. Virgil. Aen. V, 200, « sudor fluit undique rivis », et vid. vs. 807.
+- **961 (LL 956)** Collatusque haeret. Virg. Aen. X, 361: « Concurrunt, haeret pede pes, densusque viro vir ». Magis tamen respexit Ovidium, Metam. IX, 44: « eratque Cum pede pes junctus: totoque ego pectore pronus Et digitos digitis, et frontem fronte premebam ». In edit. Lips. hic versus subjungitur, qui jam adfuit: « Alternis poterant insistere coepta periclis ».
+- **962 (LL —)** Interea validam. Hic versus in H. et G. 1 omittitur, qui tamen abesse non potest.

@@ -1,0 +1,41 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 264 | 264 | Nobilitas formae: duro Mars milite gaudet. |  |  |
+| 265 | 265 | Dum iaceas in amore tuo, nos bella geremus | 265 |  |
+| 266 | 266 | Scilicet et nostrum fundemus in hoste cruorem! |  |  |
+| 267 | 267 | Aequius aduersis tecum concurret in armis |  |  |
+| 268 | 268 | Impiger Atrides: spectet Danaumque Phrygumque |  |  |
+| 269 | 269 | Depositis populus telis, uos foedere iuncto |  |  |
+| 270 | 270 | Aduersas conferte manus, decernite ferro.' | 270 |  |
+| 271 | 271 | Dixit. quem contra paucis Priameius heros |  |  |
+| 272 | 272 | 'Quid nimis indignis' inquit 'me uocibus urgues, |  |  |
+| 273 | 273 | O patriae, germane, decus? nam nec mihi coniunx |  |  |
+| 274 | 274 | Priuaque luxuria est potior uirtutis honore; |  |  |
+| 275 | 275 | Nec uires temptare uiri dextramque recuso, | 275 |  |
+| 276 | 276 | Dummodo uictorem coniunx cum pace sequatur.' |  |  |
+| 277 | 277 | Dicta refert Hector; placuit sententia Grais. |  |  |
+| 278 | 278 | Protinus accitur Priamus, sacrisque peractis |  |  |
+| 279 | 279 | Foedera iunguntur; post haec decedit uterque |  |  |
+| 280 | 280 | Depositis populus telis, campusque patescit. | 280 |  |
+| 281 | 281 | Interea toto procedit ab agmine Troum |  |  |
+| 282 | 282 | Pulcher Alexander, clipeoque insignis et hasta. |  |  |
+| 283 | 283 | Quem contra paribus fulgens Menelaus in armis |  |  |
+| 284 | 284 | Constitit et 'tecum mihi sint certamina' dixit; |  |  |
+| 285 | 285 | 'Nec longum nostra laetabere coniuge, quae te | 285 |  |
+| 286 | 286 | Mox raptum ire gemet, tantummodo Iuppiter adsit.' |  |  |
+| 287 | 287 | Dixit et aduersum se concitat acer in hostem. |  |  |
+
+### Apparatus
+
+- **267** concurret B: concurrat 0
+- **269** populos E
+- **270** Aduersi F | et cernite Higtius
+- **post 270** L mgo m. 1 (sic) adicit Quis uestrum melius sit tanta coniuge dignus, quod num recipiendum sit delibera, illo melius apte mutato; in E m. 2 hoc additur uestram nunc elenam sumat quis rectius ipsam, quod paulum transformatum abiit in editiones pessime
+- **271** quem 0 (uē supra ras. L): quae uulgo
+- **273** coniux codd. praeter E (ut et 276)
+- **274** Priuaque Wakkerus: Paruaque 0 (Par = uaq; B) Prauaque Kootenus Pronaque uulgo
+- **278** accitur EL: accitus ceteri
+- **279** hoc L | decedit Brantsma: descendit FLV descendit in discedit m. 1 corr. E discedit BMN
+- **281** num amoto ?
+- **284** sint BMN: sunt EFV, et (u ex corr.) L
+- **286** raptum ire gemet scripsi: rapuit regem et 0 (regem: B regem = L) quam te mox rapuisse gemes Wakkerus | modo ex mihi, ut uid., corr. L

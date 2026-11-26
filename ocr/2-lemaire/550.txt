@@ -1,0 +1,29 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 273 | 273 | O patriae, germane, decus? nam nec mihi conjux |  |
+| 274 | 274 | Pronaque luxuria est potior virtutis honore, |  |
+| 275 | 275 | Nec vires dextramque viri tentare recuso, | 275 |
+| 276 | 276 | Dummodo victorem conjux cum pace sequatur ». |  |
+| 277 | 277 | Dicta refert Hector: placuit sententia Graiis. |  |
+| 278 | 278 | Protinus accitur Priamus, sacrisque peractis |  |
+| 279 | 279 | Foedera junguntur : post haec discedit uterque |  |
+| 280 | 280 | Depositis telis populus, campusque patescit. | 280 |
+| 281 | 281 | Interea toto procedit ab agmine Troum |  |
+| 282 | 282 | Pulcher Alexander, clypeoque insignis et hasta, |  |
+| 283 | 283 | Quem contra paribus fulgens Menelaus in armis |  |
+| 284 | 284 | Constitit, et, «Tecum mihi sunt certamina, dixit, |  |
+| 285 | 285 | Nec longum nostra laetabere conjuge, quae te | 285 |
+| 286 | 286 | Mox rapuit regem , tantummodo Jupiter adsit ». |  |
+| 287 | 287 | Dixit, et adversum se concitat acer in hostem. |  |
+| 288 | 288 | Ille virum forti venientem reppulit ictu , |  |
+
+### Notes
+
+- **273** Nam ut mihi conjux G. 2.
+- **274** Pronaque luxuria, i. e. facilis et proclivis in Venerem. Fere aptior videtur lectio codicis G. 2 et A. Parvaque luxuria, e quo efficias Pravaque. Quod sequitur, potior virtutis honore, transtuli e MS Helmst. et G. 2, quum vulgatae haberent fungor virtutis amore, quod et inepto sensu est, et cum antecedenti nec mihi non cohaeret.
+- **275** Dextramque viri tentare, pugnando experiri, quid vis et dextra viri possit. Virg. Aen. II, 334: « vix primi praelia tentant ». Cod. G. 2 transponit voces: Nec vires tentare viri dextramque recuso. — Tacitus, Germ. XXXIV: « Ipsum quin etiam Oceanum tentavimus ». Ovid. Epist. VII, 121: « bellis peregrina et femina tentor ». Sic tentare de molimine ac conatu, ut tentare aequor, vias, et similia. Vid. Burm. adnot. ad Val. Flacc. Argon. I, 529. Ed.
+- **279** Post hoc descendit ut. G. 2, male. Virgilius, Aen. XII, 696, de simili pugna Turni et Aeneae agens: « Discessere omnes medii, spatiumque dedere ». Discedere et descendere frequenter commutari a librariis, observavit Drakenb. ad Silium Italicum, XVII, 1.
+- **280** Depositis populus telis Helmst. Sic Ovid. Met. XII, 147: « positis pars utraque substitit armis ». Virg. Aen. XII, 707: « Armaque deposuere humeris »; et versu 710: « ut vacuo patuerunt aequore campi ».
+- **281** Toto procedit ab agmine: sic scripsi ex H. et G. 2. Male vulgatae discedit ab agmine.
+- **285** Nec longum laetabere. Virgil. Aen. X, 740. Sed totum hoc haustum ex Ovidio, Metam. V, 64: « arcus Arripit, et, Mecum tibi sint certamina, dixit, Nec longum pueri fato laetabere ».
+- **286** Quae te Mox rapuit regem.

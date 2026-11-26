@@ -1,0 +1,32 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 889 | — | haec inter mediis stabat Mars aureus armis, |  |
+| 890 | — | quem diva † poesis † reliquae circaque sedebant | 890 |
+| 891 | — | anguineis maestae Clotho Lachesisque capillis. |  |
+| 892 | Τ 364 | talibus ornatus donis Thetideius heros |  |
+| 893 |  | in medias acies immani turbine fertur, |  |
+| 894 | 353 | cui vires praebet casta cum Pallade Iuno |  |
+| 895 | Υ 79 | dantque animos iuveni: vidit Cythereius heros | 895 |
+| 896 |  | occurritque viro, sed non cum viribus aequis |  |
+| 897 |  | Aeacidae nec † corpus erat, tamen ira coegit |  |
+| 898 |  | conferre invictis iuvenem cum viribus arma. |  |
+| 899 | 291 | quem nisi servasset magnarum rector aquarum, |  |
+| 900 | — | ut profugus Latiis Troiam repararet in arvis | 900 |
+| 901 | — | Augustumque genus claris submitteret astris, |  |
+| 902 | — | non clarae gentis nobis mansisset origo. |  |
+
+### Apparatus
+
+- **889** H(a)ec (Nec E) Ω, Hic λ | mediis (-ius WVαβδφλ) stabat mars Ω, stabat medius mars P | armis Ω i. in clipeo
+- **890** Quem diua (-a in ras. W², diuina V) poesis (possis L) reliqu(a)e circaque sedebant (-at M) PWCFLMNVαβδφ, Post quem diua potens poesis (s. s. E³) reliquę circa (q; add. E³) sedebant E, Diua potens atropos circa reliqueque sedebant G, llum uiua atropos reliq; circaq; sedebant R, hunc āpos circum diue reliquaeque sedebant Helmstad., Atropos hinc circumstabat reliqueq; sorores cod. Vind. et ed. λ; conieci: Diva potens bellique; Atropos c. q. s.
+- **891** Anguineis Vollmer, Sanguineis (-us R) Ω | capillis (-ellis W¹G¹) Ω | post 891 in contextu dat G¹: Cloto colum baiolat lachesis trahit atropos occat
+- **892** ornatus Ω, arm- αβδ | donis Ω, armis Eαβδ | t(h)etide(i)us Ω, tyt- vel tit(h)- PFMN (W¹ n. l.)
+- **894** (pr(a)ebet Ωλ, -ent αβδφ | casta cum PWE¹αβδφ, cum casta cett.; cf. v. 532
+- **895** Dantque PWEMNαβδ, Dant CFGLRV | iuueni uidit PW¹, i. uidet hunc W²G²λ, i. contra E¹, i. huic CFMV, i. huic contra LNRE³αβδφ, i. huic tunc G¹ | heros Ω, hector E¹ ut vid.
+- **896** Occurritque uiro sed (uiros et L) non cum (enim non LR Helmstad.) Ω, Concurrit (Occ- E²) ///// non (forte sed enim non E², forte sed non cum E³) E
+- **897. 898** om. edd. αβδ
+- **897** nec corpus (opus V¹) Ωφλ, nec compar W²
+- **899** seru. magn. Ω, magn. seru. P
+- **900** Vt Ω, Nec E¹, Et L, erasum in R | Latiis Bondam, l(a)etis (-us E¹) Ω, lectis αβδ | aruis Barth, armis Ω
+- **901** Augustumque (q; om. E¹) Ω, Ang- MNRα
+- **902** Non Ω, Nec E¹, Nunc R, Tunc L¹ | clar(a)e Ω, carae van Kooten | gentis nobis Ω, nobis g. P | post 902 in contextu dat E¹ solus: Ni se proriperet curruque innisus abiret

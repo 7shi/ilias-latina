@@ -1,0 +1,46 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 941 | Festinantque ambo; gressum labor ipse moratur. |  |
+| 943 | Nec requies aderat : timor undique concitat ira. |  |
+| 944 | Spectant de muris miseri sua fata parentes |  |
+| 945 | Pallentemque vident extremo tempore natum, | 945 |
+| 946 | Quem jam summa dies suprema luce premebat. |  |
+| 947 | Huic subito ante oculos similis Tritonia fratri |  |
+| 948 | Occurrens juvenem simulato decipit ore : |  |
+| 949 | Nam dum Deiphobi tutum se credidit armis, |  |
+| 950 | Transtulit ad Danaos iterum sua numina Pallas. | 950 |
+| 951 | Concurrunt jactis inter se cominus hastis |  |
+| 952 | Invicti juvenes : hic vastis intonat armis, |  |
+| 953 | Ille hastam valido nequicquam umbone repellit |  |
+| 954 | Alternisque feros mutant congressibus ictus. |  |
+| 955 | Sudor agit rivos, ensem terit horridus ensis, | 955 |
+| 956 | Collatusque haeret pede pes et dextera dextrae. |  |
+
+### Below the text
+
+| Verse | Text | Printed |
+|---|---|---|
+| 942 | Alternis poterant insistere coepta periclis | 942 |
+
+ejecit Mueller.
+
+### Codices
+
+- **941** gressum] cursum A || gressusque laborque moratur MN || ipse] ille FVY.
+- **942** Alterus L Alterius E corr. m 2 MY || poterant] spectant AI || Post v. 943 XXII EL XXI F XVIII V.
+- **945** extremo I supremo ceteri.
+- **946** tenebat A || totum v. omisit N, add. marg. m. rec.
+- **948** Decurrens S.
+- **949** Iam G || tum EMGA tunc L cum ceteri (dum Helmest.) || credit in armis LAMN (in hoc cre ≡ dit).
+- **950** abest ab I.
+- **951** hastis] armis AS.
+- **953** omis. E add. m 2 marg. || hostem ualidum omnes.
+- **954** Alternusque A Alteriusque S || ferox mutat omnes Baehrensiani.
+
+### Notes
+
+- **943** timor undique] furor undique vulgo timor hinc, hinc concitat ira Baehrens.
+- **Lib. XXII** Mueller, Baehrens.
+- **945** Palantem Wakker. — Pallentesque vident tum primum cedere natum Baehrens.
+- **949** Nam nunc edit. veter. Nam tunc Mueller.
+- **953** hastam valido Kooten in not.

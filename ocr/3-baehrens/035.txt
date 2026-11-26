@@ -1,0 +1,47 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 469 | 469 | Caelestemque manum mortali uulnerat hasta. |  |  |
+| 470 | 470 | Icta petit caelum terris Cytherea relictis | 470 |  |
+| 471 | 471 | Atque ibi sidereae queritur sua uulnera matri. |  |  |
+| 472 | 472 | Dardanium Aenean seruat Troianus Apollo |  |  |
+| 473 | 473 | Accenditque animos iterumque ad bella reducit. |  |  |
+| 474 | 474 | Undique consurgunt acies et puluere caelum |  |  |
+| 475 | 475 | Conditur horrendisque sonat clamoribus aether. | 475 |  |
+| 476 | 476 | Hic alius rapido deiectus in aequora curru |  |  |
+| 477 | 477 | Proteritur pedibusque simul calcatur equorum; |  |  |
+| 478 | 478 | Atque alius uolucri traiectus pectora telo |  |  |
+| 479 | 479 | Quadrupedis tergo pronus ruit; illius ense |  |  |
+| 480 | 480 | Deiectum longe caput a ceruice cucurrit; | 480 |  |
+| 481 | 481 | Hic iacet exanimis fuso super arma cerebro: |  |  |
+| 482 | 482 | Sanguine manat humus, campi sudore madescunt. |  |  |
+| 483 | 483 | Emicat interea Ueneris pulcherrima proles |  |  |
+| 484 | 484 | Densaque Graiorum premit agmina nudaque late |  |  |
+| 485 | 485 | Terga metit gladio funestaque praelia miscet. | 485 |  |
+| 486 | 486 | Nec cessat spes una Phrygum fortissimus Hector |  |  |
+| 487 | 487 | Sternere caede uiros atque agmina uertere Graium. |  |  |
+| 488 | 488 | Ut lupus in campis pecudes cum uidit apertis, |  |  |
+| 489 | 489 | Non actor gregis ipse comes, non horrida terret |  |  |
+| 490 | 490 | Turba canum; fremit esuriens et neglegit omnes | 490 |  |
+| 491 | 491 | In mediosque greges auidus ruit: haut secus Hector |  |  |
+| 492 | 492 | Inuadit Danaos et territat ense cruento. |  |  |
+
+### Apparatus
+
+- **470** citharea EMN (in L prior e ex corr.)
+- **471** sidereo — marti 0, corr. Higtius
+- **472** Dardaniumq; FMN (q; in L erasum) | eneā 0
+- **473** praelia mittit F
+- **474—482** habent Gesta Bereng. I 195—202
+- **475** Conditor E, corr. m. 1
+- **476** Hic BL: Hinc E Hinc ceteri | in aequore cursu ς Gesta Bereng.
+- **477** Conteritur E m. 2 Prostratus F | pedibus simul N et (simul et) M | calcatus Gesta Bereng.
+- **478** uolucri] rapido MN | pectora B (L m. 2 suprascr.): corpora 0 tempora Gesta Bereng.
+- **480** Cornipedis Gesta B.
+- **481** Sic FL (corr. m. 2) V
+- **484** Cunctaq; F
+- **487** atque] simul F
+- **488** uidet MN (in L alt. i ex corr. m. 2)
+- **489—91** canum habent Gesta Bereng. II 163—65
+- **489** Nec (nō m. 2 suprascr.) E | actor ς: auctor 0 Gesta Bereng. (pastor E m. 2; in M u suppuncta) ductor uulgo
+- **490** fremit Higtius: premit 0
+- **491** fuit L

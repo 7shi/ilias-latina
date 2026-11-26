@@ -1,0 +1,23 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 927 | 932 | Pectora pugnando; vires successus adauget. |  |
+| 928 | 933 | Perculsi dubitant trepida. formidine Troes, |  |
+| 929 | 934 | Atque intra muros exhausta paene salute |  |
+| 930 | 935 | Confugiunt, portasque objecto robore firmant. | 935 |
+| 931 | 936 | XXII. Unus, tota salus in quo Trojana manebat, |  |
+| 932 | 937 | Hector adest, quem non durae timor undique mortis, |  |
+| 933 | 938 | Nec patriae tenuere preces, quin obvius iret, |  |
+| 934 | 939 | Et contra magnum contendere vellet Achillem. |  |
+| 936 | 940 | [Ante oculos subito visa est Tritonia Pallas] | 940 |
+| 935 | 941 | Quem procul ut vidit tectum caelestibus armis, |  |
+| 937 | 942 | Pertimuit, clausisque fugit sua moenia circum |  |
+
+### Notes
+
+- **932 (LL 927)** Bellando vires succensus adauget scribit G. 2, sed melius vulgati. Vires successus adauget idem est, ac quod supra 494 et 768 dixit geminat victoria vires.
+- **933 (LL 928)** Percussi quidem exprimunt omnes libri mei praeter edd. Tor. et Sp. at perculsi tamen aptius huic loco existimavi.
+- **934 (LL 929)** Scripsi intra muros cum G. 1 et 2: reliqui tenent inter muros. — Exhausta paene salute, h. e. quum paene periissent, et spes fere omnis salutis evanuisset. Virgilio dicitur « absumpta salus », Aen. I, 555.
+- **935 (LL 930)** Vid. vers. 683. Ed.
+- **937 (LL 932)** Quem non duri timor undique Martis: sic editi cum G. 1. Quem nec duri G. 2. Dussenius, pag. 40, mavult duri furor undique Martis, quia similiter Noster supra de Achillis virtute: « Non illum vis ulla tenet ». Contra cl. Dorpius, p. 130, corrigendum censet durae mortis, quia sic in cod. Leid. scriptum, et Lucan. I, 459, ait: « Felices errore suo, quos ille timorum Maximus haud urget leti metus ». Ego vero idem in cod. Helmst. inveni, atque ea lectio quodammodo confirmatur Virgiliano versu, Aeneid. II, 369: « ubique pavor, et plurima mortis imago ».
+- **940 (LL 936)** Ante oculos subito. Barthius, Advers. p. 2809, hunc versum insititium a mala manu putat, atque huc reductum de sua sede v. 952. Et verum esse, quod adfirmat ille, facile Homero inspecto intelligitur, qui non aliam Palladis apparitionem tradit, quam quae ab auctore versu 952 relata est. Suspectum versum etiam hoc indicat, quod in tribus Msptis, quibus utor, alio loco, nempe post sequentem versum ponitur.
+- **941 (LL 935)** Quem procul ut vidit tectum, legunt omnes scripti et editi. Cl. Ant. de Rooy, p. 100, emendatum vult Quam procul ut vidit tectam, quia de Pallade, quae praecedente versu nominatur, intelligebat. Nunc quum versum eum spurium pronuntiamus, retinenda est vulgata lectio, quae Achillem respicit. Hinc in caelestibus armis intelligenda Achillis arma a Vulcano fabricata, quemadmodum Maro, Aen. XII, 167, de Aenea: « Sidereo flagrans clypeo et caelestibus armis ». Et Hectorem

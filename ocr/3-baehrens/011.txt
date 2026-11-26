@@ -1,0 +1,16 @@
+Iam ceteri codices saec. XIII—XV exarati, quorum non paucos inspeximus, praeter nouas interpolationes mendaque nil boni praebent*); neque Bruxellensis 2718 saec. XV, ut de hoc uerbis disertis tester (nam mouerat eius magnam spem nonnullis Reiffenbergius), aliud quidquam quam textum uulgarem exhibet. abiciendi denique etiam libri a Kooteno praeter L adhibiti. paucas ex illis lectiones (ς) adscripsi.
+
+E doctis emendationi textus longum per tempus misere iacentis (solae fere editiones Fanenses a. 1505 et 1515 pauca contulerant) maxime profuere Bataui, cum Petrus Bondamus [uar. lect., 1759] tum uero Johannes Schraderus. et huius quidem auspiciis ductuque complures (Higtium prae ceteris nomino) huic poetae nauabant operam; quorum studia collegit priuisque inuentis auxit Theod. van Kooten, cuius editionem uariis iactatam fatis tandem publici fecit iuris Weytinghius [Amstelod. 1806], cum interim Wernsdorfius Poetarum lat. min. uolumini IV inseruisset epitomen. cuius denique textum selecto apparatu critico instructum emisit L. Muellerus [Berol. 1857] idemque Philologi Gottingensis l. l. amplius de locis multis disseruit; cf. et Mus. Rhen. XXII 457 sqq.
+
+\*) commemorandus est tamen Ambrosianus T 5 sup., qui inter alia foliis rescriptis saec. XIII habet epitomes fragmenta; cuius notitiam debeo Gustauo Loewe, qui summo cum labore scripturae specimen confecit.
+
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 1 | 1 | Iram pande mihi Pelidae, Diua, superbi, |  |  |
+| 2 | 2 | Tristia quae miseris iniecit funera Grais |  |  |
+| 3 | 3 | Atque animas fortes heroum tradidit orco, |  |  |
+
+### Apparatus
+
+- **2** quae mis. Higtius: que mis. B qᵉmis. M qui mis. ceteri omnes (quonis. V)
+- **3** animas ex -os corr. EGM, ex -is (ut uid.) L: animos ceteri

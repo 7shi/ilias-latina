@@ -1,0 +1,23 @@
+it ter tricenis munitus in arma carinis.
+at Schedius virtute potens et Epistrophus ingens, gloria Myrmidonum, saevi duo robora belli, longa quaterdenis pulsarunt aequora proris.
+et bis vicenas Polypoetes atque Leonteus instruxere rates oneratas milite forti.
+Euryalus Sthenelique decus et fortis in armis
+Tydides valido pulsarunt remige pontum: bis quadragenas onerarunt milite puppes.
+Ascalaphus que potens et Ialmenus, acer uterque, ter denas valido complerunt remige naves.
+et bis vicenas Locrum fortissimus Aiax
+instruxit puppes totidemque Euhaemone natus.
+quos iuxta Graium durus comitator Achilles cum quinquaginta materna per aequora vectus
+
+178 It ter $L^2$, Est ter (Ester $C$ et $L^1$ ut vid.) $\Omega$, Est cum $B$, Ter cum $E$, It cum $E^2$
+179 At Schedius $\varphi$, Ascidius $PWB^1$ $EGL^1$, Ascidius $CFL^1$, Archesius $D$, Archesius $M$, Ascidius $N$, Tascedius $V$ | epistropus (-phus $E$) $\Omega$
+181 Longa quaterdenis $\alpha\beta\delta\varphi$, Longaque ter (cum $P$) denis $\Omega$, Grandia terdenis $E$
+182 polipoetes $P$, polibetes (-bitus $N$) fere $\Omega$ | leont(h)eus $EL$, leontheu $P$ ($W^1$ n. l.), leontes vel -tas cett.
+183 (h)oneratas $NVB^2$, ornatas $WB^1CDE^1FLM$, armatas $PE^2$, cf. $v$. 186, 214
+184 Euryalus Bondam, Surripilus (-ulus $M$, Tu-$E^1$, Du-$V$) $\Omega$, Eurypilus $C$, Euripilus (-ulus $N$) $LN$ | Sthenelique $C$, Schenkl, stenelusque (stel- corr. in sten-$P^2$) $PDLV$, stelenusque $WBCEFMN$ | decus $CDFL^1M$ et $W^1$ ut vid., decons $V$, decens $L^2W^3$, duces $PB^1NE^2$, simul $E^1$
+185 Titides (Tith-$P$, Tyt-$D$) $\Omega$ hic et passim | pontum $\Omega$, fuctus $E$, fructus $M$, puppes (ex 186) $L^1$
+186 Bis $L^1\varphi$, His $N$, Bisque $EL^2$, Hi $WBDFV$, Hii PCM | (h)onerarunt $\Omega$, ornarunt $M$; cf. ad v. 183
+187 lalmenus $φ$, lalmenus $WV$, talineus $P$, thalamenus (et postposuit $D$) $DE^1$, thalamis (om. et) $L^1$, t(h)almeus $CF$, talamonius $N^1$, talamus (om. et) $M$, talamon $B^1$
+189 locrum $\Omega$, locrum $F$, locrum $M$, teucrum $D$
+190 om. $V$ | Eu(h)aemone Bondam, euchenore $\Omega$
+191 Quos $\Omega$, Quas $P$ | grais $MV$, grais et $W^1$ | durus $\Omega$, murus $L^2$ ex Ov. met. 13, 281 | comitator $P$ (et $W^1$ ut vid.) Guelf. 76,3 Extr. 2° et λ, -tur cett.
+post 192 nulla in codd. lacuna; deest versus in quo legebatur Puppibus vel simile et verbum primarium

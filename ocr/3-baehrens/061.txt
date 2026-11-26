@@ -1,0 +1,42 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 1009 | 1009 | Aeolides superat; luctando uincitur Aiax, |  |  |
+| 1010 | 1010 | Cuius decepit uires Laertius astu; | 1010 |  |
+| 1011 | 1011 | Caestibus aduersos cunctos superauit Epeos |  |  |
+| 1012 | 1012 | Et disco fortis Polypoetes depulit omnes |  |  |
+| 1013 | 1013 | Merionesque arcu; tandem certamine misso |  |  |
+| 1014 | 1014 | In sua castra redit turbis comitatus Achilles. |  |  |
+| 1015 | 1015 | Flent miseri amissum Phryges Hectora, totaque maesto | 1015 | XXIIII |
+| 1016 | 1016 | Troia sonat planctu; fundit miseranda querellas |  |  |
+| 1017 | 1017 | Infelix Hecube saeuisque arat unguibus ora; |  |  |
+| 1018 | 1018 | Andromacheque suas scindit de pectore uestes, |  |  |
+| 1019 | 1019 | Heu tanto spoliata uiro! ruit omnis in uno |  |  |
+| 1020 | 1020 | Hectore causa Phrygum, ruit et defessa senectus | 1020 |  |
+| 1021 | 1021 | Afflicti miseranda patris, quem nec sua coniunx |  |  |
+| 1022 | 1022 | Turbaque natorum nec magni gloria regni |  |  |
+| 1023 | 1023 | Oblitum tenuit uitae, quin iret inermis |  |  |
+| 1024 | 1024 | Et solum inuicti castris se redderet hostis. |  |  |
+| 1025 | 1025 | Mirantur Danaum proceres, miratur et ipse | 1025 |  |
+| 1026 | 1026 | Aeacides animum miseri senis; ille trementes |  |  |
+| 1027 | 1027 | Affusus genibus tendens ad sidera palmas |  |  |
+| 1028 | 1028 | Haec ait 'o Graiae gentis fortissime Achilles, |  |  |
+| 1029 | 1029 | O regnis inimice meis, te Dardana solum |  |  |
+
+### Apparatus
+
+- **(cont.)** cidit | curru Kootenus; cursu 0 (curtu L casu N) | feroces scripsi: ferocem 0 fugacem Higtius
+- **1009** Aeolides scripsi: Merionem E ≡ erion et L Merionē ceteri (Meronē M) | ludendo MN
+- **1010** laercius G (E m. 2) lertius V: ilercius ELN illercius (-tius) FM | hastur L acer in ras. F
+- **1011** aduersos LV: aduersis ceteri; puto aduersum Euryalum | epeos EL: ephebus (-bos F) ceteri (E m. 2)
+- **1012** fortis L: forti ceteri | polibetes 0, corr. Bondamus
+- **1013** q; om. E, add. m. 2
+- **1014** turbam E m. 2
+- **XXIIII** EL, XXIII F XXI V, om. reliqui
+- **1016** querelas 0
+- **1017** hecubę E: (h)ecuba ceteri (eccuba L); Hecabe L. Muellerus | seuitq; E
+- **1018** scindens FMV sindit N (scindit m. 1 ex scidit corr. E) | de EG: a ceteri
+- **1020** ruit et F: fuit hoc V cecidit ceteri | defensa FV defecta N
+- **1023** Abitum t. uitte L
+- **1024** redderet] reddire L dederat MN
+- **1028** Hoc L | Achille Santenus
+- **1029** Omi regnis inimices dm̃eis L

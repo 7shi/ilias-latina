@@ -1,0 +1,42 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 138 | 138 | Bella gerenda negat patriasque hortatur ad oras |  |  |
+| 139 | 139 | Vertere iter; quem consiliis inlustris Ulixes |  |  |
+| 140 | 140 | Correptum dictis sceptro percussit eburno. | 140 |  |
+| 141 | 141 | Tum uero ardescit conceptis litibus ira: |  |  |
+| 142 | 142 | Vix telis caruere manus, ad sidera clamor |  |  |
+| 143 | 143 | Tollitur, et cunctos pugnandi corripit ardor. |  |  |
+| 144 | 144 | Tandem sollertis prudentia Nestoris aeuo |  |  |
+| 145 | 145 | {{Compressam}} miti sedauit pondere turbam | 145 |  |
+| 146 | 146 | Admonuitque duces dictis, responsa recordans |  |  |
+| 147 | 147 | Temporis illius, quo uisus in Aulide serpens |  |  |
+| 148 | 148 | Consumpsit uolucrum bis quattuor arbore fetus |  |  |
+| 149 | 149 | Atque ipsam inualido pugnantem corpore contra |  |  |
+| 150 | 150 | Addidit extremo natorum funere matrem. | 150 |  |
+| 151 | 151 | Tum sic deinde: 'senex remoror, remoramini, Achiui: |  |  |
+| 152 | 152 | In decimo labor est, Calchas quem dixerat, anno, |  |  |
+| 153 | 153 | Quo cadet ec Danaum uictricibus Ilion armis.' |  |  |
+| 154 | 154 | Assensere omnes, laudatur Nestoris aetas, |  |  |
+| 155 | 155 | Conciliumque simul dimittitur; arma parari | 155 |  |
+| 156 | 156 | Dux omnis iubet atque aptari corpora pugnae. |  |  |
+
+### Apparatus
+
+- **(cont.)** FMNV = = lingua (que m. 2 add.) L; in B hic u. dest | proteruior, ita 0 | ultra Bergkius: alter 0 e u. priore
+- **138** patrias (om. que) BFLV, quo recepto hortatus conicias
+- **139** illustris codd. praeter M
+- **140** eburno († neo m. 1 suprascr.) L
+- **141** Tunc E | conseptis E
+- **144** sollerti BM sollerti = G (sollerti — arte Ruardius)
+- **145** pondere scripsi: pectore 0
+- **146** Amon. E Ammon. FV
+- **146** recordāt M; num reuoluens ?
+- **148** uoluchrum b. quatuor E | fetus V ferus E: fętus uel foetus ceteri
+- **149** inualido GN: ualido ceteri | pectore BV
+- **150** puto extremam in nat.
+- **151** Tunc BFLN | inde FGV | senex prioribus adiungunt; correxi | remoror scripsi: moneor F moneo = L moneo ceteri (etiam E); maneo uulgo | remoramini scripsi: remoneboq; (q; m. 1 supra lin. EL) codd. praeter F remonebor et M reminiscor exhibentes; remaneteque uulgo
+- **152** quem calcas (chalcas) dix. NV (M u. 152 om.)
+- **153** cadet ec scripsi: caderet 0 (cideret N; an recidet?) | cadėret danaum uiaᶜtr. E
+- **154** Assens. 0: Consens. E
+- **155** Consiliumq; codd. praeter EG
+- **156** Dux omnis iubet atque scripsi: Dux iubet atque animos 0 (Rex pro Dux ς) | aptari (et supra lin. add.) G: aptare et 0 | corpora Higtius: pectora 0

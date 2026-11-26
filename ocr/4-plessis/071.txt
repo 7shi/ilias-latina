@@ -1,0 +1,40 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 29 | Dilaceratque comas annosaque pectora plangit. |  |
+| 30 | Mox ubi depositi gemitus lacrimaeque quierunt, | 30 |
+| 31 | Fatidici sacras compellat vocibus aures : |  |
+| 32 | « Quid coluisse mihi tua numina, Delphice, prodest |  |
+| 33 | Aut castam multos vitam duxisse per annos ? |  |
+| 34 | Quidve juvat sacros posuisse altaribus ignes, |  |
+| 35 | Si tuus externo jam spernor ab hoste sacerdos ? | 35 |
+| 36 | En, haec desertae redduntur dona senectae? |  |
+| 37 | Si gratus tibi sum, sim te sub vindice tutus. |  |
+| 38 | Aut si qua, ut luerem sub acerbo crimine poenam, |  |
+| 39 | Inscius admisi, cur o tua dextera cessat? |  |
+| 40 | Posce sacros arcus, in me tua derige tela : | 40 |
+| 41 | Auctor mortis erit certe deus. Ecce merentem |  |
+| 42 | Fige patrem : cur nata luit peccata parentis |  |
+| 43 | Atque hostis duri patitur miseranda cubile ? » |  |
+| 44 | Dixit; at ille sui vatis prece motus acerbis |  |
+| 45 | Luctibus infestat Danaos pestemque per omnes | 45 |
+| 46 | Immittit populos : vulgus ruit undique Grajum, |  |
+
+### Codices
+
+- **29** pectora EM tempora ceteri.W 31 Fatidici AFatidicis LFVMIVBTC Vatidicis EG || compellit LNBGSY conpellit M || aras uel aures Eml.
+- **33** Et (acorr., ut Baehrensio videtur) E || cassam T || multos uitam E B uitam multos ceteri
+- **33** 34 inverso ordine leguntur in S.
+- **34** Quid ueniat T.
+- **35** Sic M ]| jam spernor] contemnor S.
+- **37** Sic X C tibi sum gr. G IV || sim] sum IV si M sic C || uindice EFV (B suprascr.) iudice ceteri.
+- **38** At S (aut ex at corr. E) || Si qua ut E L F V si qua == (eras. ut) B si quas (om. ut) M T si quid utNGY quae A || poenas M G A p(o)ena ceteri.
+- **40** dirige omncs
+- **41** dolentem A.
+- **42** Fige patrem cur] Pande etiam cur I. |j 4i Dixerat omnes || prece uatis motus N motus prece uatis B A.
+
+### Notes
+
+- **29** tempora Kooten, Mueller.
+- **31** aras Wernsdorf, Mueller, Baehrens.
+- **40** derige Baehrens.
+- **44** Dixit; at Baehrens (cf. v. 96).

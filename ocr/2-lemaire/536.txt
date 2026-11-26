@@ -1,0 +1,30 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 113 | 112 | Tunc pater omnipotens Somnum vocat, atque ita fatur : |  |
+| 114 | 113 | « Vade, age, per tenues auras, lenissime Divum , |  |
+| 115 | 114 | Argolicique ducis celeri pete castra volatu, |  |
+| 116 | 115 | Dumque tuo premitur sopitus pondere dulci, | 115 |
+| 117 | 116 | Haec illi mandata refer : quum crastina primum |  |
+| 118 | 117 | Extulerit Titana dies, noctemque fugarit, |  |
+| 119 | 118 | Cogat in arma viros , incautumque occupet hostem ». |  |
+| 120 | 119 | Nec mora, Somnus abit, levibusque per aera pennis |  |
+| 121 | 120 | Devolat in thalamos Agamemnonis : ille sopore | 120 |
+| 122 | 121 | Corpus inundatum leni prostratus habebat. |  |
+| 123 | 122 | Ad quem sic loquitur curarum operumque levator: |  |
+| 124 | 123 | «Rex Danaum, Atrida, vigila, et mandata Tonantis, |  |
+| 125 | 124 | Quae tibi missa simul delapsus ab aethere porto , |  |
+| 126 | 125 | Accipe : quum primum Titan emerserit undis, | 125 |
+| 127 | 126 | Fortibus arma jube socios aptare lacertis, |  |
+
+### Notes
+
+- **112 (LL 113)** Ac ita fatur Bas. et Sp. atque ita fatur G. 1 et 2.
+- **113 (LL 114)** Vade, age. Laudat haec Barthius l. c. ut egregia et optimo poeta digna. Sed hic multa poetarum veterum loca habuit, quae imitaretur, praesertim Ovidii de somnio Halcyonae immisso, Met. XI, 586 seq. et, qui Ovidium imitatus est, Statii Theb. X, 84 seqq. — Lenissime divum. Ovid. Met. XI, 623, « placidissime, Somne, Deorum ». Stat. Silv. V, 4, 1, « placidissime Divum », et Theb. X, 126, « mitissime Divum ».
+- **115 (LL 116)** Dumque tuo. Versus hic omissus in G. 2, et positus post v. 123. — Pondus adscribit somno auctor, quod et alias poetae somno gravari, opprimi, succumbere dicunt. Vidend. Virg. Aen. VI, 520; Ovid. Her. XII, 49.
+- **118 (LL 119)** Cogat in arma viros. Virg. Aen. IX, 463: « Turnus in arma viros armis circumdatus ipse, Suscitat, aeratasque acies in praelia cogit ».
+- **121 (LL 122)** Corpus inundatum. Barthius l. cit. pag. 2752 hic affectatiunculam, nescio quam, quae dedeceat optimos numeros hoc loco, deprehendit. Ego perelegans esse puto τὸ inundatum, factumque ad eum morem poetarum, quo alias irrigare somnum, et soporem irriguum dicunt. Vid. Virg. Aen. III, 511; Lucret. IV, 906; Claudian. praef. ad VI Cons. Hon. v. 9.
+- **122 (LL 123)** Curarum operumque levator. Brevius eloquitur, quod Naso fusius Met. XI, 624: « Pax animi, quem cura fugit; qui corda diurnis Fessa ministeriis mulces, reparasque labori ».
+- **123 (LL 124)** Rex Danaum, Atrides G. 1.
+- **124 (LL 125)** Quae tibi jussa G. 1.
+- **125 (LL 126)** Titan se emerserit G. 2: undas A.
+- **126 (LL 127)** Aptare lacertis. Ovid. Am. I,

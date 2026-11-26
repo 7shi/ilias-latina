@@ -1,0 +1,45 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 551 | Ζ 286 | dumque preces Hecabe supplex ad templa Minervae |  |
+| 552 |  | pro caris genetrix natis et coniuge fundit, |  |
+| 553 | 119 | interea Glaucus stricto decernere ferro |  |
+| 554 |  | cum Diomede parat nomenque genusque roganti |  |
+| 555 |  | qui sit et unde ferat, magnis cum viribus hastam | 555 |
+| 556 |  | mittere temptabat; temptanti Aetolius heros |  |
+| 557 |  | 'quo ruis?' exclamat 'quae te, scelerate, furentem |  |
+| 558 |  | mens agit inparibus mecum concurrere telis? |  |
+| 559 |  | hospitis arma vides, Veneris qui vulnere dextram |  |
+| 560 |  | perculit et summo pupugit certamine Martem. | 560 |
+| 561 |  | pone truces animos infestaque tela coerce'. |  |
+| 562 |  | post haec inter se posito certamine pugnae |  |
+| 563 | 233 | commutant clipeos inimicaque proelia linquunt. |  |
+| 564 | 394 | colloquium petit interea fidissima coniunx |  |
+| 565 |  | Hectoris Andromache parvumque a pectore natum | 565 |
+| 566 |  | Astyanacta tenet; cuius dum maximus heros |  |
+| 567 |  | oscula parva petit, subito perterritus infans |  |
+| 568 |  | convertit timidos materna ad pectora vultus |  |
+| 569 | 469 | terribilemque fugit galeam cristamque comantem. |  |
+| 570 |  | utque caput iuvenis posito detexerat aere, | 570 |
+| 571 |  | protinus infantem geminis amplectitur ulnis |  |
+| 572 | 476 | attollensque manus 'precor, o pater optime' dixit, |  |
+| 573 |  | 'ut meus hic, pro quo tua numina, natus, adoro, |  |
+| 574 |  | virtutes patrias primis imitetur ab annis'. |  |
+| 575 | Η 1 | haec ait et portis acies petit acer apertis; | 575 |
+
+### Apparatus
+
+- **(cont.)** ornant ceduntque (cedesq; C¹FV Pommersfeld.) sacras ad templa mineru(a)e C¹FL¹RV Pommersfeld.
+- **552** genitrix Ω
+- **554** que prius om. L¹M¹N
+- **555** Qui Ω, Quis BCFL | ferat Ω, fuerat F, foret λ
+- **556** temptabat temptanti Ω, temptanti temptabat MN
+- **562** h(a)ec Ω, hoc CF
+- **563** linq(u)unt Ω, iungunt E¹, mutant B¹
+- **565** a pectore PW¹, ad pectora (tempora B¹) cett.
+- **566** tenet Ω, tenens MNL²B³ | heros Ω, hector EMRN²
+- **567** parua Ω, praua F
+- **569** cristamque comantem PWCFVB³, -asq; comantes (-tas E¹) B¹ELMNR
+- **570** Vtque Ω, Atque BE¹L¹R | (a)ere Ω, are W¹ ut vid., aiere P
+- **572** precor o pater (o p. om. L¹N¹, pater E² in ras.) Ω, precor o precor CF, rector precor V, precor iupiter B¹
+- **573** Vt meus Ω, Vnicus B
+- **575** ut supra Ω (et om. L¹; acies Ω, bellum E), Hec ait. apertis acies petit acer et portis N

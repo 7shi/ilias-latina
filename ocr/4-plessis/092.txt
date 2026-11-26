@@ -1,0 +1,29 @@
+Book heading: IV.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 344 | Cumque inter sese proceres certamen haberent, |  |
+| 345 | Concilium omnipotens habuit regnator Olympi, | 345 |
+| 346 | Foederaque intento turbavit Pandarus arcu, |  |
+| 347 | Te, Menelae, petens; laterique volatile telum |  |
+| 348 | Incidit et tunicam ferro squamisque rigentem |  |
+| 349 | Dissecat : excedit pugna gemebundus Atrides |  |
+| 350 | Castraque tuta petit. Quem doctus ab arte paterna | 350 |
+| 351 | Paeoniis curat juvenis Podalirius herbis |  |
+| 352 | Atque iterum in caedes horrendaque proelia mittit. |  |
+| 353 | Armavit fortes Agamemnonis ira Pelasgos, |  |
+| 354 | Et dolor in pugnam cunctos communis agebat. |  |
+
+### Codices
+
+- **(cont.)** Lib. IV fere omnes (omis. MN).
+- **344** Cumque LMN (ot I\ in marg. cx alt. vet. cod.) Dumque ceteri. || 34G aerato S || pindarus MX.
+- **347** telum L (E m 2 suprascr). ferrum ceteri Baehrensiani A Y.
+- **348** flammis S (e scamis quod legitur in R).
+- **349** Discidit F || tremebundus E M A T .
+- **352** incedens Y inccdens E || misit A (E m 2 suprascr., F in marg.) mttit illum (illum e glossa sinc dubio ortum) B uenit M IV uictrix S uictor ELFV.
+
+### Notes
+
+- **post 345** nonnulla intercidisse Baehrens suspicatur.
+- **352** mittit] visit Baehrens victor Mueller qui post v. lacunam significavit.

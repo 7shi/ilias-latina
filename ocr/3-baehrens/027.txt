@@ -1,0 +1,40 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 309 | 309 | Texisset Cytherea uirum subiectaque mento |  |  |
+| 310 | 310 | Fortia rupisset laxatis uincula nodis, | 310 |  |
+| 311 | 311 | Ultimus ille dies Paridi foret. abstrahit auro |  |  |
+| 312 | 312 | Fulgentem galeam secum Menelaus et ardens |  |  |
+| 313 | 313 | In medios mittit proceres rursumque recurrit |  |  |
+| 314 | 314 | Et magnam ualidis contorsit uiribus hastam |  |  |
+| 315 | 315 | In cladem Phrygii, sua quem Uenus eripit hosti | 315 |  |
+| 316 | 316 | Et secum in thalamos defert testudine cultos. |  |  |
+| 317 | 317 | Ipsa dehinc Helenam muris arcessit ab altis |  |  |
+| 318 | 318 | Dardanioque suos Paridi deducit amores. |  |  |
+| 319 | 319 | Quem tali postquam conspexit uoce locuta est |  |  |
+| 320 | 320 | 'Uenisti, mea flamma, Paris, superatus ab armis | 320 |  |
+| 321 | 321 | Coniugis antiqui? uidi puduitque uidere, |  |  |
+| 322 | 322 | Arreptum cum te traheret uiolentus Atrides |  |  |
+| 323 | 323 | Iliacoque tuos foedaret puluere crines. |  |  |
+| 324 | 324 | Nostraque (me miseram!) timui ne Doricus ensis |  |  |
+| 325 | 325 | Oscula dissiceret; toto mihi mente reuincta | 325 |  |
+| 326 | 326 | Fugerat ore color, sanguisque reliquerat artus. |  |  |
+| 327 | 327 | Quis tibi cum saeuo contendere suasit Atrida? |  |  |
+| 328 | 328 | An nondum uaga fama tuas peruenit ad aures |  |  |
+| 329 | 329 | De uirtute uiri? moneo, ne rursus inique |  |  |
+| 330 | 330 | Illius tua fata uelis committere dextrae.' | 330 |  |
+
+### Apparatus
+
+- **309** cytharea EL citarea (a ex e) B citharea N cytharia M | uirū ex uiri L
+- **314** contursit E
+- **315** frigii BL (i ult. ex corr.) V: frigię ceteri (in E i m. 1 supra ę) | quem eripuit MN | arripit BV
+- **316** Ac V Ad F | cultos ς: custos FV comptos MN tutos (tectos m. 2) E tectos supra ras. B = = =tos (cinc m. 2 suprascr.) L tectum ego conieci
+- **317** arccęrsit E accersit BV
+- **319** Que B, L ut uid.; malim Quae
+- **320** an o mea ?
+- **324** me supra lin. m. 2 L
+- **325** dissiceret scripsi: disiiceret E discideret FV diuideret MN dis = = ceret (cu m. 1 suprascr.) L discuteret B | toto EL: totus ceteri (et totus M, mihi omittens, ut et N) | reuincta scripsi: relicta 0 e u. sequenti; relictae A. de Rooy male
+- **326** calor MN, et ita ex color m. 1 corr. E
+- **327** contendere suasit L: suasit contendere E contendere iussit ceteri | atride (a m. 1 supra e) E
+- **328** An E m 2, B: Aut ceteri (=t E) | fama uaga E, quod signis appos. corr. m. 1
+- **329** inique ELN: iniquae ceteri, nisi fallor

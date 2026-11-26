@@ -1,0 +1,47 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 471 | Ε 370 | atque ibi sidereae queritur sua vulnera matri. |  |
+| 472 | 344 | Dardanium Aenean servat Troianus Apollo |  |
+| 473 | 513 | accenditque animos iterumque ad bella reducit. |  |
+| 474 | — | undique consurgunt acies et pulvere caelum |  |
+| 475 | — | conditur horrendisque sonat clamoribus aether. | 475 |
+| 476 | — | hic alius rapido deiectus in aequora curru |  |
+| 477 | — | proteritur pedibusque simul calcatur equorum |  |
+| 478 | — | atque alius volucri traiectus tempora telo |  |
+| 479 | — | cornipedis tergo pronus ruit; illius ense |  |
+| 480 | — | deiectum longe caput a cervice cucurrit; | 480 |
+| 481 | — | hic iacet exanimis fuso super arma cerebro: |  |
+| 482 | — | sanguine manat humus, campi sudore madescunt. |  |
+| 483 | 514 | emicat interea Veneris pulcherrima proles |  |
+| 484 |  | densaque Graiorum premit agmina nudaque late |  |
+| 485 |  | terga metit gladio funestaque proelia miscet. | 485 |
+| 486 | 494 | nec cessat spes una Phrygum fortissimus Hector |  |
+| 487 |  | sternere caede viros atque agmina vertere Graium. |  |
+| 488 | — | ut lupus in campis pecudes cum vidit apertis |  |
+| 489 | — | (non actor gregis ipse, comes non horrida terret |  |
+| 490 | — | turba canum), fremit esuriens et neglegit omnes | 490 |
+| 491 | — | in mediosque greges avidus ruit: haut secus Hector |  |
+
+### Testimonia
+
+- **474—481** = Gesta Ber. 1, 195—202 (476 in aequore cursu)
+- **482** = Gesta Ber. 1, 204 s.
+- **488—490** canum = Gesta Ber. 2, 163—5
+
+### Apparatus
+
+- **471** sidereae q. s. v. matri van Dorp, sidereo q. s. u. marti Ω
+- **472** post Dardanium addunt que FL¹MNVB³, om. PWB¹CEL²
+- **473** animos Ω, -mas W¹ | ad bella (a. b. om. L¹) reducit Ω, ad praelia mittit F¹
+- **474** et Ω, ut F¹
+- **476** Hic PW¹B¹LE³, Hinc CE¹FMNVW²B³ | (a)equora Ω, -re BL² Gesta Ber.
+- **477** Proteritur Ω, Cont- E³, Prostratus CF | que Ω, om. C¹F¹MN (in M et post simul)
+- **478** Atque Ω, Ast B¹ | uolucri Ω Gesta Ber., rapido MN | tempora Gesta Ber., corpora Ω, pectora B¹L²
+- **479** Cornupedis Gesta Ber., Quadrupedis Ω
+- **480** Deiectum Ω, Rei- P | cucurrit Ω, reuulsum B¹ ex v. 452
+- **481** Hic Ω, Sic CFL¹V | fuso Ω, fixo CF
+- **484** Densaque Ω, Cunctaque F | late Ω, telo MN²
+- **485** miscet Ω, -ens (om. que) V
+- **487** atque Ω, simul F
+- **489** Non Ω, Nec E¹ | actor M², auctor Ω, ductor E | versum sic solus dat B¹: Non gregis auctor adest nec et orrida t̃nte | distinxi post ipse; solent post comes
+- **490** fremit Higt, premit Ω | esuriens Ω, exurgens PW¹

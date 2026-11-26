@@ -1,0 +1,44 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 1042 | Humanae variosque ducum tu respice casus ». |  |
+| 1043 | His tandem precibus grandaevum motus Achilles |  |
+| 1044 | Allevat a terra corpusque exsangue parenti |  |
+| 1045 | Reddidit Hectoreum, post haec sua dona reportat. | 1045 |
+| 1046 | Jamque redit Priamus tristesque ex more suorum |  |
+| 1047 | Comparat exsequias supremaque funera ducit. |  |
+| 1048 | Tum pyra construitur, quo bis sex corpora Grajum |  |
+| 1049 | Quadrupedesque adduntur equi currusque tubaeque |  |
+| 1050 | Et clipei galeaeque cavae Argivaque tela. | 1050 |
+| 1051 | Haec super ingenti gemitu componitur Hector : |  |
+| 1052 | Stant circum Iliades matres manibusque decoros |  |
+| 1053 | Abscindunt crines laniataque pectora plangunt. |  |
+| 1055 | Tollitur et juvenum magno cum murmure clamor | 1055 |
+| 1056 | Flebilis : ardebat flamma namque Ilion illa. |  |
+
+### Below the text
+
+| Verse | Text | Printed |
+|---|---|---|
+| 1054 | Illo namque rogo natorum funera cernunt | 1054 |
+
+### Codices
+
+- **1042** duum tu ceteris omissis L || uarios ducum I varios belli A || respice in casus (n velum l eras.) C.
+- **1043** Hiis C || precibus grandeuum motus C precibus gradiuus motus A precibus motus grandeuus ceteri omnes (precibus mores L motus precibus MAT).
+- **1044** a] e S || precanti I.
+- **1045** hoc D.
+- **1046** Jamque redit] In patriam omnes || tristesque GC tristisque ELFVMN.
+- **1047** Ceperat I Vt pater A || funestaque A || ducum D.
+- **1048-1051** adfert Lactantius ad Statii Theb. VI, 121 (« Homerus in funere Hectoris dicit »).
+- **1048** Tunc Lact. pura D pira C || quo LD Lact. quae E qua ceteri.
+- **1049** Quadrupedesque AD Lact. Quadrupedes ceteri (Consequitur E) || traduntur E aduitur ped L.
+- **1050** cau(a)e ELGTCD Lact. cau(a)eque IV cau ≡ eque F cane MN graues Y.
+- **1053** Obtruncant S Abrumpunt ceteri (Obrumpunt C Aptūpurit L) || corpora IF || plaudunt GV condunt (pro tondunt) S.
+- **1054** uolnera Y.
+- **1055** murmure] uulnere L || clangor S.
+
+### Notes
+
+- **1046** Jamque redit scripsi; in patriam nil nisi glossema esse persuasum habeo It patriam Barth, Baehrens In patriam it Mueller.
+- **1050** cavae restit. Mueller graves edit. veter. ocreaeque Baehrens.
+- **1053** Abscindunt scripsi Corrumpunt e Muelleri conject. Baehrens.

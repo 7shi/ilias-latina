@@ -1,0 +1,25 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 296 | 296 | Conjungit, stridet mucro mucrone corusco, |  |
+| 297 | 297 | Corpus collectum tegitur fulgentibus armis. |  |
+| 298 | 298 | Non aliter fortes nitida pro conjuge tauri |  |
+| 299 | 299 | Bella gerunt, vastisque replent mugitibus auras. |  |
+| 300 | 300 | Jamque diu rigido captabant corpora ferro ; | 300 |
+| 301 | 301 | Tunc memor Atrides raptae sibi conjugis instat, |  |
+| 302 | 302 | Dardaniumque premit juvenem mox ense rigenti , |  |
+| 303 | 303 | Cedentemque retro dum desuper adpetit hostem , |  |
+| 304 | 304 | Splendidus extremas galeae percussus ad oras |  |
+| 305 | 305 | Dissiluit mucro : gemuerunt agmina Graium. | 305 |
+| 306 | 306 | Tunc vero ardescit, quamvis manus ense careret, |  |
+| 307 | 307 | Et juvenem arrepta prosternit casside victor, |  |
+
+### Notes
+
+- **296** Helmsterus transponit verba mucro stridet mucrone. Guelf. 2 aliter: Constringit, stridetque mucro mucrone corusco.
+- **297** Corpus collectum, i. e. intra clypeum reductum et clausum. Virg. Aen. XII, 491: « Substitit Aeneas, et se collegit in arma »; et X, 412, « seque in sua colligit arma ». Pro tegitur Helmst. petitur fulgentibus, perperam. — Conf. Cuperus, Observ. lib. I, cap. 12, p. 90. Ed.
+- **298** Non aliter fortes. Haec comparatio plane ab Ovidio petita, qui Met. IX, 46, post verba superius adlegata, pergit: « Non aliter fortes vidi concurrere tauros, Quum pretium pugnae, toto nitidissima saltu Expetitur conjux ».
+- **300** Atque diu rigido: sic edd. verum Jamque diu A. quod praetuli. — Captabant pectora, i. e. locum opportunum vulnerandi corporis. — Sic apud Virgilium, Aen. XII, 920: « telum Aeneas fatale coruscat, Sortitus fortunam oculis ». Ed. — Corpora telo legunt vulgatae, sed ferro aptius putavi, quod H. et G. 2 habent.
+- **304** Percussit ad oras dat A. cum edd. vett. sed cl. Dorpius, Observ. p. 116, e lectione Mspti cod. bibliothecae Lugdun. Batav. corrigit percussus ad oras Dissiluit, quomodo etiam G. 2 legit. Caeterum ad oras Barthius, LVIII, 14, frustra ad naevos scriptoris nostri retulit, quia percussit legebat.
+- **305** Desiluit mucro legit A. cum vulgatis, sed vitiosum hoc esse jam Barthius, p. 2770, animadvertit, et dissiluit legendum censuerunt Dorpius l. c. et Dussenius in Prodr. p. 21. Idem praefert cod. G. 2, et ipse Noster infra integro versu 968 repetit, habetque ex imitatione Virgilii, qui eumdem casum Turni memorans, Aen. XII, 741: « Mortalis mucro, glacies seu futilis, ictu Dissiluit »; et Ovid. Metam. V, 171 seq. « Non circumspectis exactum viribus ensem Fregit, et extrema percussae parte columnae Lamina dissiluit; dominique in gutture fixa est ».
+- **306** Ense carebat habent edd. careret H. quod praeferendum puto.
+- **307** Juvenem rapta G. 2; quod perperam.

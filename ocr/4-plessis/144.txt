@@ -1,0 +1,40 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 973 | Nox oculos inimica tegit nec subvenit ullum |  |
+| 974 | Defesso auxilium; pugnat moriturus et alto |  |
+| 975 | Corde trahit gemitus. Instat Nereius heros | 975 |
+| 976 | Turbatumque premit procul undique, tum jacit hastam |  |
+| 977 | Et medias rigida transfixit cuspide fauces. |  |
+| 978 | Exsultant Danai, Troes sua funera maerent. |  |
+| 979 | Tum sic amissis infelix viribus Hector : |  |
+| 980 | « En concede meos miseris genitoribus artus, | 980 |
+| 981 | Quos pater infelix multo mercabitur auro. |  |
+| 982 | Dona feres victor. Priami nunc filius orat, |  |
+| 983 | Te Priami, dux ille ducum, quem Graecia solum |  |
+| 984 | Pertimuit : si nec precibus nec vulnere victi |  |
+| 985 | Nec lacrimis miseri nec clara gente moveris, | 985 |
+| 986 | Afflicti miserere patris, moveat tua Peleus |  |
+| 987 | Pectora pro Priamo, pro nostro corpore Pyrrhus ». |  |
+| 988 | Talia Priamides; contra quem durus Achilles : |  |
+| 989 | « Quid mea supplicibus temptas inflectere dictis |  |
+
+### Codices
+
+- **974** Defenso L (et ita E sed corr. m 1) || alto ≡ F altos ceteri.
+- **975** trahit] premit omnes (e versu seq.).
+- **976** tum EMN tunc ceteri.
+- **978** deflent EFVG plangunt MN || Post hunc versum librum XIX incipit V.
+- **979** Dum L Tum vel Tunc ceteri.
+- **980** En GY Et ELI Nunc A (e versu praeced. in quo tunc legitur) ON.
+- **983** priami ex -mus corr. E priamus ceteri.
+- **984** si] sed S || uulnere ELMNA munere ceteri E m 2 || uicti ELFMNI tristi A uictus ceteri.
+- **986** moneat MNA.
+- **987** pectore LA.
+- **988** quem contra MN || dirus S.
+
+### Notes
+
+- **974-75** alto scripsi altos ceteri. — trahit scripsi petit Kooten in not., Mueller Baehrens premit edit. veter.
+- **980** En] Tu Mueller Nunc Kooten.
+- **983** Priami Kootenii amicus quidam; recepit Mueller. Priamus vulgo primus Baehrens.
+- **984** vulnere victi praetulerunt Mueller Baehrens, non spernebat Kooten ; id autem, Hectore loquente, absonum esse Wernsdorf censebat ; sed cf. 1039.

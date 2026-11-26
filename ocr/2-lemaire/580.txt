@@ -1,0 +1,29 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 631 | 633 | Post hoc extemplo Troum Danaumque catervae |  |
+| 632 | 634 | Discedunt, caelumque tegit nox atra tenebris. |  |
+| 633 | 635 | Implentur dapibus largis Bacchique liquore, | 635 |
+| 634 | 636 | Atque avidi placido tradunt sua corpora somno. |  |
+| 635 | 637 | Postera quum primum stellas Aurora fugarat , |  |
+| 636 | 638 | In coetum venere Phryges, tum maximus Hector |  |
+| 637 | 639 | Cum sociis, memorans hesternae funera caedis , |  |
+| 638 | 640 | Suadet ut invictis Helene reddatur Achivis, | 640 |
+| 639 | 641 | Praedaque, quae duros Menelai mulceat ignes; |  |
+| 640 | 642 | Idque placet cunctis ; tum saevo missus Atridae |  |
+| 641 | 643 | Pertulit Idaeus Troum mandata, neque ille |  |
+| 642 | 644 | Aut animum praedae, aut dictis accommodat aures, |  |
+| 643 | 645 | Ultro etiam castris Idaeum excedere jussit. | 645 |
+| 644 | 646 | Paruit hic monitis, iterumque ad castra reversus |  |
+
+### Notes
+
+- **(cont.)** Guelf. 1 exhibet Concipit insignem. Balteum dissyllabum fecit exemplo Virgilii, Aen. X, 496: « rapiens immania pondera baltei ». Caelamina clypei dicit Ovid. Met. XIII, 291.
+- **636 (LL 634)** Atque avidi restitui e G. 1, 2, A. et L. quum Tor. ed. haberet avide.
+- **637 (LL 635)** Postera quum primum. Bondamius aeque putat Ovidium hoc versu ab auctore expressum, Met. XV, 665: « Postera sidereos Aurora fugaverat ignes »; et Met. IV, 81: « Postera nocturnos Aurora removerat ignes ». — Et poterat advocari Virgilii locus, Aeneid. III, 521: « Jamque rubescebat stellis Aurora fugatis ». Ed. — Ego vero Virgilii potius locum hic usurpatum video Aen. V, 42: « Postera quum primo stellas Oriente fugarat Clara dies, socios in coetum litore ab omni Advocat Aeneas ». Lips. antiqua dedit fugaret, minus recte.
+- **638 (LL 636)** Tum maximus G. 1 et 2: reliqui tunc.
+- **639 (LL 637)** Funera caedis habent tres mei scripti, quibus alludit A. et L. tenens funera necis. Hoc igitur summo jure revocavi, quum vulgata lectio funera noctis per se inepta et aliena sit. Etenim nocte praeterita nulla funera facta erant.
+- **641 (LL 639)** Volnerat ignes H. moverat G. 1: neutra lectio vulgatae praestat.
+- **642 (LL 640)** Edd. hic falso exhibent cum saevo: necessarium est tum, quod G. 1 et 2, et antiqua Lips. tenent.
+- **644 (LL 642)** Admodum corruptus hic versus in ed. Tor. et Spond. exstat: neque ille Aut animum precibus, nec dictis porrigit aures. Caeteri variant. Antiqua Lips. Aut animum prece, aut dictis porrigit aures. Helmst. scriptus: praedae aut dictis commodat aures. Guelf. 1: praedae vel dictis commodat aurem. G. 2: praedae vel dictis accommodat. A. praedae aut dictis porrigit. E singulis colligi potuit vera lectio, quam dedi.
+- **645 (LL 643)** Ultro de castris G. 2.
+- **646 (LL 644)** His monitis G. 1, A. et L.

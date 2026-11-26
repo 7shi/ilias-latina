@@ -1,0 +1,36 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 1004 | Ψ 110 | interea victor defleti corpus amici |  |
+| 1005 |  | funerat Aeacides pompasque ad funera ducit. | 1005 |
+| 1006 | Ω 16 | ter circa tumulum miseros rapit Hectoris artus |  |
+| 1007 | Ψ 258 | et vapido cineri ludorum indicit honores. |  |
+| 1008 | 538 | Tydides † tyrsin cursu pedibusque ferocem |  |
+| — |  | . . . . . . . . . . . . . . . . . . . . |  |
+| 1009 |  | Merionem superat; luctando vincitur Aiax, |  |
+| 1010 | 725 | cuius decepit vires Laertius astus; | 1010 |
+| 1011 | 665 | caestibus adversos cunctos superavit Epeos |  |
+| 1012 | 844 | et disco forti Polypoetes depulit omnes |  |
+| 1013 | 882 | Merionesque arcu; tandem certamine misso |  |
+| 1014 | Ω 1 | in sua castra redit turbis comitatus Achilles. |  |
+| 1015 | Χ 405 | flent miseri amissum Phryges Hectora, totaque maesto | 1015 |
+| 1016 |  | Troia sonat planctu; fundit miseranda querellas |  |
+| 1017 | 430 | infelix Hecabe saevisque arat unguibus ora |  |
+| 1018 | 466 | Andromacheque suas scindit de pectore vestes, |  |
+
+### Apparatus
+
+- **(cont.)** mesto Helmstad., captum deflent cum funere corpus E³, corpus deflent cum funere captum MN
+- **1004** defleti Ω, -tum λ
+- **1005** ad funera Ω, cf. Verg. georg. 3, 22
+- **1006** Ter MN Mon. 29038 λ, Tum WCEFGLVαβδφ, Tunc P | circa Ωλ, circum αβδφ | rapit Ω, trahit PW | uapido (-dos CF¹) PWCFV, rapidos L, uarios EGMN Helmstad. αβδφλ | indicit (-cat V) Ω, inducit GE³φ
+- **1008** tyrsin PE, tirsin W, tirsim MN Helmstad., thyrsim GL, thyrsum CF, tirph sim N; conieci Trosin (equis) | cursu (-tu L) Ω, casu N¹, curru van Kooten | que Ω, om. W¹ | ferocem Ω, ferorum (i. equorum) Wernsdorf | post 1008 unum vel duos versus deesse puto
+- **1009** Merionem (Mero- M) Ω, erion et L | luctando Ω, ludendo MN
+- **1010** laercius vel -tius G Helmstad. E³αβδφλ, lertius V, il(l)ertius PWM, il(l)ercius E¹FLN, ileritius C | astus Vollmer, astur PWN¹V¹, hastur L, acer CF, astu EGM Helmstad. N²V²αβδφλ
+- **1011** Cestibus Ω, Celestib; W, Testibus L | aduersos L, -sis Ω | epeos E¹LG², eph(a)ebus (-bos CF¹N¹) PWCFGMNVαβδφλ
+- **1012** forti Ω, -is Lλ | polibetes fere Ω
+- **1013** Merionesque (-resq; P, que om. E¹) Ω, Adstantes Mon. 29038
+- **1014** turbis (tubis P) Ω, -am E³ | comitatus Ω, -tur PCF
+- **1016** planctu Ω, -ū M
+- **1017. 1016** M
+- **1017** (h)ec(c)uba fere Ω, hecub(a)e Eαβδφ | s(a)euisque (-itq; E) arat Ω, seuis secat MN
+- **1018** -que suas Ω, proprias V | scindit Ω, -ens CFMVαβδφ | de PWEGλ, a CFLMNVαβδφ

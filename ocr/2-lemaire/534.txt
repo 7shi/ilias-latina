@@ -1,0 +1,21 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 94 | 93 | Magni Diva maris , mecum labor iste manebit : |  |
+| 95 | 94 | Tu solare tui moerentia pectora nati». |  |
+| 96 | 95 | Dixit ; at illa leves caeli delapsa per auras | 95 |
+| 97 | 96 | Litus adit patrium gratasque sororibus undas. |  |
+| 98 | 97 | Offensa est Juno, aTantumque, ait, optime conjux, |  |
+| 99 | 98 | Doride nata valet, tantum debetur Achilli, |  |
+| 100 | 99 | Ut mihi, quae conjux dicor tua , quaeque sororis |  |
+| 101 | 100 | Dulce fero nomen, dilectos fundere Achivos, | 100 |
+| 102 | 101 | Et Troum renovare velis in praelia vires? |  |
+
+### Notes
+
+- **(cont.)** debitum filio suo honorem in melius mutati redderent.
+- **92 (LL 93)** Jupiter huic dixit legunt edd. L. T. et Sp. hinc dixit cod. A. sed G. 2, et Basil. in marg. Jupiter huic contra, quod elegantius et poetis valde usitatum est. Dussenius, p. 14, his locis probat: Ovid. Met. V, 30, « Ille nihil contra, sed et hunc, etc. » Phaedr. I, fab. 1, 6: « laniger contra timens, Qui, quaeso, possim facere, quod quereris, lupe? »
+- **93 (LL 94)** Mecum labor ipse manebit. G. 2 labor ille: h. e. hanc rem diligenter assidueque curabo. Homer. v. 523: ἐμοὶ δέ κε ταῦτα μελήσεται, ὄφρα τελέσσω. — Expressit Noster Virgilii Aeneid. IV, 115: « Mecum erit iste labor »; et videtur simul respexisse verba Jovis ad Venerem apud Virg. Aen. I, 256: « Parce metu, Cytherea: manent immota tuorum Fata tibi »; aut quod Aeolus ad Junonem, Aen. I, 76, « tuus, o regina, quid optes, Explorare labor, mihi jussa capessere fas est ». Contrarium verbis Nostri est illud Virgilii, Aen. II, 595: « quonam nostri tibi cura recessit ».
+- **95 (LL 96)** Quod Torini et Spondani editio habet, et illa levis caeli, Dussenius, p. 15, corrigendum censuit illa leves ..... per auras. Verum hoc ipsum praeferunt veteres libri. Dixerat, illa leves G. 2; Dixit, at illa leves ... dilapsa A. et L.
+- **97 (LL 98)** Tantumque, ait, sane praeferunt editi; sed G. 2 Tantumne, quod haud ineptum.
+- **98 (LL 99)** Dorida nata habet Basil. sed hunc errorem operarum esse, jam observavit de Rooy l. c. p. 96, qui Doride nata corrigit, idemque clare legitur in G. 1. Nata valet Doride tantumque debetur vitiose exhibent A. et L. Propertius ab Ant. de Rooy citatur, lib. I, 18, 25: « At vos aequoreae formosa Doride natae, Candida felici solvite vela choro ». Doride natae sunt Oceanitides, ut vocantur Virgilio, Georg. IV, 341. Sic autem, inquit Barthius in Adv. p. 2753, inepte vocat per convicium Juno Thetidem, immemor, se quoque Oceani filiam esse, ex quo Iliade, lib. XXIII, scripsit Homerus: Ὠκεανόν τε θεῶν γένεσιν καὶ μητέρα Τηθύν.
+- **99 (LL 100)** Ut mihi, quae conjux. Similiter Juno apud Virg. Aen. I, 46: « Ast ego, quae Divum incedo regina, Jovisque Et soror et conjux ». — Et eadem emphasi egregius poeta noster Racine, Britann. act. I, sc. 2, v. 29: « Moi, fille, femme, soeur et mère de vos maîtres ». Ed.

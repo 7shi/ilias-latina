@@ -1,0 +1,22 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| — | 587 | [Sortes miserunt , quis eorum in bella valeret] |  |
+| 587 | 588 | Ergo ubi dejectis auratam regis Atridae |  |
+| 588 | 589 | Sortibus in galeam , magnus processerat Ajax , |  |
+| — | 590 | Concurrunt armis Ajax crudelis et Hector. | 590 |
+| 589 | 591 | Principio jactis committunt praelia telis, |  |
+| 590 | 592 | Mox rigidos stringunt enses , et fortibus armis |  |
+| 591 | 593 | Decernunt, partesque oculis rimantur apertas; |  |
+| 592 | 594 | Et modo terga petunt, duros modo fortibus ictus |  |
+| 593 | 595 | Depellunt clypeis : ingens ad sidera clamor | 595 |
+| 594 | 596 | Tollitur, et vastis impletur vocibus aether. |  |
+| 597 | 597 | [Alterni vibrant gladios, et vulnera miscent] |  |
+
+### Notes
+
+- **587 (LL —)** In bella valeret scribunt vulgatae, pro quo malim in bella veniret. In cod. Helmst. hic versus deest, et in G. 2 post v. 588 mutatus legitur: Sortes miserunt, quis bella valeret inire. Ob eam rationem, et quia, quod ad sensum attinet, plane abundat, totus versus rectius videtur excludendus.
+- **588 (LL 587)** Ergo ubi dejectis. Sumpsit a Virgilio, Aen. V, 490: « Convenere viri, dejectamque aerea sortem Accepit galea ».
+- **590 (LL —)** Concurrunt. Etiam hic versus abest ab H. nec hic videtur plane necessarius.
+- **593 (LL 591)** Decernunt restitui ex H. et G. 2. Decertant habent vulg. In reliquo versu editiones legunt partesque oculis rimantur apertis. Barthius, Adv. p. 2807 mendum odoratur, et scribere jubet partesque oculis rimantur opertas, additque: apertas partes rimari non est sani judicii scribere, quum ea, quae patent, rimatione opus non habeant. Sed Dussenius, pag. 33, felicius emendat rimantur apertas, h. e. ense vel hasta eas partes petunt, quae oculis sunt apertae. Ipse Noster sensum hujus versus declarat infra, vs. 605: « quaque patebat Nuda viri cervix, fulgentem dirigit ensem ». Simili sententia Virgil. Aeneid. XII, 920: « telum Aeneas fatale coruscat, Sortitus fortunam oculis ». — Respicit eum ritum pugnantium Cicero, in Verr. VII, 71: « Si ullum locum aperuerimus suspicioni aut crimini, accipiendum est statim vulnus ». Ed.
+- **596 (LL 594)** Impletur vocibus aether. Sequentium versuum locus usque ad 604 mirum quantum turbatus, mutatus et interpolatus exstet in libris, ita ut singuli fere diverse exhibeant. Mihi necesse fuit ita corrigere et constituere, uti optimum videbatur. Plenior medela ab integriore codice exspectanda est. Et Guelf. 1, e quo ea peti certissime poterat, hic deficit.
+- **597** Alterni vibrant gladios; ubi A. L. et T. legunt Alternos fibrant gladios. Hunc versum eo loco reposui, quo eum exhibet cod. Helmst. qui tamen librant gladios legit. Editiones, sicut etiam Guelf. 2, eum ponunt post verba modo dentibus uncis v. 599. Unde Barthius, Adv. p. 2807, existimat, auctorem gladios dentium dixisse de apris, uti hastas dentium Apuleius. Sed glossema esse

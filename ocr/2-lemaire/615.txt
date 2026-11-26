@@ -1,0 +1,29 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 1023 | 1028 | Oblitum tenuit vitae, quin iret inermis, |  |
+| 1024 | 1029 | Et solum invicti castris se redderet hostis. |  |
+| 1025 | 1030 | Mirantur Danaum proceres, miratur et ipse | 1030 |
+| 1026 | 1031 | Aeacides animum miseri senis : ille trementes |  |
+| 1027 | 1032 | Adfusus genibus tendens ad sidera palmas, |  |
+| 1028 | 1033 | Haec ait : «O Graiae gentis fortissime Achilles, |  |
+| 1029 | 1034 | O regnis inimice meis, te Dardana solum |  |
+| 1030 | 1035 | Victa tremit pubes, te sensit nostra senectus | 1035 |
+| 1031 | 1036 | Crudelem nimium : nunc sis mitissimus oro, |  |
+| 1032 | 1037 | Et patris adflicti genibus miserere precantis, |  |
+| 1033 | 1038 | Donaque, quae porto miseri pro corpore nati, |  |
+| 1034 | 1039 | Accipias : sin nec precibus, nec flecteris auro, |  |
+| 1035 | 1040 | In senis extremos tua dextera saeviat annos : | 1040 |
+| 1036 | 1041 | Saltem saeva pater comitabor funera nati. |  |
+| 1037 | 1042 | Non vitam mihi, nec magnos concedere honores. |  |
+
+### Notes
+
+- **(cont.)** et L. Malui defessa, quod habent G. 1 et 2 cum H.
+- **1028 (LL 1023)** Pro quin iret Lips. quando iret inermis. Eadem constructione supra usus est auctor versu 938.
+- **1031 (LL 1026)** Ipse trementes G. 2.
+- **1032 (LL 1027)** Adfusis genibus pro adfusus est operarum vitium in edd. Vid. supra vs. 19 et 86. Effusus habet Guelf. 1.
+- **1033 (LL 1028)** Fortissime miles G. 2. Apud Homerum, Iliad. XXIV, 486 seqq. plane alia Priami oratio est, atque haec apud Homeristam latinum, qui hoc loco, ut in aliis, ipse poetam agere voluit. At puto, inferior est divino illo Homeri Μνῆσαι πατρὸς σοῖο.
+- **1037 (LL 1032)** Et patris adflicti genibus. Sic edd. cum G. 2. Adfusi genibus H. et A. Et patris adflictis rebus miserere precantis G. 1. Haec lectio videtur e correctione scribentis esse, qui quum adflicti genibus insolitum crederet, cum frequenti formula adflictis rebus permutandum putabat: nam post adflictis in codice lacuna vel vacuum spatium est. Dussenius, pag. 45, eodem offensus mavult adfusi genibus, quod est in H. vel Et patris adflicti gemitus miserere. Ego nihil mutandum censeo, et cum Barthio, comm. ad Statium, t. III, p. 394, adflicti genibus explico adpulsi tuis genibus, adfixi velut vi quadam. Sic apud Sueton. legitur, Jul. 20, « ad genua accidere ».
+- **1039 (LL 1034)** Sin nec precibus: sic Barthius legendum vidit l. c. et in G. 1 correctum exstat, τῷ n infra voculae si adnexo: nam caeteri omnes legunt si nec.
+- **1040 (LL 1035)** Extremis ... annis G. 1, 2, A. et L. sed vulgata lectio multo melior.
+- **1042 (LL 1037)** Excusi hic legunt: « Nec jam vita mihi magnos concedit (L. concedet) honores, Sed funus crudele meum »: in quo sententia absurda est, aut nulla. Multo re-

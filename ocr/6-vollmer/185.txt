@@ -1,0 +1,44 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 530 | Ε 793 | illinc Tydides: sternuntur utrimque virorum | 530 |
+| 531 |  | corpora per campos et sanguine prata rigantur; |  |
+| 532 | 846 | pugnat bellipotens casta cum Pallade Mavors |  |
+| 533 |  | ingentemque movet clipeum; quem sancta virago |  |
+| 534 |  | egit et extrema percussum cuspide caedit |  |
+| 535 | 867 | attonitumque simul caelum petere ipsa coegit; | 535 |
+| 536 |  | hic ille aethereo queritur sua vulnera regi |  |
+| 537 | 888 | saucius et magni genitoris iurgia suffert. |  |
+| 538 | Ζ 8 | interea magnis Acamantem viribus Aiax |  |
+| 539 | 37 | interimit, vastumque capit Menelaus Adrastum |  |
+| 540 | — | et rapit ad classes manibus post terga revinctis, | 540 |
+| 541 | — | ut vivo ducat laetos ex hoste triumphos. |  |
+| 542 | 73 | incumbunt Danai, cedit Troiana iuventus |  |
+| 543 |  | tergaque nuda tegit; sensit Mavortius Hector |  |
+| 544 |  | pro Danais pugnare deos validasque suorum |  |
+| 545 |  | virginis armigerae subduci numine vires, | 545 |
+| 546 |  | continuoque petit muros Hecabenque vocari |  |
+| 547 | 240 | imperat et divae placari numina suadet. |  |
+| 548 |  | protinus † armatas innuptae Pallados arces |  |
+| 549 |  | Iliades subeunt: festis altaria sertis |  |
+| 550 |  | exornant caeduntque sacras ex more bidentes. | 550 |
+
+### Testimonia
+
+- **540** manibus — revinctis = Gesta Ber. 3, 115
+
+### Apparatus
+
+- **530** Illinc Ω, -ic L¹E², -uc F | utrimque Ω, -umq; W¹F¹L¹V, -iq; B
+- **532** casta cum Ω, cum casta PMN
+- **533** scā Ω, sancta P, sacra E
+- **534** Egit et Ω, Fregit et αβδ, Aegide et Wernsdorf | percussum Ω, -it CF, -us V | c(a)edit Ω, cedens C, cedis L¹R
+- **535** c(a)elum petere (app- MN; petit L) Ω, petere inferna PW¹
+- **536** Hic Ω, Hinc V, Sic B¹R
+- **539** adrastum Ω (om. N¹), arastrum PB¹N², arastum F¹, adrastrum CB³F²
+- **541** Vt uiuo ducat Higt, Vt uiuo (uicto W²) ducant W² Helmstad. et Pommersfeld., Vt uiuo//ducant E¹, Vt ui deducat PW¹N, Vt ui deducant (did- R) LRVE³, Vt deinde (inde B) ducant B¹M, Vt ducant auidi CF, Exinde ut ducat αβδ | l(a)etos Ω, lectos R
+- **542** c(a)edit Ω, cecidit P
+- **544** Pro Ω, Cum F¹
+- **545** om. R
+- **548** armatas Ω, ornatas L. Müller, aerias Hosius
+- **549** festis Ω, festisq; MNW²
+- **550 s.** ut supra PWBEMN Helmstad., Mon. 5594, Vind. C²L², sed ex more soli PWL², de more Helmstad., ad templa BC²E¹MN; v. 551 om. E¹, add. in marg.; (h)ec(c)uba (het- W) hi omnes, -bę L²; pro duobus versibus hunc unum Ex-

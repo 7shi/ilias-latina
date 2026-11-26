@@ -1,0 +1,44 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 40 | Α | posco sacros arcus: in me tua derige tela; | 40 |
+| 41 | — | auctor mortis erit certe deus. ecce merentem |  |
+| 42 | — | fige patrem: cur nata luit peccata parentis |  |
+| 43 | — | atque hostis duri patitur miseranda cubile?' |  |
+| 44 | 43 | dixerat. ille sui motus prece vatis acerbis |  |
+| 45 | 48 | luctibus infestat Danaos pestemque per omnes | 45 |
+| 46 |  | immittit populos: vulgus ruit undique Graium |  |
+| 47 |  | vixque rogis superest tellus, vix ignibus aer; |  |
+| 48 |  | deerat ager tumulis. iam noctis sidera nonae |  |
+| 49 |  | transierant decimusque dies patefecerat orbem, |  |
+| 50 | 54 | cum Danaum proceres in coetum clarus Achilles | 50 |
+| 51 |  | convocat et causas hortatur pestis iniquae |  |
+| 52 | 69 | edere Thestoriden. tunc Calchas numina divum |  |
+| 53 |  | consulit et causam pariter finemque malorum |  |
+| 54 |  | invenit effarique verens ope tutus Achillis |  |
+| 55 |  | haec ait 'infesti placemus numina Phoebi | 55 |
+| 56 |  | reddamusque pio castam Chryseida patri, |  |
+| 57 |  | si volumus, Danai, portus intrare salutis'. |  |
+| 58 | 101 | dixerat; exarsit subito violentia regis: |  |
+| 59 |  | Thestoriden dictis primum compellat amaris |  |
+| 60 |  | mendacemque vocat; tum magnum incusat Achillem | 60 |
+| 61 |  | inque vicem ducis invicti convicia suffert. |  |
+| 62 |  | confremuere omnes: tandem clamore represso |  |
+| 63 |  | cogitur invitos aeger dimittere amores |  |
+| 64 |  | intactamque pio reddit Chryseida patri |  |
+| 65 | 430 | multaque dona super; quam cunctis notus Vlixes | 65 |
+| 66 |  | impositam puppi patrias devexit ad arces |  |
+
+### Apparatus
+
+- **40** Posco Susan Fowler, Posce Ω | dirige Ω
+- **44** motus prece uatis B, uatis pr. motus Ω, pr. uatis motus N
+- **47** aer Ω, arbor Schrader ex Ov. met. 7, 613
+- **48** noctis s. nonae (none om. E¹) Ω, nonae s. noctis W
+- **50** Cum CF, Tum PWDELNV, Dum M, Tunc BG
+- **52** Edere Ω, Prodere P, Perdere corr. in Pandere W | t(h)estoriden WEG, -em vel -ē cett. | tunc Ω, tum PNV
+- **53** causam CDEFLMN, causas PWBGV | malorum Ω, laborum L
+- **59** om. P | Thestoriden W, -em vel -ē cett. | compellat Ω, -it L¹VB²
+- **60** tum Ω, tunc GLVE²
+- **63** inuitos Ω, inuisos αβδ: intellege: quae regem non amabat; amores ipsam Chryseida denotat
+- **64** reddit Ω, reddi DW²
+- **66** arces Ω, horas G

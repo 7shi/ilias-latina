@@ -1,0 +1,43 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 67 | Atque iterum ad Danaum classes sua vela retorsit. |  |
+| 68 | Protinus infesti placantur numina Phoebi. |  |
+| 70 | Non tamen Atridae Chryseidis excidit ardor | 70 |
+| 71 | Maeret, et amissos deceptus luget amores. |  |
+| 72 | Mox rapta magnum Briseide privat Achillem |  |
+| 73 | Solaturque suos alienis ignibus ignes. |  |
+| 74 | At ferus Aeacides nudato protinus ense |  |
+| 75 | Tendit in Atriden et, ni sibi reddat honestae | 75 |
+| 76 | Munera militiae, letum crudele minatur; |  |
+| 77 | Nec minus ille parat contra defendere sese. |  |
+| 78 | Quod nisi casta manu Pallas tenuisset Achillem. |  |
+| 79 | Turpem caecus amor famam liquisset in aevum |  |
+| 80 | Gentibus Argolicis. Contenta voce minisque | 80 |
+| 81 | Invocat aequoreae Pelides numina matris, |  |
+| 82 | Ne se plus, populis coram, patiatur inultum. |  |
+
+### Below the text
+
+| Verse | Text | Printed |
+|---|---|---|
+| 69 | Et prope consumptae vires redduntur Achivis | 69 |
+
+legitur in D el, man. rec. in marg. addit., in G; deest tn ceteris; Baehrens jure ejecit.
+
+### Codices
+
+- **(cont.)** 07 classes Danaum VBCD || retorquet T.
+- **68** Phoebi] diui T.
+- **70** >'ec R S || atridi F G M R D j exiit ignis T.
+- **71** admissos R decomptus vel decoptus LF VM X (de?plus Ci detetus (te ex corr.) B || luget] plangit T. || 7o et ni] quod ni G rj' ni T et nisi D. II 70 militiae] leticie T.
+- **77** se ^ se G se ense L B S se hense V ense X (si deffendere si ense C).
+- **79** flammam A.
+- **80** Mentibus L F V S Y || contenta L contempta S contemptus I T concepta R.
+- **81** Euocat R conuocat Y.
+- **82** fj se pl' p eus p'ccm paciat F ultum R iNe se plus Thetis contra patiatur inultum ccteri (inultam S) (cotra, co ex con. B z^= tra X.)
+
+### Notes
+
+- **78** cauta Suringar.
+- **80** contenta probavit Havet intenta Hoeufft — minisque] manuque Higt.
+- **82** Ne se plus, populis coram, p. i. in loco desperato temptavi (vel Ne se praedonem contra) Ne se Plistheniden contra p. i. Bergk, Baehrens. Ne se plus contra Atridem p. i. Dussen. Ne se plus Thetis contra p. i vulgo (itaque scriptum versum Mueller stellula notavit).

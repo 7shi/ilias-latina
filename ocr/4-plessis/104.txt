@@ -1,0 +1,36 @@
+| Verse | Text | Printed |
+|---|---|---|
+| 516 | Ingemit Aeneas curruque animosus ab alto |  |
+| 517 | Desilit et valido Crethonaque cominus ictu |  |
+| 518 | Orsilochumque ferit, quorum post funera victus |  |
+| 519 | Paphlagonum ductor Menelai concidit armis, |  |
+| 520 | Antilochique Mydon ; post hos Jovis inclita proles | 520 |
+| 521 | Sarpedon subiit funestaque proelia miscet. |  |
+| 522 | Quem contra infelix non aequis dimicat armis |  |
+| 523 | Tlepolemus magno satus Hercule, sed neque vires |  |
+| 524 | Hunc servare patris nec tot potuere labores, |  |
+| 525 | Quin caderet tenuemque daret de corpore vitam. | 525 |
+| 526 | Saucius egreditur medio certamine belli |  |
+| 527 | Sarpedon, fraudisque subit commentor Ulixes |  |
+| 528 | Et septem juvenum fortissima corpora fundit. |  |
+
+### Codices
+
+- **517** creto ona R credonia Y caetona (e supra to) B cretheona celeri (sic m I ex crethona corr. E).
+- **518** Tersilocum omnes (Thersilochum E Tersilicum A) || pro funere FVB || uictus B || uictor ceteri.
+- **519** Paflagonum B Paphanum A Falagonum E m 2 suprascr. Paflagonem ceteri.
+- **520** Antilocumque milon fere omnes (Antilochusque S).
+- **521** subiit funestaque prelia B in bella subit funestaque EY: bella == = == funestaque praelia L bclla funestaque pr. R bellum funestaque pr. VA bellum hic funestaque pr. S in bella funesta pr. MN bellumque et funera pr F — « Apparet glossam in bella additam ad subiit turbarum fuisse causam » (Baehrens) — Pro subiit codex Helmest. habet sequitur.
+- **522** Prelia quem contra non equis viribus audet E.
+- **523** Striptolemus, Triptolomus fere omnes.
+- **525** tenuique daret A tenuem daret et B.
+- **527** fraudis subiit E.
+- **528** Et VII iuuenum fortissima RS pulclierrima ceteri II fudit EJf.
+
+### Notes
+
+- **517** Crethona Higt (Iliad. V, 541 sqq.).
+- **518, 520** Orsilochum, Antilochique Mydon Bondam (Iliad. ibid. et 580).
+- **521** subiit] sequitur Wernsdorf bellum Mueller.
+- **523** Tlepolemus Bondam (Iliad. V, 628).
+- **528** fortissima e codd. Burmanniano et Santeniano reposui.

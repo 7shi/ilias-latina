@@ -1,0 +1,34 @@
+Book heading: XXIV.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 1015 | Flent miseri amissum Phryges Hectora, totaque maesto | 1015 |
+| 1016 | Troja sonat planctu; fundit miseranda querellas |  |
+| 1017 | Infelix Hecube saevisque arat unguibus ora; |  |
+| 1018 | Andromacheque suas scindit de pectore vestes, |  |
+| 1019 | Heu tanto spoliata viro ! Ruit omnis in uno |  |
+| 1020 | Hectore causa Phrygum, ruit et defessa senectus | 1020 |
+| 1021 | Afflicti miseranda patris, quem nec sua conjunx |  |
+| 1022 | Turbaque natorum nec magni gloria regni |  |
+| 1023 | Oblitum tenuit vitae, quin iret inermis |  |
+| 1024 | Et solum invicti castris se redderet hostis. |  |
+| 1025 | Mirantur Danaum proceres, miratur et ipse | 1025 |
+| 1026 | Aeacides animum miseri senis; ille trementes |  |
+
+### Codices
+
+- **(cont.)** Lib. XXIV EL XXIII F XXI V omis. ceteri (Flent prima littera depicta C; ad eund. vers. T in mg. hoc signum habet ζ).
+- **1017** hecubę E hecuba, eccuba, ecuba ceteri Baehrensiani ecuba CD || seuitque arat ED seuis secat AC seuū parat S.
+- **1018** scindens FVM de EGC a ceteri.
+- **1019** Heu] E I.
+- **1020** ruit et F fuit hoc V cedit I cecidit ceteri defensa FV defecta N dofeta S.
+- **1022** regni] regit C.
+- **1023** Abitum L isset S inarmis C m 1 (et ita L si Kootenio cred.).
+- **1024** reddire L crederet D dederat MN.
+- **1025** proceres danaum S.
+- **1026** ipse Y.
+
+### Notes
+
+- **1017** Hecabe Mueller.
+- **1020** ruit et restituit Baehrens cecidit vulgo.

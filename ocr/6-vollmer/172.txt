@@ -1,0 +1,45 @@
+| Verse | Margin | Text | Printed |
+|---|---|---|---|
+| 271 | Γ | dixit. quem contra paucis Priameius heros |  |
+| 272 | 59 | 'quid nimis indignis' inquit 'me vocibus urges, |  |
+| 273 |  | o patriae, germane, decus? nam nec mihi coniunx |  |
+| 274 |  | pravaque luxuria est potior virtutis honore |  |
+| 275 |  | nec vires temptare viri dextramque recuso, | 275 |
+| 276 |  | dummodo victorem coniunx cum pace sequatur.' |  |
+| 277 | 76 | dicta refert Hector; placuit sententia Grais. |  |
+| 278 | 116 | protinus accitur Priamus sacrisque peractis |  |
+| 279 |  | foedera iunguntur; post haec discedit uterque |  |
+| 280 |  | depositis populus telis campusque patescit. | 280 |
+| 281 | 328 | interea toto procedit ab agmine Troum |  |
+| 282 |  | pulcher Alexander, clipeoque insignis et hasta. |  |
+| 283 | 339 | quem contra paribus fulgens Menelaus in armis |  |
+| 284 | — | constitit et 'tecum mihi sint certamina' dixit |  |
+| 285 | — | 'nec longum nostra laetabere coniuge, quae te | 285 |
+| 286 | — | mox raptum regemet, tantummodo Iuppiter adsit.' |  |
+| 287 |  | dixit et adversum se concitat acer in hostem. |  |
+| 288 |  | ille virum forti venientem reppulit ictu |  |
+| 289 |  | seque gradu celeri recipit longeque frementem |  |
+| 290 | 346 | hastam deinde iacit; quam devitavit Atrides | 290 |
+| 291 |  | inque vicem misso fixisset corpora telo |  |
+| 292 |  | praedonis Phrygii, ni vastum ferrea pectus |  |
+| 293 |  | texisset lorica viri, septemplice tergo |  |
+| — |  | . . . . . . . . . . . . . . . . . . . . |  |
+
+### Testimonia
+
+- **277** cf. Gesta Ber. 2, 3
+
+### Apparatus
+
+- **271** quem Ω, que L¹λ
+- **274** Pravaque van Kooten, Paruaque Ω, Pronaque λ, Priuaque Wakker
+- **278** accitur EL²λ, accitus Ω
+- **279** h(a)ec Ω, hoc CL², hac δ | discedit PWBME²C²N², descendit C¹DE¹FL(N¹?)V, decedit Brantsma
+- **281** procedit BCDEFLVW², praecedit PW¹MN
+- **284** sint PWBL¹MN, sunt CDEFVL²
+- **286** raptum regemet Vollmer, rapuit (rapit D¹) regem et (et om. BCD Helmst. L²) | modo Ω, mihi L¹
+- **288** forti uenientem Ω, uenientem forti EL; cf. 434. Verg. Aen. 12, 510 al.
+- **289** que alterum om. FMN | frementem Ω, trementem Wernsdorf
+- **291** telo Ω, ferro B
+- **292** ni (nisi P¹C¹DV) Ω, in F | uastum Ω, uasti E¹ qui etiam post pectus scripsit achiui
+- **293** post 293 lacuna nulla in codd.; ex. gr. supplevi percusso tetigit validi quam lancea Atridae; nam tergo est scuti non loricae

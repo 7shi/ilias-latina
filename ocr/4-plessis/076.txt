@@ -1,0 +1,30 @@
+Book heading: II.
+
+| Verse | Text | Printed |
+|---|---|---|
+| 111 | Nox erat et toto fulgebant sidera mundo |  |
+| 112 | Humanumque genus requies divumque tenebat, |  |
+| 113 | Cum pater omnipotens somnum vocat atque ita fatur : |  |
+| 114 | « Vade age per tenues auras, lenissime divum, |  |
+| 115 | Argolicique ducis celeri pete castra volatu; | 115 |
+| 116 | Dumque tuo premitur sopitus pondere dulci, |  |
+| 117 | Haec illi mandata refer : cum crastina primum |  |
+| 118 | Extulerit Titana dies noctemque fugarit, |  |
+| 119 | Cogat in arma viros incautumque occupet hostem. » |  |
+| 120 | Nec mora : somnus abit levibusque per aera pennis | 120 |
+| 121 | Devolat in thalamos Agamemnonis : ille sopore |  |
+| 122 | Corpus inundatum leni prostratus habebat. |  |
+| 123 | Ad quem sic loquitur curarum operumque levator : |  |
+
+### Codices
+
+- **(cont.)** II marg. rubr. E Explicit lib. I Incipit lib. II fere F V M I omis. G M spatium in L D; N initial. rubr. C.
+- **111** toto — celo B V R C celo — toto E toto — mundo I L (in hoc uel celo suprascr. m 2) et ceteri Baehrensiani.
+- **113** Tum plerique Tunc L B.
+- **114** lenissime N B (L n m 2 supra ras.) leuissime ceteri Baehrensiani.
+- **115** celeri] subito A.
+
+### Notes
+
+- **111** caelo veter. edit., Wernsdorf (cf. Horat. epod. 13, 1; vide p. XXXIV, n. 1).
+- **113** Cum Higt.

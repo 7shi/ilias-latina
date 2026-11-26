@@ -1,0 +1,47 @@
+| Verse | Baehrens | Text | Printed | Book |
+|---|---|---|---|---|
+| 638 | 638 | Suadet ut inuictis Helene reddatur Achiuis |  |  |
+| 639 | 639 | Praedaque quae duros Menelai mulceat ignes; |  |  |
+| 640 | 640 | Idque placet cunctis. tum saeuo missus Atridae | 640 |  |
+| 641 | 641 | Pertulit Idaeus Troum mandata; neque ille |  |  |
+| 642 | 642 | Aut animum praedae aut dictis accommodat aures, |  |  |
+| 643 | 643 | Ultro etiam castris Idaeum excedere iussit. |  |  |
+| 644 | 644 | Paruit is monitis iterumque ad castra reuersus |  |  |
+| 645 | 645 | Troica contemptum duro se reddit ab hoste. | 645 |  |
+| 646 | 646 | Interea Danai confusa caede suorum |  |  |
+| 647 | 647 | Ingentes struxere pyras collectaque passim |  |  |
+| 648 | 648 | Fortia tradiderunt sociorum corpora flammis; |  |  |
+| 649 | 649 | Tum renouant fossas et uallum robore cingunt. |  |  |
+| 650 | 650 | Ut nitidum Titan radiis patefecerat orbem, | 650 | VIII |
+| 651 | 651 | Conuocat in coetum superos Iouis et monet omnis, |  |  |
+| 652 | 652 | Ne contra sua dicta uelint contendere diui. |  |  |
+| 653 | 653 | Ipse per aethereas caeli delabitur auras |  |  |
+| 654 | 654 | Umbrosisque simul consedit montibus Idae; |  |  |
+| 655 | 655 | Inde acies uidet Iliacas dextraque potenti | 655 |  |
+| 656 | 656 | Sustinet auratas aequato pondere lances |  |  |
+| 657 | 657 | Fataque dura Phrygum casusque expendit Achiuum |  |  |
+| 658 | 658 | Et Graium clades grauibus praeponderat armis. |  |  |
+| 659 | 659 | Interea Danaos ingenti concitus ira |  |  |
+| 660 | 660 | Priamides agit et totis grauis imminet aruis, | 660 |  |
+| 661 | 661 | Unum quippe decus Phrygiae; turbantur Achiui |  |  |
+
+### Apparatus
+
+- **638** Suasit E m. 2 | (h)elena 0
+- **640** tum, ita 0
+- **641** troium E | nec E m. 2
+- **643** cedere MN
+- **644** is B: his ceteri (hic MN)
+- **645** Troica MN: Troi(a)e ceteri | reddit (narrat m. 1 suprascr.) E
+- **646** confusa E: confusi ceteri (i in L ex corr. m. 2) et E m. 2
+- **648** tradiderant 0, corr. Higtius
+- **649** Dum E Tunc L Et MN | fossas (alt. s ex corr. L)] uires BFGV | robora E | firmant G
+- **Lib. VIII** fere 0 (om. GMN)
+- **650** Et E (corr. m. 2) L | nitidis radiis titan MN radiis titan L
+- **651** mouet E, corr. m. 1 | omnes L ex corr.: armis 0 (orbem G)
+- **653** etherias L
+- **654** Imbros. (I ex corr.) E, corr. m. 2
+- **655** Unde B I = = nde G
+- **657** expendet E, corr. m. 2
+- **658** armis] ulnis Schenkelius
+- **660** grais MN | armis 0 e u. 658, correxi

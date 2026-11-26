@@ -1,0 +1,22 @@
+| Verse | Wernsdorf | Text | Printed |
+|---|---|---|---|
+| 486 | 486 | Nec cessat spes una Phrygum , fortissimus Hector, |  |
+| 487 | 487 | Sternere caede viros atque agmina vertere Graium. |  |
+| 488 | 488 | Ut lupus in campis pecudes quum vidit apertis, |  |
+| 489 | 489 | Non ductor gregis ipse comes , non horrida terret |  |
+| 490 | 490 | Turba canum , premit esuriens et negligit omnes , | 490 |
+| 491 | 491 | In mediosque greges avidus ruit; haud secus Hector |  |
+| 492 | 492 | Invadit Danaos et territat ense cruento. |  |
+| 493 | 493 | Deficiunt Graiorum acies, Phryges acrius instant, |  |
+| 494 | 494 | Adtolluntque animos : geminat victoria vires. |  |
+| 495 | 495 | Ut vidit socios infesto cedere Marti | 495 |
+
+### Notes
+
+- **(cont.)** psit: Et modo terga petunt. Nolo tamen decernere, quoniam Nostro non ubique justa ratio verborum suorum constat, et fortasse animo ejus obversatum est hemistichium Virgilii, Aen. X, 513: « Proxima quaeque metit gladio ».
+- **486** Spes una Phrygum, frequens elogium Hectoris. Pentadius in tumulo Hectoris: Occubuere simul spesque salusque Phrygum; atque infra Noster, v. 944: « Unus, tota salus in quo Trojana manebat, Hector adest ». — Et inprimis Virgil. Aen. II, 281: « O lux Dardaniae! spes o fidissima Teucrum! » Ed. — Caeterum haec et sequentia Barth. Adv. p. 2771, admirabiliter scripta esse profitetur.
+- **488** Pecudes quum cernit edd. vulg. pecudes dum vidit H. quum vidit G. 2, et hoc mihi optimum visum est. Omnino tersa et ἐνεργὴς haec descriptio est lupi in greges irruentis, maxime propter extrema verba. Mallem tamen leonem pro lupo posuisset. Hujus enim non tam intrepida et custodum secura vis est, qualis hoc loco describitur, quam leonis, et scite insidiosum magis, quam fortem, lupum describit Virgil. Aen. XI, 810 seqq. Placuit sibi aliquantum auctor hac comparatione, judice Barthio, pag. 2771, ut paullo post similem repeteret leonis. In quo perperam fecisse ille, nimisque luxuriatus videri potest, nisi hoc ex ipsius Homeri imitatione fecit, qui duobus locis parum disjunctis Diomedem cum leone pecudes irruente comparat, Iliad. V, 136 et 161. Virgilio ista comparatio, ut Homero ipsi, frequens est. Vid. Aen. IX, 339 seqq. et X, 723 seq. Conf. Tigris apud Ovid. Metam. V, 164 seq.
+- **490** Premit esuries correxit manus antiqua in exemplari bibliothecae Lips. Sed esuriens omnes libri habent, et melius sensui cohaeret. — Caeterum his similia loquitur Val. Flaccus, VI, 615: « nec caede moratur in una Turbidus, inque omnes pariter furit ». Ed.
+- **492** Ense cruento H. G. 2 et A. quod malui, quam vulgatum ense corusco.
+- **494** Adtolluntque animos e Virgilio, ut praecedens Deficiunt, est, Aen. XII, 2, 4. — Geminat victoria vires, graviter dictum, quod repetit versu 768.
+- **495** Ut vidit socios. Hic abest a codice Guelferbytano secundo.
