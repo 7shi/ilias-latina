@@ -26,7 +26,7 @@
 
 ### 写本の題
 
-古代から中世初期にかけて、この詩は「単に『ホメーロス』（*Homerus*）」と呼ばれていたようである（[ヴェルンスドルフ p. 457](2-lemaire/prooemium.md#p-457)）。エルワンゲンのエルメンリクスは850年頃に第7行を引用した際、「『イーリアス』のホメーロスにあるように」とだけ記している。9〜11世紀に作成された写本目録にも *Omerus* という名が頻繁に見られる（[ベーレンス p. 4](3-baehrens/preface.md#p-4)、[プレシス p. XLIX](4-plessis/introduction.md#p-xlix)）。
+古代から中世初期にかけて、この詩は「単に『ホメーロス』（*Homerus*）」と呼ばれていたようである（[ヴェルンスドルフ p. 457](2-lemaire/prooemium.md#p-457)）。エルワンゲンのエルメンリクスは850年頃に第7行を引用した際、「『イーリアス』のホメーロスにあるように」とだけ記している。9〜11世紀に作成された写本目録にも *Omerus* という名が頻繁に見られる（[ベーレンス pp. 3–4](3-baehrens/preface.md#p-3)、[プレシス p. XLIX](4-plessis/introduction.md#p-xlix)）。
 
 主要な写本の標題も、*incipit liber homeri*（「ホメーロスの書始まる」、エアフルト写本）、*incipit liber omeri*（ライデン写本）、*incipit Homerus*（ヴォルフェンビュッテル写本）、*de bello troyano homerus*（「トロイア戦争について、ホメーロス」、ミュンヘン写本 19462）、*LIBER HOMERI POETAE*（「詩人ホメーロスの書」、ヴァランシエンヌ写本）といった具合である（[プレシス p. XLIX](4-plessis/introduction.md#p-xlix)、[フォルマー p. V](6-vollmer/preface.md#p-v)）。
 
@@ -74,7 +74,7 @@
 - アルバの司教ベンゾは1087年頃、ローマの著作家の中に *Pindarus seu Homerus*（「ピンダロスあるいはホメーロス」）を挙げている。また13世紀のトリンベルクのフーゴは、ホメーロスについて「哲学者ピンダロスが翻訳し、ラテン語の教師たちのために韻律へと移したと言われる」と記している（[ベーレンス p. 4](3-baehrens/preface.md#p-4)、[プレシス p. XLIX](4-plessis/introduction.md#p-xlix)）。
 - 13〜14世紀のヴァティカン・レギネンシス写本 1708 は、表題を *Incipit liber pindari translatoris homeri*（「ホメーロスの翻訳者ピンダロスの書、始まる」）とし、巻末に *Pindarus hunc librum fecit sectatus homerum; / Grecus homerus erat, sed pindarus ipse latinus*（「ピンダロスはホメーロスに従ってこの書を作った。ホメーロスはギリシア人であったが、ピンダロス自身はラテン人であった」）という奥書（コロフォン）を付している。
 - 14世紀末のヴァティカン・パラティヌス写本 1611 には *Pandarus hunc secum trans pontum uexit homerum*（「パンダロスはこのホメーロスを携えて海を渡った」）とあり、サンテン写本では同じ詩行で *Pindarus*、パリ写本 lat. 8413（1403年）にも同様の詩句が複数見られる。
-- ヴォシウスは、*Pindarus Thebanus de destructione Trojae*（「テーバイのピンダロスによるトロイアの破滅について」）と題されたパドヴァの写本に言及している。その年代は証言集では1390年（[p. 514](2-lemaire/testimonia.md#p-514)）、ヴェルンスドルフの序説では1300年とされている（[p. 469](2-lemaire/prooemium.md#p-469)）。1492年以降の刊本は、こぞってこの「ピンダロス」の名を冠するようになった。
+- ヴォシウスは、*Pindarus Thebanus de destructione Trojae*（「テーバイのピンダロスによるトロイアの破滅について」）と題されたパドヴァの写本に言及している。その年代は証言集（[p. 514](2-lemaire/testimonia.md#p-514)）でもヴェルンスドルフの序説（[p. 469](2-lemaire/prooemium.md#p-469)）でも1390年とされている。1492年以降の刊本は、こぞってこの「ピンダロス」の名を冠するようになった。
 
 この奇妙な名前の由来については、諸説が提示されている。
 

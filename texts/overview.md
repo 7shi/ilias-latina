@@ -45,7 +45,7 @@ Antiquitus carmen « simpliciter Homerus » dictum videtur
 Ellwangensis, cum circa annum 850 versum septimum laudaret, his tantum
 verbis usus est: « ut apud Homerum in Iliade »; in catalogis quoque
 codicum saeculis IX–XI compositis Omerus saepius commemoratur
-([Baehrens p. 4](3-baehrens/preface.md#p-4);
+([Baehrens pp. 3–4](3-baehrens/preface.md#p-3);
 [Plessis p. XLIX](4-plessis/introduction.md#p-xlix)).  Codices
 inscribunt *incipit liber homeri* (Erfurtanus), *incipit liber omeri*
 (Leidensis), *incipit Homerus* (Guelferbytanus), *de bello troyano
@@ -182,9 +182,9 @@ ferebatur.  Testimonia ab editoribus collecta haec sunt:
   trans pontum uexit homerum* habet; Santenianus eodem versu
   *Pindarus*, Parisinus lat. 8413 (a. 1403) plures eiusmodi versus.
 - Vossius codicem Patavinum inscriptum *Pindarus Thebanus de
-  destructione Trojae* commemorat, quem in testimoniis anni 1390
-  ([p. 514](2-lemaire/testimonia.md#p-514)), in prooemio Wernsdorfiano
-  anni 1300 esse legimus ([p. 469](2-lemaire/prooemium.md#p-469)).
+  destructione Trojae* commemorat, quem anni 1390 esse et in testimoniis
+  ([p. 514](2-lemaire/testimonia.md#p-514)) et in prooemio Wernsdorfiano
+  ([p. 469](2-lemaire/prooemium.md#p-469)) legimus.
   Editiones inde ab anno 1492 hoc nomen usurpant.
 
 Nominis origo varie explicatur:

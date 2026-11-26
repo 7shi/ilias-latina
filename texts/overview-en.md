@@ -47,7 +47,7 @@ In antiquity the poem seems to have been called "simply *Homerus*"
 Ellwangen, quoting verse 7 about the year 850, used only these words:
 "as in Homer in the *Iliad*"; the catalogues of manuscripts compiled in
 the 9th to 11th centuries also mention an *Omerus* fairly often
-([Baehrens p. 4](3-baehrens/preface.md#p-4);
+([Baehrens pp. 3–4](3-baehrens/preface.md#p-3);
 [Plessis p. XLIX](4-plessis/introduction.md#p-xlix)).  The manuscripts
 are headed *incipit liber homeri* (Erfurt), *incipit liber omeri*
 (Leiden), *incipit Homerus* (Wolfenbüttel), *de bello troyano homerus*
@@ -193,8 +193,8 @@ these:
   *Pindarus* in the same verse, and Paris lat. 8413 (1403) several
   verses of the kind.
 - Vossius mentions a Padua manuscript entitled *Pindarus Thebanus de
-  destructione Trojae*, dated 1390 in the testimonia
-  ([p. 514](2-lemaire/testimonia.md#p-514)) but 1300 in Wernsdorf's
+  destructione Trojae*, dated 1390 both in the testimonia
+  ([p. 514](2-lemaire/testimonia.md#p-514)) and in Wernsdorf's
   prooemium ([p. 469](2-lemaire/prooemium.md#p-469)).  The editions
   use the name from 1492 onwards.
 
