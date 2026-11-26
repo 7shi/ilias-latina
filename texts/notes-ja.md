@@ -421,7 +421,7 @@
   - Thestoriden (Thestorides; テストリデス): Thestoriden 52. 59:カルカス
 
 53 consulit et causam pariter finemque malorum
-- [2] 53 Consulit,et caussas pariter finemque malorum
+- [2] 53 Consulit, et caussas pariter finemque malorum
 - [3] 53 Consulit et causam pariter finemque malorum
 - [4] 53 Consulit et causam pariter finemque malorum
 - [6] 53 consulit et causam pariter finemque malorum
@@ -454,7 +454,7 @@
 57 si uolumus, Danai, portus intrare salutis."
 - [2] 57 Si volumus Danai portus intrare salutis ».
   - *Portus intrare salutis*（救いの港に入る）。これらの言葉についてバルトは言う：「疫病から解放されるという意味で *portum salutis intrare* と言ったのは、ある種の時代の退廃によるものであり、この箇所では主要な大詩人（*majorum gentium vates*）であれば確かに別の書き方をしたであろう」。「しかし私は、作者がその
-  - **(cont.)** （前頁からの続き）語句を適切に用いたか否かについては論争しないが、この語句自体は擁護することができる。*intrare portum*（港に入る）が十分に優れており一般的であることは誰も否定しないであろうし、ウェルギリウスもオウィディウスもこれを用いている。また *portus salutis*（救いの港）も同じオウィディウスに由来し、彼は Rem. amoris, v. 610 でこう述べている: « Inque suae portu poene salutis erat »」。
+  - **(cont.)** （前頁からの続き）語句を適切に用いたか否かについては論争しないが、この語句自体は擁護することができる。*intrare portum*（港に入る）が十分に優れており一般的であることは誰も否定しないであろうし、ウェルギリウスもオウィディウスもこれを用いている。また *portus salutis*（救いの港）も同じオウィディウスに由来し、彼は Rem. amoris, v. 610 でこう述べている: « Inque suae portu paene salutis erat »」。
 - [3] 57 Si uolumus Danai portus intrare salutis'.
 - [4] 57 Si volumus Danai portus intrare salutis ».
   - Danai (DANAUS; ダナオイの): 形容詞:Danai salutis
@@ -1045,7 +1045,7 @@
   - Iliacos (Iliacus; イリオンの): -cos . . . campos 128. 160
 
 129 Dixit, et has repetit per quas modo uenerat auras.
-- [2] 128 Dixit et has repetit, per quas modo venerat, auras.
+- [2] 128 Dixit, et has repetit, per quas modo venerat, auras.
   - … そしてこれは、ソムヌスのもとから帰るイリスについて述べるオウィディウスの Met. XI, 632 の明白な模倣である: « remeat, per quos modo venerat, arcus »。
 - [3] 129 Dixit et has repetit per quas modo uenerat auras.
 - [4] 129 Dixit et has repetit per quas modo venerat auras.
@@ -1068,7 +1068,7 @@
   - Pelopeius (Pelopeius; ペロプス家の): Pelopeius heros 131. 739:アガメムノン
 
 132 in coetum proceres remque omnibus ordine pandit:
-- [2] 131 In coetum proceres, remque omnibus ordine pandit
+- [2] 131 In coetum proceres, remque omnibus ordine pandit.
   - *Remque omnibus ordine pandit*（そして事の次第を順序立てて皆に明かす）。Virg. Aen. III, 179。
 - [3] 132 In coetum proceres remque omnibus ordine pandit.
 - [4] 132 In coetum proceres remque omnibus ordine pandit.
@@ -1333,7 +1333,7 @@
 - [6] 166 aspiretque libens operi per singula nostro.
 
 167 Peneleos princeps et bello Leitus acer,
-- [2] 166 Peneleus princeps, et bello Leitus acer.
+- [2] 166 Peneleus princeps, et bello Leitus acer,
   - … というのも、ホメロスのボイオティア（軍船表）の 1 行目で Πηνέλεως καὶ Λήϊτος が並べられているからである。写字生たちはこの名前から、よりよく知られた *Laertius*、すなわちウリクセスを誤って作り出したのである。
 - [3] 167 Peneleus princeps et bello Leitus acer
 - [4] 167 Peneleus princeps et bello Leitus acer
@@ -1438,7 +1438,7 @@
 - [6] 178 it ter tricenis munitus in arma carinis.
 
 179 At Schedius uirtute potens et Epistrophus ingens,
-- [2] 178 At Schedius virtute potens et Epistrophus ingens
+- [2] 178 At Schedius virtute potens et Epistrophus ingens,
   - … ホメロスの『イリアス』II, 517 から *At Schedius virtute potens et Epistrophus* と読むべきである。
 - [3] 179 At Schedius uirtute potens et Epistrophus ingens
 - [4] 179 At Schedius virtute potens et Epistrophus ingens
@@ -1923,7 +1923,7 @@
 - [6] 231 ornabatque latus mucro; simul alta nitentes
 
 232 crura tegunt ocreae, quales decet Hectoris esse.
-- [2] 231 Crura tegunt ocrea, quales decet Hectoris esse.
+- [2] 231 Crura tegunt ocreae, quales decet Hectoris esse.
   - *Quales decet Hectoris esse*（ヘクトルのものにふさわしいような）。オウィディウス風の定型表現である、Met. II, 14: « facies non omnibus una, Non diversa tamen: qualem decet esse sororum »。バルトは前掲書で、パリスに関するこの行およびそれに続く諸行について、見事で重厚であり、必要な事柄のすべてを簡潔に包括しているとして称賛すべきであると見なしている。
 - [3] 232 Crura tegunt ocreae, quales decet Hectoris esse.
 - [4] 232 Crura tegunt ocreae, quales decet Hectoris esse.
@@ -1990,7 +1990,7 @@
   - Lycaonis (Lycaon; リュカオン): proles generosa Lycaonis . . . Pandarus 238
 
 239 Pandarus et magnae Glaucus uirtutis in armis
-- [2] 238 Pandarus , et magn» virtutis Glaucus in armis ,
+- [2] 238 Pandarus , et magnae virtutis Glaucus in armis ,
   - *Glaucus in armis*（武装せるグラウコス）。ホメロスは『イリアス』第2巻末尾で、彼をリュキア人の指導者サルペドンと結びつけており、われらの詩人も下の248行で彼について述べている。
 - [3] 239 Pandarus et magnae Glaucus uirtutis in armis;
 - [4] 239 Pandarus et magnae Glaucus virtutis in armis;
@@ -2152,7 +2152,7 @@
 ## Book 3
 
 252 Iamque duae stabant acies fulgentibus armis,
-- [2] 251 III. Jamque duae stabant acies fulgentibus armis
+- [2] 251 III. Jamque duae stabant acies fulgentibus armis,
 - [3] 252 Iamque duae stabant acies fulgentibus armis,
 - [4] 252 Jamque duae stabant acies fulgentibus armis,
 - [6] 252 iamque duae stabant acies fulgentibus armis,
@@ -2670,7 +2670,7 @@
   - Paridi (Paris; パリス): Dardanio . . . dī 318
 
 319 Quem tali postquam conspexit uoce locutast:
-- [2] 319 Quam tali postquam conspexit voce loquuta est
+- [2] 319 Quam tali postquam conspexit voce loquuta est :
 - [3] 319 Quem tali postquam conspexit uoce locuta est
 - [4] 319 Quem tali postquam conspexit voce locuta est
 - [6] 319 quem tali postquam conspexit voce locuta est
@@ -2724,7 +2724,7 @@
 - [6] 325 oscula discuteret; totus mihi mente † relicta
 
 326 fugerat ore color sanguisque reliquerat artus.
-- [2] 326 Fugerat ore coior, sanguisque reliquerat artus.
+- [2] 326 Fugerat ore color, sanguisque reliquerat artus.
   - *Fugerat ore color*（顔から色が失われていた）。この半行もオウィディウス『求愛書簡』(Her.) XI, 27 のものである。…
 - [3] 326 Fugerat ore color, sanguisque reliquerat artus.
 - [4] 326 Fugerat ore color, sanguisque reliquerat artus.
@@ -2960,7 +2960,7 @@
 - [6] 354 et dolor in pugnam cunctos communis agebat.
 
 355 Bellum ingens oritur multumque utrimque cruoris
-- [2] 355 Bellum ingens oritur, multumque Utrimque cruoris
+- [2] 355 Bellum ingens oritur, multumque utrimque cruoris
 - [3] 355 Bellum ingens oritur, multumque utrimque cruoris
   - **355 sq.** 『ベレンガリウス事績録』II 180 以下が有する
 - [4] 355 Bellum ingens oritur, multumque utrimque cruoris
@@ -3285,7 +3285,7 @@
   - Pallas (Pallas; パラス): bellica -as 394
 
 395 adiuuat atque animos iuueni uiresque ministrat.
-- [2] 395 Adjuvat, atque animos juveni viresque ministrat
+- [2] 395 Adjuvat, atque animos juveni viresque ministrat.
 - [3] 395 Adiuuat atque animos iuueni uiresque ministrat.
 - [4] 395 Adjuvat atque animos juveni viresque ministrat.
 - [6] 395 adiuvat atque animos iuveni viresque ministrat.
@@ -3484,7 +3484,7 @@
   - germani (Phegeus; ペゲウス): germani 414. 421
 
 422 spectat atrox miseroque nequit succurrere fratri
-- [2] 422 Spectat atrox, miseroque nequit succurrere fratri.
+- [2] 422 Spectat atrox, miseroque nequit succurrere fratri,
 - [3] 422 Spectat atrox miseroque nequit succurrere fratri;
 - [4] 422 Spectat atrox miseroque nequit succurrere fratri;
 - [6] 422 spectat atrox miseroque nequit succurrere fratri
@@ -3513,7 +3513,7 @@
 - [6] 425 insequiturque acies et ferro funera miscet.
 
 426 Obuius huic fatis occurrit ductus iniquis
-- [2] 426 Obvius huic Fatis occurrit ductus iniquis
+- [2] 426 Obvius huic fatis occurrit ductus iniquis
 - [3] 426 Obuius huic fatis occurrit ductus iniquis
 - [4] 426 Obvius huic fatis occurrit ductus iniquis
 - [6] 426 obvius huic fatis occurrit ductus iniquis
@@ -3786,7 +3786,7 @@
 - [6] 458 postquam utrique diu steterant nec vulnera magnus
 
 459 qua daret infesto Tydides ense uidebat,
-- [2] 459 Qua daret infesto Tydides ense Videbat,
+- [2] 459 Qua daret infesto Tydides ense videbat,
 - [3] 459 Qua daret infesto Tydides ense uidebat,
 - [4] 459 Qua daret infesto Tydides ense videbat,
 - [6] 459 qua daret infesto Tydides ense videbat,
@@ -3827,7 +3827,7 @@
   - Venus (Venus; ウェヌス): Venus 315. 464. 911
 
 465 accipit et nigra corpus caligine condit.
-- [2] 465 Accipit, et nigra corpus caligine condit
+- [2] 465 Accipit, et nigra corpus caligine condit.
 - [3] 465 Excipit et nigra corpus caligine texit.
 - [4] 465 Excipit, et nigra corpus caligine texit.
 - [6] 465 accipit et nigra corpus caligine condit.
@@ -3953,7 +3953,7 @@
 - [6] 481 hic iacet exanimis fuso super arma cerebro:
 
 482 sanguine manat humus, campi sudore madescunt.
-- [2] 482 Sanguine manat humus, campi sudore madescunt,
+- [2] 482 Sanguine manat humus, campi sudore madescunt.
 - [3] 482 Sanguine manat humus, campi sudore madescunt.
 - [4] 482 Sanguine manat humus, campi sudore madescunt.
 - [6] 482 sanguine manat humus, campi sudore madescunt.
@@ -4078,7 +4078,7 @@
   - Danaum (Danai; ダナオイ): -um(属格):19. 50. 67. 124. 153. 251. 268. 357. 389. 496. 631. 686. 691. 698. 705. 743. 747. 794. 1025
 
 497 hortaturque duces animosque in proelia firmat.
-- [2] 497 Hortaturque duces , animosque in praelia armat.
+- [2] 497 Hortaturque duces , animosque in praelia firmat.
 - [3] 497 Hortaturque duces animosque in praelia firmat.
 - [4] 497 Hortaturque duces animosque in proelia firmat.
 - [6] 497 hortaturque duces animosque in proelia firmat.
@@ -4623,7 +4623,7 @@
 ## Book 7
 
 564 Colloquium petit interea fidissima coniunx
-- [2] 564 Colloquium petit interea fidissima conjux.
+- [2] 564 Colloquium petit interea fidissima conjux
 - [3] 564 Colloquium petit interea fidissima coniunx
 - [4] 564 Colloquium petit interea fidissima conjunx
   - Andromache (ANDROMACHE; アンドロマケ): ヘクトルのいと忠実な妻、彼と語り合うことを求める
@@ -4686,7 +4686,7 @@
   - infantem (Astyanax; アステュアナクス): infans 567. 571
 
 572 attollensque manus: "Precor, o pater optime" - dixit -
-- [2] 572 Attollensque manus : «Precor, o pater optime, dixit.
+- [2] 572 Attollensque manus : «Precor, o pater optime, dixit,
 - [3] 572 Attollensque manus 'precor, o pater optime' dixit,
 - [4] 572 Attollensque manus « Precor, o pater optime » dixit,
   - pater (JUPPITER; ユピテル): 呼格:最善なる者よ(ヘクトルが祈る)
@@ -5288,7 +5288,7 @@
 - [6] 648 fortia tradiderunt sociorum corpora flammis;
 
 649 Tum renouant fossas et uallum robore cingunt.
-- [2] 651 Tunc renovant fossas, et vallum robore cingunt.
+- [2] 651 Tum renovant fossas, et vallum robore cingunt.
   - … バルトの注記によれば、*robur*（オーク材・堅木）は木の柵、オークの囲壁を指す。そしてわれらの詩人は、683 行や 764 行のように、しばしばこのようなオーク材の堡塁（vallum）に言及している。
 - [3] 649 Tum renouant fossas et uallum robore cingunt.
 - [4] 649 Tum renovant fossas et vallum robore cingunt.
@@ -5442,7 +5442,7 @@
   - Agelaus (Agelaus; アゲラオス): Agelaus 667:トロイア人、プラドモンの子
 
 668 telum immane manu quatiens, quem maximus heros
-- [2] 670 Telum immane manu quatiens, quem maximus heros,
+- [2] 670 Telum immane manu quatiens, quem maximus heros
 - [3] 668 Telum inmane manu quatiens, quem maximus heros
 - [4] 668 Telum immane manu quatiens, quem maximus heros
 - [6] 668 telum immane manu quatiens, quem maximus heros
@@ -5636,7 +5636,7 @@
   - ignis (Briseis; ブリセイス): redditus ignis 692
 
 693 aut intacta suo Briseis corpore mouit.
-- [2] 695 Aut infacta suo Briseis corpore movit.
+- [2] 695 Aut intacta suo Briseis corpore movit.
 - [3] 693 Aut intacta suo Briseis corpore mouit:
 - [4] 693 Atque intacta suo Briseis corpore movit:
   - Briseis (BRISEIS; ブリセイス): たとえ手つかずのまま返されても、アキレウスを動かさない
@@ -5660,7 +5660,7 @@
 ## Book 10
 
 696 Alterius tenebrae tarde labentibus astris
-- [2] 698 X. Altera transierat tarde labentibus astris.
+- [2] 698 X. Altera transierat tarde labentibus astris,
   - … ここでは、ホメロスから明らかなように、別の夜ではなくまさに同じ夜に行われた新たな出来事の叙-
   - **(cont.)** （前頁からの続き）―が始まり、後続の行で *pars tertia noctis*（夜の第三の部分）が付け加えられているからには、流布本が直前の *lenique sopore* と結びつけているように見える *alterius noctis*（別の夜の）は、ここに位置を占めることができない。むしろ作者は、上に述べられた事柄が起きたその夜の、まもなく第三の部分を付け加えることになる第二の部分（もうひとつの部分）を意味しようとしたのである。…
 - [3] 696 Ulterius tenebrae tarde labentibus astris
@@ -5669,7 +5669,7 @@
 
 697 restabatque super tacitae pars tertia noctis,
 - [2] 699 Restabatque super tacitae pars tertia noctis;
-  - … これが翻訳元のホメロスの詩行（*Iliad* X, 252: Ἄστρα δὲ δὴ προβέβηκε· παρῴχηκεν δὲ πλέων νὺξ Τῶν δύο μοιράων, τριτάτη δ᾽ ἔτι μοῖρα λέλειπται）によっても裏づけられている。
+  - … これが翻訳元のホメロスの詩行（*Iliad* X, 252: Ἄστρα δὲ δὴ προβέβηκε· παρῴχηκέν τε πλέων νὺξ Τῶν δύο μοιράων, τριτάτη δ᾽ ἔτι μοῖρα λέλειπται）によっても裏づけられている。
 - [3] 697 Restabatque super tacitae pars tertia noctis,
 - [4] 697 Restabatque super tacitae pars tertia noctis,
 - [6] 697 restabatque super tacitae pars tertia noctis,
@@ -5762,7 +5762,7 @@
 - [6] 708 abdiderant occultantes sua corpora furtim
 
 709 post densos frutices, dum spe percussus inani
-- [2] 711 Post densos frutices, durn spe percussus inani
+- [2] 711 Post densos frutices, dum spe percussus inani
   - … 最も適切なのは、流布本および G. 2 に見出される *spe percussus inani*（空しい希望に打たれて）である。キケロも同様に述べている（Tusc. V, 11: « quodcumque nostros animos probabilitate percussit, id dicimus »）。――しかし私には、人が希望に打たれる（*spe percuti*）と言われうるとはほとんど思われない。パリ編者。
 - [3] 709 Post densos frutices, dum spe percussus inani
 - [4] 709 Post densos fructices, dum spe percussus inani
@@ -5780,7 +5780,7 @@
   - Tros (Tros; トロイア人): Tros (troius trad.) Eumediades、ドロン:710
 
 711 ne facile oppressus gressum in sua castra referret.
-- [2] 713 Ne facile, oppressus, gressum in sua castra referret
+- [2] 713 Ne facile, oppressus, gressum in sua castra referret.
 - [3] 711 Ne facile oppressus gressum in sua castra referret.
 - [4] 711 Ne facile oppressus gressum in sua castra referret.
 - [6] 711 ne facile oppressus gressum in sua castra referret.
@@ -5800,7 +5800,7 @@
 - [6] 713 prosiluere viri iuvenemque evadere cursu
 
 714 conantem capiunt ferroque manuque minantur.
-- [2] 716 Conantem capiunt, ferroque manuque minantur
+- [2] 716 Conantem capiunt, ferroque manuque minantur.
 - [3] 714 Conantem capiunt ferroque manuque minantur.
 - [4] 714 Conantem capiunt ferroque manuque minantur.
 - [6] 714 conantem capiunt ferroque manuque minantur.
@@ -6275,7 +6275,7 @@
   - Neptunus (Neptunus; ネプトゥヌス): Neptunus 772
 
 773 pugna ingens oritur, furit istinc hostis et illinc.
-- [2] 776 Pugna ingens oritur; furit istinc hostis et illinc,
+- [2] 776 Pugna ingens oritur; furit istinc hostis et illinc.
 - [3] 773 Pugna ingens oritur, furit istinc hostis et illinc,
 - [4] 773 Pugna ingens oritur, furit istinc hostis et illinc.
 - [6] 773 pugna ingens oritur, furit istinc hostis et illinc.
@@ -6531,7 +6531,7 @@
   - Danai (Danai; ダナオイ): Danai 508. 542. 646. 679. 766. 802. 838. 960. 978. 1002
 
 803 illinc ardentes taedas Phryges undique iactant;
-- [2] 806 Illinc ardentes taedas Phryges undique jactant,
+- [2] 806 Illinc ardentes taedas Phryges undique jactant.
 - [3] 803 Illinc ardentes taedas Phryges undique iactant:
 - [4] 803 Illinc ardentes taedas Phryges undique jactant :
   - Phryges (TROJANI; トロイア人): — 燃える松明を投げる
@@ -6600,14 +6600,14 @@
   - Sarpedona (Sarpedon; サルペドン): -dona 811
 
 812 et nunc hos cursu nunc illos praeterit ardens
-- [2] 815 Et nunc hos cursu nunc illos praeterit ardens,
+- [2] 815 Et nunc hos cursu, nunc illos praeterit ardens,
   - … この行において作者はウェルギリウス Aen. IV, 157: « jamque hos cursu, jam praeterit illos » を念頭に置いていたと思われる。
 - [3] 812 Et nunc hos cursu nunc illos praeterit ardens
 - [4] 812 Et nunc hos curru, nunc illos praeterit ardens
 - [6] 812 et nunc hos cursu nunc illos praeterit ardens
 
 813 proeliaque horrendi sub imagine uersat Achillis.
-- [2] 816 Praeliaque horrendi sub imagine versat Achillis.'
+- [2] 816 Praeliaque horrendi sub imagine versat Achillis.
 - [3] 813 Praeliaque horrendi sub imagine uersat Achillis.
 - [4] 813 Proeliaque horrendi sub imagine versat Achillis.
   - Achillis (ACHILLES; アキレウス): — パトロクロスは恐るべきアキレウスの姿で戦う
@@ -6727,7 +6727,7 @@
 - [6] —
 
 828 quod clipeo excussum uiridi tellure resedit.
-- [2] 832 Quod clypeo excussum viridi tellure resedit
+- [2] 832 Quod clypeo excussum viridi tellure resedit.
 - [3] 828 Quod clipeo excussum uiridi tellure resedit.
 - [4] 828 Quod clipeo excussum viridi tellure resedit.
 - [6] 828 quod clipeo excussum viridi tellure resedit.
@@ -6832,7 +6832,7 @@
   - corpus (Patroclus; パトロクロス): miserabile corpus 840
 
 841 Tunc ut Pelidae aures diuerberat horror,
-- [2] 845 XVIII. Tunc ut Pelidae rumor deverberataures,
+- [2] 845 XVIII. Tunc ut Pelidae rumor deverberat aures,
   - **(cont.)** … バルトは『雑考』(*Advers.*) 2752 頁で、*diverberare aures rumorem*（噂が耳を打つ）をわれらの詩人特有の語法（イディオティスムス）と見なしている。しかしながら、他の作家たちも同様の表現を用いている。プラウトゥス『アンピトリュオ』I, 1, 177 において: « vox aures verberat »；またルカヌス VII, 25: « tuba verberat aures »。――本著作第2巻128頁でわれわれが引いたペトロニウスの断片において: « subitis rumoribus oppida pulsat »。パリ編者。――同人『サテュリコン』第68章: « nullus sonus unquam acidior percussit aures meas »。
 - [3] 841 Hic Pelidae aures ut dirus uerberat horror,
 - [4] 841 Hic ut Pelidae devenerat horror ad aures
@@ -6936,7 +6936,7 @@
 - [6] 853 in quibus exultas, fuso moriere cruore.'
 
 854 Post haec accensus furiis decurrit ad aequor
-- [2] 859 Post haec accensus furiis decurrit ad aequor.
+- [2] 859 Post haec accensus furiis decurrit ad aequor,
   - … *Accensus furiis*（狂乱に燃え上がり）は Virgil. Aen. XII, 946。
 - [3] 854 Post haec accensus furiis decurrit ad aequor
 - [4] 854 Post haec accensus furiis decurrit ad aequor
@@ -6951,7 +6951,7 @@
   - Thetin (Thetis; テティス): Thetin 855
 
 856 fluctibus auxilium Vulcani protinus orat.
-- [2] 861 Fluctibus, auxilium Vulcani protinus orat,
+- [2] 861 Fluctibus, auxilium Vulcani protinus orat.
 - [3] 856 Fluctibus auxilium Uulcani protinus orat.
 - [4] 856 Fluctibus auxilium Vulcani protinus orat.
   - Vulcani (VULCANUS; ウルカヌス): Vulcani:テティスはウルカヌスの助けを乞う
@@ -7016,7 +7016,7 @@
   - nymphas (nympha; ニンフ): nymphas 863(?)
 
 864 Oceani terras et cinctum Nerea circum
-- [2] 870 Oceanum ] terras , et euntem Nerea circum ,
+- [2] 870 Oceanum] terras , et euntem Nerea circum ,
   - … われらの詩人が疑いなく念頭に置いたオウィディウスの Met. II, 6 に次のようにあるのと同様である: « Aequora caelarat medias cingentia terras »。プリスキアヌス『周航記』の冒頭: « Oceanum, tellus quo cingitur aequore tota »。またわれわれがルキリウスの『エトナ』93 行への注で述べたところと比較せよ。…しかしながら *cinctus circum* は作者によって意味を変えて *circumductus*（巡らされた）あるいは *circumfusus*（周りに注がれた）の代わりに置かれた可能性もあり、したがって *cinctum* に
   - **(cont.)** （前頁からの続き）おそらく *ductum* や *fusum* を代入することもできよう。Ovid. Met. I, 12: « Et circumfuso pendebat in aere tellus »。――動詞 *cingere* は詩人たちによって、*circumducere*（巡らす）、*circum adponere*（周囲に配する）あるいは *adjungere*（周囲に添える）の意で時折用いられるようである。シリウス VIII, 617: « Non totidem Ilva viros, sed lectos cingere ferrum »；もっともそこでは *gignere ferrum* あるいは *stringere* と読むのを好む者もいる。しかしポムポニウス・メラはまさにわれらの詩人と同じように *cingere* を用いたように見受けられる（第3巻第1章）: « Restat ille circuitus, quem, ut initio diximus, cingit Oceanus »、すなわち「巡らしている（*circumducit*）」。…
 - [3] 864 Omnes et terras et cinctum Nerea circum;
@@ -7237,7 +7237,7 @@
 891 anguineis maestae Clotho Lachesisque capillis.
 - [2] 896 Sanguineis moestae Clotho Lachesisque capillis.
   - … ［作者が］暗示（仄めかし）をした［と思われるのは］―
-  - **(cont.)** （前頁からの続き）ウェルギリウスの半行（*Aen.* III, 64: « Caeruleis maestae vittis »）をほのめかしているように思われる。――また運命の女神たち（パルカたち）について、カトゥルスは『ペレウスの祝婚歌』(*Epithal. Pel.*) p. 186 Voss. で次のように述べている: « At roseae niveo residebant vertice vittae »。パリ編者。
+  - **(cont.)** （前頁からの続き）ウェルギリウスの半行（*Aen.* III, 64: « Caeruleis moestae vittis »）をほのめかしているように思われる。――また運命の女神たち（パルカたち）について、カトゥルスは『ペレウスの祝婚歌』(*Epithal. Pel.*) p. 186 Voss. で次のように述べている: « At roseae niveo residebant vertice vittae »。パリ編者。
 - [3] 891 Sanguineis maestae Clotho Lachesisque quasillis.
 - [4] 891 Sanguineis maestae Clotho Lachesisque quasillis.
   - Clotho (CLOTHO; クロト): (アキレウスの盾の上に)
@@ -7323,7 +7323,7 @@
   - Troiam (Troia; トロイア): Latiis -iam repararet in arvis 900
 
 901 Augustumque genus claris submitteret astris,
-- [2] 906 Augustumque genus caeli submitteret astris , '
+- [2] 906 Augustumque genus caeli submitteret astris ,
   - … *Submitteret astris* は、ここから「星々へと送り出す」、あるいは「名声と栄光によって星々へと導く」と解釈することもできるが、私はむしろ、アウグストゥスの血統を生命の中へ、天の下へと生み出すことを意味すると解釈したい。ウェルギリウスが Aeneid. VI, 790 でアウグストゥスの血統について次のように述べているのと同様である: « Hic Caesar et omnis Iuli Progenies, magnum caeli ventura sub axem »。…なお、バルトは前掲箇所でこの詩行から、この詩がローマ人によって、そしてローマが君臨するアウグストゥスたちの下でなお繁栄していた時代に書かれたものであると、根拠をもって推論している。――バルトのこの見解は、ヴェルンスドルフが『イリアス梗概』序論（*Prooemium*）の冒頭で報告している。パリ編者。
 - [3] 901 Augustumque genus claris submitteret astris,
 - [4] 901 Augustumque genus claris submitteret astris,
@@ -7333,7 +7333,7 @@
 
 902 non clarae gentis nobis mansisset origo.
 - [2] 907 Non clarae gentis nobis mansisset origo.
-  - … なお、ユリウス氏族が卓越して（κατ᾽ ἐξοχὴν）*clara*（輝かしい）と呼ばれたのは、ホラティウスやウェルギリウスが言う「ユリウスの星（カエサルの彗星）」あるいは「ディオネの星」の出現によって、ひときわ明示されたと考えられていたからである。――われらの詩人は、ウェルギリウスの流儀に倣ってアイネイアスをユリウス氏族の始祖と呼んでいる。ウェルギリウスは Aeneid. XII, v. 166 で « Hinc pater Aeneas Romanae stirpis origo » と歌い、また Aen. I, 286 では « Nascetur pulchra Trojanus origine Caesar Julius, a magno demissum nomen Iulo » と歌っている。
+  - … なお、ユリウス氏族が卓越して（κατ᾽ ἐξοχὴν）*clara*（輝かしい）と呼ばれたのは、ホラティウスやウェルギリウスが言う「ユリウスの星（カエサルの彗星）」あるいは「ディオネの星」の出現によって、ひときわ明示されたと考えられていたからである。――われらの詩人は、ウェルギリウスの流儀に倣ってアイネイアスをユリウス氏族の始祖と呼んでいる。ウェルギリウスは Aeneid. XII, v. 166 で « Hinc pater Aeneas Romanae stirpis origo » と歌い、また Aen. I, 286 では « Nascetur pulchra Trojanus origine Caesar Julius; a magno demissum nomen Iulo » と歌っている。
 - [3] 902 Non carae gentis nobis mansisset origo.
 - [4] 902 Non pulcrae gentis nobis mansisset origo.
 - [6] 902 non clarae gentis nobis mansisset origo.
@@ -7395,7 +7395,7 @@
   - … stringuntur … ウェルギリウス『アエネーイス』8, 62 を参照
 
 910 sparsaque per totos uoluuntur corpora fluctus.
-- [2] 915 Sparsaque per totos volvuntur corpora fiuctus.
+- [2] 915 Sparsaque per totos volvuntur corpora fluctus.
 - [3] 910 Sparsaque per totos uoluuntur corpora fluctus.
 - [4] 910 Sparsaque per totos volvuntur corpora fluctus.
 - [6] 910 sparsaque per totos volvuntur corpora fluctus.
@@ -7530,7 +7530,7 @@
 - [6] 927 pectora bellando; vires successus adauget.
 
 928 Percussi dubitant trepida formidine Troes
-- [2] 933 Perculsi dubitant trepida. formidine Troes,
+- [2] 933 Perculsi dubitant trepida formidine Troes,
 - [3] 928 Percussi dubitant trepida formidine Troes
 - [4] 928 Percussi dubitant trepida formidine Troes
   - Troes (TROJANI; トロイア人): — 恐怖でためらう
@@ -8389,7 +8389,7 @@
   - pater (Priamus; プリアモス): pater 1036
 
 1037 Nec uitam mihi nec magnos *concedere* honores,
-- [2] 1042 Non vitam mihi, nec magnos concedere honores.
+- [2] 1042 Non vitam mihi, nec magnos concedere honores,
   - **(cont.)** … 作者は、殺されたパラスの父が Virg. Aeneid. XI, 180 で語る言葉からこれを創作したように思われる: « Non vitae gaudia quaero, Nec fas, sed nato Manes perferre sub imos »。
 - [3] 1037 Non uitam mihi nec magnos concede fauores,
 - [4] 1037 Non vitam mihi nec magnos concedere honores,
@@ -8488,7 +8488,7 @@
   - Graium (Graius; ギリシアの): corpora -um 1048
 
 1049 quadrupedesque adduntur equi currusque tubaeque
-- [2] 1054 Quadrupedesque adduntur equi, currusque, tubaeque.
+- [2] 1054 Quadrupedesque adduntur equi, currusque, tubaeque,
   - … ――火葬塚に戦車やラッパが加えられたと付け加えている点については、ホメロスにはまったく見られないものであり、おそらくウェルギリウスから不適切に
   - **(cont.)** （前頁からの続き）借用されたものであろう。ウェルギリウスはミセヌスの墓について Aen. VI, 232 で次のように述べている: « Imponit suaque arma viro, remumque, tubamque »。しかしウィクトルは『ローマ民族起源論』第9章において、ウェルギリウスのその箇所を引用しつつ、ホメロスによればトロイア時代にはラッパの使用は知られていなかったと指摘している。
 - [3] 1049 Quadrupedesque adduntur equi currusque tubaeque

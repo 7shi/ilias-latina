@@ -447,7 +447,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - Thestoriden (Thestorides): Thestoriden 52. 59: Calchanta
 
 53 consulit et causam pariter finemque malorum
-- [2] 53 Consulit,et caussas pariter finemque malorum
+- [2] 53 Consulit, et caussas pariter finemque malorum
 - [3] 53 Consulit et causam pariter finemque malorum
 - [4] 53 Consulit et causam pariter finemque malorum
 - [6] 53 consulit et causam pariter finemque malorum
@@ -480,7 +480,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 57 si uolumus, Danai, portus intrare salutis."
 - [2] 57 Si volumus Danai portus intrare salutis ».
   - Portus intrare salutis. Ad haec verba Barthius: De saeculi est inquinatione quadam, quod portum salutis intrare pro pestilentia liberari dixit, quo loco sane aliter scripsisset majorum gentium aliquis vates. « Ego vero, an apte satis eam
-  - **(cont.)** phrasin adhibuerit auctor, de eo non disceptabo, phrasis ipsa defendi potest. Intrare portum satis bonum et usitatum esse, nemo negaverit, et Virgilius Ovidiusque usurparunt. Et portus salutis ab eodem Ovidio est, qui Rem. amoris, v. 610: « Inque suae portu poene salutis erat ».
+  - **(cont.)** phrasin adhibuerit auctor, de eo non disceptabo, phrasis ipsa defendi potest. Intrare portum satis bonum et usitatum esse, nemo negaverit, et Virgilius Ovidiusque usurparunt. Et portus salutis ab eodem Ovidio est, qui Rem. amoris, v. 610: « Inque suae portu paene salutis erat ».
 - [3] 57 Si uolumus Danai portus intrare salutis'.
 - [4] 57 Si volumus Danai portus intrare salutis ».
   - Danai (DANAUS): adjectiv. Danai salutis
@@ -1071,7 +1071,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - Iliacos (Iliacus): -cos . . . campos 128. 160
 
 129 Dixit, et has repetit per quas modo uenerat auras.
-- [2] 128 Dixit et has repetit, per quas modo venerat, auras.
+- [2] 128 Dixit, et has repetit, per quas modo venerat, auras.
   - … atque haec manifesta est imitatio Ovidii, qui de Iride a Somno revertente, Met. XI, 632: « remeat, per quos modo venerat, arcus ».
 - [3] 129 Dixit et has repetit per quas modo uenerat auras.
 - [4] 129 Dixit et has repetit per quas modo venerat auras.
@@ -1094,7 +1094,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - Pelopeius (Pelopeius): Pelopeius heros 131. 739: Agamemno
 
 132 in coetum proceres remque omnibus ordine pandit:
-- [2] 131 In coetum proceres, remque omnibus ordine pandit
+- [2] 131 In coetum proceres, remque omnibus ordine pandit.
   - Remque omnibus ordine pandit. Virg. Aen. III, 179.
 - [3] 132 In coetum proceres remque omnibus ordine pandit.
 - [4] 132 In coetum proceres remque omnibus ordine pandit.
@@ -1359,7 +1359,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 - [6] 166 aspiretque libens operi per singula nostro.
 
 167 Peneleos princeps et bello Leitus acer,
-- [2] 166 Peneleus princeps, et bello Leitus acer.
+- [2] 166 Peneleus princeps, et bello Leitus acer,
   - … quia ab Homero Boeotiae versu 1 Πηνέλεως καὶ Λήϊτος junguntur. Ex hoc nomine librarii notiorem Laertium, i. e. Ulyssem perperam fecerunt.
 - [3] 167 Peneleus princeps et bello Leitus acer
 - [4] 167 Peneleus princeps et bello Leitus acer
@@ -1464,7 +1464,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 - [6] 178 it ter tricenis munitus in arma carinis.
 
 179 At Schedius uirtute potens et Epistrophus ingens,
-- [2] 178 At Schedius virtute potens et Epistrophus ingens
+- [2] 178 At Schedius virtute potens et Epistrophus ingens,
   - … Legendum ex Homero, II, 517, At Schedius virtute potens et Epistrophus.
 - [3] 179 At Schedius uirtute potens et Epistrophus ingens
 - [4] 179 At Schedius virtute potens et Epistrophus ingens
@@ -1949,7 +1949,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 - [6] 231 ornabatque latus mucro; simul alta nitentes
 
 232 crura tegunt ocreae, quales decet Hectoris esse.
-- [2] 231 Crura tegunt ocrea, quales decet Hectoris esse.
+- [2] 231 Crura tegunt ocreae, quales decet Hectoris esse.
   - Quales decet Hectoris esse. Formula Ovidiana, Met. II, 14: « facies non omnibus una, Non diversa tamen: qualem decet esse sororum ». Hunc et sequentes versus de Paride Barthius l. c. tamquam praeclaros et graves et omnem rem necessariam breviter complexos laudandos censet.
 - [3] 232 Crura tegunt ocreae, quales decet Hectoris esse.
 - [4] 232 Crura tegunt ocreae, quales decet Hectoris esse.
@@ -2016,7 +2016,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - Lycaonis (Lycaon): proles generosa Lycaonis . . . Pandarus 238
 
 239 Pandarus et magnae Glaucus uirtutis in armis
-- [2] 238 Pandarus , et magn» virtutis Glaucus in armis ,
+- [2] 238 Pandarus , et magnae virtutis Glaucus in armis ,
   - Glaucus in armis. Hunc Homerus, II extr. cum Sarpedone Lyciorum duce conjungit, de quo Noster, infra v. 248.
 - [3] 239 Pandarus et magnae Glaucus uirtutis in armis;
 - [4] 239 Pandarus et magnae Glaucus virtutis in armis;
@@ -2178,7 +2178,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 ## Book 3
 
 252 Iamque duae stabant acies fulgentibus armis,
-- [2] 251 III. Jamque duae stabant acies fulgentibus armis
+- [2] 251 III. Jamque duae stabant acies fulgentibus armis,
 - [3] 252 Iamque duae stabant acies fulgentibus armis,
 - [4] 252 Jamque duae stabant acies fulgentibus armis,
 - [6] 252 iamque duae stabant acies fulgentibus armis,
@@ -2696,7 +2696,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - Paridi (Paris): Dardanio . . . dī 318
 
 319 Quem tali postquam conspexit uoce locutast:
-- [2] 319 Quam tali postquam conspexit voce loquuta est
+- [2] 319 Quam tali postquam conspexit voce loquuta est :
 - [3] 319 Quem tali postquam conspexit uoce locuta est
 - [4] 319 Quem tali postquam conspexit voce locuta est
 - [6] 319 quem tali postquam conspexit voce locuta est
@@ -2750,7 +2750,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 - [6] 325 oscula discuteret; totus mihi mente † relicta
 
 326 fugerat ore color sanguisque reliquerat artus.
-- [2] 326 Fugerat ore coior, sanguisque reliquerat artus.
+- [2] 326 Fugerat ore color, sanguisque reliquerat artus.
   - Fugerat ore color. Et hoc hemistichium Ovidii, Her. XI, 27. …
 - [3] 326 Fugerat ore color, sanguisque reliquerat artus.
 - [4] 326 Fugerat ore color, sanguisque reliquerat artus.
@@ -2986,7 +2986,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 - [6] 354 et dolor in pugnam cunctos communis agebat.
 
 355 Bellum ingens oritur multumque utrimque cruoris
-- [2] 355 Bellum ingens oritur, multumque Utrimque cruoris
+- [2] 355 Bellum ingens oritur, multumque utrimque cruoris
 - [3] 355 Bellum ingens oritur, multumque utrimque cruoris
   - **355 sq.** habent Gesta Bereng. II 180 sq.
 - [4] 355 Bellum ingens oritur, multumque utrimque cruoris
@@ -3311,7 +3311,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - Pallas (Pallas): bellica -as 394
 
 395 adiuuat atque animos iuueni uiresque ministrat.
-- [2] 395 Adjuvat, atque animos juveni viresque ministrat
+- [2] 395 Adjuvat, atque animos juveni viresque ministrat.
 - [3] 395 Adiuuat atque animos iuueni uiresque ministrat.
 - [4] 395 Adjuvat atque animos juveni viresque ministrat.
 - [6] 395 adiuvat atque animos iuveni viresque ministrat.
@@ -3510,7 +3510,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - germani (Phegeus): germani 414. 421
 
 422 spectat atrox miseroque nequit succurrere fratri
-- [2] 422 Spectat atrox, miseroque nequit succurrere fratri.
+- [2] 422 Spectat atrox, miseroque nequit succurrere fratri,
 - [3] 422 Spectat atrox miseroque nequit succurrere fratri;
 - [4] 422 Spectat atrox miseroque nequit succurrere fratri;
 - [6] 422 spectat atrox miseroque nequit succurrere fratri
@@ -3539,7 +3539,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 - [6] 425 insequiturque acies et ferro funera miscet.
 
 426 Obuius huic fatis occurrit ductus iniquis
-- [2] 426 Obvius huic Fatis occurrit ductus iniquis
+- [2] 426 Obvius huic fatis occurrit ductus iniquis
 - [3] 426 Obuius huic fatis occurrit ductus iniquis
 - [4] 426 Obvius huic fatis occurrit ductus iniquis
 - [6] 426 obvius huic fatis occurrit ductus iniquis
@@ -3812,7 +3812,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 - [6] 458 postquam utrique diu steterant nec vulnera magnus
 
 459 qua daret infesto Tydides ense uidebat,
-- [2] 459 Qua daret infesto Tydides ense Videbat,
+- [2] 459 Qua daret infesto Tydides ense videbat,
 - [3] 459 Qua daret infesto Tydides ense uidebat,
 - [4] 459 Qua daret infesto Tydides ense videbat,
 - [6] 459 qua daret infesto Tydides ense videbat,
@@ -3853,7 +3853,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - Venus (Venus): Venus 315. 464. 911
 
 465 accipit et nigra corpus caligine condit.
-- [2] 465 Accipit, et nigra corpus caligine condit
+- [2] 465 Accipit, et nigra corpus caligine condit.
 - [3] 465 Excipit et nigra corpus caligine texit.
 - [4] 465 Excipit, et nigra corpus caligine texit.
 - [6] 465 accipit et nigra corpus caligine condit.
@@ -3979,7 +3979,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 - [6] 481 hic iacet exanimis fuso super arma cerebro:
 
 482 sanguine manat humus, campi sudore madescunt.
-- [2] 482 Sanguine manat humus, campi sudore madescunt,
+- [2] 482 Sanguine manat humus, campi sudore madescunt.
 - [3] 482 Sanguine manat humus, campi sudore madescunt.
 - [4] 482 Sanguine manat humus, campi sudore madescunt.
 - [6] 482 sanguine manat humus, campi sudore madescunt.
@@ -4104,7 +4104,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - Danaum (Danai): -um (gen.): 19. 50. 67. 124. 153. 251. 268. 357. 389. 496. 631. 686. 691. 698. 705. 743. 747. 794. 1025
 
 497 hortaturque duces animosque in proelia firmat.
-- [2] 497 Hortaturque duces , animosque in praelia armat.
+- [2] 497 Hortaturque duces , animosque in praelia firmat.
 - [3] 497 Hortaturque duces animosque in praelia firmat.
 - [4] 497 Hortaturque duces animosque in proelia firmat.
 - [6] 497 hortaturque duces animosque in proelia firmat.
@@ -4649,7 +4649,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 ## Book 7
 
 564 Colloquium petit interea fidissima coniunx
-- [2] 564 Colloquium petit interea fidissima conjux.
+- [2] 564 Colloquium petit interea fidissima conjux
 - [3] 564 Colloquium petit interea fidissima coniunx
 - [4] 564 Colloquium petit interea fidissima conjunx
   - Andromache (ANDROMACHE): fidissima conjunx Hectoris, ejusdem colloquium petit
@@ -4712,7 +4712,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - infantem (Astyanax): infans 567. 571
 
 572 attollensque manus: "Precor, o pater optime" - dixit -
-- [2] 572 Attollensque manus : «Precor, o pater optime, dixit.
+- [2] 572 Attollensque manus : «Precor, o pater optime, dixit,
 - [3] 572 Attollensque manus 'precor, o pater optime' dixit,
 - [4] 572 Attollensque manus « Precor, o pater optime » dixit,
   - pater (JUPPITER): vocativ. optime (Hector precatur)
@@ -5314,7 +5314,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 - [6] 648 fortia tradiderunt sociorum corpora flammis;
 
 649 Tum renouant fossas et uallum robore cingunt.
-- [2] 651 Tunc renovant fossas, et vallum robore cingunt.
+- [2] 651 Tum renovant fossas, et vallum robore cingunt.
   - … Robur, notante Barthio, designat ligneam sepem, roboreum cinctum. Talis autem roborei valli saepe Noster meminit, ut v. 683 et 764.
 - [3] 649 Tum renouant fossas et uallum robore cingunt.
 - [4] 649 Tum renovant fossas et vallum robore cingunt.
@@ -5468,7 +5468,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - Agelaus (Agelaus): Agelaus 667: Tros Phradmonides
 
 668 telum immane manu quatiens, quem maximus heros
-- [2] 670 Telum immane manu quatiens, quem maximus heros,
+- [2] 670 Telum immane manu quatiens, quem maximus heros
 - [3] 668 Telum inmane manu quatiens, quem maximus heros
 - [4] 668 Telum immane manu quatiens, quem maximus heros
 - [6] 668 telum immane manu quatiens, quem maximus heros
@@ -5662,7 +5662,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - ignis (Briseis): redditus ignis 692
 
 693 aut intacta suo Briseis corpore mouit.
-- [2] 695 Aut infacta suo Briseis corpore movit.
+- [2] 695 Aut intacta suo Briseis corpore movit.
 - [3] 693 Aut intacta suo Briseis corpore mouit:
 - [4] 693 Atque intacta suo Briseis corpore movit:
   - Briseis (BRISEIS): etiamsi intacta reddatur, Achillem non movet
@@ -5686,7 +5686,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 ## Book 10
 
 696 Alterius tenebrae tarde labentibus astris
-- [2] 698 X. Altera transierat tarde labentibus astris.
+- [2] 698 X. Altera transierat tarde labentibus astris,
   - … Quoniam hic novae rei, non altera quidem, sed eadem nocte gestae, ut ex Homero apparet, nar-
   - **(cont.)** ratio incipit, et sequente versu pars tertia noctis additur, non potest alterius noctis, quod vulgatae videntur cum praecedente lenique sopore conjungere, hic locum habere, sed auctor alteram partem ejus noctis, qua superius dicta evenerant, et cui mox tertiam subjicit, significare voluit. …
 - [3] 696 Ulterius tenebrae tarde labentibus astris
@@ -5695,7 +5695,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 
 697 restabatque super tacitae pars tertia noctis,
 - [2] 699 Restabatque super tacitae pars tertia noctis;
-  - … idque confirmant Homeri versus, e quibus ista translata sunt, Iliad. X, 252: Ἄστρα δὲ δὴ προβέβηκε· παρῴχηκεν δὲ πλέων νὺξ Τῶν δύο μοιράων, τριτάτη δ᾽ ἔτι μοῖρα λέλειπται.
+  - … idque confirmant Homeri versus, e quibus ista translata sunt, Iliad. X, 252: Ἄστρα δὲ δὴ προβέβηκε· παρῴχηκέν τε πλέων νὺξ Τῶν δύο μοιράων, τριτάτη δ᾽ ἔτι μοῖρα λέλειπται.
 - [3] 697 Restabatque super tacitae pars tertia noctis,
 - [4] 697 Restabatque super tacitae pars tertia noctis,
 - [6] 697 restabatque super tacitae pars tertia noctis,
@@ -5788,7 +5788,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 - [6] 708 abdiderant occultantes sua corpora furtim
 
 709 post densos frutices, dum spe percussus inani
-- [2] 711 Post densos frutices, durn spe percussus inani
+- [2] 711 Post densos frutices, dum spe percussus inani
   - … Aptissimum est, quod in vulgatis et in G. 2 exstat, spe percussus inani. Pariter Cicero, Tusc. V, 11: « quodcumque nostros animos probabilitate percussit, id dicimus ». — Sed mihi vix aliquem spe percuti dici posse videtur. Ed.
 - [3] 709 Post densos frutices, dum spe percussus inani
 - [4] 709 Post densos fructices, dum spe percussus inani
@@ -5806,7 +5806,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - Tros (Tros): Tros (troius trad.) Eumediades Dolon: 710
 
 711 ne facile oppressus gressum in sua castra referret.
-- [2] 713 Ne facile, oppressus, gressum in sua castra referret
+- [2] 713 Ne facile, oppressus, gressum in sua castra referret.
 - [3] 711 Ne facile oppressus gressum in sua castra referret.
 - [4] 711 Ne facile oppressus gressum in sua castra referret.
 - [6] 711 ne facile oppressus gressum in sua castra referret.
@@ -5826,7 +5826,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 - [6] 713 prosiluere viri iuvenemque evadere cursu
 
 714 conantem capiunt ferroque manuque minantur.
-- [2] 716 Conantem capiunt, ferroque manuque minantur
+- [2] 716 Conantem capiunt, ferroque manuque minantur.
 - [3] 714 Conantem capiunt ferroque manuque minantur.
 - [4] 714 Conantem capiunt ferroque manuque minantur.
 - [6] 714 conantem capiunt ferroque manuque minantur.
@@ -6301,7 +6301,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - Neptunus (Neptunus): Neptunus 772
 
 773 pugna ingens oritur, furit istinc hostis et illinc.
-- [2] 776 Pugna ingens oritur; furit istinc hostis et illinc,
+- [2] 776 Pugna ingens oritur; furit istinc hostis et illinc.
 - [3] 773 Pugna ingens oritur, furit istinc hostis et illinc,
 - [4] 773 Pugna ingens oritur, furit istinc hostis et illinc.
 - [6] 773 pugna ingens oritur, furit istinc hostis et illinc.
@@ -6557,7 +6557,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - Danai (Danai): Danai 508. 542. 646. 679. 766. 802. 838. 960. 978. 1002
 
 803 illinc ardentes taedas Phryges undique iactant;
-- [2] 806 Illinc ardentes taedas Phryges undique jactant,
+- [2] 806 Illinc ardentes taedas Phryges undique jactant.
 - [3] 803 Illinc ardentes taedas Phryges undique iactant:
 - [4] 803 Illinc ardentes taedas Phryges undique jactant :
   - Phryges (TROJANI): — taedas ardentes jactant
@@ -6626,14 +6626,14 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - Sarpedona (Sarpedon): -dona 811
 
 812 et nunc hos cursu nunc illos praeterit ardens
-- [2] 815 Et nunc hos cursu nunc illos praeterit ardens,
+- [2] 815 Et nunc hos cursu, nunc illos praeterit ardens,
   - … Quo versu respexisse Maronem videtur Aen. IV, 157: « jamque hos cursu, jam praeterit illos ».
 - [3] 812 Et nunc hos cursu nunc illos praeterit ardens
 - [4] 812 Et nunc hos curru, nunc illos praeterit ardens
 - [6] 812 et nunc hos cursu nunc illos praeterit ardens
 
 813 proeliaque horrendi sub imagine uersat Achillis.
-- [2] 816 Praeliaque horrendi sub imagine versat Achillis.'
+- [2] 816 Praeliaque horrendi sub imagine versat Achillis.
 - [3] 813 Praeliaque horrendi sub imagine uersat Achillis.
 - [4] 813 Proeliaque horrendi sub imagine versat Achillis.
   - Achillis (ACHILLES): — horrendi sub imagine Patroclus pugnat
@@ -6753,7 +6753,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 - [6] —
 
 828 quod clipeo excussum uiridi tellure resedit.
-- [2] 832 Quod clypeo excussum viridi tellure resedit
+- [2] 832 Quod clypeo excussum viridi tellure resedit.
 - [3] 828 Quod clipeo excussum uiridi tellure resedit.
 - [4] 828 Quod clipeo excussum viridi tellure resedit.
 - [6] 828 quod clipeo excussum viridi tellure resedit.
@@ -6858,7 +6858,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - corpus (Patroclus): miserabile corpus 840
 
 841 Tunc ut Pelidae aures diuerberat horror,
-- [2] 845 XVIII. Tunc ut Pelidae rumor deverberataures,
+- [2] 845 XVIII. Tunc ut Pelidae rumor deverberat aures,
   - **(cont.)** … Barthius, Advers. p. 2752, diverberare aures rumorem pro idiotismo Nostri habet. Sed tamen alii similibus utuntur verbis. Apud Plaut. Amphitr. I, 1, 177: « vox aures verberat »; et Lucan. VII, 25, « tuba verberat aures ». — In fragmento Petronii, quod retulimus t. II, hujus op. p. 128: « subitis rumoribus oppida pulsat ». Ed. — Id. Satyr. cap. 68: « nullus sonus unquam acidior percussit aures meas ».
 - [3] 841 Hic Pelidae aures ut dirus uerberat horror,
 - [4] 841 Hic ut Pelidae devenerat horror ad aures
@@ -6962,7 +6962,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 - [6] 853 in quibus exultas, fuso moriere cruore.'
 
 854 Post haec accensus furiis decurrit ad aequor
-- [2] 859 Post haec accensus furiis decurrit ad aequor.
+- [2] 859 Post haec accensus furiis decurrit ad aequor,
   - … Accensus furiis Virgil. Aen. XII, 946.
 - [3] 854 Post haec accensus furiis decurrit ad aequor
 - [4] 854 Post haec accensus furiis decurrit ad aequor
@@ -6977,7 +6977,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - Thetin (Thetis): Thetin 855
 
 856 fluctibus auxilium Vulcani protinus orat.
-- [2] 861 Fluctibus, auxilium Vulcani protinus orat,
+- [2] 861 Fluctibus, auxilium Vulcani protinus orat.
 - [3] 856 Fluctibus auxilium Uulcani protinus orat.
 - [4] 856 Fluctibus auxilium Vulcani protinus orat.
   - Vulcani (VULCANUS): Vulcani auxilium Thetis orat
@@ -7042,7 +7042,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - nymphas (nympha): nymphas 863(?)
 
 864 Oceani terras et cinctum Nerea circum
-- [2] 870 Oceanum ] terras , et euntem Nerea circum ,
+- [2] 870 Oceanum] terras , et euntem Nerea circum ,
   - … Sic Ovid. Met. II, 6, quem Noster sine dubio respexit: « Aequora caelarat medias cingentia terras ». Priscianus, initio Perieges. « Oceanum, tellus quo cingitur aequore tota ». Et conf. quae diximus ad Lucilii Aetnam, v. 93. … Potest tamen cinctus circum mutato sensu ab auctore positum esse pro circumductus vel circumfusus, atque adeo τῷ cinctum
   - **(cont.)** forte substitui ductum vel fusum. Ovid. Met. I, 12: « Et circumfuso pendebat in aere tellus ». — Videtur subinde cingere usurpari a poetis pro circumducere, circum adponere vel adjungere. Sic Silius, VIII, 617: « Non totidem Ilva viros, sed lectos cingere ferrum »; quamquam ibi legere malunt gignere ferrum, vel stringere. Sed plane ut Noster τὸ cingere usurpavisse videtur Mela, lib. III, cap. 1: « Restat ille circuitus, quem, ut initio diximus, cingit Oceanus », id est, circumducit. …
 - [3] 864 Omnes et terras et cinctum Nerea circum;
@@ -7263,7 +7263,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 891 anguineis maestae Clotho Lachesisque capillis.
 - [2] 896 Sanguineis moestae Clotho Lachesisque capillis.
   - … Adlusisse
-  - **(cont.)** videtur hemistichium Virgilii, Aen. III, 64: « Caeruleis maestae vittis ». — Et de Parcis Catullus, in Epithal. Pel. p. 186 Voss. « At roseae niveo residebant vertice vittae ». Ed.
+  - **(cont.)** videtur hemistichium Virgilii, Aen. III, 64: « Caeruleis moestae vittis ». — Et de Parcis Catullus, in Epithal. Pel. p. 186 Voss. « At roseae niveo residebant vertice vittae ». Ed.
 - [3] 891 Sanguineis maestae Clotho Lachesisque quasillis.
 - [4] 891 Sanguineis maestae Clotho Lachesisque quasillis.
   - Clotho (CLOTHO): (in clipeo Achillis)
@@ -7349,7 +7349,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - Troiam (Troia): Latiis -iam repararet in arvis 900
 
 901 Augustumque genus claris submitteret astris,
-- [2] 906 Augustumque genus caeli submitteret astris , '
+- [2] 906 Augustumque genus caeli submitteret astris ,
   - … Submitteret astris explicari potest hinc mitteret in astra, vel inferret astris fama et gloria; sed tamen malim sic interpretari, ut significet, genus Augustum faceret venire in vitam et sub caelum, quemadmodum Virgilius de genere Augusto loquitur Aeneid. VI, 790: « Hic Caesar et omnis Iuli Progenies, magnum caeli ventura sub axem ». … Caeterum Barthius l. c. ex hoc versu non temere colligit, poema istud ab Romano homine, et Roma adhuc sub Augustis imperantibus florente, scriptum esse. — Hanc opinionem Barthii in prooemio de Epitome Iliados, init. Wernsd. retulit. Ed.
 - [3] 901 Augustumque genus claris submitteret astris,
 - [4] 901 Augustumque genus claris submitteret astris,
@@ -7359,7 +7359,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 
 902 non clarae gentis nobis mansisset origo.
 - [2] 907 Non clarae gentis nobis mansisset origo.
-  - … Clara autem κατ᾽ ἐξοχὴν dicebatur gens Julia, quod apparente Julio sidere, vel Dionaeo astro, quod Horatius et Virgilius dicunt, praecipue declarata putabatur. — Originem Iulae gentis Noster Aeneam dicit ad modum Virgilii, qui Aeneid. XII, vs. 166: « Hinc pater Aeneas Romanae stirpis origo »; et Aen. I, 286: « Nascetur pulchra Trojanus origine Caesar Julius, a magno demissum nomen Iulo ».
+  - … Clara autem κατ᾽ ἐξοχὴν dicebatur gens Julia, quod apparente Julio sidere, vel Dionaeo astro, quod Horatius et Virgilius dicunt, praecipue declarata putabatur. — Originem Iulae gentis Noster Aeneam dicit ad modum Virgilii, qui Aeneid. XII, vs. 166: « Hinc pater Aeneas Romanae stirpis origo »; et Aen. I, 286: « Nascetur pulchra Trojanus origine Caesar Julius; a magno demissum nomen Iulo ».
 - [3] 902 Non carae gentis nobis mansisset origo.
 - [4] 902 Non pulcrae gentis nobis mansisset origo.
 - [6] 902 non clarae gentis nobis mansisset origo.
@@ -7421,7 +7421,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - … stringuntur … cf. Verg. Aen. 8, 62
 
 910 sparsaque per totos uoluuntur corpora fluctus.
-- [2] 915 Sparsaque per totos volvuntur corpora fiuctus.
+- [2] 915 Sparsaque per totos volvuntur corpora fluctus.
 - [3] 910 Sparsaque per totos uoluuntur corpora fluctus.
 - [4] 910 Sparsaque per totos volvuntur corpora fluctus.
 - [6] 910 sparsaque per totos volvuntur corpora fluctus.
@@ -7556,7 +7556,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 - [6] 927 pectora bellando; vires successus adauget.
 
 928 Percussi dubitant trepida formidine Troes
-- [2] 933 Perculsi dubitant trepida. formidine Troes,
+- [2] 933 Perculsi dubitant trepida formidine Troes,
 - [3] 928 Percussi dubitant trepida formidine Troes
 - [4] 928 Percussi dubitant trepida formidine Troes
   - Troes (TROJANI): — dubitant formidine
@@ -8415,7 +8415,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - pater (Priamus): pater 1036
 
 1037 Nec uitam mihi nec magnos *concedere* honores,
-- [2] 1042 Non vitam mihi, nec magnos concedere honores.
+- [2] 1042 Non vitam mihi, nec magnos concedere honores,
   - **(cont.)** … Finxisse haec auctor videtur ex iis, quae occisi Pallantis pater dicit apud Virg. Aeneid. XI, 180: « Non vitae gaudia quaero, Nec fas, sed nato Manes perferre sub imos ».
 - [3] 1037 Non uitam mihi nec magnos concede fauores,
 - [4] 1037 Non vitam mihi nec magnos concedere honores,
@@ -8514,7 +8514,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
   - Graium (Graius): corpora -um 1048
 
 1049 quadrupedesque adduntur equi currusque tubaeque
-- [2] 1054 Quadrupedesque adduntur equi, currusque, tubaeque.
+- [2] 1054 Quadrupedesque adduntur equi, currusque, tubaeque,
   - … — Quod addit currusque tubasque esse addita in pyram, id plane alienum ab Homero videtur, et fortasse e Virgilio intempestive tra-
   - **(cont.)** ductum, qui Aen. VI, 232, de sepulcro Miseni: « Imponit suaque arma viro, remumque, tubamque ». Sed adnotavit Victor, de Orig. gent. Rom. cap. 9, eum locum Virgilii adlegans, auctore Homero, tubae usum Trojanis temporibus ignoratum fuisse.
 - [3] 1049 Quadrupedesque adduntur equi currusque tubaeque
