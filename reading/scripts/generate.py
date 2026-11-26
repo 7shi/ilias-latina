@@ -18,7 +18,7 @@ the draft that a mechanical check finds (Latin words not read, runs of
 Latin words, paragraphs opening with the commentary) are listed for the
 review, and the revision must read every word.  The reading is saved
 under the heading of the section as LANG/NN/VVVV.md, the same path as in
-the commentary.  TMP is tmp/ for Japanese and tmp/en/ for English, so
+the commentary.  TMP is ../tmp/reading/ for Japanese and ../tmp/reading/en/ for English, so
 that the drafts, prompts and logs of the two do not mix.  A draft that is
 there already is reviewed without being made again.
 
@@ -50,7 +50,7 @@ from pathlib import Path
 from llm7shi import Client
 from llm7shi.usage import append_usage, find_usage_file, print_today_totals
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 EXAMPLE = Path("01") / "0001.md"
 
 JA_INTRO = """
@@ -414,18 +414,18 @@ class Language:
     review_intro: str
     ident_re: re.Pattern  # an identification taken from the commentary
     opening: str  # the start of a paragraph that opens with the commentary
-    tmp: str  # the directory of drafts, prompt and logs, under ROOT
+    tmp: str  # the directory of drafts, prompt and logs, under the repository
     check: str  # the command that checks a reading
 
 
 LANGUAGES = {
     "ja": Language(
         JA_INTRO, JA_FORM, JA_RULES, JA_REVIEW_INTRO,
-        re.compile(r"解説が述べるとおり[^。\n]*。"), "解説", "tmp", "make check",
+        re.compile(r"解説が述べるとおり[^。\n]*。"), "解説", "tmp/reading", "make check",
     ),
     "en": Language(
         EN_INTRO, EN_FORM, EN_RULES, EN_REVIEW_INTRO,
-        re.compile(r"As the commentary says[^.\n]*\."), "The commentary", "tmp/en", "make check READING=en",
+        re.compile(r"As the commentary says[^.\n]*\."), "The commentary", "tmp/reading/en", "make check READING=en",
     ),
 }
 
@@ -436,7 +436,7 @@ def set_language(code: str):
     LANG = LANGUAGES[code]
     COMMENTARY = ROOT.parent / "commentary" / code
     OUT = ROOT / code
-    DRAFT = ROOT / LANG.tmp
+    DRAFT = ROOT.parent / LANG.tmp
     PROMPT_FILE = DRAFT / "prompt.md"
     MODELS = DRAFT / "models.tsv"
     ERRORS = DRAFT / "errors.tsv"
@@ -704,13 +704,13 @@ def main():
         "--lang",
         choices=sorted(LANGUAGES),
         default="ja",
-        help="Language of the reading (default: ja); English uses tmp/en/ for drafts, prompt and logs",
+        help="Language of the reading (default: ja); English uses ../tmp/reading/en/ for drafts, prompt and logs",
     )
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument(
         "--prompt",
         action="store_true",
-        help="Write the messages of the next missing section to tmp/prompt.md (tmp/en/prompt.md for English) for a harness",
+        help="Write the messages of the next missing section to ../tmp/reading/prompt.md (../tmp/reading/en/prompt.md for English) for a harness",
     )
     mode.add_argument(
         "--check",
@@ -720,7 +720,7 @@ def main():
     parser.add_argument(
         "--no-log",
         action="store_true",
-        help="With --check, do not log the errors in tmp/errors.tsv (tmp/en/errors.tsv for English)",
+        help="With --check, do not log the errors in ../tmp/reading/errors.tsv (../tmp/reading/en/errors.tsv for English)",
     )
     parser.add_argument(
         "-m", "--model",

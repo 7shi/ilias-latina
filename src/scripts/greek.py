@@ -23,7 +23,7 @@ from pathlib import Path
 
 TEI = "{http://www.tei-c.org/ns/1.0}"
 REF = re.compile(r"(\d+)\.(\d+)")
-DIR = Path(__file__).resolve().parent.parent / "commentary"
+DIR = Path(__file__).resolve().parents[2] / "commentary"
 ALIGNMENT = DIR / "alignment.tsv"
 COMMENTARY = DIR / "commentary-en.tsv"
 

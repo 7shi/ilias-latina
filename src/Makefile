@@ -15,10 +15,10 @@ help: ## Show this help
 		awk -F ':.*## ' '{printf "  %-12s %s\n", $$1, $$2}'
 	@echo
 	@echo '  PDF: the Portuguese edition (A Ilíada Latina, Coimbra University'
-	@echo '       Press, 2021), e.g. make pt PDF="tmp/book.pdf"'
+	@echo '       Press, 2021), e.g. make pt PDF="../tmp/book.pdf"'
 	@echo '  MODEL: the LLM for check-pt, e.g. make check-pt MODEL="gpt-5.6-terra"'
 
-all: tmp/ilias.txt ## Download the Latin text and extract numbered verses
+all: ../tmp/ilias.txt ## Download the Latin text and extract numbered verses
 
 text: ../texts/ilias.txt ## Add the book headings to the Latin text (texts/ilias.txt)
 
@@ -32,87 +32,87 @@ lemaire: ../texts/2-lemaire/ilias.md ## Extract Lemaire's edition once (texts/2-
 
 concordance: ../texts/concordance.md ## Build the verse concordance once (texts/concordance.md)
 
-download: tmp/ilias.html ## Download the Latin text from The Latin Library
+download: ../tmp/ilias.html ## Download the Latin text from The Latin Library
 
-homer: tmp/iliad-grc.xml ## Download the Greek Iliad from Perseus (not distributed)
+homer: ../tmp/iliad-grc.xml ## Download the Greek Iliad from Perseus (not distributed)
 
-greek: tmp/greek.md ## Put the Greek lines beside the verses, for translating (not distributed)
+greek: ../tmp/greek.md ## Put the Greek lines beside the verses, for translating (not distributed)
 
-tmp/ilias.html:
-	mkdir -p tmp
+../tmp/ilias.html:
+	mkdir -p ../tmp
 	curl -fsSL -o $@ $(URL)
 
 # The Greek Iliad for reference only: Monro and Allen, 3rd ed. (Oxford,
 # 1908-1920), public domain, as encoded by Perseus (CC BY-SA 4.0).  It
-# stays in tmp/ and is not committed.
-tmp/iliad-grc.xml:
-	mkdir -p tmp
+# stays in ../tmp/ and is not committed.
+../tmp/iliad-grc.xml:
+	mkdir -p ../tmp
 	curl -fsSL -o $@ $(HOMER)
 
-# Quotes the Perseus text, so it also stays in tmp/.
-tmp/greek.md: greek.py tmp/iliad-grc.xml ../texts/ilias.txt ../texts/iliad.md ../commentary/alignment.tsv ../commentary/commentary-en.tsv
-	uv run python greek.py tmp/iliad-grc.xml ../texts $@
+# Quotes the Perseus text, so it also stays in ../tmp/.
+../tmp/greek.md: scripts/greek.py ../tmp/iliad-grc.xml ../texts/ilias.txt ../texts/iliad.md ../commentary/alignment.tsv ../commentary/commentary-en.tsv
+	uv run python scripts/greek.py ../tmp/iliad-grc.xml ../texts $@
 
-tmp/ilias.txt: tmp/ilias.html extract.py
-	uv run python extract.py $< $@
+../tmp/ilias.txt: ../tmp/ilias.html scripts/extract.py
+	uv run python scripts/extract.py $< $@
 
-../texts/ilias.txt: tmp/ilias.txt ../texts/books.tsv books.py
+../texts/ilias.txt: ../tmp/ilias.txt ../texts/books.tsv scripts/books.py
 	mkdir -p ../texts
-	uv run python books.py $< ../texts/books.tsv $@
+	uv run python scripts/books.py $< ../texts/books.tsv $@
 
-tmp/6-$(VOLLMER).pdf:
-	mkdir -p tmp
+../tmp/6-$(VOLLMER).pdf:
+	mkdir -p ../tmp
 	curl -fsSL -o $@ $(ARCHIVE)/$(VOLLMER)/$(VOLLMER).pdf
 
 # Generated once and then corrected by hand, so it is never rebuilt
 # automatically (order-only prerequisites).
-../texts/6-vollmer/ilias.md: | tmp/6-$(VOLLMER).pdf tmp/ilias.txt
+../texts/6-vollmer/ilias.md: | ../tmp/6-$(VOLLMER).pdf ../tmp/ilias.txt
 	mkdir -p ../texts/6-vollmer
-	uv run python vollmer.py tmp/6-$(VOLLMER).pdf tmp/ilias.txt ../texts/6-vollmer
+	uv run python scripts/vollmer.py ../tmp/6-$(VOLLMER).pdf ../tmp/ilias.txt ../texts/6-vollmer
 
-tmp/3-$(BAEHRENS).pdf:
-	mkdir -p tmp
+../tmp/3-$(BAEHRENS).pdf:
+	mkdir -p ../tmp
 	curl -fsSL -o $@ $(ARCHIVE)/$(BAEHRENS)/$(BAEHRENS).pdf
 
-../texts/3-baehrens/ilias.md: | tmp/3-$(BAEHRENS).pdf tmp/ilias.txt
+../texts/3-baehrens/ilias.md: | ../tmp/3-$(BAEHRENS).pdf ../tmp/ilias.txt
 	mkdir -p ../texts/3-baehrens
-	uv run python baehrens.py tmp/3-$(BAEHRENS).pdf tmp/ilias.txt ../texts/3-baehrens
+	uv run python scripts/baehrens.py ../tmp/3-$(BAEHRENS).pdf ../tmp/ilias.txt ../texts/3-baehrens
 
-tmp/4-$(PLESSIS).pdf:
-	mkdir -p tmp
+../tmp/4-$(PLESSIS).pdf:
+	mkdir -p ../tmp
 	curl -fsSL -o $@ $(ARCHIVE)/$(PLESSIS)/$(PLESSIS).pdf
 
-../texts/4-plessis/ilias.md: | tmp/4-$(PLESSIS).pdf tmp/ilias.txt
+../texts/4-plessis/ilias.md: | ../tmp/4-$(PLESSIS).pdf ../tmp/ilias.txt
 	mkdir -p ../texts/4-plessis
-	uv run python plessis.py tmp/4-$(PLESSIS).pdf tmp/ilias.txt ../texts/4-plessis
+	uv run python scripts/plessis.py ../tmp/4-$(PLESSIS).pdf ../tmp/ilias.txt ../texts/4-plessis
 
 # The PDF of this scan has no text layer, so the OCR is read from the hOCR.
-tmp/2-$(LEMAIRE)_hocr.html:
-	mkdir -p tmp
+../tmp/2-$(LEMAIRE)_hocr.html:
+	mkdir -p ../tmp
 	curl -fsSL -o $@ $(ARCHIVE)/$(LEMAIRE)/$(LEMAIRE)_hocr.html
 
-../texts/2-lemaire/ilias.md: | tmp/2-$(LEMAIRE)_hocr.html tmp/ilias.txt
+../texts/2-lemaire/ilias.md: | ../tmp/2-$(LEMAIRE)_hocr.html ../tmp/ilias.txt
 	mkdir -p ../texts/2-lemaire
-	uv run python lemaire.py tmp/2-$(LEMAIRE)_hocr.html tmp/ilias.txt ../texts/2-lemaire
+	uv run python scripts/lemaire.py ../tmp/2-$(LEMAIRE)_hocr.html ../tmp/ilias.txt ../texts/2-lemaire
 
 # Built from the texts above, then corrected by hand like them.
 ../texts/concordance.md: | ../texts/6-vollmer/ilias.md ../texts/3-baehrens/ilias.md ../texts/4-plessis/ilias.md ../texts/2-lemaire/ilias.md
-	mkdir -p tmp
-	uv run python concordance.py ../texts $@ tmp/concordance_check.txt
+	mkdir -p ../tmp
+	uv run python scripts/concordance.py ../texts $@ ../tmp/concordance_check.txt
 
-pt: tmp/ilias.txt extract_pt.py parallel.py ## Extract numbered translation and parallel text (PDF=...)
+pt: ../tmp/ilias.txt scripts/extract_pt.py scripts/parallel.py ## Extract numbered translation and parallel text (PDF=...)
 	$(CHECK_PDF)
-	uv run python extract_pt.py "$(PDF)" tmp/ilias_pt.txt
-	uv run python parallel.py tmp/ilias.txt tmp/ilias_pt.txt tmp/ilias_la_pt.txt
+	uv run python scripts/extract_pt.py "$(PDF)" ../tmp/ilias_pt.txt
+	uv run python scripts/parallel.py ../tmp/ilias.txt ../tmp/ilias_pt.txt ../tmp/ilias_la_pt.txt
 
 # Not a file target: the check resumes from the saved judgments, so it is
 # run again until every verse is judged.
-check-pt: check_pt.py ## Check with an LLM that the translation matches the verses (MODEL=...)
+check-pt: scripts/check_pt.py ## Check with an LLM that the translation matches the verses (MODEL=...)
 	$(CHECK_MODEL)
-	uv run python check_pt.py -m "$(MODEL)" tmp/ilias_la_pt.txt tmp/ilias_la_pt_check.json
+	uv run python scripts/check_pt.py -m "$(MODEL)" ../tmp/ilias_la_pt.txt ../tmp/ilias_la_pt_check.json
 
-parts: split_pt.py ## Split the PDF text into sections in tmp/parts (PDF=...)
+parts: scripts/split_pt.py ## Split the PDF text into sections in ../tmp/parts (PDF=...)
 	$(CHECK_PDF)
-	uv run python split_pt.py "$(PDF)" tmp/parts
+	uv run python scripts/split_pt.py "$(PDF)" ../tmp/parts
 
 .PHONY: help all homer greek text vollmer baehrens plessis lemaire concordance download pt check-pt parts

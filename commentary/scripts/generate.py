@@ -2,7 +2,7 @@
 
 Usage: python generate.py -m MODEL (-b BOOKS | --verse VERSE)
 
-The sections are those of ../src/tmp/greek.md (`make greek` in src/):
+The sections are those of ../tmp/greek.md (`make greek` in src/):
 each gives the verses of The Latin Library with the lines of the Iliad
 they render, the notes that apply to them and the Greek of those lines.
 Each section is sent to the model as its own message, preceded by the
@@ -29,8 +29,8 @@ from pathlib import Path
 from llm7shi import Client
 from llm7shi.usage import append_usage, find_usage_file, print_today_totals
 
-ROOT = Path(__file__).resolve().parent
-GREEK = ROOT.parent / "src" / "tmp" / "greek.md"
+ROOT = Path(__file__).resolve().parents[1]
+GREEK = ROOT.parent / "tmp" / "greek.md"
 OUT = ROOT / "en"
 
 PROMPT = """

@@ -14,11 +14,11 @@ help: ## Show this help
 	@echo '  VERSE: only the section of this verse, for testing, e.g. VERSE=9,'
 	@echo '         or VERSE=NEXT for the first section or summary missing from the start'
 
-# Needs ../src/tmp/greek.md (make greek in src/).  Existing files are
+# Needs ../tmp/greek.md (make greek in src/).  Existing files are
 # skipped, so an interrupted run resumes where it left off.
-generate: generate.py ## Translate and comment on the sections (MODEL=..., BOOKS=..., VERSE=...)
+generate: scripts/generate.py ## Translate and comment on the sections (MODEL=..., BOOKS=..., VERSE=...)
 	$(CHECK_MODEL)
 	$(CHECK_TARGET)
-	uv run python generate.py -m "$(MODEL)" $(if $(BOOKS),-b "$(BOOKS)") $(if $(VERSE),--verse "$(VERSE)")
+	uv run python scripts/generate.py -m "$(MODEL)" $(if $(BOOKS),-b "$(BOOKS)") $(if $(VERSE),--verse "$(VERSE)")
 
 .PHONY: help generate

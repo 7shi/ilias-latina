@@ -11,14 +11,14 @@ iliad: iliad.md ## List the lines of the Iliad in Vollmer's margin (iliad.md)
 EDITIONS = 2-lemaire 3-baehrens 4-plessis 6-vollmer
 INDEXED = 4-plessis 6-vollmer
 COMMENTARIES = $(foreach d,$(EDITIONS),$(d)/ilias.md $(d)/COMMENTARY.md)
-notes.md: notes.py ilias.txt concordance.md $(COMMENTARIES) $(foreach d,$(INDEXED),$(d)/INDEX.tsv)
-	uv run python notes.py . $@
+notes.md: scripts/notes.py ilias.txt concordance.md $(COMMENTARIES) $(foreach d,$(INDEXED),$(d)/INDEX.tsv)
+	uv run python scripts/notes.py . $@
 
-notes-%.md: notes.py ilias.txt concordance.md $(COMMENTARIES) $(foreach d,$(EDITIONS),$(d)/COMMENTARY-%.md) $(foreach d,$(INDEXED),$(d)/INDEX-%.tsv)
-	uv run python notes.py . $@ $*
+notes-%.md: scripts/notes.py ilias.txt concordance.md $(COMMENTARIES) $(foreach d,$(EDITIONS),$(d)/COMMENTARY-%.md) $(foreach d,$(INDEXED),$(d)/INDEX-%.tsv)
+	uv run python scripts/notes.py . $@ $*
 
 # Derived from Vollmer's text and never corrected by hand.
-iliad.md: iliad.py ilias.txt 6-vollmer/ilias.md
-	uv run python iliad.py . $@
+iliad.md: scripts/iliad.py ilias.txt 6-vollmer/ilias.md
+	uv run python scripts/iliad.py . $@
 
 .PHONY: help notes iliad
