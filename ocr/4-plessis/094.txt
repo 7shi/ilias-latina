@@ -16,16 +16,16 @@
 
 ### Codices
 
-- **369** tunc ictus in RSB (et ita E m 2) cadit ictus in L cadit cinctus E transfixit in MNY (et ita, sed in supra lin. N) transfixit et (in marg. uel in) F transfixum A || leuchon EY laucon B leuton A leucon ceteri.
+- **369** tunc ictus in RSB (et ita E m 2) cadit ictus in L cadit cinctus E transfixit in MNY (et ita, sed in supra lin. V) transfixit et (in marg. uel in) F transfixum A || leuchon EY laucon B leuton A leucon ceteri.
 - **370** tristi MN forti ceteri.
 - **371** gemibundus A moribundus ceteri.
 - **373** Demononta Y Demophonta ceteri.
-- **374** transadigit LRY transadiit IVB transegit MNA (E, egit in ras.).
+- **374** transadigit LRY transadiit FVB transegit MNA (E, egit in ras.).
 - **376** Corruit S || gemibundus A moribundus ceteri.
-- **377** Inque marum egeum R Immani aegaeum A Inmanem egeum MNT (itaque corr. L m 2) Inque mare egeum ceteri.
-- **378** Pirous] Impiger omnes || imbrasides L umbrasides, umbrisiles fere ceteri (imbras, i supra a E).
+- **377** Inque marum egeum R Immani aegaeum A Inmanem egeum MN (itaque corr. L m 2) Inque mare egeum ceteri.
+- **378** Pirous] Impiger omnes || imb = asides L umbrasides, umbrisiles fere ceteri (imbras, i supra a E).
 - **380** uibrata E m 2 || tonantis A.
-- **381** annosaque L R A animosaque S per annosa N pannosa M II tempora RB limpora MX tempore S.
+- **381** annosaque L R A animosaque S per annosa N pannosa M || tempora R B timpora M N tempore S.
 
 ### Notes
 

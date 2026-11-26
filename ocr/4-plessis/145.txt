@@ -25,7 +25,7 @@ jam seclusit Mueller.
 ### Codices
 
 - **990** discerptum EMN direptum ceteri E m 2 (direptum et discerptum Y).
-- **991** te absumere FVMN.
+- **991** te absumere FVNI.
 - **992** tristemque FVE m 2 rapidaeque A.
 - **993** auidique omnes || pascant E lingent A.
 - **994** Hoc ex se Y.

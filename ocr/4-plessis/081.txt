@@ -14,18 +14,18 @@
 
 ### Below the text
 
-v. 198 eiciendum Wernsdorf ccnset.
+v. 198 eiciendum Wernsdorf censet.
 
 ### Codices
 
-- **191** danaum murus R graium nmrus (m ex corr.) L graium durus ceteri.
+- **191** danaum murus R graium murus (m ex corr.) L graium durus ceteri.
 - **194** pulsarunt omnes.
-- **195** At A || ab Sume] assumtis, assumptis omnes || Mreus] teucer omnes.
-- **196** Triptolemus ( — lomus), Striptolemus (— lomus) plerique Neptolemus [corr. in Triptolom. m 2) E.
+- **195** At A || ab Sume] assumtis, assumptis omnes || Nireus] teucer omnes.
+- **196** Triptolemus ( — lomus), Striptolemus (— lomus) plerique Neptolemus (corr. in Triptolom. m 2) E.
 - **197** Eumelus L m 1 Eumenelus ceteri (Et Menelaus R) || prouectus omnes Baehrensiani.
 - **198** salaminius] telamonius A (E suprascr. m 2 salimius) thelamonius F Y.
-- **199** At Prothous] Astropus ( — phus) omnes || magno omnes || testoride IV (E m 2 suprascr.) thestorede V.
-- **200** longis] magnis omnes (e versu praecedenti : Magnes) || Euboea ae R Euboea ac E F M Euboea et M Euboee (e ult. ex corr.) a = L Eubous ac V.
+- **199** At Prothous] Astropus ( — phus) omnes || magno omnes || testoride N (E m 2 suprascr.) thestorede V.
+- **200** longis] magnis omnes (e versu praecedenti : Magnes) || Euboea ae B Euboea ac E F M Euboea et M Euboee (e ult. ex corr.) a = L Eubous ac V.
 - **201** animoque A animis = (supra ras. qui q; m 2) E ani = = (m:s supra ras.; omis. que) L.
 
 ### Notes

@@ -16,12 +16,12 @@
 
 ### Codices
 
-- **240** Amphionque omnes (que om. N) (Anfion L) || pylaeus] ai ji lates R = altes (epi supra ras.) L flaltes IV epliialtes ceteri.
-- **241** Ibat et LB Ibant et E Ibat F Ibant VMN A || nactesque E nactisque L natusque MB Bnaucius, nacius ceteri.
+- **240** Amphionque omnes (que om. N) (Anfion L) || pylaeus] aᵖⁱ lates R = altes (epi supra ras.) L fialtes N ephialtes ceteri.
+- **241** Ibat et LB Ibant et E Ibat F Ibant VMN A || nactesque E nactisque L natusque M B R naucius, nacius ceteri.
 - **242** rhodius A rodius ceteri || epistrophus B epistrofus (f ex corr.) L epistropeius E epistropus ceteri.
 - **243** Euphymus E Eufimus L Ephimus B Euphimus ceteri || pyragmes E pyragmon A piragmes ceteri.
-- **244** mnesteus E mesteus F (ut vid. L m 1) menesteus NB nestes M nesteus ceteri || antiphus E B A antipus ceteri.
-- **245** Ipodomus B Ippodeus F V C (e supra lin. m 1 L) Ipodeus MN Ypodeus R Ipodus A Ipodos (in — domus corr. m 2) E Ipotens M Yipodus T Et potus D || achamas D athamas, atamas ceteri || uenere (ante Acamas) plerique ue = = (nere m 1 supr. ras.) L uere B uectique A uete V (et omis. omnes) || athamasque ferox C (uenere vel quidquam simile nec C nec D habent) || pierius C A (utraque i ex corr. L) piereus F N V D pigereus E (i supra alt. e m 2 M) pereuis R peicorus T || enci D una ceteri.
+- **244** mnesteus E mesteus F (ut vid. L m 1) menesteus N R nestes M nesteus ceteri || antiphus E B A antipus ceteri.
+- **245** Ipodomus B Ippodeus F V C (e supra lin. m 1 L) Ipodeus MN Ypodeus R Ipodus A Ipodos (in — domus corr. m 2) E Ipotens M Yipodus T Et potus D || achamas D athamas, atamas ceteri || uenere (ante Acamas) plerique ue = = (nere m 1 supr. ras.) L uere R uectique A uete V (et omis. omnes) || athamasque ferox C (uenere vel quidquam simile nec C nec D habent) || pierius C A (utraque i ex corr. L) piereus F N V D pigereus E (i supra alt. e m 2 M) pereuis R peicorus T || enci D una ceteri.
 
 ### Notes
 

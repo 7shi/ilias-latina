@@ -21,7 +21,7 @@ Book heading: XXIV.
 - **1017** hecubę E hecuba, eccuba, ecuba ceteri Baehrensiani ecuba CD || seuitque arat ED seuis secat AC seuū parat S.
 - **1018** scindens FVM de EGC a ceteri.
 - **1019** Heu] E I.
-- **1020** ruit et F fuit hoc V cedit I cecidit ceteri defensa FV defecta N dofeta S.
+- **1020** ruit et F fuit hoc V cedit I cecidit ceteri || defensa FV defecta N defeta S.
 - **1022** regni] regit C.
 - **1023** Abitum L isset S inarmis C m 1 (et ita L si Kootenio cred.).
 - **1024** reddire L crederet D dederat MN.

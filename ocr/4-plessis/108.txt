@@ -13,12 +13,12 @@
 
 ### Codices
 
-- **566** tenens MN (et L ita ut ns ex corr. sit) || heros] Hector EMN.
+- **566** tenens MNA (et L ita ut ns ex corr. sit) || heros] Hector EMN.
 - **567** grata] praua F parua ceteri.
-- **569** cristamque minantem vel menantem Y cristamque comantem R F V N S T cristasque comantes ceteri.
-- **570** Atque et E et h m 1.
+- **569** cristamque minantem vel menantem Y cristamque comantem R F V A S T cristasque comantes ceteri.
+- **570** Atque et E et L m 1.
 - **572** precor o precor F rector precor V precor iupiter B.
-- **573** Ut meus] Unicus B Ul nis L V || munera Y.
+- **573** Ut meus] Unicus B Ut m̄s L V || munera Y.
 
 ### Notes
 

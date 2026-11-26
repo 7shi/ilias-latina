@@ -23,9 +23,9 @@ ejecerunt Wernsdorf, Mueller; nihil hoc nisi glossema est.
 
 ### Codices
 
-- **586** diuum — amores omnes, praeter S qui hunc versum ita cxhibet Et dulci cithara raptos lenibat amores.
-- **587** deiectis L deiectus EB.
-- **588** praecesserat FV.
+- **586** diuum — amores omnes, praeter S qui hunc versum ita exhibet Et dulci cithara raptos lenibat amores.
+- **587** delectis L deiectus EB.
+- **588** pr(a)ecesserat FV.
 - **589** iactis (tis ex corr.) L (R?) iaculis EAS iacula B iaculans ceteri || mittunt B committit FVMN || telis] missis EA miscent B qui et praelia habet.
 - **591** decertant S || apertis omnes.
 - **592** premunt, modo diros S.

@@ -24,11 +24,11 @@
 
 ### Codices
 
-- **156** Dux] Rex A Y II pectora omnes.
-- **157** ut] ubi Y 11 repulit S.
-- **158** mediis S II =e tulit L.
-- **160** armato E constructo N (verswn omis. Y) || lncipit lib. IV in spatio vacuo L.
-- **167** lercius EFIVB laertius L M lertius G ler = tius (ler ex corr.) V.
+- **156** Dux] Rex A Y || pectora omnes.
+- **157** ut] ubi Y || repulit S.
+- **158** mediis S || = tulit L.
+- **160** armato E constructo N (versum omis. Y) || Incipit lib. IV in spatio vacuo L.
+- **167** lercius EFNB laertius L M lertius G ler = tius (ler ex corr.) V.
 - **169** Boeti = (i ex corr.) L Boetes ceteri || quinas decies. A
 - **172** bellatrix delegit R.
 - **173** puppes — plenas AR.

@@ -23,14 +23,14 @@
 - **459** infesta MN.
 - **461** leuarent RYB (L m 2 suprascr.) mouerent Helmest. mouebant ceteri.
 - **463** humi E humo ceteri.
-- **464** aetherias L || dilapsa E (sed corr. m 2) B delaxa B.
+- **464** aetherias L || dilapsa E (sed corr. m 2) B delaxa R.
 - **465** Accipit et omnes Accepitque I || tegit MN condit V (et, simul cum texit, Y).
-- **466** eonides plerique titides MN atrides I egides A || animos BSV (s eras. B) animo MN.
-- **468** sed neque EFMA Nec quoque V || ferro demens A || clemens B.
+- **466** eonides plerique titides N atrides I egides A || animos RSV (s eras. B) animo MN.
+- **468** sed neque EFMA Nec quoque V || ferro demens A || clemens R.
 - **469** letali A.
-- **470** Laesa B.
-- **471** sidereo (siderio Sl — marti omnes.
-- **472** Dardaniumque F M X B I ique in L eras.) curat A.
+- **470** Laesa R.
+- **471** sidereo (siderio S) — marti omnes.
+- **472** Dardaniumque F M N R I (que in L eras.) || curat A.
 - **473** praelia mittit F.
 - **475** horrendum Y.
 

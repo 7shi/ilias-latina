@@ -19,9 +19,9 @@ Book heading: III.
 
 - **(cont.)** Lib. III (omis. MN).
 - **253** Cum EL Tunc A Dum ceteri.
-- **254** Adverso postquam menelaum examine vidit R.
+- **254** Aduerso postquam menelaum examine uidit R.
 - **260** diffugis AI difugis R.
-- **262** vario in certamine ERAI varia in certamina ceteri || virtus S vis est ceteri.
+- **262** uario in certamine ERAI uaria in certamina ceteri || uirtus S uis est ceteri.
 - **263** nil B || armas L antas R armis ceteri.
 
 ### Notes

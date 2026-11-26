@@ -22,7 +22,7 @@
 
 ### Codices
 
-- **497** animosque] animosMX || ad praelia A.
+- **497** animosque] animos MN || ad praelia A.
 - **501** herbas] agros A.
 - **502** iubam R.
 - **503** conscendit AI.
@@ -30,10 +30,10 @@
 - **505** Infestam — turmam MN Infestas — turmas ceteri || perturbat BV turbabat Y.
 - **508-512** desunt in I.
 - **509** huc S || admisso E m 2 dimisso V misso Y || contendere YF contondere B.
-- **510** stricto concurrere BY stricto et concurrere S.
-- **511** Cum parat A Ilinc parat Y Apparat B Et parat F || quantum omnes (quantus L m 2 ex corr.) || mouebat FX B manebat Y monebat cetcri.
+- **510** stricto concurrere RY stricto et concurrere S.
+- **511** Cum parat A Hinc parat Y Apparat B Et parat F || quantum omnes (quantus L m 2 ex corr.) || mouebat FNB manebat Y monebat ceteri.
 - **512** depulit omnes.
-- **515** fudit MX (corr. m 1 E).
+- **515** fudit MN (corr. m 1 E).
 
 ### Notes
 

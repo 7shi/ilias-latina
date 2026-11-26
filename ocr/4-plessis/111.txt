@@ -18,19 +18,19 @@
 |---|---|---|
 | 601 | Talis Priamides similisque Aeacides armis | 601 |
 
-spurium agnovcre Schradcr et Higt.
+spurium agnovere Schrader et Higt.
 
 ### Codices
 
-- **599** Fumiferas (e supra as m2) E Fumigere (g et alt. e ex corr.) L || et crebri Y E ?n2 co = ctaq B concrela M X concretaque ceteri || fulminis ignes YKm2 fulmina et ignes M X A fulgura in ignes V fulgura et ignes E fulguraque ignes L F B fulgureque ignes B.
-- **600** Iactant et A || implentur magno quoque E magno impl. sic F VB magno inpl. tum MX.
-- **602** animo MXS || armisque E teloque ceteri (lelo ex co?t.to2 L).
-- **603** paiescit L patebat E F M X petiuit BV petiit B.
-- **604** diripit VB dirigit ceteri || ensem omnes.
-- **605** omis. LBV, in marg. habent BFE (hic eius vice in textu hunc versum praebet : Cedebat iuueni paulum mauortius heros) || ictu F.
+- **599** Fumiferas (e supra as m2) E Fumigere (g et alt. e ex corr.) L || et crebri Y E m 2 cō = ctaq B concreta M N concretaque ceteri || fulminis ignes Y E m 2 fulmina et ignes M N A fulgura in ignes V fulgura et ignes E fulguraque ignes L F B fulgureque ignes R.
+- **600** Iactant et A || implentur magno quoque E magno impl. sic F V B magno inpl. tum MN.
+- **602** animo MNS || armisque E teloque ceteri (telo ex corr. m 2 L).
+- **603** patescit L patebat E F M N petiuit BV petiit R.
+- **604** diripit VR dirigit ceteri || ensem omnes.
+- **605** omis. LRV, in marg. habent BFE (hic eius vice in textu hunc versum praebet : Cedebat iuueni paulum mauortius heros) || ictu F.
 - **607** delabitur A.
 - **608** Ensis omnes || librat A ledit S.
-- **609** Acrior MX Y (L ita ut or m L 2 ex corr. sit) Arlius A || upugnam B aduersum E in pugnam ceteri.
+- **609** Acrior MNY (L ita ut or m 2 ex corr. sit) Artius A || upugnam B aduersum E in pugnam ceteri.
 
 ### Notes
 

@@ -16,9 +16,9 @@ Book heading: XXIII.
 - **1005** Sepelit A || ad funera omnes || ducit] dura I.
 - **1006** Ter MN || Tum vel Tunc ceteri (Nunc A).
 - **1007** varios] rapidos LS uapido ≡ F uapido V || cineri] queri T inducit AYC inuidet D ducit T.
-- **1008** cunctos] tirsim VMCD cirsim A scirsim T tyrsin E thyrsim LG thyrsum F tirph sim AT celeri S (ex versu praeced. in quo cineri) || cursu omnes (curtu L casu N) || ferocem omnes (ferentem A uolantem vel uolentem corr. in uolocem C).
+- **1008** cunctos] tirsim VMCD cirsim A scirsim T tyrsin E thyrsim LG thyrsum F tirph sim N celeri S (ex versu praeced. in quo cineri) || cursu omnes (curtu L casu N) || ferocem omnes (ferentem A uolantem vel uolentem corr. in uolocem C).
 - **1009** Magnanimus] Merionem omnes, e v. 1013 (≡erion et L) || ludendo MN.
-- **1010** Iaercius G E m 2 lertius V tunc lercius D ilercius ELN illercius (vel — tius) FMC || hastur L astur C acer in ras F.
+- **1010** laercius G E m 2 lertius V tunc lercius D ilercius ELN illercius (vel — tius) FMC || hastur L astur C acer in ras F.
 
 ### Notes
 

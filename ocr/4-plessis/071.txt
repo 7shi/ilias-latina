@@ -21,16 +21,16 @@
 
 ### Codices
 
-- **29** pectora EM tempora ceteri.W 31 Fatidici AFatidicis LFVMIVBTC Vatidicis EG || compellit LNBGSY conpellit M || aras uel aures Eml.
-- **33** Et (acorr., ut Baehrensio videtur) E || cassam T || multos uitam E B uitam multos ceteri
+- **29** pectora EM tempora ceteri. || **31** Fatidici A Fatidicis LFVMNBTC Vatidicis EG || compellit LNBGSY conpellit M || aras uel aures E m 1.
+- **33** Et (a corr., ut Baehrensio videtur) E || cassam T || multos uitam E B uitam multos ceteri
 - **33** 34 inverso ordine leguntur in S.
 - **34** Quid ueniat T.
-- **35** Sic M ]| jam spernor] contemnor S.
-- **37** Sic X C tibi sum gr. G IV || sim] sum IV si M sic C || uindice EFV (B suprascr.) iudice ceteri.
-- **38** At S (aut ex at corr. E) || Si qua ut E L F V si qua == (eras. ut) B si quas (om. ut) M T si quid utNGY quae A || poenas M G A p(o)ena ceteri.
-- **40** dirige omncs
+- **35** Sic M || jam spernor] contemnor S.
+- **37** Sic N C tibi sum gr. G N || sim] sum N si M sic C || uindice EFV (B suprascr.) iudice ceteri.
+- **38** At S (aut ex at corr. E) || Si quã ut E L F V si quã == (eras. ut) B si quas (om. ut) M T si quid ut NGY quae A || poenas M G A p(o)enã ceteri.
+- **40** dirige omnes
 - **41** dolentem A.
-- **42** Fige patrem cur] Pande etiam cur I. |j 4i Dixerat omnes || prece uatis motus N motus prece uatis B A.
+- **42** Fige patrem cur] Pande etiam cur I. || 44 Dixerat omnes || prece uatis motus N motus prece uatis B A.
 
 ### Notes
 

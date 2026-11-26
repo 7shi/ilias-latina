@@ -15,11 +15,11 @@ Book heading: I.
 
 - **Titul.** incipit liber Homeri EF incipit liber omeri L incipit Homerus G de bello troyano homerus N man. rec.
 - **2** que B quo V qui ceteri || ingessit S || uulnera A.
-- **3** animas ex -os corr. EMGS ex -is (ut Baehrensio videtur) L animos FVABC || edidit S misit ad orcos A.
+- **3** animas ex -os corr. EMGS ex -is (ut Baehrensio videtur) L animos FVNBC || edidit S misit ad orcos A.
 - **4** trahendas M traendas F.
 - **5** Illorum omnes.
 - **6** Conficiebat omnes.
-- **7** Volverunt ex quo] Pertulerant ex quo plerique Ex quo pertulerant BSYT Protulerunt ex quo Ermenr. || discordi pectore ETC (V ea corr.) discordia pectora LFGMATBS || turbas] pugnis FV pugnam TA pugnas ceteri turmas Ermenr.
+- **7** Volverunt ex quo] Pertulerant ex quo plerique Ex quo pertulerant BSYT Protulerunt ex quo Ermenr. || discordi pectore ETC (V ea corr.) discordia pectora LFGMNBS || turbas] pugnis FV pugnam TA pugnas ceteri turmas Ermenr.
 - **8** Impiger T.
 
 ### Notes

@@ -18,7 +18,7 @@ Book heading: II.
 
 ### Codices
 
-- **(cont.)** II marg. rubr. E Explicit lib. I Incipit lib. II fere F V M I omis. G M spatium in L D; N initial. rubr. C.
+- **(cont.)** II marg. rubr. E Explicit lib. I Incipit lib. II fere F V N B omis. G M spatium in L D; N initial. rubr. C.
 - **111** toto — celo B V R C celo — toto E toto — mundo I L (in hoc uel celo suprascr. m 2) et ceteri Baehrensiani.
 - **113** Tum plerique Tunc L B.
 - **114** lenissime N B (L n m 2 supra ras.) leuissime ceteri Baehrensiani.

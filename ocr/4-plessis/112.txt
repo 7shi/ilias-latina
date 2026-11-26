@@ -25,17 +25,17 @@
 ### Codices
 
 - **611** ac S u (=ut) B.
-- **612** Ingentis clipe = (o supra ras.) L repulit L R N M N depulit A Y reppulit ceteri.
+- **612** Ingentis clipe = (o supra ras.) L repulit L R B M N depulit A Y reppulit ceteri.
 - **614** et 615 absunt ab I.
 - **615** Integrat atque E Integrat ac Y Integratque (que supra lin. L) ceteri || ad] in E A.
 - **616** Stringebantque E m 2 A Stringebant ceteri || cum fusus S confossus I || undis IY.
 - **617** cursus AI.
 - **618** utrosque omnes.
-- **619** segnius] sanguinis I.
-- **621** es] o I.
+- **619** segnius] sanguinis R.
+- **622** es] o I.
 - **623** Et L || conferre E narrare A || paret L.
 - **624** Exiona AI Hesiona, Esiona ceteri.
-- **625** omis. R || Pro 624, 625, 626 leguntur in R seqq. : || Non ait indignor genus egregium memorare || Qui patre sum telamone satus patria salamina || Lactauit frigii quem filia laomedontis.
+- **625** omis. B || Pro 624, 625, 626 leguntur in R seqq. : || Non ait indignor genus egregium memorare || Qui patre sum telamone satus patria salamina || Lactauit frigii quem filia laomedontis.
 - **626** exionae AI esione, asione fere ceteri || recordat L, et G qui hic iterum incipit recordans ceteri.
 
 ### Notes

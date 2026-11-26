@@ -17,16 +17,16 @@
 
 ### Codices
 
-- **355** cruoris utrimque Y utrumque cruoris ELGMB uirumque cr. F V X A I uixque cr. R hinc illincque cr. Gesta Bereng.
+- **355** cruoris utrimque Y utrumque cruoris ELGMB uirumque cr. F V N A I uixque cr. R hinc illincque cr. Gesta Bereng.
 - **358** mauors in bellum corr. E.
 - **359** ex cunctis MN cunctis ex A cunctisque R || uolat — imber Y (Cf. Aen. XII, 284) uolant — imbres ceteri.
-- **360** omis. L BF V habcnt in mary. E m 1 R rigido] Stygias Y || demissus R dimissus Y demersus M X dimersus E diuisus A || ad E A in M X.
-- **361** omis. B habet in marg. R tlialestiades A (— dis m 2 E) talestiade 5 R talesiades MX cadit sitades (cadit s in ras. m 2) L thales ita des F Y.
+- **360** omis. L B F V habent in marg. E m 1 R || rigido] Stygias Y || demissus R dimissus Y demersus M N dimersus E diuisus A || ad E A in M N.
+- **361** omis. B habet in marg. R thalestiades A (— dis m 2 E) talestiadeˢ R talesiades MN cadit sitades (cadit s in ras. m 2) L thales ita des F Y.
 - **362** premuntur A.
-- **363** amphione EMXB amphibione FV amphy ^= one L.
-- **364** tranfigit Y transfixit ceteri ]| corpora M X || ferro R B.
+- **363** amphione EMNB amphibione FV amphy == one L.
+- **364** tranfigit Y transfixit ceteri ]| corpora M N || ferro R B.
 - **365** cum sanguine mixtam omnes.
-- **366** Ora rigat omncs || tunc FYRA cum S || magnis] maximus E II 3 >7 aduersam E F Y M X A || conatus omnes II pectore E m 2 A (pectore et corpore simul ponit Y).
+- **366** Ora rigat omnes || tunc FVRA cum S || magnis] maximus E || 367 aduersam E F V M N A || conatus omnes || pectore E m 2 A (pectore et corpore simul ponit Y).
 
 ### Notes
 

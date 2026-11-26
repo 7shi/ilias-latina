@@ -18,15 +18,15 @@
 
 ### Codices
 
-- **417** uolucer omnes Baehrensiani (uel cris supra cer m 2 E) || derepta Helmst. decepla FVBRA de = ta (p. in ras ut vid., cerp m 2 supra ras.) L decerpla M IV S discerta [m 2 in decerpta corr.) E.
-- **419** neque E L F V j| fato Y.
-- **420** sua corpora B || plaudit LF pulsat MN.
+- **417** uolucer omnes Baehrensiani (uel cris supra cer m 2 E) || derepta Helmst. decepta FVBRA de = ta (p. in ras ut vid., cerp m 2 supra ras.) L decerpta M N S discerta (m 2 in decerpta corr.) E.
+- **419** neque E L F V || fato Y.
+- **420** sua corpora R || plaudit LF pulsat MN.
 - **423** ni FVBA (m 1 in nisi corr. E).
 - **427** rodius fere omnes || iacte R uastae ceteri.
-- **428** ingentes B || diuerberat Y translixerat E m 2.
+- **428** ingentes B || diuerberat Y transfixerat E m 2.
 - **429** aduersa ex parte A ex aduersa p. R B de aduersa p. S aduersa parte ceteri.
-- **430** Meridione sutum EFVY Menioque R Merione, Myrione ceteri || pro funere FVB pro uulnere A. [| lecto B laetus ceteri (letus S).
-- **431** Et stropio R Et strepio B Istripio A Estrepio ccteri || dimittit plerique dimisit E m 2.
+- **430** Meridione satum EFVY Menioque R Merione, Myrione ceteri || pro funere FVB pro uulnere A. || lecto R laetus ceteri (letus S).
+- **431** Et stropio R Et strepio B Istripio A Estrepio ceteri || dimittit plerique dimisit E m 2.
 
 ### Notes
 

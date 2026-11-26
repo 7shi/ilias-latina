@@ -22,9 +22,9 @@ Book heading: X.
 - **699** Aggreditur E.
 - **700** sublustre L sublustre E sublustris B.
 - **702** Quid uel agunt Y || quantasue habeant E quantasque parant S.
-- **703** Cumque E L || non tuta] notata E F B M X noctata L nocturna E m2 A Y S B nota V secreta G.
+- **703** Cumque E L || non tuta] notata E F B M N noctata L nocturna E m2 A Y S B nota V secreta G.
 - **705** solerter L.
-- **706** Prospiceret M X A Conspiceret Y Aspiceret B (et S qui hunc versum supraponit post 702).
+- **706** Prospiceret M N A Conspiceret Y Aspiceret B (et S qui hunc versum supraponit post 702).
 
 ### Notes
 

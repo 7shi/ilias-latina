@@ -417,7 +417,7 @@ Jam autem si quaerimus quanam ratione Tullius Homerica verba interpretatus sit, 
 
 1. Quod Gellius notavit, Noct. att., XV, 6.
 
-2. De divin., II, 63 sq. (Iliad. II, 229-230); — Tuscul., III, 63 (Iliad. VI, 201 sqq.); — De gloria, II (Iliad. VII, 89-91); De divin., II, 82 (Iliad. IX, 236); — De divin., I, 52 (Iliad. IX, 363); — Tuscul., III, 18 (Iliad. IX, 646 sq.); — Tuscul., III, 65 (Iliad. XIX, 226 sq.).
+2. De divin., II, 63 sq. (Iliad. II, 229-230); — Tuscul., III, 63 (Iliad. VI, 201 sqq.): — De gloria, II (Iliad. VII, 89-91); De divin., II, 82 (Iliad. IX, 236); — De divin., I, 52 (Iliad. IX, 363); — Tuscul., III, 18 (Iliad. IX, 646 sq.); — Tuscul., III, 65 (Iliad. XIX, 226 sq.).
 
 3. De fin., V, 49 (Odyss., XII, 184-191).
 
@@ -718,11 +718,11 @@ Tum vero, cum magistri, e Magna Graecia orti, studia Homerica Romam primis rei p
 
 PDF page 52.
 
-bit : at sine dubio, simul cum textu graeco, magister, ut sententiarum seriem verborumque acumen pueros edoceret, latina translatione uti solebat. Andronici Odyssea, quam satis veri simile est discipulorum ergo conditam esse, saepius eligebatur; sed etiam poterat magister aliquis, aliena rejecta interpretatione, ad novam et suam aggredi; poterat fabulas Homericas quo firmius eas memoria tenerent discipuli, libello latine conscripto totas breviter complecti et, quasi in tabella coactas, ante eorum oculos proponere. Ex ipso Epitomae nostrae habitu perspicuum est hanc grammatico nostro fuisse causam hexametris latinis Iliadem convertendi. Nam, cum Livianus liber in ludis paulo post Horatium videatur exolevisse, pro carmine jam veterrimo aetatemque male ferente alia ad explanandam Odysseam subministranda erant pueris auxilia; eo fere tempore, Epitoma nostra edita est locumque diu, opinor, in scholis obtinuit, fortasse donec, aequabilius dispositae, sed cum breviores tum multo etiam frigidiores, Ausonii Periochae auctoritate praevaluerunt.
+bit : at sine dubio, simul cum textu graeco, magister, ut sententiarum seriem verborumque acumen pueros edoceret, latina translatione uti solebat. Andronici Odyssea{{,}} quam satis veri simile est discipulorum ergo conditam esse, saepius eligebatur; sed etiam poterat magister aliquis, aliena rejecta interpretatione, ad novam et suam aggredi; poterat fabulas Homericas quo firmius eas memoria tenerent discipuli, libello latine conscripto totas breviter complecti et, quasi in tabella coactas, ante eorum oculos proponere. Ex ipso Epitomae nostrae habitu perspicuum est hanc grammatico nostro fuisse causam hexametris latinis Iliadem convertendi. Nam, cum Livianus liber in ludis paulo post Horatium videatur exolevisse, pro carmine jam veterrimo aetatemque male ferente alia ad explanandam Odysseam subministranda erant pueris auxilia; eo fere tempore, Epitoma nostra edita est locumque diu, opinor, in scholis obtinuit, fortasse donec, aequabilius dispositae, sed cum breviores tum multo etiam frigidiores, Ausonii Periochae auctoritate praevaluerunt.
 
 Habemus igitur utile viri modesti opus in quo et orationis et rei metricae sinceritas laudanda est. Sic Homericae Iliadis summae res puerorum mentibus penitus inhaerescebant, sic opusculum pure loquendi praebebat exempla quae judicium instituerent, augerent urbanitatem, memoriam sine ullo detrimento confirmarent.
 
-Id quod facere instituerat, Italicus haud ita male perfecit. Quid amplius postulemus? Cum aliis officiis plus operae ac studii quam carminibus expoliendis impendere ille solitus sit, non est mirandum si carmen scriptorem minus peritum arguit. Ne igitur poetam tenuis ingenii alto supercilio vituperes : at potius homini magni laboris, magistro diligentissimo qui de discipulorum commodis consuluit, non suae ipsius gloriae aut utilitati inservivit, debita praemia persolve : excultam loquendi consuetudinem secutus est,
+Id quod facere instituerat, Italicus haud ita male perfecit. Quid amplius postulemus? Cum aliis officiis plus operae ac studii quam carminibus expoliendis impendere ille solitus sit, non est mirandum si carmen scriptorem minus peritum arguit. Ne igitur poetam tenuis ingenii alto supercilio vituperes : at potius homini magni laboris, magistro diligentissimo qui de discipulorum commodis consuluit{{,}} non suae ipsius gloriae aut utilitati inservivit, debita praemia persolve : excultam loquendi consuetudinem secutus est,
 
 ## p. XXXIX
 
@@ -750,7 +750,7 @@ Inter omnes, quot quot innotuerunt, libros manu scriptos quibus carmen nostrum t
 
 E, Erfurtanus, Amplon. nr 20, quem descriptum esse Lucianus Mueller saeculo tertio vel duodecimo, Aem. Baehrens duodecimo arbitratur; membranaceus, cum paginis, passim insertis, chartaceis ubi inania scripta esse a Luciano Mueller accipimus; titulo incipit liber homeri ornatus ; correctus ita ut, Baehrensio auctore, manus agnoscendae sint duae : prior, fortasse ipsius librarii, eadem profecto aetate, multa collato exemplari quodam bono restituit; altera saeculi fere quarti decimi, seu emendationes experta est irritas, seu quid e corruptissimis fontibus hausit, textum foede turbavit : unde m 1 et m 2 accuratius discernas necesse est.
 
-L, Leidensis, Voss. L. 0., 89, saeculo duodecimo exaratus, cujus varietatem, ut videtur, Theod. van Kooten, modo Leidensis secundi nomine, modo Arntzeniani, bis a se poni, quamvis monuisset Burmannus Secundus, non animadvertit; Epitomam nostram, post Catonis disticha Avianumque, titulo
+L, Leidensis, Voss. L. O., 89, saeculo duodecimo exaratus, cujus varietatem, ut videtur, Theod. van Kooten, modo Leidensis secundi nomine, modo Arntzeniani, bis a se poni, quamvis monuisset Burmannus Secundus, non animadvertit; Epitomam nostram, post Catonis disticha Avianumque, titulo
 
 ## p. XLII
 

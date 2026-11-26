@@ -19,14 +19,14 @@
 
 ### Codices
 
-- **402** instructos FMiV constructos (ex m 2 supra con) L.
-- **403** ferit R furit ceteri || danitis plerique (doanus E m 2 add.) danit = = IV erasum in L tonantis A doantis B cloantis R S.
+- **402** instructos FMN constructos (ex m 2 supra con) L.
+- **403** ferit R furit ceteri || danitis plerique (doanus E m 2 add.) danit = = N erasum in L tonantis A doantis B cloantis R S.
 - **404** Aduersos F Abuersos R || in agni nates R.
 - **405** Praegeumque R Pregneumque F Pringeumque S Egeumque M Pregeum E B Praege = um L Pr (a)egneum A V || Phegeus] praepes Y pr (a)eceps ceteri.
 - **406** graui E (et erasa supra i virgula s indicanti L) grauis ceteri.
 - **407** Vitatoque R Vibratumque E m 2.
-- **409** Transadiit EFV Transegit M Transaegit IV.
-- **410** Inminet LR = minet (Im m 2 supra ras.) E Imminet F V || prodiit E || scapulis] humeris A scapulas — fossas R scapulis — fossos E corr. m 2. || 4H corpore MN.
+- **409** Transadiit EFV Transegit M Transaegit N.
+- **410** Inminet LR = minet (Im m 2 supra ras.) E Imminet F V || prodiit E || scapulis] humeris A scapulas — fossas R scapulis — fossos E corr. m 2. || 411 corpore MN.
 - **412** deest in S.
 - **414** uictor F.
 - **415** fortis Y.

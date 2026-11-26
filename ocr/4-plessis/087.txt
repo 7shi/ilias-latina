@@ -23,13 +23,13 @@
 ### Codices
 
 - **265** geramus A I.
-- **266** fundemus R, Baehrcnsiani.
+- **266** fundemus R, Baehrensiani.
 - **267** concurret B A.
 - **269** juncto] uinctos R.
-- **270** Aduersi F || Post v. 270 Quis uestrum melius sit tanta coniuge dignus marg. ascript. LXet alia manu e vet. cod.R Vestram nunc elenam sumatquis rectius ipsam E m 2.
+- **270** Aduersi F || Post v. 270 Quis uestrum melius sit tanta coniuge dignus marg. ascript. L A et alia manu e vet. cod. R Vestram nunc elenam sumat quis rectius ipsam E m 2.
 - **274** Paruaque omnes (Par== uaque B).
 - **276** cum] in S.
-- **279** coniungunt S || hoc LY || descendit LFVY discedit Mi\B descendit in discedit m 1 corr. E.
+- **279** coniungunt S || hoc LY || descendit LFVY discedit MNB descendit in discedit m 1 corr. E.
 - **281** ab] in A.
 
 ### Notes

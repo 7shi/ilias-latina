@@ -11,12 +11,12 @@
 ### Codices
 
 - **643** etiam] de Y || idaeum castris A cedere MN.
-- **644** is R his, hic ceteri || regressus R (sed manu recentiore marg. ascr. « in alt. vet. cod. reuersus ») || Hoc in versu desinit R.
+- **644** is B his, hic ceteri || regressus R (sed manu recentiore marg. ascr. « in alt. vet. cod. reuersus ») || Hoc in versu desinit R.
 - **645** Troica MN Troi(a)e ceteri || se duro A || reddit] narrat S et in E m 1 suprascr.
-- **646** confusa E confusi ceteri (i in L ex corr. m 1 et E m 1).
+- **646** confusa E confusi ceteri (i in L ex corr. m 2) et E m 2.
 - **647** Ingentem — pyram A.
 - **648** tradebant A I tradiderant ceteri.
-- **649** Dum E Tunc L Et M IV [| fossasj uires F VBGAS II robora E II firmant G.
+- **649** Dum E Tunc L Et M N || fossas] uires F VBGAS || robora E || firmant G.
 
 ### Notes
 

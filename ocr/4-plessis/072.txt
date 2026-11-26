@@ -24,11 +24,11 @@
 ### Codices
 
 - **47** arbor] aer omnes (acer, ut videtetur Baehrensio, L).
-- **48** Degeral F || agri T || nonae sidera noclis S.
-- **50** Tum E L F V i\ C Tunc BG Dum M. || 5d casus G V A.
-- **52** tum IV V Y C.
+- **48** Degerat F || agri T || nonae sidera noctis S.
+- **50** Tum E L F V N C Tunc BG Dum M. || 51 casus G V A.
+- **52** tum N V Y C.
 - **53** causas BG || laborum L.
-- **57** salutis] petitos A. || 89 primum dictis A dictis primo Y || amoris T acerbis A. || (50 tum F V M IV A T et S tunc ccteri. || 03 inui = tos si Baehr. cred., inuictus m 1 si Koot. L inuittos F in uiros C inuitus I) inuitos ceteri. || G5 super] simul A || quain] cum, sequitur ad decem litteras scHbendas spatium reliclum D || Ulixes] achilles A. II W ad oras T ad horas G.
+- **57** salutis] petitos A. || 59 primum dictis A dictis primo Y || amoris T acerbis A. || 60 tum F V M N A T et S tunc ceteri. || 63 inui = tos si Baehr. cred., inuictus m 1 si Koot. L inuittos F in uiros C inuitus D inuitos ceteri. || 65 super] simul A || quam] cum, sequitur ad decem litteras scribendas spatium relictum D || Ulixes] achilles A. || 66 ad oras T ad horas G.
 
 ### Notes
 

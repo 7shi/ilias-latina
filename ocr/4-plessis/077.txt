@@ -21,15 +21,15 @@
 
 ### Codices
 
-- **125** iussa omnes \\ delapsus M.
+- **125** iussa omnes || delapsus M.
 - **126** se emerserit MR Y emergerit T emerserit ceteri.
 - **128** armato S.
-- **131** uisis EMIV iussis ceteri Baehrensiani.
-- **135** cuiaudas (s in ras. »/2) L collaudansRS T|| grales LFT gratesque ceteri.
-- **136** llic tunc FVJV Naec cum IS hinc tunc T ]| nec E m 2 suprascr. I X (G si Koot. ered.)
-- **137** linguaue G lingua = = (nec m 2 supra lin. praefixit.) E nec lingua FVMJi ^= lingua (que m 2 add.) L || lingua nec pronior I || (versus deest in B) || ultra] ullus I alter ceteri.
-- **138** patriasquc omis. que LFVB.
-- **140** eburno (uel neo m 1 suprascr.) L. II 111 Tunc E Tum eeteri (G?).
+- **131** uisis EMN iussis ceteri Baehrensiani.
+- **135** cōlaudās (s in ras. m 2) L collaudans R S T || grates LFT gratesque ceteri.
+- **136** Hic tunc FVN Haec cum IS hinc tunc T || nec E m 2 suprascr. I V (G si Koot. cred.)
+- **137** linguaue G lingua = = (nec m 2 supra lin. praefixit.) E nec lingua FVMN == lingua (que m 2 add.) L || lingua nec pronior I || (versus deest in B) || ultra] ullus I alter ceteri.
+- **138** patriasque omis. que LFVB.
+- **140** eburno (uel neo m 1 suprascr.) L. || 141 Tunc E Tum ceteri (G?).
 
 ### Notes
 

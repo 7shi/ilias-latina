@@ -16,7 +16,7 @@ Book heading: XIII.
 - **773** Pugnant ignes L.
 - **774** Idomenei dextra FVG Y Idonei dextra M Dumenei dextra A Dextra idomenei ceteri (idum., idom., ydom.).
 - **777** omis. L || ret(h)eus fere omnes tideus A || hastis A ira S.
-- **778** Amphimacumque obtruncat MN Amphimac(h)rum obtruncat FVG Truncat et amfigrachum B || procumbit BG incumbit S.
+- **775** Amphimacumque obtruncat EMN Amphimac(h)rum obtruncat FVG Truncat et amfigrachum B || procumbit BG incumbit S.
 
 ### Notes
 

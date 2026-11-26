@@ -17,13 +17,13 @@
 
 ### Codices
 
-- **143** punneindi B.
+- **143** punneindi R.
 - **144** sollerti MB solerti A sollerti ue G sollertis ceteri.
-- **145** Contemptam B.
-- **149** inualido GMN ualido ceteri || pectore BV (« quid melius sit difficile est affirmare » Wernsd.).
-- **151** Tunc LFMNBC || inde FVC (et G si Baehrensio cred.; in eodem libro Wernsd. legebat : Infit deinde [et in Y Tum sic inde]) || moneo omnes (moneo = L moneor F moneoque S) || remouete Y remoneboque plerique (que m 1 supra lin. EL) remonebor F reminiscor M recordor S constanter A || Pelasgi] achiui omnes.
-- **152** quem calcas MN V (versum omis. M).
-- **153** cideret MN.
+- **145** Contemptam R.
+- **149** inualido GN ualido ceteri || pectore BV (« quid melius sit difficile est affirmare » Wernsd.).
+- **151** Tunc LFNBC || inde FVC (et G si Baehrensio cred.; in eodem libro Wernsd. legebat : Infit deinde (et in Y Tum sic inde)) || moneo omnes (moneo = L moneor F moneoque S) || remouete Y remoneboque plerique (que m 1 supra lin. EL) remonebor F reminiscor M recordor S constanter A || Pelasgi] achiui omnes.
+- **152** quem calcas N V (versum omis. M).
+- **153** cideret N.
 - **154** consensere EA.
 - **155** concilium EG consilium ceteri Baehrensiani, A.
 

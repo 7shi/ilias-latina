@@ -22,19 +22,19 @@
 |---|---|---|
 | 69 | Et prope consumptae vires redduntur Achivis | 69 |
 
-legitur in D el, man. rec. in marg. addit., in G; deest tn ceteris; Baehrens jure ejecit.
+legitur in D el, man. rec. in marg. addit., in G; deest in ceteris; Baehrens jure ejecit.
 
 ### Codices
 
-- **(cont.)** 07 classes Danaum VBCD || retorquet T.
+- **(cont.)** **67** classes Danaum VBCD || retorquet T.
 - **68** Phoebi] diui T.
-- **70** >'ec R S || atridi F G M R D j exiit ignis T.
-- **71** admissos R decomptus vel decoptus LF VM X (de?plus Ci detetus (te ex corr.) B || luget] plangit T. || 7o et ni] quod ni G rj' ni T et nisi D. II 70 militiae] leticie T.
-- **77** se ^ se G se ense L B S se hense V ense X (si deffendere si ense C).
+- **70** Nec R S || atridi F G M R D || exiit ignis T.
+- **71** admissos R decomptus vel decōptus LF VM N (deꝯptus C) detētus (tē ex corr.) B || luget] plangit T. || 75 et ni] quod ni G q' ni T et nisi D. || 76 militiae] leticie T.
+- **77** se = se G se ense L B S se hense V ense N (si deffendere si ense C).
 - **79** flammam A.
 - **80** Mentibus L F V S Y || contenta L contempta S contemptus I T concepta R.
 - **81** Euocat R conuocat Y.
-- **82** fj se pl' p eus p'ccm paciat F ultum R iNe se plus Thetis contra patiatur inultum ccteri (inultam S) (cotra, co ex con. B z^= tra X.)
+- **82** N̄ se pl' p eũs p'ccm paciat ī ultum R Ne se plus Thetis contra patiatur inultum ceteri (inultam S) (cōtra, cō ex corr. B == tra N.)
 
 ### Notes
 

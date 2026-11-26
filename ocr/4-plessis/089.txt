@@ -22,19 +22,19 @@
 ### Codices
 
 - **299** ualidisque A.
-- **300** Atque plerique || captabant Y rimabant MX.
+- **300** Atque plerique || captabant Y rimabant MN.
 - **301** Tum E.
 - **303** que omis. omnes.
 - **304** percussit L F V.
-- **305** Disiluit M IV desiluit B (et ita m 1 ex Diss. corr. E) dissoluit A.
+- **305** Disiluit M N desiluit B (et ita m 1 ex Diss. corr. E) dissoluit A.
 - **306** Tum in Tunc corr. m 2 E.
 - **307** rapta Y.
-- **308** sociosque nisi traeret B sociosque nit eret B s. traheret nisi tum Y s. tra (h) eretque nisi ceteri.
-- **309** uirum ex uiri L uenus A B.
-- **310** laxatis rupisset I rupisset laxatis ccteri.
+- **308** sociosque nisi traeret B sociosque nit eret R s. traheret nisi tum Y s. tra (h) eretque nisi ceteri.
+- **309** uirum ex uiri L uenus A R.
+- **310** laxatis rupisset I rupisset laxatis ceteri.
 - **313** rursusque YI rursumque ceteri.
-- **315** arripit BVRS eripuit MIV.
-- **316** Ac B V Ad F Et ceteri || cultos (simid cum tectos, comtos) Y custos F V cunctos I cinctos S tutos (lectos m 2) E tectos supra ras. B = = = tos (cinc m 2 suprascr.) L comptos M X factos A.
+- **315** arripit BVRS eripuit MN.
+- **316** Ac R V Ad F Et ceteri || cultos (simul cum tectos, comtos) Y custos F V cunctos I cinctos S tutos (lectos m 2) E tectos supra ras. B = = = tos (cinc m 2 suprascr.) L comptos M N factos A.
 
 ### Notes
 
