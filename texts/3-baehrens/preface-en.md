@@ -42,7 +42,7 @@ PDF page 10.
 
 17–29, headed *Incipit Homerus* (vv. 182–625 are missing).  I collated it myself.
 
-L, Leiden, Vossianus L. Q. 89, of the twelfth century, which gives the *Disticha Catonis* on fol. 1–10, Avianus on fol. 10–28, our epitome on fol. 29–57 (*Incipit liber omeri*), and finally at the end the *Liber paradisi*.  A correcting hand (m. 2), not seldom very hard to distinguish from the first, changed not a little by erasing and emending.  After Kooten, L. Mueller gave a collation of it in Fleckeisen's *Jahrbücher* of 1862, p. 729 ff.; while composing the critical apparatus I myself had this most precious book before my eyes.
+L, Leiden, Vossianus L. O. 89, of the twelfth century, which gives the *Disticha Catonis* on fol. 1–10, Avianus on fol. 10–28, our epitome on fol. 29–57 (*Incipit liber omeri*), and finally at the end the *Liber paradisi*.  A correcting hand (m. 2), not seldom very hard to distinguish from the first, changed not a little by erasing and emending.  After Kooten, L. Mueller gave a collation of it in Fleckeisen's *Jahrbücher* of 1862, p. 729 ff.; while composing the critical apparatus I myself had this most precious book before my eyes.
 
 M, Munich 19463, of the twelfth century, fol. 13–35 (it lacks a title in an ancient hand).
 

@@ -597,7 +597,7 @@ PDF page 545.
 ### 注釈
 
 - **(cont.)** （前頁からの続き）[-ど大 / -tus fuit] きいものであったが、それでもなお余計なものとなろう。なぜなら214行の *totidem*（同数の）はそれ自体で前行の *bis vicenas*（40の）を指しているからであり、189行から繰り返された *Instructas puppes*（艤装された船々）という言葉が挿入者の手を暴露しているからである。なお G. 2 はここで *quas rexit Doricus Ajax* と記し、ライプツィヒ版は *Eolus Ajax*、A. は *duxit Eolius* とする。
-- **216 (LL 217)** *At septem Paeante satus*（だがポイアースの子は7隻で）。ボンダムは『異読考』146 頁でこのように読むべきであると論じた。すなわちピロクテテスのことであり、ホメロス『イリアス』II, 719 は彼が7隻の船を指揮したと記している。そしてこの名前において諸本は大いに揺れている。バーゼル版は *Vetonte satus*。G. 2 は *Et septem Pheronte satus*。ライプツィヒ版は *Ac septem Blutone satus*。アナベルク本は *Plutone satus*。
+- **216 (LL 217)** *At septem Poeante satus*（だがポイアースの子は7隻で）。ボンダムは『異読考』146 頁でこのように読むべきであると論じた。すなわちピロクテテスのことであり、ホメロス『イリアス』II, 719 は彼が7隻の船を指揮したと記している。そしてこの名前において諸本は大いに揺れている。バーゼル版は *Vetonte satus*。G. 2 は *Et septem Pheronte satus*。ライプツィヒ版は *Ac septem Blutone satus*。アナベルク本は *Plutone satus*。
 - **217 (LL 218)** G. 2 は *Polidarius atque Mathaon*。A. は *Polidonius atque Methaon*。――両者とも医者であり、ともにアエスクラピウスの子であった。そしてマカオンは Virg. Aen. II, 263 にも言及されている。パリ編者。
 - **218 (LL 219)** *Altaque ter denis*（そして深き海を30隻の）。上の193行と同じ行である。われらの詩人は、自身が編纂の拠り所としているホメロス自身の例に倣って、同じ事柄について同一または類似の行を作ることを好む。
 - **220 (LL 221)** *Quam mille ducentae*（1200隻より）、すなわち1186隻の船［1200隻より2×7＝14隻少ない］。ホメロス自身の数である。バルトが前掲書で指摘しているように、ディクテュスはトロイアに来航した船の数を1117隻、ダレースは1148隻としている。アンヌ・ダシエはディクテュスからギリシア軍の船を1153隻、ダレースから1140隻と数えており、エウリーピデース『オレステース』の古註者は1155隻、ケドレーノスは1148隻、ツゥキュディデースおよびクリュソストモスは1200隻と数えていると述べている。
@@ -1582,7 +1582,7 @@ PDF page 578.
 - **605 (LL 603)** H. は誤って *Quaque petiti*。
 - **608 (LL 606)** ここでは刊本およびアナベルク版（A.）の *submittit, et umbone repellit* よりも、写本 H の読異に従うことを選んだ。この行の後に、G. 2 ではもう一つの不条理な行が紛れ込んでいる: *Cedebat juveni paullum Mavortius heros*（マールスの英雄は若き戦士に少し道を譲った）。これは先行する *tergaque submisit* という文句の不調法な解釈以外の何物でもないことを如実に示している。
 - **609 (LL 607)** H. は *Perlabitur oras* と書いており、刊本が持つ *dilabitur* よりも正統であると考える。
-- **611 (LL 609)** H. は *Acrius in pugnam*；G. 2 は *Actior in pugnam*；A. は *Acrius in pugna*。これらからすると、おそらく « Acrius impugnans, rursus consurgit in hostem »（より激しく攻め立てつつ、再び敵へと立ち向かう）と書くべきであろう。
+- **611 (LL 609)** H. は *Acrius in pugnam*；G. 2 は *Acrior in pugnam*；A. は *Acrius in pugna*。これらからすると、おそらく « Acrius impugnans, rursus consurgit in hostem »（より激しく攻め立てつつ、再び敵へと立ち向かう）と書くべきであろう。
 - **614 (LL 612)** 写本 H は誤って *Ingentis clypei*；G. 2 は *depulit ictum*；流布本は *reppulit*。*Clypeo septemplice*（七重の盾で）はオウィディウスに倣ったものであり、彼は Met. XIII, 2 で « clypei dominus septemplicis Ajax »（七重の盾の主アイアス）といい、また同書 346 行で « frustra Telamone creatus Gestasset laeva taurorum tergora septem »（テラモンの子は無駄に左手に七重の牛革を帯びていたことになろう）と述べている。ウェルギリウスは Aen. XII, 925 でトゥルヌスについてこう述べている: « orasque recludit Loricae, et clypei extremos septemplicis orbes »（胸甲の縁を切り開き、七重の盾の最外周の輪を貫く）。
 - **616 (LL 614)** G. 2 およびアナベルク版（Annab.）は *Quem levat exceptum*。流布本は *exemptum*。
 - **617 (LL 615)** ヴォルフェンビュッテル第2写本（G. 2）は *Integrat ac animum*。

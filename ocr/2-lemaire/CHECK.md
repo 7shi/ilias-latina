@@ -168,7 +168,7 @@ recorded with the corrected form in `{{...}}`.
 | 619 | 609 | ilias | 2026-11-26 |  |
 | 620 | 610 | ilias | 2026-11-26 |  |
 | 621 | 611 | excursus | 2026-11-26 |  |
-| 622 | 612 | excursus | 2026-11-26 |  |
+| 622 | 612 | excursus | 2026-11-26 | 1 misprint ({{IX}} for printed X, Il. IX, 165) |
 | 623 | 613 | excursus | 2026-11-26 | misprint mark lib. {{II}} (printed I; bbef34c had silently corrected) |
 | 624 | 614 | excursus | 2026-11-26 |  |
 | 625 | 615 | excursus | 2026-11-26 | 3 fixes (Rooy Spicil., lymphis, liquidae) |

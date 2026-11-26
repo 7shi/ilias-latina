@@ -49,11 +49,11 @@ Book heading: I.
 
 - **Titul.** incipit liber Homeri EF incipit liber omeri L incipit Homerus G de bello troyano homerus N later hand.
 - **2** que B quo V qui the others || ingessit S || uulnera A.
-- **3** animas from -os corr. EMGS from -is (as it seems to Baehrens) L animos FVABC || edidit S misit ad orcos A.
+- **3** animas from -os corr. EMGS from -is (as it seems to Baehrens) L animos FVNBC || edidit S misit ad orcos A.
 - **4** trahendas M traendas F.
 - **5** Illorum all.
 - **6** Conficiebat all.
-- **7** Volverunt ex quo] Pertulerant ex quo most Ex quo pertulerant BSYT Protulerunt ex quo Ermenr. || discordi pectore ETC (V from corr.) discordia pectora LFGMATBS || turbas] pugnis FV pugnam TA pugnas the others turmas Ermenr.
+- **7** Volverunt ex quo] Pertulerant ex quo most Ex quo pertulerant BSYT Protulerunt ex quo Ermenr. || discordi pectore ETC (V from corr.) discordia pectora LFGMNBS || turbas] pugnis FV pugnam TA pugnas the others turmas Ermenr.
 - **8** Impiger T.
 
 ### Notes
@@ -144,7 +144,7 @@ PDF page 71.
 - **34** Quid ueniat T.
 - **35** Sic M || jam spernor] contemnor S.
 - **37** Sic NC tibi sum gr. GN || sim] sum N si M sic C || uindice EFV (B superscript) iudice the others.
-- **38** At S (aut from at corr. E) || Si qua ut ELFV si qua ≡ ≡ (ut erased) B si quas (ut omitted) MT si quid ut NGY quae A || poenas MGA p(o)ena the others.
+- **38** At S (aut from at corr. E) || Si quã ut ELFV si quã ≡ ≡ (ut erased) B si quas (ut omitted) MT si quid ut NGY quae A || poenas MGA p(o)enã the others.
 - **40** dirige all.
 - **41** dolentem A.
 - **42** Fige patrem cur] Pande etiam cur I. || **44** Dixerat all || prece uatis motus N motus prece uatis BA.
@@ -239,7 +239,7 @@ is read in D and, added by a later hand in the margin, in G; is missing in the o
 - **79** flammam A.
 - **80** Mentibus LFVSY || contenta L contempta S contemptus IT concepta R.
 - **81** Euocat R conuocat Y.
-- **82** F ultum R Ne se plus Thetis contra patiatur inultum the others (inultam S) (contra, co from con. B contra N).
+- **82** N̄ se pl' p eũs p'ccm paciat ī ultum R Ne se plus Thetis contra patiatur inultum the others (inultam S) (cōtra, cō from corr. B ≡ tra N).
 
 ### Notes
 
@@ -274,8 +274,8 @@ PDF page 74.
 ### Codices
 
 - **83** praece nati T.
-- **84** iuxta petit et monet armis E arina D praeteruolat inde per auras E m. 2, and so in the text the others (praeceps uolat V aureas C) who omit v. 85.
-- **85** Abstineat dextre congressu inde per auras E Abstinet hac dextra gressus indeque per auras D the verse omitted by the others.
+- **84** iuxta petit et monet armis E arma D praeteruolat inde per auras E m. 2, and so in the text the others (praeceps uolat V aureas C) who omit v. 85.
+- **85** Abstineat dextre congressū inde per auras E Abstinet hac dextra gressus indeque per auras D the verse omitted by the others.
 - **86** Et micat D.
 - **87** sparsos — capillos EL m. 1 MS effusa E m. 1 FAY efusa M defusa D.
 - **88** uenio L m. 2 RD uenit (t later hand) M ueni ≡ B ueni the others.
@@ -433,13 +433,13 @@ PDF page 78.
 
 ### Codices
 
-- **143** punneindi B.
+- **143** punneindi R.
 - **144** sollerti MB solerti A sollerti ue G sollertis the others.
-- **145** Contemptam B.
-- **149** inualido GMN ualido the others || pectore BV ("what may be better is difficult to affirm" Wernsdorf).
-- **151** Tunc LFMNBC || inde FVC (and G if Baehrens is believed; in the same book Wernsdorf read: Infit deinde [and in Y Tum sic inde]) || moneo all (moneo ≡ L moneor F moneoque S) || remouete Y remoneboque most (que m. 1 above line EL) remonebor F reminiscor M recordor S constanter A || Pelasgi] achiui all.
+- **145** Contemptam R.
+- **149** inualido GN ualido the others || pectore BV ("what may be better is difficult to affirm" Wernsdorf).
+- **151** Tunc LFNBC || inde FVC (and G if Baehrens is believed; in the same book Wernsdorf read: Infit deinde [and in Y Tum sic inde]) || moneo all (moneo ≡ L moneor F moneoque S) || remouete Y remoneboque most (que m. 1 above line EL) remonebor F reminiscor M recordor S constanter A || Pelasgi] achiui all.
 - **152** quem calcas MNV (verse omitted in M).
-- **153** cideret MN.
+- **153** cideret N.
 - **154** consensere EA.
 - **155** concilium EG consilium the other Baehrensian MSS, A.
 
@@ -525,7 +525,7 @@ PDF page 80.
 - **180** saeui et R.
 - **181** Longaque terdenis most Grandia terdenis E Altaque tridenis I || sulcarunt I pulsarunt the others || vv. 182-625 are missing in G.
 - **183** o ≡ ratas (ner above erasure) B honeratas NV armatas A (armatas, ornatas, oneratas together exhibits Y, if Wernsdorf is believed)
-- **184** Euripilus LN Surripilus fert the others duces E m. 2 BNBSY decens (ens from corr.) L decus FM decons V cileus A simul E.
+- **184** Euripilus LN Surripilus fere the others duces E m. 2 BNBSY decens (ens from corr.) L decus FM decons V cileus A simul E.
 - **185** fluctus EY fructus M pontum FVNB (L over erasure m. 2).
 - **186** Bisque E (in L que superscript m. 1) Ilii M Ili FVR In B.
 - **187** iamenus superscript m. 1 L telamus R talamonius N talamon B.
@@ -571,7 +571,7 @@ Wernsdorf considers that verse 198 should be rejected.
 - **197** Eumelus L m. 1 Eumenelus the others (Et Menelaus R) || prouectus all Baehrensian MSS.
 - **198** salaminius] telamonius A (E superscript m. 2 salimius) thelamonius FY.
 - **199** At Prothous] Astropus (— phus) all || magno all || testoride N (E m. 2 superscript) thestorede V.
-- **200** longis] magnis all (from the preceding verse: Magnes) || Euboea ae R Euboea ac EFM Euboea et M Euboee (e ult. from corr.) a ≡ L Eubous ac V.
+- **200** longis] magnis all (from the preceding verse: Magnes) || Euboea ae B Euboea ac EFM Euboea et M Euboee (e ult. from corr.) a ≡ L Eubous ac V.
 - **201** animoque A animis ≡ (above erasure qui que m. 2) E ani ≡ ≡ (mis above erasure; omitted que) L.
 
 ### Notes
@@ -609,7 +609,7 @@ PDF page 82.
 
 ### Codices
 
-- **206** Gunei] fine (superscript os) M phines A phineus EFVGY pheneus R lineus LBC fimeus N.
+- **206** Gunei] fine (superscript os) M phines A phineus EFVGY pheneus R fineus LBC fimeus N.
 - **207** Ire all.
 - **208** cretensis A.
 - **210** menetes E menites A moenetes L menetis V monetis the others.
@@ -663,7 +663,7 @@ Mueller saw that it is spurious.
 ### Codices
 
 - **222** citam — classem EL cito — cl. M citi — cl. V scitae — cl. A cite — cl. the others (Iamque illa appulerat classis camposque tenebat I.)
-- **223** Tum MY Cum (G from corr. in V.)
+- **223** Tum MY Cum (C from corr. in V.)
 - **225** petit Y
 - **226** totam iam I.
 - **231** Ornarat I.
@@ -704,8 +704,8 @@ Learned men have attempted to emend 245, which was most foully corrupted by the 
 - **241** Ibat et LB Ibant et E Ibat F Ibant VMNA || nactesque E nactisque L natusque MB naucius, nacius the others.
 - **242** rhodius A rodius the others || epistrophus B epistrofus (f from corr.) L epistropeius E epistropus the others.
 - **243** Euphymus E Eufimus L Ephimus B Euphimus the others || pyragmes E pyragmon A piragmes the others.
-- **244** mnesteus E mesteus F (as it seems L m. 1) menesteus NB nestes M nesteus the others || antiphus EBA antipus the others.
-- **245** Ipodomus B Ippodeus FVC (e above line m. 1 L) Ipodeus MN Ypodeus R Ipodus A Ipodos (corrected to — domus m. 2) E Ipotens M Yipodus T Et potus D || achamas D athamas, atamas the others || uenere (before Acamas) most ue ≡ ≡ (nere m. 1 above erasure) L uere B uectique A uete V (et omitted by all) || athamasque ferox C (uenere or anything similar neither C nor D have) || pierius CA (both i from corr. L) piereus FNVD pigereus E (i above second e m. 2 M) pereuis R peicorus T || enci D una the others.
+- **244** mnesteus E mesteus F (as it seems L m. 1) menesteus N R nestes M nesteus the others || antiphus EBA antipus the others.
+- **245** Ipodomus B Ippodeus FVC (e above line m. 1 L) Ipodeus MN Ypodeus R Ipodus A Ipodos (corrected to — domus m. 2) E Ipotens M Yipodus T Et potus D || achamas D athamas, atamas the others || uenere (before Acamas) most ue ≡ ≡ (nere m. 1 above erasure) L uere R uectique A uete V (et omitted by all) || athamasque ferox C (uenere or anything similar neither C nor D have) || pierius CA (both i from corr. L) piereus FNVD pigereus E (i above second e m. 2 M) pereuis R peicorus T || enci D una the others.
 
 ### Notes
 
@@ -729,7 +729,7 @@ PDF page 85.
 
 ### Codices
 
-- **246** Axinono EGVY Anxinono MN Anxinonum D Anxiono M Axiono F Auxonio A Anxioniti (first i in erasure) T Ixinone (i and e from corr. m. 2) L Exione R Hesione B || cromius MN cromus D crocius T cineus A cronius the others || eunomus most eunomius C ennomius D ammonius T.
+- **246** Axinono EGVY Anxinono N Anxinonum D Anxiono M Axiono F Auxonio A Anxioniti (first i in erasure) T Ixinone (i and e from corr. m. 2) L Exione R Hesione B || cromius N cromus D crocius T cineus A cronius the others || eunomus most eunomius C ennomius D ammonius T.
 - **247** phorcus (fortis superscript m. 2) E forcus the others (fortis V margin).
 - **249** corebus RT chorebus the others (borelus E m. 2 superscript).
 - **251** Vicissent ELRAIT || nisi L || fata ≡ fuissent T.
@@ -764,9 +764,9 @@ Book heading: III.
 
 - **(cont.)** Lib. III (omitted MN).
 - **253** Cum EL Tunc A Dum the others.
-- **254** Adverso postquam menelaum examine vidit R.
+- **254** Aduerso postquam menelaum examine uidit R.
 - **260** diffugis AI difugis R.
-- **262** vario in certamine ERAI varia in certamina the others || virtus S vis est the others.
+- **262** uario in certamine ERAI uaria in certamina the others || uirtus S uis est the others.
 - **263** nil B || armas L antas R armis the others.
 
 ### Notes
@@ -807,7 +807,7 @@ PDF page 87.
 - **266** fundemus R, Baehrensian MSS.
 - **267** concurret BA.
 - **269** juncto] uinctos R.
-- **270** Aduersi F || After v. 270 Quis uestrum melius sit tanta coniuge dignus added in margin LN and by another hand from an old MS R; Vestram nunc elenam sumatquis rectius ipsam E m. 2.
+- **270** Aduersi F || After v. 270 Quis uestrum melius sit tanta coniuge dignus added in margin LN and by another hand from an old MS R; Vestram nunc elenam sumat quis rectius ipsam E m. 2.
 - **274** Paruaque all (Par ≡ uaque B).
 - **276** cum] in S.
 - **279** coniungunt S || hoc LY || descendit LFVY discedit MB descendit corrected to discedit m. 1 E.
@@ -860,7 +860,7 @@ Mueller and Baehrens have already bracketed it as spurious.
 - **291** ferro BRY || nisi V ni (si superscript m. 1) L || nasti ferrea pectus achiui E.
 - **294** Insequitur clamor tum be u aduersus uterque R Insequitur iuxta clamor tum adversus uterque the others (tunc uersus E m. 2 V).
 - **295** galea galeam E.
-- **296** contingit m. 2 corr. L coniungens A contingens from corr. B constringit S constringet Y convict R || stridetque Y (que m. 1 above line E) stridet L.
+- **296** contingit m. 2 corr. L coniungens A contingens from corr. B constringit S constringet Y conuict R || stridetque Y (que m. 1 above line E) stridet L.
 - **298** de] pro MN.
 
 ### Notes
@@ -904,7 +904,7 @@ PDF page 89.
 - **305** Disiluit MN desiluit B (and so m. 1 from Diss. corr. E) dissoluit A.
 - **306** Tum corrected to Tunc m. 2 E.
 - **307** rapta Y.
-- **308** sociosque nisi traeret B sociosque nit eret B s. traheret nisi tum Y s. tra(h)eretque nisi the others.
+- **308** sociosque nisi traeret B sociosque nit eret R s. traheret nisi tum Y s. tra(h)eretque nisi the others.
 - **309** uirum from uiri L uenus AB.
 - **310** laxatis rupisset I rupisset laxatis the others.
 - **313** rursusque YI rursumque the others.
@@ -951,7 +951,7 @@ PDF page 90.
 - **325** Disiiceret E dis ≡ ≡ ceret (cu m. 1 superscript) L discideret FV diuideret MNI dideret A discuteret B || toto EL tota I totus the others || relicta all.
 - **326** calor MNA (and so from color m. 1 corr. E).
 - **327** suasit contendere E contendere suasit L contendere iussit the others.
-- **328** An E m. 2 BNAY Aut the others || russus B || inique ELN.
+- **328** An E m. 2 BNAY Aut the others || russus R || inique ELN.
 - **331** Dixit tum all Baehrensian MSS, AIY (Dixerat BS? concerning which there is silence in Kooten and Mueller who adopted dixerat in the text) || perfundit LF perfudit EB profundens VMN.
 - **333** castae BN (s from u m. 1 corr. L) cau ≡ te E cautae the others.
 
@@ -1016,7 +1016,7 @@ Book heading: IV.
 - **347** telum L (E m. 2 superscript); ferrum the other Baehrensian MSS, AY.
 - **348** flammis S (from scamis which is read in R).
 - **349** Discidit F || tremebundus EMAT.
-- **352** incedens Y inccdens E || misit A (E m. 2 superscript, F in margin) mittit illum (illum doubtless arose from a gloss) B uenit MN uictrix S uictor ELFV.
+- **352** incedens Y incedens E || misit A (E m. 2 superscript, F in margin) mittit illum (illum doubtless arose from a gloss) B uenit MN uictrix S uictor ELFV.
 
 ### Notes
 
@@ -1055,7 +1055,7 @@ PDF page 93.
 - **363** amphione EMNB amphibione FV amphy ≡ one L.
 - **364** tranfigit Y transfixit the others || corpora MN || ferro RB.
 - **365** cum sanguine mixtam all.
-- **366** Ora rigat all || tunc FYRA cum S || magnis] maximus E || **367** aduersam EFYMNA || conatus all || pectore E m. 2 A (pectore and corpore together puts Y).
+- **366** Ora rigat all || tunc FVRA cum S || magnis] maximus E || **367** aduersam EFYMNA || conatus all || pectore E m. 2 A (pectore and corpore together puts Y).
 
 ### Notes
 
@@ -1088,14 +1088,14 @@ PDF page 94.
 
 ### Codices
 
-- **369** tunc ictus in RSB (and so E m. 2) cadit ictus in L cadit cinctus E transfixit in MNY (and so, but in above line N) transfixit et (in margin or in) F transfixum A || leuchon EY laucon B leuton A leucon the others.
+- **369** tunc ictus in RSB (and so E m. 2) cadit ictus in L cadit cinctus E transfixit in MNY (and so, but in above line V) transfixit et (in margin or in) F transfixum A || leuchon EY laucon B leuton A leucon the others.
 - **370** tristi MN forti the others.
 - **371** gemibundus A moribundus the others.
 - **373** Demononta Y Demophonta the others.
 - **374** transadigit LRY transadiit NB transegit MNA (E, egit in erasure).
 - **376** Corruit S || gemibundus A moribundus the others.
-- **377** Inque marum egeum R Immani aegaeum A Inmanem egeum MNT (and so corr. L m. 2) Inque mare egeum the others.
-- **378** Pirous] Impiger all || imbrasides L umbrasides, umbrisiles nearly all others (imbras, i above a E).
+- **377** Inque marum egeum R Immani aegaeum A Inmanem egeum MN (and so corr. L m. 2) Inque mare egeum the others.
+- **378** Pirous] Impiger all || imb = asides L umbrasides, umbrisiles nearly all others (imbras, i above a E).
 - **380** uibrata E m. 2 || tonantis A.
 - **381** annosaque LRA animosaque S per annosa N pannosa M || tempora RB limpora MN tempore S.
 
@@ -1240,14 +1240,14 @@ PDF page 98.
 
 ### Codices
 
-- **417** uolucer all Baehrensian MSS (or cris above cer m. 2 E) || derepta Helmst. decepla FVBRA de ≡ ta (p in erasure as it seems, cerp m. 2 above erasure) L decerpta MN S discerta (m. 2 corr. to decerpta) E.
+- **417** uolucer all Baehrensian MSS (or cris above cer m. 2 E) || derepta Helmst. decepta FVBRA de ≡ ta (p in erasure as it seems, cerp m. 2 above erasure) L decerpta MN S discerta (m. 2 corr. to decerpta) E.
 - **419** neque ELFV || fato Y.
-- **420** sua corpora B || plaudit LF pulsat MN.
+- **420** sua corpora R || plaudit LF pulsat MN.
 - **423** ni FVBA (m. 1 corr. to nisi E).
 - **427** rodius nearly all || iacte R uastae the others.
 - **428** ingentes B || diuerberat Y transfixerat E m. 2.
 - **429** aduersa ex parte A ex aduersa p. RB de aduersa p. S aduersa parte the others.
-- **430** Meridione sutum EFVY Menioque R Merione, Myrione the others || pro funere FVB pro uulnere A || lecto B laetus the others (letus S).
+- **430** Meridione satum EFVY Menioque R Merione, Myrione the others || pro funere FVB pro uulnere A || lecto R laetus the others (letus S).
 - **431** Et stropio R Et strepio B Istripio A Estrepio the others || dimittit most dimisit E m. 2.
 
 ### Notes
@@ -1281,12 +1281,12 @@ PDF page 99.
 
 ### Codices
 
-- **432** Merionis puerum all Baehrensian MSS (concerning the others, in Kooten, it is not clear, except that Memnonis A Mirismi S) || librata all || pertulit AS percuiit the others.
+- **432** Merionis puerum all Baehrensian MSS (concerning the others, in Kooten, it is not clear, except that Memnonis A Mirismi S) || librata all || pertulit AS perculit the others.
 - **433** Pregeumque megestus nearly all || tum vastis horridus armis] uastis horridus armis (horrendus m. 2) E uastisque horridus armis the others || Prigimque petit megestus fortis in armis S.
-- **434** ueluentem MN uehementem EFV (h)erpedona most herp ≡ (enora m. 2 superscript) L elpenora E m. 2 sarpedona A alpenora, sarpedona together Y.
-- **435** iuuenem vita BFV.
+- **434** uetuentem MN uehementem EFV (h)erpedona most herp ≡ (enora m. 2 superscript) L elpenora E m. 2 sarpedona A alpenora, sarpedona together Y.
+- **435** iuuenem uita BFV.
 - **436** uiolat S || pindarus EMN (and, together with pandarus, Y) || (434 and 436 have changed places with each other in R).
-- **439** Horridaque extendo S || deiexit S direxit the others || specta R.
+- **439** Horridaque extendo S || deiexit S direxit the others || specla R.
 - **440** distrinxit most — git LFV — guit E m. 1 superscript; percussit S.
 - **441** Tum all Baehrensian MSS Tunc the others (?).
 - **442** mediasque] medias EL m. 1 FVA (in this Per medias) || morileonis R forte leonis (more superscript m. 1) E.
@@ -1328,9 +1328,9 @@ PDF page 100.
 - **447** infestus R infestum A infestos the others || cronium ERVB cronum L cordium M cormum N cornum F cretonum A || scemona, stemona all.
 - **448** Perturbat E m. 2 FVB.
 - **449** is missing in R || pindare E (corr. to li MN) (or pandare superscript Y) pandere LV.
-- **450** turpi] xpi R tristi the others.
+- **450** turpi] x̄pi R tristi the others.
 - **453** confossi RB (and L from corr. m. 2) confossa the others (cum galea Y) || tytydius (i from corr.) L tytidius (corr. to tydeus) E titideius R thitydeius (or thitieus) Y titideus the others.
-- **454** Cumque S Tumque RB Tuncque Y Tunc A || jactisque] iactis all.
+- **454** Cumque S Tumque RB Tuncque V Tunc A || jactisque] iactis all.
 - **456** rimabantque inimico viscera MN || inimico] inuincto S.
 - **457** reddebant R.
 - **458** utrimque LS uterque EFBY || steterat EY || magna R manus S.
@@ -1372,12 +1372,12 @@ PDF page 101.
 - **459** infesta MN.
 - **461** leuarent RYB (L m. 2 superscript) mouerent Helmest. mouebant the others.
 - **463** humi E humo the others.
-- **464** aetherias L || dilapsa E (but corr. m. 2) B delaxa B.
+- **464** aetherias L || dilapsa E (but corr. m. 2) B delaxa R.
 - **465** Accipit et all Accepitque I || tegit MN condit V (and, together with texit, Y).
-- **466** eonides most titides MN atrides I egides A || animos BSV (s erased B) animo MN.
-- **468** sed neque EFMA Nec quoque V || ferro demens A || clemens B.
+- **466** eonides most titides N atrides I egides A || animos RSV (s erased B) animo MN.
+- **468** sed neque EFMA Nec quoque V || ferro demens A || clemens R.
 - **469** letali A.
-- **470** Laesa B.
+- **470** Laesa R.
 - **471** sidereo (siderio S) — marti all.
 - **472** Dardaniumque FMNBI (que in L erased) curat A.
 - **473** praelia mittit F.
@@ -1420,7 +1420,7 @@ PDF page 102.
 
 ### Codices
 
-- **476** Hic LB Hinc E Hinc FVMNYA || aequore S equone R || cursu || in aequore cursu Gesta Bereng.
+- **476** Hic LB Hinc E Hinc FVMNYA || aequore S equone R || cursu R || in aequore cursu Gesta Bereng.
 - **477** Conteritur E m. 2 Prostratus F || calcatus Gesta Bereng.
 - **478** volucri] rapido MN || pectora B (L m. 2 superscript) corpora the other Baehrensian MSS tempora Gesta Bereng.
 - **479** Cornipedis Gesta Bereng.
@@ -1432,7 +1432,7 @@ PDF page 102.
 - **489** actor AI auctor the others (auctor M pastor E m. 2).
 - **490** premit all.
 - **493** Difficiunt R Diffugiunt MN.
-- **494** Extollunt L.
+- **494** Extollunt I.
 - **495** marti R marte the others (this verse Y does not have).
 
 ### Notes
@@ -1475,7 +1475,7 @@ PDF page 103.
 - **505** Infestam — turmam MN Infestas — turmas the others || perturbat BV turbabat Y.
 - **508-512** are missing in I.
 - **509** huc S || admisso E m. 2 dimisso V misso Y || contendere YF contondere B.
-- **510** stricto concurrere BY stricto et concurrere S.
+- **510** stricto concurrere RY stricto et concurrere S.
 - **511** Cum parat A Hinc parat Y Apparat B Et parat F || quantum all (quantus L m. 2 from corr.) || mouebat FNB manebat Y monebat the others.
 - **512** depulit all.
 - **515** fudit MN (corr. m. 1 E).
@@ -1548,7 +1548,7 @@ PDF page 105.
 - **529** Hic B Huic Y || culmen LY E m. 2 lumen EAB || mavortius] fortissimus R.
 - **530** Illic Y Illuc F || utrumque R.
 - **533** sacra EY (which Kooten rightly refers to Mars, not to the shield).
-- **534** ledit R cedit L caedit the others.
+- **534** ledit R cedi = L caedit the others.
 - **535** appetere MN petit L illa R ipsa the others.
 - **536** Illic Y Sic ille S || etherio EL.
 
@@ -1579,8 +1579,8 @@ Book heading: VI.
 
 ### Codices
 
-- **(cont.)** Lib. VI (omitted MN).
-- **540** post terga B p. t. g. R.
+- **(cont.)** Lib. VI (omitted L M).
+- **540** posterga B p. t. g. R.
 - **541** uiuo ducat Y uiuo ducant ES uiuo deducant R ui deducant LNV (E m. 2) ui dedecunt A (which has Et, not Ut) inde ducant B ducant auidi F.
 - **543** tegit] premit A.
 - **548** armatas all || intacte S. These verses R exhibits thus: Protinus armatas innuptae palladis arces || Exornant cedesque sacras et templa mineruae || Iliades subeunt festis altaria sertis || Pro caris genitrix natis et coniuge fundit || And so in A, except that the second and third verses have changed places with each other (caedes — charis).
@@ -1622,7 +1622,7 @@ PDF page 107.
 - **555** Quis sit B Qui sit the other Baehrensian MSS (corr. from Qus F) || satus] ferat YCD all Baehrensian MSS (fuerat F) foret the others.
 - **558** consurgere R.
 - **559** Militis R.
-- **560** pupugit nearly all poposcit R (purus B so that r and s are from corr.).
+- **560** pupugit nearly all populit R (purus B so that r and s are from corr.).
 - **562** hoc Y.
 - **563** inuisa E m. 2 inita S || lincunt L iungunt E mutant B linqunt E m. 2 with the others || Lib. VII R in margin and all Baehrensian MSS except M.
 
@@ -1652,12 +1652,12 @@ PDF page 108.
 
 ### Codices
 
-- **566** tenens MN (and L so that ns is from corr.) || heros] Hector EMN.
+- **566** tenens MNA (and L so that ns is from corr.) || heros] Hector EMN.
 - **567** grata] praua F parua the others.
 - **569** cristamque minantem or menantem Y cristamque comantem RFVNST cristasque comantes the others.
-- **570** Atque et E et h m. 1.
+- **570** Atque et E et L m. 1.
 - **572** precor o precor F rector precor V precor iupiter B.
-- **573** Ut meus] Unicus B Ul nis LV || munera Y.
+- **573** Ut meus] Unicus B Ut m̄s LV || munera Y.
 
 ### Notes
 
@@ -1730,8 +1730,8 @@ Wernsdorf and Mueller rejected it; this is nothing but a gloss.
 ### Codices
 
 - **586** diuum — amores all, except S which exhibits this verse thus: Et dulci cithara raptos lenibat amores.
-- **587** deiectis L deiectus EB.
-- **588** praecesserat FV.
+- **587** delectis L deiectus EB.
+- **588** pr(a)ecesserat FV.
 - **589** iactis (tis from corr.) L (R?) iaculis EAS iacula B iaculans the others || mittunt B committit FVMN || telis] missis EA miscent B which also has praelia.
 - **591** decertant S || apertis all.
 - **592** premunt, modo diros S.
@@ -1775,12 +1775,12 @@ Schrader and Higt recognized it as spurious.
 
 ### Codices
 
-- **599** Fumiferas (e above as m. 2) E Fumigere (g and second e from corr.) L || et crebri YE m. 2 co ≡ ctaq B concreta MN concretaque the others || fulminis ignes YEm2 fulmina et ignes MNA fulgura in ignes V fulgura et ignes E fulguraque ignes LFB fulgureque ignes B.
+- **599** Fumiferas (e above as m. 2) E Fumigere (g and second e from corr.) L || et crebri YE m. 2 co ≡ ctaq B concreta MN concretaque the others || fulminis ignes YEm2 fulmina et ignes MNA fulgura in ignes V fulgura et ignes E fulguraque ignes LFB fulgureque ignes R.
 - **600** Iactant et A || implentur magno quoque E magno impl. sic FVB magno inpl. tum MN.
 - **602** animo MNS || armisque E teloque the others (telo from corr. m. 2 L).
-- **603** paiescit L patebat EFMN petiuit BV petiit B.
-- **604** diripit VB dirigit the others || ensem all.
-- **605** omitted LBV, in margin have BFE (E instead of it in the text offers this verse: Cedebat iuueni paulum mauortius heros) || ictu F.
+- **603** patescit L patebat EFMN petiuit BV petiit R.
+- **604** diripit VR dirigit the others || ensem all.
+- **605** omitted LRV, in margin have BFE (E instead of it in the text offers this verse: Cedebat iuueni paulum mauortius heros) || ictu F.
 - **607** delabitur A.
 - **608** Ensis all || librat A ledit S.
 - **609** Acrior MNY (L so that or is from corr. m. 2) Ardius A || upugnam B aduersum E in pugnam the others.
@@ -1829,8 +1829,8 @@ PDF page 112.
 - **616** Stringebantque E m. 2 A Stringebant the others || cum fusus S confossus I || undis IY.
 - **617** cursus AI.
 - **618** utrosque all.
-- **619** segnius] sanguinis I.
-- **621** es] o I.
+- **619** segnius] sanguinis R.
+- **622** es] o I.
 - **623** Et L || conferre E narrare A || paret L.
 - **624** Exiona AI Hesiona, Esiona the others.
 - **625** omitted R || For 624, 625, 626 are read in R the following: Non ait indignor genus egregium memorare || Qui patre sum telamone satus patria salamina || Lactauit frigii quem filia laomedontis.
@@ -1901,9 +1901,9 @@ PDF page 114.
 ### Codices
 
 - **643** etiam] de Y || idaeum castris A cedere MN.
-- **644** is R his, hic the others || regressus R (but by a later hand added in margin: "in another old MS reuersus") || In this verse R ends.
+- **644** is B his, hic the others || regressus R (but by a later hand added in margin: "in another old MS reuersus") || In this verse R ends.
 - **645** Troica MN Troi(a)e the others || se duro A || reddit] narrat S and in E m. 1 superscript.
-- **646** confusa E confusi the others (i in L from corr. m. 1 and E m. 1).
+- **646** confusa E confusi the others (i in L from corr. m. 2) and E m. 2.
 - **647** Ingentem — pyram A.
 - **648** tradebant AI tradiderant the others.
 - **649** Dum E Tunc L Et MN || fossas] uires FVBGAS || robora E || firmant G.
@@ -1981,10 +1981,10 @@ PDF page 116.
 - **665** eminet A.
 - **667** Tunc MNA || egeus nearly all.
 - **668** manu quatiens] ferens dextra S.
-- **670** Hinc L Ilic FM || contentus B.
+- **670** Hin L Hic FM || contentus B.
 - **671** spargit (que added m. 1) E sparsit L (agitque leues torquet que in t. s. F).
-- **672** Gorithiona nearly all (Gorchiona A Cretheona E m. 2).
-- **674** troilus L troicus M (E m. 2).
+- **672** Gorithiona nearly all (Conchiona A Cretheona E m. 2).
+- **674** troiius L troicus M (E m. 2).
 - **675** excussoque LMN excussumque the others (que omitted F) || incautum MN extento FVGAS extemplo Y ex toto EL.
 - **676** Atque MN.
 - **678** Aduersaque L || inuisa A inuiso (corr. to inuisa m. 2) E uniuersa B inuersa the others.
@@ -2143,7 +2143,7 @@ PDF page 120.
 - **717** praemia] munera Y.
 - **718** At B Aut nearly all others || promittit GV.
 - **721** quod LS cum B quos the others.
-- **726** priami remque omnem ex EA priami uobis remque BNL priami regis remque FVG uobis priami totam remque L.
+- **726** priami remque omnem ex EA priami uobis remque BMN priami regis remque FVG uobis priami totam remque L.
 
 ### Notes
 
@@ -2321,7 +2321,7 @@ Book heading: XIII.
 - **773** Pugnant ignes L.
 - **774** Idomenei dextra FVGY Idonei dextra M Dumenei dextra A Dextra idomenei the others (idum., idom., ydom.).
 - **777** omitted L || ret(h)eus nearly all tideus A || hastis A ira S.
-- **778** Amphimacumque obtruncat MN Amphimac(h)rum obtruncat FVG Truncat et amfigrachum B || procumbit BG incumbit S.
+- **775** Amphimacumque obtruncat EMN Amphimac(h)rum obtruncat FVG Truncat et amfigrachum B || procumbit BG incumbit S.
 
 ### Notes
 
@@ -2355,7 +2355,7 @@ Book heading: XIV.
 - **781** Repulit ELN Depulit the others || prostrato E || fundit AI.
 - **782** Occurrit (Concurrit m. 2) E || vv. 783-785 cut off in G.
 - **783** xantho A.
-- **785** et manat] exmanat L manat A manat ≡ E || infacta cruore L.
+- **785** et manat] exmanat L manat A manat ≡ E || infacta cruorē L.
 - **786** perculit EVMN.
 - **787** Amphiloc(h)umque nearly all.
 - **788** atrocis LB atrocem the others.
@@ -2495,7 +2495,7 @@ PDF page 130.
 - **817** Concurrit S || haec] hunc BGV hec uerba L.
 - **818** Huc age huc all (except A?)
 - **819** quid — dextera in erasure E || troia L troiae E || poscit LN.
-- **820** in omitted A || valeat] possit BGFV (and S in which possit bello).
+- **820** in omitted A || ualeat] possit BGFV (and S in which possit bello).
 - **821** Iam FVS || ille E.
 - **822** perimet haec tamen G.
 - **824** Atque mentitur L Vel quia mentitus I.
@@ -2629,9 +2629,9 @@ PDF page 134.
 ### Codices
 
 - **(cont.)** 847 properatus L.
-- **849** deposuit F deputsi [or depositi margin] G.
-- **851** magnasque MN magnoque the others || dolore GMXAY (E corr. m. 2).
-- **855** thetis LV thetys F theti I.
+- **849** deposuit F depulsi [or depositi margin] G.
+- **851** magnasque MN magnoque the others || dolore GMNAY (E corr. m. 2).
+- **855** thetis LV thetis F theti I.
 - **858** Mulciber all Baehrensian MSS || calidis E ignibus all.
 - **859** refert] ferens E m. 2 (AS?).
 - **860** Et donat Y Aduolat G Euolat the others || thetidi Y et thetidi I et thetli (or thedi) L ad thetin E m. 2 S et thetis FVMN inde thetis in erasure E || vv. 861-863 cut off in G.
@@ -2679,7 +2679,7 @@ PDF page 135.
 - **873** cf. in the apparatus at 863.
 - **874** ferox S (feros from ferox corr. E).
 - **876** cumque altis moenibus urbes superscript Y.
-- **877** annosaque M aniosaquc B of L it is not agreed.
+- **877** annosaque M aniosaque B of L it is not agreed.
 - **878-879** sedet etc.] illic equus utrique iudex Considet ut litem discernat etc. I || lites A || decernit EB || serenus E.
 
 ### Notes
@@ -2717,7 +2717,7 @@ PDF page 136.
 - **883** modis L nodis S modos the others || modulantur E || am(o)enis AI auenis the others, Gesta Bereng.
 - **884** Carmina all || componit LMN componunt the others || motus G motu FV mota E (of L it is not agreed).
 - **888** pendentque Gesta Bereng.
-- **889** Hiis I || nitidis] mediis all (me ≡ us, di above poesis erasure and mediis below line E).
+- **889** His I || nitidis] mediis all (me ≡ us, di above poesis erasure and mediis below line E).
 - **890** Post quem diua potens reliquae circaque sedebant E of L it is not agreed Quem diua poesis reliquae — FVMN (with gloss "atropos" at "diua" MN which have sedebat) Diua potens atropos circa reliquaeque — G Per quae diua parens circum reliquaeque A.
 - **891** capillis all.
 
@@ -2987,9 +2987,9 @@ PDF page 143.
 - **957** so LMNA except that they have quam for jam; Interea ualidam thetidius extulit hastam E; whole verse omitted by FVGSI.
 - **958** emisit uiribus hastam E m. 2 GS emissam uiribus hastam F.
 - **959** Quem propter lapsam L.
-- **961** Libratum ≡ il from Librauit corr. E Vibratum the others, E m. 2.
+- **961** Libratum m 1 from Librauit corr. E Vibratum the others, E m. 2.
 - **962** is missing in I.
-- **963** Desiliit ≡ L Disiliitque E Disiluit MA Dissiluit the rest (Dissoluit A) || mucro] iaculum A.
+- **963** Desiliit ≡ L Disiliitque E Disiluit MN Dissiluit the rest (Dissoluit A) || mucro] iaculum A.
 - **964** collectis AS collatis et collectis Y.
 - **965** evitant] exercent I commiscent A.
 - **966** ultro E m. 2 || sortemque supremam] iam sorte suprema M iam sorte ≡ N fortemque supreme I.
@@ -3081,7 +3081,7 @@ Mueller has already bracketed it.
 ### Codices
 
 - **990** discerptum EMN direptum the others, E m. 2 (direptum and discerptum Y).
-- **991** te absumere FVMN.
+- **991** te absumere FVNI.
 - **992** tristemque FVE m. 2 rapidaeque A.
 - **993** auidique all || pascant E lingent A.
 - **994** Hoc ex se Y.
@@ -3122,9 +3122,9 @@ Book heading: XXIII.
 - **1005** Sepelit A || ad funera all || ducit] dura I.
 - **1006** Ter MN || Tum or Tunc the others (Nunc A).
 - **1007** varios] rapidos LS uapido ≡ F uapido V || cineri] queri T inducit AYC inuidet D ducit T.
-- **1008** cunctos] tirsim VMCD cirsim A scirsim T tyrsin E thyrsim LG thyrsum F tirph sim AT celeri S (from the preceding verse in which cineri) || cursu all (curtu L casu N) || ferocem all (ferentem A uolantem or uolentem corr. to uolocem C).
+- **1008** cunctos] tirsim VMCD cirsim A scirsim T tyrsin E thyrsim LG thyrsum F tirph sim N celeri S (from the preceding verse in which cineri) || cursu all (curtu L casu N) || ferocem all (ferentem A uolantem or uolentem corr. to uolocem C).
 - **1009** Magnanimus] Merionem all, from v. 1013 (≡ erion et L) || ludendo MN.
-- **1010** Iaercius GE m. 2 lertius V tunc lercius D ilercius ELN illercius (or — tius) FMC || hastur L astur C acer in erasure F.
+- **1010** laercius GE m. 2 lertius V tunc lercius D ilercius ELN illercius (or — tius) FMC || hastur L astur C acer in erasure F.
 
 ### Notes
 
@@ -3182,7 +3182,7 @@ Book heading: XXIV.
 - **1017** hecubę E hecuba, eccuba, ecuba the other Baehrensian MSS ecuba CD || seuitque arat ED seuis secat AC seuū parat S.
 - **1018** scindens FVM de EGC a the others.
 - **1019** Heu] E I.
-- **1020** ruit et F fuit hoc V cedit I cecidit the others defensa FV defecta N dofeta S.
+- **1020** ruit et F fuit hoc V cedit I cecidit the others defensa FV defecta N defeta S.
 - **1022** regni] regit C.
 - **1023** Abitum L isset S inarmis C m. 1 (and so L if Kooten is believed).
 - **1024** reddire L crederet D dederat MN.
@@ -3224,7 +3224,7 @@ PDF page 149.
 - **1031** mihi mitior I mitissimus the others (mittissimus D) || After this verse is read in A: Exaudi si digna precor si quidquam pietatis habes, fortissime achilles || Pande meo et lacrimis orbi miserere parentis || Regisque afflicti precibus miserere precantis || Donaque etc. — The same are had in I, except that here it exhibits: Pande modo et afflicti genibus, the words miserere precantis being omitted (Kooten).
 - **1032** afflictis VG affusi C adfusi D || genibus] rebus from corr. G || After this verse E m. 2 adds Insuper hoc aurum tibi quod pro corpore dono.
 - **1036** Saltim EFGD || conabor L.
-- **1037** Nec AD Ne V Sic I || uitamque mihi FV || concedere LGA concede EHINCD cede FV concedis E m. 2 I Y || labores E.
+- **1037** Nec AD Ne V Sic I || uitamque mihi FV || concedere LGA concede EMNCD cede FV concedis E m. 2 I Y || labores E.
 - **1038** peto A uelis S mei G meum the others (the whole verse omitted D) || precantis E m. 2 A.
 - **1039** pectore AD corpore the others.
 
@@ -3265,8 +3265,8 @@ PDF page 150.
 
 ### Codices
 
-- **1042** duum tu the others being omitted L || uarios ducum I varios belli A || respice in casus (n or l erased) C.
-- **1043** Hiis C || precibus grandeuum motus C precibus gradiuus motus A precibus motus grandeuus all the others (precibus mores L motus precibus MAT).
+- **1042** duum tu the others being omitted L || uarios ducum I varios belli A || respice n casus (n or l erased) C.
+- **1043** Hiis C || precibus grandeuum motus C precibus gradiuus motus A precibus motus grandeuus all the others (precibus mores L motus precibus MN).
 - **1044** a] e S || precanti I.
 - **1045** hoc D.
 - **1046** Jamque redit] In patriam all || tristesque GC tristisque ELFVMN.

@@ -48,11 +48,11 @@ PDF page 69.
 
 - **表題** incipit liber Homeri EF incipit liber omeri L incipit Homerus G de bello troyano homerus N 後筆
 - **2** que B quo V qui 他の諸本 || ingessit S || uulnera A.
-- **3** animas -os から訂正 EMGS -is から（ベーレンスにはそう思われるように）L animos FVABC || edidit S misit ad orcos A.
+- **3** animas -os から訂正 EMGS -is から（ベーレンスにはそう思われるように）L animos FVNBC || edidit S misit ad orcos A.
 - **4** trahendas M traendas F.
 - **5** Illorum すべて
 - **6** Conficiebat すべて
-- **7** Volverunt ex quo] Pertulerant ex quo 大半 Ex quo pertulerant BSYT Protulerunt ex quo エルメンリヒ || discordi pectore ETC (V 訂正による) discordia pectora LFGMATBS || turbas] pugnis FV pugnam TA pugnas 他の諸本 turmas エルメンリヒ
+- **7** Volverunt ex quo] Pertulerant ex quo 大半 Ex quo pertulerant BSYT Protulerunt ex quo エルメンリヒ || discordi pectore ETC (V 訂正による) discordia pectora LFGMNBS || turbas] pugnis FV pugnam TA pugnas 他の諸本 turmas エルメンリヒ
 - **8** Impiger T.
 
 ### 注釈
@@ -143,7 +143,7 @@ PDF page 71.
 - **34** Quid ueniat T.
 - **35** Sic M || jam spernor] contemnor S.
 - **37** Sic NC tibi sum gr. GN || sim] sum N si M sic C || uindice EFV (B 行上加筆) iudice 他の諸本
-- **38** At S（E では aut が at から訂正）|| Si qua ut ELFV si qua ≡ ≡（ut 削去）B si quas（ut 省略）MT si quid ut NGY quae A || poenas MGA p(o)ena 他の諸本
+- **38** At S（E では aut が at から訂正）|| Si quã ut ELFV si quã ≡ ≡（ut 削去）B si quas（ut 省略）MT si quid ut NGY quae A || poenas MGA p(o)enã 他の諸本
 - **40** dirige すべて
 - **41** dolentem A.
 - **42** Fige patrem cur] Pande etiam cur I. || **44** Dixerat すべて || prece uatis motus N motus prece uatis BA.
@@ -238,7 +238,7 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 - **79** flammam A.
 - **80** Mentibus LFVSY || contenta L contempta S contemptus IT concepta R.
 - **81** Euocat R conuocat Y.
-- **82** F ultum R Ne se plus Thetis contra patiatur inultum 他の諸本（inultam S）（contra、B では co が con. から、contra N）。
+- **82** N̄ se pl' p eũs p'ccm paciat ī ultum R Ne se plus Thetis contra patiatur inultum 他の諸本（inultam S）（cōtra、B では cō が訂正による、≡ tra N）。
 
 ### 注釈
 
@@ -273,8 +273,8 @@ PDF page 74.
 ### 写本異読
 
 - **83** praece nati T.
-- **84** iuxta petit et monet armis E arina D praeteruolat inde per auras E 第2筆、85行を省略する他の諸本（praeceps uolat V aureas C）の本文も同様。
-- **85** Abstineat dextre congressu inde per auras E Abstinet hac dextra gressus indeque per auras D 他の諸本はこの行を省略。
+- **84** iuxta petit et monet armis E arma D praeteruolat inde per auras E 第2筆、85行を省略する他の諸本（praeceps uolat V aureas C）の本文も同様。
+- **85** Abstineat dextre congressū inde per auras E Abstinet hac dextra gressus indeque per auras D 他の諸本はこの行を省略。
 - **86** Et micat D.
 - **87** sparsos — capillos EL 第1筆 MS effusa E 第1筆 FAY efusa M defusa D.
 - **88** uenio L 第2筆 RD uenit（t 後筆）M ueni ≡ B ueni 他の諸本
@@ -432,13 +432,13 @@ PDF page 78.
 
 ### 写本異読
 
-- **143** punneindi B.
+- **143** punneindi R.
 - **144** sollerti MB solerti A sollerti ue G sollertis 他の諸本
-- **145** Contemptam B.
-- **149** inualido GMN ualido 他の諸本 || pectore BV（「何がより良いか断定するのは困難である」ウェルンスドルフ）
-- **151** Tunc LFMNBC || inde FVC（ベーレンスを信じるなら G も。同じ本でウェルンスドルフは Infit deinde と読んだ［Y では Tum sic inde］）|| moneo すべて（moneo ≡ L moneor F moneoque S）|| remouete Y remoneboque 大半（EL では第1筆で行上に que）remonebor F reminiscor M recordor S constanter A || Pelasgi] achiui すべて
+- **145** Contemptam R.
+- **149** inualido GN ualido 他の諸本 || pectore BV（「何がより良いか断定するのは困難である」ウェルンスドルフ）
+- **151** Tunc LFNBC || inde FVC（ベーレンスを信じるなら G も。同じ本でウェルンスドルフは Infit deinde と読んだ［Y では Tum sic inde］）|| moneo すべて（moneo ≡ L moneor F moneoque S）|| remouete Y remoneboque 大半（EL では第1筆で行上に que）remonebor F reminiscor M recordor S constanter A || Pelasgi] achiui すべて
 - **152** quem calcas MNV（M では行が省略）
-- **153** cideret MN.
+- **153** cideret N.
 - **154** consensere EA.
 - **155** concilium EG consilium 他のベーレンス使用諸本、A
 
@@ -524,7 +524,7 @@ PDF page 80.
 - **180** saeui et R.
 - **181** Longaque terdenis 大半 Grandia terdenis E Altaque tridenis I || sulcarunt I pulsarunt 他の諸本 || 182–625行は G で欠けている。
 - **183** o ≡ ratas（削去の上に ner）B honeratas NV armatas A（ウェルンスドルフを信じるなら Y は armatas, ornatas, oneratas を一括して示す）
-- **184** Euripilus LN Surripilus fert 他の諸本 duces E 第2筆 BNBSY decens (ens 訂正による) L decus FM decons V cileus A simul E.
+- **184** Euripilus LN Surripilus fere 他の諸本 duces E 第2筆 BNBSY decens (ens 訂正による) L decus FM decons V cileus A simul E.
 - **185** fluctus EY fructus M pontum FVNB（L では第2筆で削去の上）
 - **186** Bisque E（L では第1筆で行上に que）Ilii M Ili FVR In B.
 - **187** iamenus 第1筆で行上加筆 L telamus R talamonius N talamon B.
@@ -570,7 +570,7 @@ PDF page 81.
 - **197** Eumelus L 第1筆 Eumenelus 他の諸本 (Et Menelaus R) || prouectus すべてのベーレンス使用諸本
 - **198** salaminius] telamonius A（E 第2筆で行上加筆 salimius）thelamonius FY.
 - **199** At Prothous] Astropus (— phus) すべて || magno すべて || testoride N（E 第2筆で行上加筆）thestorede V.
-- **200** longis] magnis すべて（前行の Magnes より）|| Euboea ae R Euboea ac EFM Euboea et M Euboee (最後の e 訂正による) a ≡ L Eubous ac V.
+- **200** longis] magnis すべて（前行の Magnes より）|| Euboea ae B Euboea ac EFM Euboea et M Euboee (最後の e 訂正による) a ≡ L Eubous ac V.
 - **201** animoque A animis ≡（削去の上に第2筆で qui que）E ani ≡ ≡（削去の上に mis、que 省略）L.
 
 ### 注釈
@@ -608,7 +608,7 @@ PDF page 82.
 
 ### 写本異読
 
-- **206** Gunei] fine（行上加筆 os）M phines A phineus EFVGY pheneus R lineus LBC fimeus N.
+- **206** Gunei] fine（行上加筆 os）M phines A phineus EFVGY pheneus R fineus LBC fimeus N.
 - **207** Ire すべて
 - **208** cretensis A.
 - **210** menetes E menites A moenetes L menetis V monetis 他の諸本
@@ -662,7 +662,7 @@ PDF page 83.
 ### 写本異読
 
 - **222** citam — classem EL cito — cl. M citi — cl. V scitae — cl. A cite — cl. 他の諸本 (Iamque illa appulerat classis camposque tenebat I.)
-- **223** Tum MY Cum (V では G が訂正による)
+- **223** Tum MY Cum (V では C が訂正による)
 - **225** petit Y
 - **226** totam iam I.
 - **231** Ornarat I.
@@ -703,8 +703,8 @@ PDF page 84.
 - **241** Ibat et LB Ibant et E Ibat F Ibant VMNA || nactesque E nactisque L natusque MB naucius, nacius 他の諸本
 - **242** rhodius A rodius 他の諸本 || epistrophus B epistrofus (f 訂正による) L epistropeius E epistropus 他の諸本
 - **243** Euphymus E Eufimus L Ephimus B Euphimus 他の諸本 || pyragmes E pyragmon A piragmes 他の諸本
-- **244** mnesteus E mesteus F（L 第1筆と思われる）menesteus NB nestes M nesteus 他の諸本 || antiphus EBA antipus 他の諸本
-- **245** Ipodomus B Ippodeus FVC（L 第1筆で行上加筆 e）Ipodeus MN Ypodeus R Ipodus A Ipodos（第2筆で — domus に訂正）E Ipotens M Yipodus T Et potus D || achamas D athamas, atamas 他の諸本 || uenere（Acamas の前）大半 ue ≡ ≡（削去の上に第1筆で nere）L uere B uectique A uete V（et はすべて省略）|| athamasque ferox C（uenere またはそれに類するものは C にも D にもない）|| pierius CA（両方の i 訂正による L）piereus FNVD pigereus E（M では第2筆で2つ目の e の上に i）pereuis R peicorus T || enci D una 他の諸本
+- **244** mnesteus E mesteus F（L 第1筆と思われる）menesteus N R nestes M nesteus 他の諸本 || antiphus EBA antipus 他の諸本
+- **245** Ipodomus B Ippodeus FVC（L 第1筆で行上加筆 e）Ipodeus MN Ypodeus R Ipodus A Ipodos（第2筆で — domus に訂正）E Ipotens M Yipodus T Et potus D || achamas D athamas, atamas 他の諸本 || uenere（Acamas の前）大半 ue ≡ ≡（削去の上に第1筆で nere）L uere R uectique A uete V（et はすべて省略）|| athamasque ferox C（uenere またはそれに類するものは C にも D にもない）|| pierius CA（両方の i 訂正による L）piereus FNVD pigereus E（M では第2筆で2つ目の e の上に i）pereuis R peicorus T || enci D una 他の諸本
 
 ### 注釈
 
@@ -728,7 +728,7 @@ PDF page 85.
 
 ### 写本異読
 
-- **246** Axinono EGVY Anxinono MN Anxinonum D Anxiono M Axiono F Auxonio A Anxioniti（最初の i は削去部）T Ixinone（第2筆で i と e が訂正による）L Exione R Hesione B || cromius MN cromus D crocius T cineus A cronius 他の諸本 || eunomus 大半 eunomius C ennomius D ammonius T.
+- **246** Axinono EGVY Anxinono N Anxinonum D Anxiono M Axiono F Auxonio A Anxioniti（最初の i は削去部）T Ixinone（第2筆で i と e が訂正による）L Exione R Hesione B || cromius N cromus D crocius T cineus A cronius 他の諸本 || eunomus 大半 eunomius C ennomius D ammonius T.
 - **247** phorcus（第2筆で行上加筆 fortis）E forcus 他の諸本（V 欄外に fortis）
 - **249** corebus RT chorebus 他の諸本（E 第2筆で行上加筆 borelus）
 - **251** Vicissent ELRAIT || nisi L || fata ≡ fuissent T.
@@ -763,9 +763,9 @@ PDF page 86.
 
 - **(続き)** 第3巻（MN は省略）。
 - **253** Cum EL Tunc A Dum 他の諸本
-- **254** Adverso postquam menelaum examine vidit R.
+- **254** Aduerso postquam menelaum examine uidit R.
 - **260** diffugis AI difugis R.
-- **262** vario in certamine ERAI varia in certamina 他の諸本 || virtus S vis est 他の諸本
+- **262** uario in certamine ERAI uaria in certamina 他の諸本 || uirtus S uis est 他の諸本
 - **263** nil B || armas L antas R armis 他の諸本
 
 ### 注釈
@@ -806,7 +806,7 @@ PDF page 87.
 - **266** fundemus R、ベーレンス使用諸本。
 - **267** concurret BA.
 - **269** juncto] uinctos R.
-- **270** Aduersi F || 270行の後に Quis uestrum melius sit tanta coniuge dignus が LN の欄外に、また古写本より別筆で R に加筆。Vestram nunc elenam sumatquis rectius ipsam E 第2筆。
+- **270** Aduersi F || 270行の後に Quis uestrum melius sit tanta coniuge dignus が LN の欄外に、また古写本より別筆で R に加筆。Vestram nunc elenam sumat quis rectius ipsam E 第2筆。
 - **274** Paruaque すべて (Par ≡ uaque B)
 - **276** cum] in S.
 - **279** coniungunt S || hoc LY || descendit LFVY discedit MB E では第1筆で descendit が discedit に訂正。
@@ -859,7 +859,7 @@ PDF page 88.
 - **291** ferro BRY || nisi V ni（第1筆で行上加筆 si）L || nasti ferrea pectus achiui E.
 - **294** Insequitur clamor tum be u aduersus uterque R Insequitur iuxta clamor tum adversus uterque 他の諸本 (tunc uersus E 第2筆 V)
 - **295** galea galeam E.
-- **296** contingit 第2筆訂正 L coniungens A contingens 訂正による B constringit S constringet Y convict R || stridetque Y（E では第1筆で行上に que）stridet L.
+- **296** contingit 第2筆訂正 L coniungens A contingens 訂正による B constringit S constringet Y conuict R || stridetque Y（E では第1筆で行上に que）stridet L.
 - **298** de] pro MN.
 
 ### 注釈
@@ -903,7 +903,7 @@ PDF page 89.
 - **305** Disiluit MN desiluit B（E では第1筆で Diss. から訂正されて同様）dissoluit A.
 - **306** Tum が第2筆で Tunc に訂正 E.
 - **307** rapta Y.
-- **308** sociosque nisi traeret B sociosque nit eret B s. traheret nisi tum Y s. tra(h)eretque nisi 他の諸本
+- **308** sociosque nisi traeret B sociosque nit eret R s. traheret nisi tum Y s. tra(h)eretque nisi 他の諸本
 - **309** uirum は uiri より L uenus AB.
 - **310** laxatis rupisset I rupisset laxatis 他の諸本
 - **313** rursusque YI rursumque 他の諸本
@@ -950,7 +950,7 @@ PDF page 90.
 - **325** Disiiceret E dis ≡ ≡ ceret（第1筆で行上に cu）L discideret FV diuideret MNI dideret A discuteret B || toto EL tota I totus 他の諸本 || relicta すべて
 - **326** calor MNA（E では第1筆で color から訂正されて同様）
 - **327** suasit contendere E contendere suasit L contendere iussit 他の諸本
-- **328** An E 第2筆 BNAY Aut 他の諸本 || russus B || inique ELN.
+- **328** An E 第2筆 BNAY Aut 他の諸本 || russus R || inique ELN.
 - **331** Dixit tum すべてのベーレンス使用諸本、AIY（BS は Dixerat か？ クーテンとミュラーはこれに触れず dixerat を本文に採用）|| perfundit LF perfudit EB profundens VMN.
 - **333** castae BN（L では第1筆で u から s に訂正）cau ≡ te E cautae 他の諸本
 
@@ -1015,7 +1015,7 @@ PDF page 92.
 - **347** telum L（E 第2筆で行上加筆）ferrum 他のベーレンス使用諸本、AY.
 - **348** flammis S（R に見られる scamis より）
 - **349** Discidit F || tremebundus EMAT.
-- **352** incedens Y inccdens E || misit A（E 第2筆で行上加筆、F 欄外）mittit illum（illum は疑いなく注記から生じた）B uenit MN uictrix S uictor ELFV.
+- **352** incedens Y incedens E || misit A（E 第2筆で行上加筆、F 欄外）mittit illum（illum は疑いなく注記から生じた）B uenit MN uictrix S uictor ELFV.
 
 ### 注釈
 
@@ -1054,7 +1054,7 @@ PDF page 93.
 - **363** amphione EMNB amphibione FV amphy ≡ one L.
 - **364** tranfigit Y transfixit 他の諸本 || corpora MN || ferro RB.
 - **365** cum sanguine mixtam すべて
-- **366** Ora rigat すべて || tunc FYRA cum S || magnis] maximus E || **367** aduersam EFYMNA || conatus すべて || pectore E 第2筆 A（Y は pectore と corpore を併記）
+- **366** Ora rigat すべて || tunc FVRA cum S || magnis] maximus E || **367** aduersam EFYMNA || conatus すべて || pectore E 第2筆 A（Y は pectore と corpore を併記）
 
 ### 注釈
 
@@ -1087,14 +1087,14 @@ PDF page 94.
 
 ### 写本異読
 
-- **369** tunc ictus in RSB（E 第2筆も同様）cadit ictus in L cadit cinctus E transfixit in MNY（N では行上に in で同様）transfixit et（欄外に uel in）F transfixum A || leuchon EY laucon B leuton A leucon 他の諸本
+- **369** tunc ictus in RSB（E 第2筆も同様）cadit ictus in L cadit cinctus E transfixit in MNY（V では行上に in で同様）transfixit et（欄外に uel in）F transfixum A || leuchon EY laucon B leuton A leucon 他の諸本
 - **370** tristi MN forti 他の諸本
 - **371** gemibundus A moribundus 他の諸本
 - **373** Demononta Y Demophonta 他の諸本
 - **374** transadigit LRY transadiit NB transegit MNA (E では egit が削去部)
 - **376** Corruit S || gemibundus A moribundus 他の諸本
-- **377** Inque marum egeum R Immani aegaeum A Inmanem egeum MNT (L 第2筆で訂正されて同様) Inque mare egeum 他の諸本
-- **378** Pirous] Impiger すべて || imbrasides L umbrasides, umbrisiles 他のほぼすべての諸本（E では a の上に i で imbras）
+- **377** Inque marum egeum R Immani aegaeum A Inmanem egeum MN (L 第2筆で訂正されて同様) Inque mare egeum 他の諸本
+- **378** Pirous] Impiger すべて || imb = asides L umbrasides, umbrisiles 他のほぼすべての諸本（E では a の上に i で imbras）
 - **380** uibrata E 第2筆 || tonantis A.
 - **381** annosaque LRA animosaque S per annosa N pannosa M || tempora RB limpora MN tempore S.
 
@@ -1239,14 +1239,14 @@ PDF page 98.
 
 ### 写本異読
 
-- **417** uolucer すべてのベーレンス使用諸本（E では第2筆で cer の上に cris）|| derepta ヘルムシュテット本 decepla FVBRA de ≡ ta（削去部に p と思われ、削去の上に第2筆で cerp）L decerpta MN S discerta（第2筆で decerpta に訂正）E.
+- **417** uolucer すべてのベーレンス使用諸本（E では第2筆で cer の上に cris）|| derepta ヘルムシュテット本 decepta FVBRA de ≡ ta（削去部に p と思われ、削去の上に第2筆で cerp）L decerpta MN S discerta（第2筆で decerpta に訂正）E.
 - **419** neque ELFV || fato Y.
-- **420** sua corpora B || plaudit LF pulsat MN.
+- **420** sua corpora R || plaudit LF pulsat MN.
 - **423** ni FVBA（E では第1筆で nisi に訂正）
 - **427** rodius 他のほぼすべての諸本 || iacte R uastae 他の諸本
 - **428** ingentes B || diuerberat Y transfixerat E 第2筆
 - **429** aduersa ex parte A ex aduersa p. RB de aduersa p. S aduersa parte 他の諸本
-- **430** Meridione sutum EFVY Menioque R Merione, Myrione 他の諸本 || pro funere FVB pro uulnere A || lecto B laetus 他の諸本 (letus S)
+- **430** Meridione satum EFVY Menioque R Merione, Myrione 他の諸本 || pro funere FVB pro uulnere A || lecto R laetus 他の諸本 (letus S)
 - **431** Et stropio R Et strepio B Istripio A Estrepio 他の諸本 || dimittit 大半 dimisit E 第2筆
 
 ### 注釈
@@ -1280,12 +1280,12 @@ PDF page 99.
 
 ### 写本異読
 
-- **432** Merionis puerum すべてのベーレンス使用諸本（他の諸本についてはクーテンでは明確でない、ただし Memnonis A Mirismi S）|| librata すべて || pertulit AS percuiit 他の諸本
+- **432** Merionis puerum すべてのベーレンス使用諸本（他の諸本についてはクーテンでは明確でない、ただし Memnonis A Mirismi S）|| librata すべて || pertulit AS perculit 他の諸本
 - **433** Pregeumque megestus 他のほぼすべての諸本 || tum vastis horridus armis] uastis horridus armis (第2筆で horrendus) E uastisque horridus armis 他の諸本 || Prigimque petit megestus fortis in armis S.
-- **434** ueluentem MN uehementem EFV (h)erpedona 大半 herp ≡（第2筆で行上加筆 enora）L elpenora E 第2筆 sarpedona A alpenora と sarpedona を併記 Y.
-- **435** iuuenem vita BFV.
+- **434** uetuentem MN uehementem EFV (h)erpedona 大半 herp ≡（第2筆で行上加筆 enora）L elpenora E 第2筆 sarpedona A alpenora と sarpedona を併記 Y.
+- **435** iuuenem uita BFV.
 - **436** uiolat S || pindarus EMN（pandarus と併記 Y）||（R では 434行と 436行が相互に位置を交代）
-- **439** Horridaque extendo S || deiexit S direxit 他の諸本 || specta R.
+- **439** Horridaque extendo S || deiexit S direxit 他の諸本 || specla R.
 - **440** distrinxit 大半 — git LFV — guit E 第1筆で行上加筆; percussit S.
 - **441** Tum すべてのベーレンス使用諸本 Tunc 他の諸本 (?)
 - **442** mediasque] medias EL 第1筆 FVA（A では Per medias）|| morileonis R forte leonis（第1筆で行上に more）E.
@@ -1327,9 +1327,9 @@ PDF page 100.
 - **447** infestus R infestum A infestos 他の諸本 || cronium ERVB cronum L cordium M cormum N cornum F cretonum A || scemona, stemona すべて
 - **448** Perturbat E 第2筆 FVB.
 - **449** R では欠けている || pindare E（MN では li に訂正）（Y では行上加筆 uel pandare）pandere LV.
-- **450** turpi] xpi R tristi 他の諸本
+- **450** turpi] x̄pi R tristi 他の諸本
 - **453** confossi RB (L 第2筆訂正による) confossa 他の諸本 (cum galea Y) || tytydius (i 訂正による) L tytidius (tydeus に訂正) E titideius R thitydeius (または thitieus) Y titideus 他の諸本
-- **454** Cumque S Tumque RB Tuncque Y Tunc A || jactisque] iactis すべて
+- **454** Cumque S Tumque RB Tuncque V Tunc A || jactisque] iactis すべて
 - **456** rimabantque inimico viscera MN || inimico] inuincto S.
 - **457** reddebant R.
 - **458** utrimque LS uterque EFBY || steterat EY || magna R manus S.
@@ -1371,12 +1371,12 @@ PDF page 101.
 - **459** infesta MN.
 - **461** leuarent RYB（L 第2筆で行上加筆）mouerent ヘルムシュテット本 mouebant 他の諸本
 - **463** humi E humo 他の諸本
-- **464** aetherias L || dilapsa E（ただし第2筆で訂正）B delaxa B.
+- **464** aetherias L || dilapsa E（ただし第2筆で訂正）B delaxa R.
 - **465** Accipit et すべて Accepitque I || tegit MN condit V（texit と併記 Y）
-- **466** eonides 大半 titides MN atrides I egides A || animos BSV (B では s 削去) animo MN.
-- **468** sed neque EFMA Nec quoque V || ferro demens A || clemens B.
+- **466** eonides 大半 titides N atrides I egides A || animos RSV (B では s 削去) animo MN.
+- **468** sed neque EFMA Nec quoque V || ferro demens A || clemens R.
 - **469** letali A.
-- **470** Laesa B.
+- **470** Laesa R.
 - **471** sidereo (siderio S) — marti すべて
 - **472** Dardaniumque FMNBI（L では que 削去）curat A.
 - **473** praelia mittit F.
@@ -1419,7 +1419,7 @@ PDF page 102.
 
 ### 写本異読
 
-- **476** Hic LB Hinc E Hinc FVMNYA || aequore S equone R || cursu || in aequore cursu 『ベレンガリウス帝事跡』
+- **476** Hic LB Hinc E Hinc FVMNYA || aequore S equone R || cursu R || in aequore cursu 『ベレンガリウス帝事跡』
 - **477** Conteritur E 第2筆 Prostratus F || calcatus 『ベレンガリウス帝事跡』
 - **478** volucri] rapido MN || pectora B（L 第2筆で行上加筆）corpora 他のベーレンス使用諸本 tempora 『ベレンガリウス帝事跡』
 - **479** Cornipedis 『ベレンガリウス帝事跡』
@@ -1431,7 +1431,7 @@ PDF page 102.
 - **489** actor AI auctor 他の諸本 (auctor M pastor E 第2筆)
 - **490** premit すべて
 - **493** Difficiunt R Diffugiunt MN.
-- **494** Extollunt L.
+- **494** Extollunt I.
 - **495** marti R marte 他の諸本（Y はこの行を欠く）
 
 ### 注釈
@@ -1474,7 +1474,7 @@ PDF page 103.
 - **505** Infestam — turmam MN Infestas — turmas 他の諸本 || perturbat BV turbabat Y.
 - **508-512** I では欠けている。
 - **509** huc S || admisso E 第2筆 dimisso V misso Y || contendere YF contondere B.
-- **510** stricto concurrere BY stricto et concurrere S.
+- **510** stricto concurrere RY stricto et concurrere S.
 - **511** Cum parat A Hinc parat Y Apparat B Et parat F || quantum すべて (quantus L 第2筆訂正による) || mouebat FNB manebat Y monebat 他の諸本
 - **512** depulit すべて
 - **515** fudit MN（E では第1筆で訂正）
@@ -1547,7 +1547,7 @@ PDF page 105.
 - **529** Hic B Huic Y || culmen LY E 第2筆 lumen EAB || mavortius] fortissimus R.
 - **530** Illic Y Illuc F || utrumque R.
 - **533** sacra EY（クーテンが正当にも盾ではなくマルスに帰せしめている）
-- **534** ledit R cedit L caedit 他の諸本
+- **534** ledit R cedi = L caedit 他の諸本
 - **535** appetere MN petit L illa R ipsa 他の諸本
 - **536** Illic Y Sic ille S || etherio EL.
 
@@ -1578,8 +1578,8 @@ PDF page 106.
 
 ### 写本異読
 
-- **(続き)** 第6巻（MN は省略）。
-- **540** post terga B p. t. g. R.
+- **(続き)** 第6巻（L M は省略）。
+- **540** posterga B p. t. g. R.
 - **541** uiuo ducat Y uiuo ducant ES uiuo deducant R ui deducant LNV (E 第2筆) ui dedecunt A（Ut ではなく Et）inde ducant B ducant auidi F.
 - **543** tegit] premit A.
 - **548** armatas すべて || intacte S。R ではこれらの行を次のように示す：Protinus armatas innuptae palladis arces || Exornant cedesque sacras et templa mineruae || Iliades subeunt festis altaria sertis || Pro caris genitrix natis et coniuge fundit || A でも第2行と第3行が相互に位置を交代している以外は同様（caedes — charis）。
@@ -1621,7 +1621,7 @@ PDF page 107.
 - **555** Quis sit B Qui sit 他のベーレンス使用諸本（F では Qus から訂正）|| satus] ferat YCD すべてのベーレンス使用諸本 (fuerat F) foret 他の諸本
 - **558** consurgere R.
 - **559** Militis R.
-- **560** pupugit 他のほぼすべての諸本 poposcit R (purus B、r と s が訂正による)
+- **560** pupugit 他のほぼすべての諸本 populit R (purus B、r と s が訂正による)
 - **562** hoc Y.
 - **563** inuisa E 第2筆 inita S || lincunt L iungunt E mutant B linqunt E 第2筆および他の諸本 || Lib. VII R 欄外、および M を除くすべてのベーレンス使用諸本。
 
@@ -1651,12 +1651,12 @@ PDF page 108.
 
 ### 写本異読
 
-- **566** tenens MN（L でも ns が訂正による）|| heros] Hector EMN.
+- **566** tenens MNA（L でも ns が訂正による）|| heros] Hector EMN.
 - **567** grata] praua F parua 他の諸本
 - **569** cristamque minantem または menantem Y cristamque comantem RFVNST cristasque comantes 他の諸本
-- **570** Atque et E et h 第1筆
+- **570** Atque et E et L 第1筆
 - **572** precor o precor F rector precor V precor iupiter B.
-- **573** Ut meus] Unicus B Ul nis LV || munera Y.
+- **573** Ut meus] Unicus B Ut m̄s LV || munera Y.
 
 ### 注釈
 
@@ -1729,8 +1729,8 @@ PDF page 110.
 ### 写本異読
 
 - **586** diuum — amores すべて、ただし S はこの行を次のように示す：Et dulci cithara raptos lenibat amores.
-- **587** deiectis L deiectus EB.
-- **588** praecesserat FV.
+- **587** delectis L deiectus EB.
+- **588** pr(a)ecesserat FV.
 - **589** iactis (tis 訂正による) L (R?) iaculis EAS iacula B iaculans 他の諸本 || mittunt B committit FVMN || telis] missis EA miscent B（praelia も持つ）
 - **591** decertant S || apertis すべて
 - **592** premunt, modo diros S.
@@ -1774,12 +1774,12 @@ PDF page 111.
 
 ### 写本異読
 
-- **599** Fumiferas（第2筆で as の上に e）E Fumigere (g と2つ目の e 訂正による) L || et crebri YE 第2筆 co ≡ ctaq B concreta MN concretaque 他の諸本 || fulminis ignes YEm2 fulmina et ignes MNA fulgura in ignes V fulgura et ignes E fulguraque ignes LFB fulgureque ignes B.
+- **599** Fumiferas（第2筆で as の上に e）E Fumigere (g と2つ目の e 訂正による) L || et crebri YE 第2筆 co ≡ ctaq B concreta MN concretaque 他の諸本 || fulminis ignes YEm2 fulmina et ignes MNA fulgura in ignes V fulgura et ignes E fulguraque ignes LFB fulgureque ignes R.
 - **600** Iactant et A || implentur magno quoque E magno impl. sic FVB magno inpl. tum MN.
 - **602** animo MNS || armisque E teloque 他の諸本 (L 第2筆訂正による telo)
-- **603** paiescit L patebat EFMN petiuit BV petiit B.
-- **604** diripit VB dirigit 他の諸本 || ensem すべて
-- **605** LBV は省略、欄外に BFE（E は本文でその代わりにこの行を示す：Cedebat iuueni paulum mauortius heros）|| ictu F.
+- **603** patescit L patebat EFMN petiuit BV petiit R.
+- **604** diripit VR dirigit 他の諸本 || ensem すべて
+- **605** LRV は省略、欄外に BFE（E は本文でその代わりにこの行を示す：Cedebat iuueni paulum mauortius heros）|| ictu F.
 - **607** delabitur A.
 - **608** Ensis すべて || librat A ledit S.
 - **609** Acrior MNY（L では 第2筆訂正により or）Ardius A || upugnam B aduersum E in pugnam 他の諸本
@@ -1828,8 +1828,8 @@ PDF page 112.
 - **616** Stringebantque E 第2筆 A Stringebant 他の諸本 || cum fusus S confossus I || undis IY.
 - **617** cursus AI.
 - **618** utrosque すべて
-- **619** segnius] sanguinis I.
-- **621** es] o I.
+- **619** segnius] sanguinis R.
+- **622** es] o I.
 - **623** Et L || conferre E narrare A || paret L.
 - **624** Exiona AI Hesiona, Esiona 他の諸本
 - **625** R は省略 || 624, 625, 626行の代わりに R では次のように読まれる：Non ait indignor genus egregium memorare || Qui patre sum telamone satus patria salamina || Lactauit frigii quem filia laomedontis.
@@ -1900,9 +1900,9 @@ PDF page 114.
 ### 写本異読
 
 - **643** etiam] de Y || idaeum castris A cedere MN.
-- **644** is R his, hic 他の諸本 || regressus R（ただし後筆で欄外に「別の古写本では reuersus」と加筆）|| この行で R が終わる。
+- **644** is B his, hic 他の諸本 || regressus R（ただし後筆で欄外に「別の古写本では reuersus」と加筆）|| この行で R が終わる。
 - **645** Troica MN Troi(a)e 他の諸本 || se duro A || reddit] narrat S および E 第1筆で行上加筆
-- **646** confusa E confusi 他の諸本 (L では第1筆訂正により i、E 第1筆も同様)
+- **646** confusa E confusi 他の諸本 (L では第2筆訂正により i) および E 第2筆
 - **647** Ingentem — pyram A.
 - **648** tradebant AI tradiderant 他の諸本
 - **649** Dum E Tunc L Et MN || fossas] uires FVBGAS || robora E || firmant G.
@@ -1980,10 +1980,10 @@ PDF page 116.
 - **665** eminet A.
 - **667** Tunc MNA || egeus 他のほぼすべての諸本
 - **668** manu quatiens] ferens dextra S.
-- **670** Hinc L Ilic FM || contentus B.
+- **670** Hin L Hic FM || contentus B.
 - **671** spargit（第1筆で que 加筆）E sparsit L (agitque leues torquet que in t. s. F)
-- **672** Gorithiona 他のほぼすべての諸本 (Gorchiona A Cretheona E 第2筆)
-- **674** troilus L troicus M (E 第2筆)
+- **672** Gorithiona 他のほぼすべての諸本 (Conchiona A Cretheona E 第2筆)
+- **674** troiius L troicus M (E 第2筆)
 - **675** excussoque LMN excussumque 他の諸本（F は que 省略）|| incautum MN extento FVGAS extemplo Y ex toto EL.
 - **676** Atque MN.
 - **678** Aduersaque L || inuisa A inuiso（第2筆で inuisa に訂正）E uniuersa B inuersa 他の諸本
@@ -2142,7 +2142,7 @@ PDF page 120.
 - **717** praemia] munera Y.
 - **718** At B Aut 他のほぼすべての諸本 || promittit GV.
 - **721** quod LS cum B quos 他の諸本
-- **726** priami remque omnem は EA より priami uobis remque BNL priami regis remque FVG uobis priami totam remque L.
+- **726** priami remque omnem は EA より priami uobis remque BMN priami regis remque FVG uobis priami totam remque L.
 
 ### 注釈
 
@@ -2320,7 +2320,7 @@ PDF page 125.
 - **773** Pugnant ignes L.
 - **774** Idomenei dextra FVGY Idonei dextra M Dumenei dextra A Dextra idomenei 他の諸本 (idum., idom., ydom.)
 - **777** L は省略 || ret(h)eus 他のほぼすべての諸本 tideus A || hastis A ira S.
-- **778** Amphimacumque obtruncat MN Amphimac(h)rum obtruncat FVG Truncat et amfigrachum B || procumbit BG incumbit S.
+- **775** Amphimacumque obtruncat EMN Amphimac(h)rum obtruncat FVG Truncat et amfigrachum B || procumbit BG incumbit S.
 
 ### 注釈
 
@@ -2354,7 +2354,7 @@ PDF page 126.
 - **781** Repulit ELN Depulit 他の諸本 || prostrato E || fundit AI.
 - **782** Occurrit (第2筆で Concurrit) E || 783–785行は G で切除されている。
 - **783** xantho A.
-- **785** et manat] exmanat L manat A manat ≡ E || infacta cruore L.
+- **785** et manat] exmanat L manat A manat ≡ E || infacta cruorē L.
 - **786** perculit EVMN.
 - **787** Amphiloc(h)umque 他のほぼすべての諸本
 - **788** atrocis LB atrocem 他の諸本
@@ -2494,7 +2494,7 @@ PDF page 130.
 - **817** Concurrit S || haec] hunc BGV hec uerba L.
 - **818** Huc age huc すべて（A を除く？）
 - **819** quid — dextera は E で削去部 || troia L troiae E || poscit LN.
-- **820** in は A 省略 || valeat] possit BGFV（S では possit bello）
+- **820** in は A 省略 || ualeat] possit BGFV（S では possit bello）
 - **821** Iam FVS || ille E.
 - **822** perimet haec tamen G.
 - **824** Atque mentitur L Vel quia mentitus I.
@@ -2628,9 +2628,9 @@ PDF page 134.
 ### 写本異読
 
 - **(続き)** 847 properatus L.
-- **849** deposuit F deputsi［または欄外に depositi］G.
-- **851** magnasque MN magnoque 他の諸本 || dolore GMXAY (E 第2筆訂正)
-- **855** thetis LV thetys F theti I.
+- **849** deposuit F depulsi［または欄外に depositi］G.
+- **851** magnasque MN magnoque 他の諸本 || dolore GMNAY (E 第2筆訂正)
+- **855** thetis LV thetis F theti I.
 - **858** Mulciber すべてのベーレンス使用諸本 || calidis E ignibus すべて
 - **859** refert] ferens E 第2筆 (AS?)
 - **860** Et donat Y Aduolat G Euolat 他の諸本 || thetidi Y et thetidi I et thetli (または thedi) L ad thetin E 第2筆 S et thetis FVMN inde thetis は削去部 E || 861–863行は G で切除。
@@ -2678,7 +2678,7 @@ PDF page 135.
 - **873** 863行の校訂注記を参照。
 - **874** ferox S（E では ferox から feros に訂正）
 - **876** cumque altis moenibus urbes 行上加筆 Y.
-- **877** annosaque M aniosaquc B、L については未詳。
+- **877** annosaque M aniosaque B、L については未詳。
 - **878-879** sedet etc.] illic equus utrique iudex Considet ut litem discernat etc. I || lites A || decernit EB || serenus E.
 
 ### 注釈
@@ -2716,7 +2716,7 @@ PDF page 136.
 - **883** modis L nodis S modos 他の諸本 || modulantur E || am(o)enis AI auenis 他の諸本、『ベレンガリウス帝事跡』
 - **884** Carmina すべて || componit LMN componunt 他の諸本 || motus G motu FV mota E（L については未詳）
 - **888** pendentque 『ベレンガリウス帝事跡』
-- **889** Hiis I || nitidis] mediis すべて（E では me ≡ us、削去された poesis の上に di、行下に mediis）
+- **889** His I || nitidis] mediis すべて（E では me ≡ us、削去された poesis の上に di、行下に mediis）
 - **890** Post quem diua potens reliquae circaque sedebant E、L については未詳 Quem diua poesis reliquae — FVMN（diua に「atropos」の注記、MN は sedebat）Diua potens atropos circa reliquaeque — G Per quae diua parens circum reliquaeque A.
 - **891** capillis すべて
 
@@ -2986,9 +2986,9 @@ PDF page 143.
 - **957** LMNA では同様、ただし jam の代わりに quam；Interea ualidam thetidius extulit hastam E；FVGSI では行全体省略。
 - **958** emisit uiribus hastam E 第2筆 GS emissam uiribus hastam F.
 - **959** Quem propter lapsam L.
-- **961** Libratum ≡ il は E で Librauit より訂正 Vibratum 他の諸本、E 第2筆
+- **961** Libratum m 1 は E で Librauit より訂正 Vibratum 他の諸本、E 第2筆
 - **962** I では欠けている。
-- **963** Desiliit ≡ L Disiliitque E Disiluit MA Dissiluit その他 (Dissoluit A) || mucro] iaculum A.
+- **963** Desiliit ≡ L Disiliitque E Disiluit MN Dissiluit その他 (Dissoluit A) || mucro] iaculum A.
 - **964** collectis AS collatis et collectis Y.
 - **965** evitant] exercent I commiscent A.
 - **966** ultro E 第2筆 || sortemque supremam] iam sorte suprema M iam sorte ≡ N fortemque supreme I.
@@ -3080,7 +3080,7 @@ PDF page 145.
 ### 写本異読
 
 - **990** discerptum EMN direptum 他の諸本、E 第2筆 (direptum と discerptum 併記 Y)
-- **991** te absumere FVMN.
+- **991** te absumere FVNI.
 - **992** tristemque FVE 第2筆 rapidaeque A.
 - **993** auidique すべて || pascant E lingent A.
 - **994** Hoc ex se Y.
@@ -3121,9 +3121,9 @@ PDF page 146.
 - **1005** Sepelit A || ad funera すべて || ducit] dura I.
 - **1006** Ter MN || Tum または Tunc 他の諸本 (Nunc A)
 - **1007** varios] rapidos LS uapido ≡ F uapido V || cineri] queri T inducit AYC inuidet D ducit T.
-- **1008** cunctos] tirsim VMCD cirsim A scirsim T tyrsin E thyrsim LG thyrsum F tirph sim AT celeri S（前行で cineri とあることより）|| cursu すべて (curtu L casu N) || ferocem すべて（ferentem A uolantem または uolentem が C で uolocem に訂正）
+- **1008** cunctos] tirsim VMCD cirsim A scirsim T tyrsin E thyrsim LG thyrsum F tirph sim N celeri S（前行で cineri とあることより）|| cursu すべて (curtu L casu N) || ferocem すべて（ferentem A uolantem または uolentem が C で uolocem に訂正）
 - **1009** Magnanimus] Merionem すべて、1013行より (≡ erion et L) || ludendo MN.
-- **1010** Iaercius GE 第2筆 lertius V tunc lercius D ilercius ELN illercius (または — tius) FMC || hastur L astur C acer は F で削去部。
+- **1010** laercius GE 第2筆 lertius V tunc lercius D ilercius ELN illercius (または — tius) FMC || hastur L astur C acer は F で削去部。
 
 ### 注釈
 
@@ -3181,7 +3181,7 @@ PDF page 148.
 - **1017** hecubę E hecuba, eccuba, ecuba 他のベーレンス使用諸本 ecuba CD || seuitque arat ED seuis secat AC seuū parat S.
 - **1018** scindens FVM de EGC a 他の諸本
 - **1019** Heu] E I.
-- **1020** ruit et F fuit hoc V cedit I cecidit 他の諸本 defensa FV defecta N dofeta S.
+- **1020** ruit et F fuit hoc V cedit I cecidit 他の諸本 defensa FV defecta N defeta S.
 - **1022** regni] regit C.
 - **1023** Abitum L isset S inarmis C 第1筆（クーテンを信じるなら L も同様）
 - **1024** reddire L crederet D dederat MN.
@@ -3223,7 +3223,7 @@ PDF page 149.
 - **1031** mihi mitior I mitissimus 他の諸本 (mittissimus D) || この行の後に A では次のように読まれる：Exaudi si digna precor si quidquam pietatis habes, fortissime achilles || Pande meo et lacrimis orbi miserere parentis || Regisque afflicti precibus miserere precantis || Donaque etc. ――同様のものが I にもあるが、ここでは miserere precantis の語を省略して Pande modo et afflicti genibus と示す（クーテン）。
 - **1032** afflictis VG affusi C adfusi D || genibus] rebus は G で訂正による || この行の後に E 第2筆は Insuper hoc aurum tibi quod pro corpore dono を加筆。
 - **1036** Saltim EFGD || conabor L.
-- **1037** Nec AD Ne V Sic I || uitamque mihi FV || concedere LGA concede EHINCD cede FV concedis E 第2筆 I Y || labores E.
+- **1037** Nec AD Ne V Sic I || uitamque mihi FV || concedere LGA concede EMNCD cede FV concedis E 第2筆 I Y || labores E.
 - **1038** peto A uelis S mei G meum 他の諸本（D は行全体を省略）|| precantis E 第2筆 A.
 - **1039** pectore AD corpore 他の諸本
 
@@ -3264,8 +3264,8 @@ PDF page 150.
 
 ### 写本異読
 
-- **1042** duum tu（他は省略）L || uarios ducum I varios belli A || respice in casus（n または l 削去）C.
-- **1043** Hiis C || precibus grandeuum motus C precibus gradiuus motus A precibus motus grandeuus 他の全諸本 (precibus mores L motus precibus MAT)
+- **1042** duum tu（他は省略）L || uarios ducum I varios belli A || respice n casus（n または l 削去）C.
+- **1043** Hiis C || precibus grandeuum motus C precibus gradiuus motus A precibus motus grandeuus 他の全諸本 (precibus mores L motus precibus MN)
 - **1044** a] e S || precanti I.
 - **1045** hoc D.
 - **1046** Jamque redit] In patriam すべて || tristesque GC tristisque ELFVMN.
