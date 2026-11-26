@@ -9,10 +9,10 @@
 | 833 | 837 | Pugnantem falsis postquam deprendit in armis, |  |
 | 834 | 838 | Irruit, et juvenem , nudato pectore , ferro |  |
 | 835 | 839 | Trajicit, et victo Vulcania detrahit arma. |  |
-| 836 | 840 | XVII. Vindicat exstincti corpus Telamonius Ajax, | 840 |
+| 836 | 840 | XVII. Vendicat exstincti corpus Telamonius Ajax, | 840 |
 | 837 | 841 | Oppositoque tegit clypeo. Priameia pubes |  |
 | 838 | 842 | Laetitia exsultat; Danai sua funera moerent. |  |
-| 839 | 843 | Interea juvenis tristi cum pube suonim |  |
+| 839 | 843 | Interea juvenis tristi cum pube suorum |  |
 | 840 | 844 | Nestorides in castra refert miserabile corpus. |  |
 | 841 | 845 | XVIII. Tunc ut Pelidae rumor deverberataures, | 845 |
 
@@ -20,7 +20,7 @@
 
 - **(cont.)** Sic et gratiam referre in malam partem pro ultione aut talione dicitur. Terent. Eun. V, 3, 2: « qui referam illi sacrilego gratiam ». Ed.
 - **831 (LL —)** Objicit. Deest hic versus in G. 1, et in H. ponitur margini adscriptus. Multo et magno cum pondere G. 2.
-- **833 (LL 829)** Cominus armis Inter se pugnant H. annis G. 1.
+- **833 (LL 829)** Cominus armis Inter se pugnant H. armis G. 1.
 - **835 (LL 831)** Simulantis pandit A. et L.
 - **838 (LL 834)** Nudato pectore. Barthius, Adv. p. 2808, legendum putat pectora. Sed pectore probum esse arbitror, et nudato pectore esse ablativos absolutos. Nempe juvenem ferro trajicit, postquam ejus pectus nudatum erat ab Apolline, ut dixit versu 836. Etenim Homerus narrat, arma Patroclo detracta ab Apolline: Homerista, eum deserens, detracta dicit ab Hectore.
 - **839 (LL 835)** Trajicit, et victor edd. et victo G. 1. Transfigit, victor H. detulit arma G. 1, sed superscriptum detrahit.

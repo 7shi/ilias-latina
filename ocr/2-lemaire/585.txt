@@ -9,7 +9,7 @@
 | 703 | 705 | Dumque iter horrendum loca per secreta vagantes | 705 |
 | 704 | 706 | Carpebant, venit ecce Dolon, quem Troica pubes |  |
 | 705 | 707 | Miserat, ut Danaum solerti pectore vires |  |
-| 706 | 708 | Perspicerel, sensusque ducum plebisque referret. |  |
+| 706 | 708 | Perspiceret, sensusque ducum plebisque referret. |  |
 | 707 | 709 | Quem procul ut vidit socius Diomedis Ulysses, |  |
 
 ### Notes

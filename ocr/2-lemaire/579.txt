@@ -7,7 +7,7 @@
 | 620 | 622 | Deponunt animos : tum bello maximus Hector : |  |
 | 621 | 623 | «Quae te terra virum, qui te genuere parentes? |  |
 | 622 | 624 | Viribus es proles generosa atque inclyta?» dixit. |  |
-| 623 | 625 | Contra haec dicta referre paratTelamoniusAjax: | 625 |
+| 623 | 625 | Contra haec dicta referre parat Telamonius Ajax: | 625 |
 | 624 | 626 | «Hesiona de matre vides Telamone creatum, |  |
 | 625 | 627 | Nobilis illa domus fama, et generosa propago». |  |
 | 626 | 628 | Hector ut Hesionae nomen casusque recordat, |  |

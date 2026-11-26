@@ -308,7 +308,7 @@ them are left out.  See [README.md](README.md) for the edition.
 
 - **374** … — Vagina ensem eripit est dictio Virgiliana, Aen. IV, 579, sed huic loco parum apta; nam nulla alia pugna paratur.
 - **376** … quia Ovidium expressisse videtur, qui Met. V, 84: « Et resupinus humum moribundo vertice pulsat »; et ibidem, XII, 118: « Quo plangente gravem moribundo vertice terram ».
-- **377** … Sed si seriem narrationis apud Homerum, IV, 517, conferimus, hoc loco Amaryncidem Diorem saxo percussit Pirus Imbrasides, et de hoc loqui Nostrum, residuum nomen Umbrasides, vero prorsus simile, declarat. …
+- **377** … Sed si seriem narrationis apud Homerum, IV, 517, conferimus, hoc loco Amarynciden Diorem saxo percussit Pirus Imbrasides, et de hoc loqui Nostrum, residuum nomen Umbrasides, vero prorsus simile, declarat. …
 - **381** … Scapulas vocabulum, quo Noster saepius utitur, nemo heroicorum poetarum, quantum opinor, usurpavit; puto, quia vulgare id et plebeium haberetur, quando quidem etiam apud Comicos inprimis reperitur. Noster eam rationem aut neglexit sciens,
 
 ## p. 550

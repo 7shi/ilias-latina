@@ -1,6 +1,6 @@
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 655 | 657 | Inde acies videt Iliacas, dextraqiie potenti |  |
+| 655 | 657 | Inde acies videt Iliacas, dextraque potenti |  |
 | 656 | 658 | Sustinet auratas aequato pondere lances, |  |
 | 657 | 659 | Fataque dura Phrygum , casusque expendit Achivum , |  |
 | 658 | 660 | Et Graium clades gravibus praeponderat armis. | 660 |

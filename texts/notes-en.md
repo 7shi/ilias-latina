@@ -818,7 +818,7 @@ correct it by hand.
   - sororibus (Nereis; Nereid): See sororibus 97
 
 98 Offensa est Iuno: "Tantum"que ait, "optime coniunx,
-- [2] 97 Offensa est Juno, aTantumque, ait, optime conjux,
+- [2] 97 Offensa est Juno, «Tantumque, ait, optime conjux,
 - [3] 98 Offensa est Iuno 'tantum'que ait, 'optime coniunx,
 - [4] 98 Offensa est Juno : « Tantumque » ait « optime conjunx,
   - Juno (JUNO; Juno): offended
@@ -1504,7 +1504,7 @@ correct it by hand.
   - Polypoetes (Polypoetes; Polypoetes): *Polypoetes 182. 1012: son of Hippodamia
 
 183 instruxere rates ornatas milite forti.
-- [2] 182 Instruxere rates omatas milite forti.
+- [2] 182 Instruxere rates ornatas milite forti.
 - [3] 183 Instruxere rates, ornatas milite forti.
 - [4] 183 Instruxere rates, ornatas milite forti.
 - [6] 183 instruxere rates oneratas milite forti.
@@ -1723,7 +1723,7 @@ correct it by hand.
   - Telamonius (Telamonius; Telamonian): Telamonius Aiax 205. 363. 602. 623. 787. 836
 
 206 egregia uirtute potens; simul horrida Guneus
-- [2] 205 Egregia virtute polens : simul ordine Guneus
+- [2] 205 Egregia virtute potens : simul ordine Guneus
   - Guneus led twenty-two ships from Cyphus: Homer, *Il.* II, 648 [748]. …
 - [3] 206 Egregia uirtute potens; simul horrida Guneus
 - [4] 206 Egregia virtute potens; simul horrida Gunei
@@ -2996,7 +2996,7 @@ correct it by hand.
   - **355/6** (testimonia) = *Gesta Ber.* 2, 180/1 (*multum hinc illincque*)
 
 356 funditur et totis sternuntur corpora campis
-- [2] 356 Funditur, et totis stemuntur corpora campis,
+- [2] 356 Funditur, et totis sternuntur corpora campis,
   - *Sternuntur corpora campis* [Bodies are laid low across the plains]. Virg. *Aen.* II, 364: « Plurima perque vias sternuntur inertia passim Corpora ».
 - [3] 356 Funditur et totis sternuntur corpora campis;
 - [4] 356 Funditur et totis sternuntur corpora campis ;
@@ -3372,7 +3372,7 @@ correct it by hand.
 - [6] 402 instat et exstructos morientum calcat acervos.
 
 403 Dumque ferit sternitque uiros, uidet ecce Daretis
-- [2] 403 Dumque furit stemitque viros, videt ecce Daretis
+- [2] 403 Dumque furit sternitque viros, videt ecce Daretis
   - … on the contrary, *furit* is all the better because Horace employs it as if characteristic of Diomedes, *Carm.* I, 15, 27: « Ecce furit te reperire atrox Tydides, melior patre ». … *Daretis* [of Dares], whom Homer names as the father of Phegeus and Idaeus, V, 10; …
 - [3] 403 Dumque furit sternitque uiros, uidet ecce Daretis
 - [4] 403 Dumque ferit sternitque viros, videt ecce Daretis
@@ -4374,7 +4374,7 @@ correct it by hand.
   - Hector (Hector; Hector): patriae columen Mavortius -or 529
 
 530 illinc Tydides: sternuntur utrimque uirorum
-- [2] 530 Illic Tydides : stemuntur utrimque virorum
+- [2] 530 Illinc Tydides : sternuntur utrimque virorum
 - [3] 530 Illinc Tydides: sternuntur utrimque uirorum
 - [4] 530 Illinc Tydides : sternuntur utrimque virorum
   - Tydides (DIOMEDES; Diomedes): — fights
@@ -4550,7 +4550,7 @@ correct it by hand.
 - [6] 550 exornant caeduntque sacras ex more bidentes.
 
 551 Dumque preces Hecube supplex ad templa Mineruae
-- [2] 551 Duroque preces Hecubae supplex ad templa Minervae
+- [2] 551 Dumque preces Hecube supplex ad templa Minervae
 - [3] 551 Dumque preces Hecube supplex ad templa Mineruae
 - [4] 551 Dumque preces Hecube supplex ad templa Minervae
   - Hecube (HECUBA; Hecuba): Hecube: a suppliant to the temple of Minerva
@@ -5105,7 +5105,7 @@ correct it by hand.
 - [6] 622 viribus es proles generosa atque inclita' dixit.
 
 623 At contra se ferre parat Telamonius Aiax:
-- [2] 625 Contra haec dicta referre paratTelamoniusAjax:
+- [2] 625 Contra haec dicta referre parat Telamonius Ajax:
 - [3] 623 At contra referre parat Telamonius Aiax
 - [4] 623 below At contra referre parat Telamonius Ajax :
   - Ajax (AJAX Telamonis filius; Ajax, son of Telamon): [— the son of Telamon answers Hector]
@@ -5294,7 +5294,7 @@ correct it by hand.
   - Troiae (Troicus; Trojan): castra . . . Troica (Troiae variant reading) 645
 
 646 Interea Danai confusi caede suorum
-- [2] 648 Interea Danai conflisi caede suorum
+- [2] 648 Interea Danai confusi caede suorum
   - … Writers of later Latinity say *confundi* for *perturbari animo* [to be troubled in mind]. Thus Juvenal, *Sat.* III, v. 1: « Quamvis digressu veteris confusus amici ». Pliny, *Epist.* V, 5, 1: « qui nuntius gravi me dolore confudit ». The same, *Paneg.* ch. 86: « Quam ego audio confusionem tuam fuisse, quum digredientem prosequereris ». Below, v. 681, our poet says: « Danai turbati caede suorum ».
 - [3] 646 Interea Danai confusa caede suorum
 - [4] 646 Interea Danai confusa caede suorum
@@ -5334,7 +5334,7 @@ correct it by hand.
   - Titan (Titan; Titan): nitidum -an radiis patefecerat orbem 650
 
 651 conuocat in coetum superos Iouis et monet, armis
-- [2] 653 Convocat in coetum Superos Jovis, et movet omnes,
+- [2] 653 Convocat in coetum Superos Jovis, et monet omnes,
 - [3] 651 Conuocat in coetum superos Iouis et monet omnis,
 - [4] 651 Convocat in coetum superos Jovis et monet omnes,
   - Jovis (JUPPITER; Jupiter): Jovis nominative: calls the gods above into assembly
@@ -5362,7 +5362,7 @@ correct it by hand.
   - Idae (Ida; Ida): umbrosis . . . montibus Idae 654
 
 655 Inde acies uidet Iliacas dextraque potenti
-- [2] 657 Inde acies videt Iliacas, dextraqiie potenti
+- [2] 657 Inde acies videt Iliacas, dextraque potenti
 - [3] 655 Inde acies uidet Iliacas dextraque potenti
 - [4] 655 Inde acies videt Iliacas dextraque potenti
   - Iliacas (ILIACUS; Ilian): Iliacas acies: the Ilian lines
@@ -5767,7 +5767,7 @@ correct it by hand.
   - Danaum (Danai; Danaans): -um (gen.): 19. 50. 67. 124. 153. 251. 268. 357. 389. 496. 631. 686. 691. 698. 705. 743. 747. 794. 1025
 
 706 perspiceret sensusque ducum plebisque referret.
-- [2] 708 Perspicerel, sensusque ducum plebisque referret.
+- [2] 708 Perspiceret, sensusque ducum plebisque referret.
   - … — *Sensus*, as Barth notes, p. 2808, are counsels, judgment. So frequently in Claudian, as *de III Cons. Honor.* 187: « non corrumpentia sensus Dona valent ». The same author, *de IV Cons. Hon.* 300: « nec sic inflectere sensus Humanos edicta valent, ut vita regentis ». The same author, *de Laud. Stilich.* III, 10: « magnanimum pectus, quo frena reguntur Imperii, cujus libratur sensibus orbis ».
 - [3] 706 Perspiceret sensusque ducum plebisque referret.
 - [4] 706 Perspiceret sensusque ducum plebisque referret.
@@ -5784,7 +5784,7 @@ correct it by hand.
   - Vlixes (Vlixes; Ulysses): Vlixes 707
 
 708 abdiderant occultantes sua corpora furtim
-- [2] 710 Abdiderunt occultantcs sua corpora furtim
+- [2] 710 Abdiderunt occultantes sua corpora furtim
 - [3] 708 Abdiderunt occultantes sua corpora furtim
 - [4] 708 Abdiderunt occultantes sua corpora furtim
 - [6] 708 abdiderant occultantes sua corpora furtim
@@ -5814,7 +5814,7 @@ correct it by hand.
 - [6] 711 ne facile oppressus gressum in sua castra referret.
 
 712 Post, ubi transierat fidens animoque manuque,
-- [2] 714 Post ubi transierat fidens animoque mauuque,
+- [2] 714 Post ubi transierat fidens animoque manuque,
   - *Fidens animo* [confident in spirit], a Virgilian expression, *Aen.* II, 61.
 - [3] 712 Post ubi transierat fidens animoque manuque,
 - [4] 712 Post ubi transierat fidens animoque manuque,
@@ -5822,7 +5822,7 @@ correct it by hand.
   - fidens … cf. Virgil, Aen. 2, 61
 
 713 prosiluere uiri iuuenemque euadere cursu
-- [2] 715 Prosiluere viri, juveuemque evadere cursu
+- [2] 715 Prosiluere viri, juvenemque evadere cursu
 - [3] 713 Prosiluere uiri iuuenemque euadere cursu
 - [4] 713 Prosiluere viri juvenemque evadere cursu
 - [6] 713 prosiluere viri iuvenemque evadere cursu
@@ -5834,7 +5834,7 @@ correct it by hand.
 - [6] 714 conantem capiunt ferroque manuque minantur.
 
 715 Ille timore pauens: "Vitam concedite" - dixit -,
-- [2] 717 Ille timore pavens, ccYitam concedite, dixit,
+- [2] 717 Ille timore pavens, «Vitam concedite, dixit,
 - [3] 715 Ille timore pauens 'uitam concedite' dixit:
 - [4] 715 Ille, timore pavens, « Vitam concedite » dixit
 - [6] 715 ille timore pavens 'vitam concedite' dixit,
@@ -5910,7 +5910,7 @@ correct it by hand.
 - [6] 725 haec pro concessa referetis dona salute:
 
 726 consilium Priami regis remque ordine gentis
-- [2] 728 G)nsilium Priami regis, remque ordine gentis
+- [2] 728 Consilium Priami regis, remque ordine gentis
 - [3] 726 Consilium Priami totam remque ordine gentis
 - [4] 726 Consilium Priami remque omnem ex ordine gentis
   - Priami (PRIAMUS; Priam): Priami: I shall disclose Priam's plan (Dolon speaks)
@@ -5929,7 +5929,7 @@ correct it by hand.
   - Troia (Troia; Troy): Troia 727. 1016
 
 728 cognouere uiri, fauces mucrone recluso
-- [2] 730 G)gnovere viri, fauces mucrone reclusas
+- [2] 730 Cognovere viri, fauces mucrone reclusas
   - … For I think that the phrase *fauces mucrone reclusas* (or *revulsas*) *detrudunt* signifies that Dolon's head, his throat being cut, was severed from his body, in which manner Homer relates that he was beheaded, *Iliad* X, 455 ff. — Thus Juvenal said *jugulos aperire* [to slit the throat], *Sat.* IV. And Horace, *Epod.* XVII, 71: « Modo ense pectus Norico recludere ». Ed. …
 - [3] 728 Cognouere uiri, fauces mucrone recluso
 - [4] 728 Cognovere viri, fauces mucrone recluso
@@ -5946,7 +5946,7 @@ correct it by hand.
   - Rhesi (Rhesus; Rhesus): tentoria Rhesi 729
 
 730 intrant atque ipsum somno uinoque sepultum
-- [2] 732 Intravit , atque ipsum somno vinoque sepultum
+- [2] 732 Intrant , atque ipsum somno vinoque sepultum
 - [3] 730 Intrant atque ipsum somno uinoque sepultum
 - [4] 730 Intrant atque ipsum somno vinoque sepultum
 - [6] 730 intrant atque ipsum somno vinoque sepultum
@@ -5959,7 +5959,7 @@ correct it by hand.
   - virum (Rhesus; Rhesus): cf. ipsum . . . virum 731
 
 732 exanimant socios. Tum tristi caede peracta
-- [2] 734 Exaniinant socios : tam tristi caede peracta
+- [2] 734 Exanimant socios : tam tristi caede peracta
   - *Exanimant*, for they slaughter with the sword and kill, in the active form, is found rather rarely, I think, among the better writers. …
 - [3] 732 Exanimant socios; tum tristi caede peracta
 - [4] 732 Exanimant socios; tristi tum caede peracta
@@ -5979,7 +5979,7 @@ correct it by hand.
 - [6] —
 
 734 Thracas equos rapiunt, quos nec praecederet Eurus
-- [2] 737 Thracis equos rapiunt, quos nec prsecederet Eurus,
+- [2] 737 Thracis equos rapiunt, quos nec praecederet Eurus,
   - … because poets are accustomed to compare swift running especially with the East Wind (*Eurus*). See Virg. *Aen.* VIII, 223, and Horat. *Carm.* II, 16, 24; and learned men in Virg. I, 317 wish to substitute *Eurus* for *Hebrus*. …
 - [3] 734 Thracas equos rapiunt, quos nec praecederet Eurus
 - [4] 734 Thracas equos rapiunt, quos nec praecederet Eurus
@@ -6007,7 +6007,7 @@ correct it by hand.
   - Argolicas (Argolicus; Argive): -as . . . classes 736
 
 737 ad classes redeunt, quos Nestoris accipit aetas
-- [2] 740 Ad classes redeunt, quos Nestoris accipit setas,
+- [2] 740 Ad classes redeunt, quos Nestoris accipit aetas,
   - *Nestoris accipit aetas* [the age of Nestor receives them], that is, the aged Nestor is the first to perceive them arriving, and gladly receives them, as can be understood from Homer, X, 532. In another place, v. 131, our author uses the abstract *prudentia Nestoris* [the wisdom of Nestor], where there is talk of giving counsel; here he uses the expression *aetas Nestoris* [the age of Nestor], regarding only his old age, because it especially befits old men to observe and praise the virtues and noble
   - **(cont.)** (cont.) deeds of young men.
 - [3] 737 Ad classes redeunt, quos Nestoris excipit aetas
@@ -6072,7 +6072,7 @@ correct it by hand.
   - (testimonia) *ferrum* — 746 *acies* = *Gesta Ber.* 2, 272–4 (745 *stridunt*)
 
 745 inter se strident mucronibus: instat utrimque
-- [2] 748 Inter se strident mucronibus, instat utriroque
+- [2] 748 Inter se strident mucronibus, instat utrimque
 - [3] 745 Inter se strident mucrones: instat utrimque
 - [4] 745 Inter se strident mucronibus : instat utrimque
 - [6] 745 inter se strident mucronibus: instat utrimque
@@ -6094,7 +6094,7 @@ correct it by hand.
   - Danaum (Danai; Danaans): -um (gen.): 19. 50. 67. 124. 153. 251. 268. 357. 389. 496. 631. 686. 691. 698. 705. 743. 747. 794. 1025
 
 748 Antiphon ingenti prostratum uulnere fundit
-- [2] 751 Antiphonem iagenti prostratum vulnere fundit,
+- [2] 751 Antiphonem ingenti prostratum vulnere fundit,
   - … In Homer, *Il.* XI, 101, I read that Antiphus and Isus, sons of Priam, were slain by Agamemnon. Whether our Homerist intended to name him or another, I still doubt. …
 - [3] 748 Antiphon ingenti prostratum uulnere fudit
 - [4] 748 Antiphon ingenti prostratum vulnere fudit
@@ -6133,7 +6133,7 @@ correct it by hand.
   - frater (Coon; Coon): (Coon), son of Antenor: frater 751
 
 752 acrior accepto fugientem Antenore natum
-- [2] 755 Acrior acoepto fugientem Antenore natum
+- [2] 755 Acrior accepto fugientem Antenore natum
   - *Antenore natum* [the son of Antenor], namely Coon, brother of Iphidamas.
 - [3] 752 Acrior accepto fugientem Antenore natum
 - [4] 752 Acrior accepto fugientem Antenore natum
@@ -6194,7 +6194,7 @@ correct it by hand.
   - Troes (Tros; Trojan): Troes 758. 767. 928. 978. 1002, everywhere before a consonant or in the last, anceps, position
 
 759 uiribus exhaustis et uastis undique firmant
-- [2] 762 Yiribus exhaustis, et vastis undique firmant
+- [2] 762 Viribus exhaustis, et vastis undique firmant
   - *Firmant Obicibus* [they fasten with bars]. As above, verse 683, « portas objecto robore firmant ».
 - [3] 759 Uiribus exhaustis et uastis undique firmant
 - [4] 759 Viribus exhaustis et vastis undique firmant
@@ -6330,7 +6330,7 @@ correct it by hand.
   - Amphimachum (Amphimachus 1; Amphimachus 1): Hector atrocem -um obtruncat 775
 
 776 Anchisae gener Alcathous, quem fuderat ense
-- [2] 779 Anchisae gener Alcathous, quem foederat ense
+- [2] 779 Anchisae gener Alcathous, quem fuderat ense
   - … for which Dorpius and Dussen correctly restore *Alcathous* from Homer; …
 - [3] 776 Anchisae gener Alcathous, quem fuderat ense
 - [4] 776 Anchisae gener Alcathous, quem fuderat ense
@@ -6340,7 +6340,7 @@ correct it by hand.
   - Anchisae (Anchises; Anchises): Anchisae gener Alcathous 776
 
 777 magnanimus ductor Rhytieus. Tunc feruidus hasta
-- [2] 780 Magnanimus ductor Cretum; tunc fervidas hasta
+- [2] 780 Magnanimus ductor Cretum; tunc fervidus hasta
   - … and yet Idomeneus, who slew Alcathous, is called the leader of the Cretans by Homer, *Il.* XIII, 221, 259, 274, and in other places. …
 - [3] 777 Magnanimus ductor Rhythieus; tum feruidus hasta
 - [4] 777 Magnanimus ductor Rhythieus; tum fervidus hasta
@@ -6422,7 +6422,7 @@ correct it by hand.
   - Prothoënora (Prothoenor; Prothoenor): -ora 786
 
 787 Archelochumque Antenoriden Telamonius Aiax,
-- [2] 790 Archelochumque Antenoriden Teiamonius Ajax,
+- [2] 790 Archelochumque Antenoriden Telamonius Ajax,
 - [3] 787 Archilochumque Antenoriden Telamonius Aiax,
 - [4] 787 Archilochumque Antenoriden Telamonius Ajax,
   - Archilocum … (Iliad XIV, 462 ff.).
@@ -6816,7 +6816,7 @@ correct it by hand.
 ## Book 17
 
 836 Vindicat exstincti corpus Telamonius Aiax
-- [2] 840 XVII. Vindicat exstincti corpus Telamonius Ajax,
+- [2] 840 XVII. Vendicat exstincti corpus Telamonius Ajax,
 - [3] 836 Uindicat extincti corpus Telamonius Aiax
 - [4] 836 Vindicat exstincti corpus Telamonius Ajax
   - Ajax (AJAX Telamonis filius; Ajax, son of Telamon): — the son of Telamon rescues the body of Patroclus
@@ -6844,7 +6844,7 @@ correct it by hand.
 ## Book 18
 
 839 Interea iuuenis tristi cum pube suorum
-- [2] 843 Interea juvenis tristi cum pube suonim
+- [2] 843 Interea juvenis tristi cum pube suorum
 - [3] 839 Interea iuuenis tristi cum pube suorum
 - [4] 839 Interea juvenis tristi cum pube suorum
 - [6] 839 interea iuvenis tristi cum pube suorum
@@ -8278,7 +8278,7 @@ correct it by hand.
   - Andromache (Andromache; Andromache): -ē 1018. 1058
 
 1019 heu tanto spoliata uiro. Ruit omnis in uno
-- [2] 1024 Heu! tanto spoliata viroruit omnis in uno
+- [2] 1024 Heu! tanto spoliata viro: ruit omnis in uno
   - *Tanto spoliata viro* [Robbed of so great a husband]; as in Ovid, *Met.* XIV, 839: « Praecipuum matrona decus, dignissima tanti Ante fuisse viri conjux ».
 - [3] 1019 Heu tanto spoliata uiro! ruit omnis in uno
 - [4] 1019 Heu tanto spoliata viro ! Ruit omnis in uno
@@ -8618,7 +8618,7 @@ correct it by hand.
   - dux (Hector; Hector): tantus dux 1062
 
 1063 Sed iam siste gradum finemque impone labori,
-- [2] 1068 Sed jam siste gradum, finemque impone iabori,
+- [2] 1068 Sed jam siste gradum, finemque impone labori,
   - … — And Sidonius Apollinaris sang similarly, *Carm.* 2: « Siste, Camena, modos tenues, portumque petenti Jam placido sedeat mihi carminis anchora fundo ». Ed.
 - [3] 1063 Sed iam siste gradum finemque inpone labori,
 - [4] 1063 Sed jam siste gradum finemque impone labori,

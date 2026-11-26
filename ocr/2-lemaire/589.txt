@@ -7,10 +7,10 @@
 | 742 | 745 | Instaurantque animos recreato milite pugnae | 745 |
 | 743 | 746 | Dardanidum Danaumque duces : volat undique nubes |  |
 | 744 | 747 | Telorum , et ferro ferrum sonat : undique mixtis |  |
-| 745 | 748 | Inter se strident mucronibus, instat utriroque |  |
+| 745 | 748 | Inter se strident mucronibus, instat utrimque |  |
 | 746 | 749 | Densa acies, mixtusque fluit cum sanguine sudor. |  |
 | 747 | 750 | Tandem ferventi Danaum rex concitus ira | 750 |
-| 748 | 751 | Antiphonem iagenti prostratum vulnere fundit, |  |
+| 748 | 751 | Antiphonem ingenti prostratum vulnere fundit, |  |
 | 749 | 752 | Pisandrumque simul , fratremque ad bella ruentem |  |
 | 750 | 753 | Hippolochum , post hos gladio petit Iphidamanta : |  |
 | 751 | 754 | Hinc frater regis dextram ferit , ille dolore |  |

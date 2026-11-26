@@ -13,7 +13,7 @@
 | 1060 | 1065 | Tristis turba rapit : contra tamen usque resistit, | 1065 |
 | 1061 | 1066 | Donec collapsae ceciderunt robora flammae, |  |
 | 1062 | 1067 | Inque leves abiit tantus dux ille favillas. |  |
-| 1063 | 1068 | Sed jam siste gradum, finemque impone iabori, |  |
+| 1063 | 1068 | Sed jam siste gradum, finemque impone labori, |  |
 
 ### Notes
 

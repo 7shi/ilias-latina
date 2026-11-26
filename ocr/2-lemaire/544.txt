@@ -1,7 +1,7 @@
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 205 | 204 | Quam sequitur totidem ratibus Telamonius Ajax , |  |
-| 206 | 205 | Egregia virtute polens : simul ordine Guneus | 205 |
+| 206 | 205 | Egregia virtute potens : simul ordine Guneus | 205 |
 | 207 | 206 | Ire bis undenis tentabat in arma carinis. |  |
 | 208 | 207 | Idomeneus et Meriones, Cretaeus uterque |  |
 | 209 | 208 | Bis quadragenis muniti navibus ibant; |  |

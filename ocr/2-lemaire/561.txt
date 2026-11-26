@@ -6,7 +6,7 @@
 | 400 | 400 | Virginis armigerae monitis et numine tutus. | 400 |
 | 401 | 401 | Conversi dant terga Phryges ; fugientibus ille |  |
 | 402 | 402 | Instat, et exstructos morientum calcat acervos. |  |
-| 403 | 403 | Dumque furit stemitque viros, videt ecce Daretis |  |
+| 403 | 403 | Dumque furit sternitque viros, videt ecce Daretis |  |
 | 404 | 404 | Adverso stantes furibundus in agmine natos, |  |
 | 405 | 405 | Phegeum Idaeumque simul, quem cuspide praeceps | 405 |
 | 406 | 406 | Occupat ille gravi, sed vulnera depulit umbo, |  |

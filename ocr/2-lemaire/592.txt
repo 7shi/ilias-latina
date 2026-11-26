@@ -1,8 +1,8 @@
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 775 | 778 | Amphimachum obtruncat; nec non occumbit in armis |  |
-| 776 | 779 | Anchisae gener Alcathous, quem foederat ense |  |
-| 777 | 780 | Magnanimus ductor Cretum; tunc fervidas hasta | 780 |
+| 776 | 779 | Anchisae gener Alcathous, quem fuderat ense |  |
+| 777 | 780 | Magnanimus ductor Cretum; tunc fervidus hasta | 780 |
 | 778 | 781 | Deiphobus ferit Ascalaphum , mergitque sub umbras. |  |
 | 779 | 782 | XIV. Hector ubique ferox violento pectore saevit, |  |
 | 780 | 783 | Quem saxo ingenti percussum maximus Ajax |  |

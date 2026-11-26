@@ -27,7 +27,7 @@ Iliadum armatas sollicitare manus.
 
 - * Parum aptus hic titulus epigrammati est, nec eum in codice Voss. aut schedis Scaligeri haberi testatur Burmannus. Nihil aliud auctor incertus, quam villam suam in litore maris positam laudat, e qua prospicere naves euntes in mari subinde ad litus appellentes poterat. Unde ei cogitatio suboritur comparandi incommoda et pericula navigationis cum sedis suae terrestris securitate. Conferendum Martialis epigr. 51 libri X.
 - 1. Felix, Cui licet, h. e. felix ille habendus, cui contingit subinde hanc in villam meam secedere, et hac terrarum amoenitate frui. Simile illud Horatii, Epod. 2 : « Beatus ille, qui procul negotiis, etc. » et Claudiani epigr. 2 : « Felix, qui patriis aevum transegit in agris ».
-- 3. O formosa dies. Heinsius o formosa quies emendabat in exemplari suo, et ad Ovid. Fast. VI, 594. Et sane hoc convenientius sequentibus verbis, quibus otium suum in literis occupatum adfirmat, quomodo Plinius, Epist. I, 9 : « o dulce otium honestumque ! . . . o mare, o litus ! quam multa invenitis, quam multa dictatis ? » Sed nec dies incongruum, siquidem Martialis verba l. c. respexit : « o soles ! o tunicata quies ! » Pithoeus edidit cum asterisco hoc quondam * rure solebam Iliadas armatas, et in margine Iliadum. Sca-
+- 3. O formosa dies. Heinsius o formosa quies emendabat in exemplari suo, et ad Ovid. Fast. VI, 594. Et sane hoc convenientius sequentibus verbis, quibus otium suum in literis occupatum adfirmat, quomodo Plinius, Epist. I, 9 : « o dulce otium honestumque ! . . . o mare, o litus ! quam multa invenitis, quam multa dictatis ? » Sed nec dies incongruum, siquidem Martialis verba l. c. respexit : « o soles ! o tunicata quies ! » Pithoeus edidit cum asterisco hac quondam * rure solebam Iliadas armatas, et in margine Iliadum. Sca-
 
 ## p. 509
 
@@ -119,7 +119,7 @@ titulo usum fuisse existimo ; securum interim, quid isti conveniret, quem sciret
 
 VIII. IDEM AD STATII THEB. VI, 120, POST RECITATUM SCHOLION LUTATII.
 
-Sit ergo (Pindarus de bello Trojano) et dignitate sua et testimonio hujus doctissimi grammatici, deinceps inter ceteriores barbarie scriptores non aspernandus, immo aestimandus. Nec ineptus collocari ultimo loco inter vetera poematia, si qui ea sunt post Pithoeum repexuri. Post alia: Non vero dubitamus et auctoris hujus nomen aliquando in lucem retrahendum, modo ipse suum operi inscripserit. Omnino autem antiquior est Gualteris, Iscaniis, modo sic recte iste appelletur, et aliis ejus notae, quod praeter Lutatianum hoc testimonium, stylus minime tumidus, minime ineptiarum affectans, easque pro doctrina habens edocet, licet interpolatum et nunc agnoscamus.
+Sit ergo (Pindarus de bello Trojano) et dignitate sua et testimonio hujus doctissimi grammatici, deinceps inter veteriores barbarie scriptores non aspernandus, immo aestimandus. Nec ineptus collocari ultimo loco inter vetera poematia, si qui ea sunt post Pithoeum repexuri. Post alia: Non vero dubitamus et auctoris hujus nomen aliquando in lucem retrahendum, modo ipse suum operi inscripserit. Omnino autem antiquior est Gualteris, Iscaniis, modo sic recte iste appelletur, et aliis ejus notae, quod praeter Lutatianum hoc testimonium, stylus minime tumidus, minime ineptiarum affectans, easque pro doctrina habens edocet, licet interpolatum et nunc agnoscamus.
 
 IX. IDEM, IN ANIMADV. AD PAULLINUM PETROCOR. P. 40.
 

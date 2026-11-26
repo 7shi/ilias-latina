@@ -4,11 +4,11 @@
 | 723 | 725 | Per mare, per Ditis fluctus obtestor opaci, | 725 |
 | 724 | 726 | Ne rapere hanc animam crudeli caede velitis. |  |
 | 725 | 727 | Haec pro concessa referetis dona salute, |  |
-| 726 | 728 | G)nsilium Priami regis, remque ordine gentis |  |
+| 726 | 728 | Consilium Priami regis, remque ordine gentis |  |
 | 727 | 729 | Expediam Phrygiae ». Postquam quid Troja pararet |  |
-| 728 | 730 | G)gnovere viri, fauces mucrone reclusas | 730 |
+| 728 | 730 | Cognovere viri, fauces mucrone reclusas | 730 |
 | 729 | 731 | Detrudunt juvenis. Post haec tentoria Rhesi |  |
-| 730 | 732 | Intravit , atque ipsum somno vinoque sepultum |  |
+| 730 | 732 | Intrant , atque ipsum somno vinoque sepultum |  |
 
 ### Notes
 

@@ -1,13 +1,13 @@
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 752 | 755 | Acrior acoepto fugientem Antenore natum | 755 |
+| 752 | 755 | Acrior accepto fugientem Antenore natum | 755 |
 | 753 | 756 | Persequitur, traxitque ferox cum vulnere poenas. |  |
 | 754 | 757 | Hector tunc pugnae subit acri concitus ira |  |
 | 755 | 758 | Priamides, mox perculsos agit undique Graios, |  |
 | 756 | 759 | Nec Paris hostiles cessat prosternere turmas, |  |
 | 757 | 760 | Eurypylique femur contento vulnerat arcu. | 760 |
 | 758 | 761 | XII. Incumbunt Troes, fugiunt in castra Pelasgi |  |
-| 759 | 762 | Yiribus exhaustis, et vastis undique firmant |  |
+| 759 | 762 | Viribus exhaustis, et vastis undique firmant |  |
 | 760 | 763 | Obicibus muros ; tum saxo Martius Hector |  |
 | 761 | 764 | Perfringit portas, ferrataque robora laxat. |  |
 | 762 | 765 | Irrumpunt aditus Phryges, atque in limine primo | 765 |

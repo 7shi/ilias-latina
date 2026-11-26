@@ -790,7 +790,7 @@
   - sororibus (Nereis; ネレイス): sororibus 97 を参照
 
 98 Offensa est Iuno: "Tantum"que ait, "optime coniunx,
-- [2] 97 Offensa est Juno, aTantumque, ait, optime conjux,
+- [2] 97 Offensa est Juno, «Tantumque, ait, optime conjux,
 - [3] 98 Offensa est Iuno 'tantum'que ait, 'optime coniunx,
 - [4] 98 Offensa est Juno : « Tantumque » ait « optime conjunx,
   - Juno (JUNO; ユノー): 気を損ねて
@@ -1476,7 +1476,7 @@
   - Polypoetes (Polypoetes; ポリュポイテス): *Polypoetes 182. 1012:ヒッポダメイアの子
 
 183 instruxere rates ornatas milite forti.
-- [2] 182 Instruxere rates omatas milite forti.
+- [2] 182 Instruxere rates ornatas milite forti.
 - [3] 183 Instruxere rates, ornatas milite forti.
 - [4] 183 Instruxere rates, ornatas milite forti.
 - [6] 183 instruxere rates oneratas milite forti.
@@ -1695,7 +1695,7 @@
   - Telamonius (Telamonius; テラモンの): Telamonius Aiax 205. 363. 602. 623. 787. 836
 
 206 egregia uirtute potens; simul horrida Guneus
-- [2] 205 Egregia virtute polens : simul ordine Guneus
+- [2] 205 Egregia virtute potens : simul ordine Guneus
   - グネウスはキュポスから22隻の船を率いた。ホメロス『イリアス』II, 648（実際は748）。…
 - [3] 206 Egregia uirtute potens; simul horrida Guneus
 - [4] 206 Egregia virtute potens; simul horrida Gunei
@@ -2968,7 +2968,7 @@
   - **355/6** （証言） = 『ベレンガリウスの事績』2, 180/1 (*multum hinc illincque*)
 
 356 funditur et totis sternuntur corpora campis
-- [2] 356 Funditur, et totis stemuntur corpora campis,
+- [2] 356 Funditur, et totis sternuntur corpora campis,
   - *Sternuntur corpora campis*（野原に屍が打ち倒される）。Virg. Aen. II, 364: « Plurima perque vias sternuntur inertia passim Corpora »。
 - [3] 356 Funditur et totis sternuntur corpora campis;
 - [4] 356 Funditur et totis sternuntur corpora campis ;
@@ -3344,7 +3344,7 @@
 - [6] 402 instat et exstructos morientum calcat acervos.
 
 403 Dumque ferit sternitque uiros, uidet ecce Daretis
-- [2] 403 Dumque furit stemitque viros, videt ecce Daretis
+- [2] 403 Dumque furit sternitque viros, videt ecce Daretis
   - … それどころか、ホラーティウスが Carm. I, 15, 27 でディオメーデスの固有の描写であるかのように用いているため、*furit* のほうがなおさら優れている: « Ecce furit te reperire atrox Tydides, melior patre »。…ホメロスが V, 10 でペゲウスとイダイオスの父と呼んでいる *Daretis*（ダレスの）…
 - [3] 403 Dumque furit sternitque uiros, uidet ecce Daretis
 - [4] 403 Dumque ferit sternitque viros, videt ecce Daretis
@@ -4346,7 +4346,7 @@
   - Hector (Hector; ヘクトル): patriae columen Mavortius -or 529
 
 530 illinc Tydides: sternuntur utrimque uirorum
-- [2] 530 Illic Tydides : stemuntur utrimque virorum
+- [2] 530 Illinc Tydides : sternuntur utrimque virorum
 - [3] 530 Illinc Tydides: sternuntur utrimque uirorum
 - [4] 530 Illinc Tydides : sternuntur utrimque virorum
   - Tydides (DIOMEDES; ディオメデス): — 戦う
@@ -4522,7 +4522,7 @@
 - [6] 550 exornant caeduntque sacras ex more bidentes.
 
 551 Dumque preces Hecube supplex ad templa Mineruae
-- [2] 551 Duroque preces Hecubae supplex ad templa Minervae
+- [2] 551 Dumque preces Hecube supplex ad templa Minervae
 - [3] 551 Dumque preces Hecube supplex ad templa Mineruae
 - [4] 551 Dumque preces Hecube supplex ad templa Minervae
   - Hecube (HECUBA; ヘカベ): Hecube:嘆願者としてミネルウァの神殿へ
@@ -5077,7 +5077,7 @@
 - [6] 622 viribus es proles generosa atque inclita' dixit.
 
 623 At contra se ferre parat Telamonius Aiax:
-- [2] 625 Contra haec dicta referre paratTelamoniusAjax:
+- [2] 625 Contra haec dicta referre parat Telamonius Ajax:
 - [3] 623 At contra referre parat Telamonius Aiax
 - [4] 623 below At contra referre parat Telamonius Ajax :
   - Ajax (AJAX Telamonis filius; アイアス、テラモンの子): [— テラモンの子がヘクトルに答える]
@@ -5266,7 +5266,7 @@
   - Troiae (Troicus; トロイアの): castra . . . Troica(異読 Troiae)645
 
 646 Interea Danai confusi caede suorum
-- [2] 648 Interea Danai conflisi caede suorum
+- [2] 648 Interea Danai confusi caede suorum
   - … 後代ラテン語の著述家たちは、心を取り乱すこと（*perturbari animo*）の意で *confundi* と言う。Juvenal. *Sat.* III, 1: « Quamvis digressu veteris confusus amici »。Plinius, *Epist.* V, 5, 1: « qui nuntius gravi me dolore confudit »。同 *Paneg.* 86: « Quam ego audio confusionem tuam fuisse, quum digredientem prosequereris »。以下の 681 行で、われらの詩人は « Danai turbati caede suorum » と述べている。
 - [3] 646 Interea Danai confusa caede suorum
 - [4] 646 Interea Danai confusa caede suorum
@@ -5306,7 +5306,7 @@
   - Titan (Titan; ティタン): nitidum -an radiis patefecerat orbem 650
 
 651 conuocat in coetum superos Iouis et monet, armis
-- [2] 653 Convocat in coetum Superos Jovis, et movet omnes,
+- [2] 653 Convocat in coetum Superos Jovis, et monet omnes,
 - [3] 651 Conuocat in coetum superos Iouis et monet omnis,
 - [4] 651 Convocat in coetum superos Jovis et monet omnes,
   - Jovis (JUPPITER; ユピテル): Jovis 主格:天上の神々を集会に呼び集める
@@ -5334,7 +5334,7 @@
   - Idae (Ida; イダ): umbrosis . . . montibus Idae 654
 
 655 Inde acies uidet Iliacas dextraque potenti
-- [2] 657 Inde acies videt Iliacas, dextraqiie potenti
+- [2] 657 Inde acies videt Iliacas, dextraque potenti
 - [3] 655 Inde acies uidet Iliacas dextraque potenti
 - [4] 655 Inde acies videt Iliacas dextraque potenti
   - Iliacas (ILIACUS; イリオンの): Iliacas acies:イリオンの戦列
@@ -5739,7 +5739,7 @@
   - Danaum (Danai; ダナオイ): -um(属格):19. 50. 67. 124. 153. 251. 268. 357. 389. 496. 631. 686. 691. 698. 705. 743. 747. 794. 1025
 
 706 perspiceret sensusque ducum plebisque referret.
-- [2] 708 Perspicerel, sensusque ducum plebisque referret.
+- [2] 708 Perspiceret, sensusque ducum plebisque referret.
   - … ――バルトの注記（2808 頁）によれば、*sensus* とは計画・思慮（*consilia*）、判断力（*judicium*）のことである。クラウディアヌスにおいてもしばしば同様であり、例えば de III Cons. Honor. 187: « non corrumpentia sensus Dona valent »。同 de IV Cons. Hon. 300: « nec sic inflectere sensus Humanos edicta valent, ut vita regentis ». 同 de Laud. Stilich. III, 10: « magnanimum pectus, quo frena reguntur Imperii, cujus libratur sensibus orbis »。
 - [3] 706 Perspiceret sensusque ducum plebisque referret.
 - [4] 706 Perspiceret sensusque ducum plebisque referret.
@@ -5756,7 +5756,7 @@
   - Vlixes (Vlixes; ウリクセス): Vlixes 707
 
 708 abdiderant occultantes sua corpora furtim
-- [2] 710 Abdiderunt occultantcs sua corpora furtim
+- [2] 710 Abdiderunt occultantes sua corpora furtim
 - [3] 708 Abdiderunt occultantes sua corpora furtim
 - [4] 708 Abdiderunt occultantes sua corpora furtim
 - [6] 708 abdiderant occultantes sua corpora furtim
@@ -5786,7 +5786,7 @@
 - [6] 711 ne facile oppressus gressum in sua castra referret.
 
 712 Post, ubi transierat fidens animoque manuque,
-- [2] 714 Post ubi transierat fidens animoque mauuque,
+- [2] 714 Post ubi transierat fidens animoque manuque,
   - *Fidens animo*（心に確信を抱いて）。ウェルギリウスの表現、Aen. II, 61。
 - [3] 712 Post ubi transierat fidens animoque manuque,
 - [4] 712 Post ubi transierat fidens animoque manuque,
@@ -5794,7 +5794,7 @@
   - fidens … ウェルギリウス『アエネーイス』2, 61 を参照
 
 713 prosiluere uiri iuuenemque euadere cursu
-- [2] 715 Prosiluere viri, juveuemque evadere cursu
+- [2] 715 Prosiluere viri, juvenemque evadere cursu
 - [3] 713 Prosiluere uiri iuuenemque euadere cursu
 - [4] 713 Prosiluere viri juvenemque evadere cursu
 - [6] 713 prosiluere viri iuvenemque evadere cursu
@@ -5806,7 +5806,7 @@
 - [6] 714 conantem capiunt ferroque manuque minantur.
 
 715 Ille timore pauens: "Vitam concedite" - dixit -,
-- [2] 717 Ille timore pavens, ccYitam concedite, dixit,
+- [2] 717 Ille timore pavens, «Vitam concedite, dixit,
 - [3] 715 Ille timore pauens 'uitam concedite' dixit:
 - [4] 715 Ille, timore pavens, « Vitam concedite » dixit
 - [6] 715 ille timore pavens 'vitam concedite' dixit,
@@ -5882,7 +5882,7 @@
 - [6] 725 haec pro concessa referetis dona salute:
 
 726 consilium Priami regis remque ordine gentis
-- [2] 728 G)nsilium Priami regis, remque ordine gentis
+- [2] 728 Consilium Priami regis, remque ordine gentis
 - [3] 726 Consilium Priami totam remque ordine gentis
 - [4] 726 Consilium Priami remque omnem ex ordine gentis
   - Priami (PRIAMUS; プリアモス): Priami:プリアモスの計画を明かそう(ドロンが語る)
@@ -5901,7 +5901,7 @@
   - Troia (Troia; トロイア): Troia 727. 1016
 
 728 cognouere uiri, fauces mucrone recluso
-- [2] 730 G)gnovere viri, fauces mucrone reclusas
+- [2] 730 Cognovere viri, fauces mucrone reclusas
   - … というのも、私は *fauces mucrone reclusas*（あるいは *revulsas*）*detrudunt* という言い回しが、ドロンの首が喉を切り裂かれて胴体から切り落とされたことを意味すると考えるからである。ホメロスが彼が斬首された次第を伝えている通りである（Iliad. X, 455 以下）。――同様にユウェナリスは Sat. IV で *jugulos aperire*（喉を切り開く）と言った。また Horat. Epod. XVII, 71: « Modo ense pectus Norico recludere »。パリ編者。…
 - [3] 728 Cognouere uiri, fauces mucrone recluso
 - [4] 728 Cognovere viri, fauces mucrone recluso
@@ -5918,7 +5918,7 @@
   - Rhesi (Rhesus; レソス): tentoria Rhesi 729
 
 730 intrant atque ipsum somno uinoque sepultum
-- [2] 732 Intravit , atque ipsum somno vinoque sepultum
+- [2] 732 Intrant , atque ipsum somno vinoque sepultum
 - [3] 730 Intrant atque ipsum somno uinoque sepultum
 - [4] 730 Intrant atque ipsum somno vinoque sepultum
 - [6] 730 intrant atque ipsum somno vinoque sepultum
@@ -5931,7 +5931,7 @@
   - virum (Rhesus; レソス): ipsum . . . virum 731 を参照
 
 732 exanimant socios. Tum tristi caede peracta
-- [2] 734 Exaniinant socios : tam tristi caede peracta
+- [2] 734 Exanimant socios : tam tristi caede peracta
   - *Exanimant* が能動態の形で、刃物で切り殺す・殺害するという意味で用いられるのは、より優れた著述家たちの間では比較的稀であると私は考える。…
 - [3] 732 Exanimant socios; tum tristi caede peracta
 - [4] 732 Exanimant socios; tristi tum caede peracta
@@ -5951,7 +5951,7 @@
 - [6] —
 
 734 Thracas equos rapiunt, quos nec praecederet Eurus
-- [2] 737 Thracis equos rapiunt, quos nec prsecederet Eurus,
+- [2] 737 Thracis equos rapiunt, quos nec praecederet Eurus,
   - … 詩人たちは俊足をとりわけ東風（エウルス）に比べるのが常だからである。Virg. Aen. VIII, 223 および Horat. Carm. II, 16, 24 を見よ。また学者たちは Virg. I, 317 において *Hebrus* の代わりに *Eurus* を置くことを欲している。…
 - [3] 734 Thracas equos rapiunt, quos nec praecederet Eurus
 - [4] 734 Thracas equos rapiunt, quos nec praecederet Eurus
@@ -5979,7 +5979,7 @@
   - Argolicas (Argolicus; アルゴスの): -as . . . classes 736
 
 737 ad classes redeunt, quos Nestoris accipit aetas
-- [2] 740 Ad classes redeunt, quos Nestoris accipit setas,
+- [2] 740 Ad classes redeunt, quos Nestoris accipit aetas,
   - *Nestoris accipit aetas*（ネストルの齢が受け入れる）、すなわち、老いたネストルが彼らの到着を真っ先に察知し、喜んで迎えるということである。これはホメロス X, 532 から理解できる。別の箇所、131 行において、われらの詩人は助言を与えることが話題となっている文脈で抽象表現 *prudentia Nestoris*（ネストルの思慮）を用いているが、ここでは老齢そのもののみを考慮して *aetas Nestoris*（ネストルの齢）という言葉を用いている。なぜなら、若者たちの徳と善-
   - **(cont.)** （前頁からの続き）-行を見守り、称賛することは、とりわけ老人たちに相応しいからである。
 - [3] 737 Ad classes redeunt, quos Nestoris excipit aetas
@@ -6044,7 +6044,7 @@
   - （証言） *ferrum* — 746 *acies* = 『ベレンガリウスの事績』2, 272–4 (745 *stridunt*)
 
 745 inter se strident mucronibus: instat utrimque
-- [2] 748 Inter se strident mucronibus, instat utriroque
+- [2] 748 Inter se strident mucronibus, instat utrimque
 - [3] 745 Inter se strident mucrones: instat utrimque
 - [4] 745 Inter se strident mucronibus : instat utrimque
 - [6] 745 inter se strident mucronibus: instat utrimque
@@ -6066,7 +6066,7 @@
   - Danaum (Danai; ダナオイ): -um(属格):19. 50. 67. 124. 153. 251. 268. 357. 389. 496. 631. 686. 691. 698. 705. 743. 747. 794. 1025
 
 748 Antiphon ingenti prostratum uulnere fundit
-- [2] 751 Antiphonem iagenti prostratum vulnere fundit,
+- [2] 751 Antiphonem ingenti prostratum vulnere fundit,
   - … ホメロス（Il. XI, 101）では、プリアモスの息子たちであるアンティポスとイソスがアガメムノンによって討ち取られたと私は読んでいる。われらのホメロスの模倣詩人が彼を指そうとしたのか、それとも別人なのか、私には依然として疑わしい。…
 - [3] 748 Antiphon ingenti prostratum uulnere fudit
 - [4] 748 Antiphon ingenti prostratum vulnere fudit
@@ -6105,7 +6105,7 @@
   - frater (Coon; コオン): (Coon)、アンテノルの子:frater 751
 
 752 acrior accepto fugientem Antenore natum
-- [2] 755 Acrior acoepto fugientem Antenore natum
+- [2] 755 Acrior accepto fugientem Antenore natum
   - *Antenore natum*（アンテノルの子）。すなわちイピダマスの兄弟コオンのこと。
 - [3] 752 Acrior accepto fugientem Antenore natum
 - [4] 752 Acrior accepto fugientem Antenore natum
@@ -6166,7 +6166,7 @@
   - Troes (Tros; トロイア人): Troes 758. 767. 928. 978. 1002、いずれも子音の前または最後の不定の位置で
 
 759 uiribus exhaustis et uastis undique firmant
-- [2] 762 Yiribus exhaustis, et vastis undique firmant
+- [2] 762 Viribus exhaustis, et vastis undique firmant
   - *Firmant Obicibus*（閂で固める）。上の 683 行の « portas objecto robore firmant » と同様。
 - [3] 759 Uiribus exhaustis et uastis undique firmant
 - [4] 759 Viribus exhaustis et vastis undique firmant
@@ -6302,7 +6302,7 @@
   - Amphimachum (Amphimachus 1; アムピマコス 1): Hector atrocem -um obtruncat 775
 
 776 Anchisae gener Alcathous, quem fuderat ense
-- [2] 779 Anchisae gener Alcathous, quem foederat ense
+- [2] 779 Anchisae gener Alcathous, quem fuderat ense
   - … ドルピウスとファン・デル・デュッセンはホメロスに基づいてこれに代えて正しく *Alcathous*（アルカトオス）を復元している。…
 - [3] 776 Anchisae gener Alcathous, quem fuderat ense
 - [4] 776 Anchisae gener Alcathous, quem fuderat ense
@@ -6312,7 +6312,7 @@
   - Anchisae (Anchises; アンキセス): Anchisae gener Alcathous 776
 
 777 magnanimus ductor Rhytieus. Tunc feruidus hasta
-- [2] 780 Magnanimus ductor Cretum; tunc fervidas hasta
+- [2] 780 Magnanimus ductor Cretum; tunc fervidus hasta
   - … アルカトオスを討ったイドメネウスは、ホメロスによってクレタ人の指導者と呼ばれている（Il. XIII, 221, 259, 274、その他）。…
 - [3] 777 Magnanimus ductor Rhythieus; tum feruidus hasta
 - [4] 777 Magnanimus ductor Rhythieus; tum fervidus hasta
@@ -6394,7 +6394,7 @@
   - Prothoënora (Prothoenor; プロトエノル): -ora 786
 
 787 Archelochumque Antenoriden Telamonius Aiax,
-- [2] 790 Archelochumque Antenoriden Teiamonius Ajax,
+- [2] 790 Archelochumque Antenoriden Telamonius Ajax,
 - [3] 787 Archilochumque Antenoriden Telamonius Aiax,
 - [4] 787 Archilochumque Antenoriden Telamonius Ajax,
   - Archilocum …（『イーリアス』XIV, 462 以下）。
@@ -6788,7 +6788,7 @@
 ## Book 17
 
 836 Vindicat exstincti corpus Telamonius Aiax
-- [2] 840 XVII. Vindicat exstincti corpus Telamonius Ajax,
+- [2] 840 XVII. Vendicat exstincti corpus Telamonius Ajax,
 - [3] 836 Uindicat extincti corpus Telamonius Aiax
 - [4] 836 Vindicat exstincti corpus Telamonius Ajax
   - Ajax (AJAX Telamonis filius; アイアス、テラモンの子): — テラモンの子がパトロクロスの亡骸を守り取る
@@ -6816,7 +6816,7 @@
 ## Book 18
 
 839 Interea iuuenis tristi cum pube suorum
-- [2] 843 Interea juvenis tristi cum pube suonim
+- [2] 843 Interea juvenis tristi cum pube suorum
 - [3] 839 Interea iuuenis tristi cum pube suorum
 - [4] 839 Interea juvenis tristi cum pube suorum
 - [6] 839 interea iuvenis tristi cum pube suorum
@@ -8250,7 +8250,7 @@
   - Andromache (Andromache; アンドロマケ): -ē 1018. 1058
 
 1019 heu tanto spoliata uiro. Ruit omnis in uno
-- [2] 1024 Heu! tanto spoliata viroruit omnis in uno
+- [2] 1024 Heu! tanto spoliata viro: ruit omnis in uno
   - *Tanto spoliata viro*（これほど偉大な夫を奪われ）。Ovid. Met. XIV, 839: « Praecipuum matrona decus, dignissima tanti Ante fuisse viri conjux » とあるのと同様である。
 - [3] 1019 Heu tanto spoliata uiro! ruit omnis in uno
 - [4] 1019 Heu tanto spoliata viro ! Ruit omnis in uno
@@ -8590,7 +8590,7 @@
   - dux (Hector; ヘクトル): tantus dux 1062
 
 1063 Sed iam siste gradum finemque impone labori,
-- [2] 1068 Sed jam siste gradum, finemque impone iabori,
+- [2] 1068 Sed jam siste gradum, finemque impone labori,
   - … ――シドニウス・アポリナリスも同様に歌っている（Carm. 2）: « Siste, Camena, modos tenues, portumque petenti Jam placido sedeat mihi carminis anchora fundo »。パリ編者。
 - [3] 1063 Sed iam siste gradum finemque inpone labori,
 - [4] 1063 Sed jam siste gradum finemque impone labori,

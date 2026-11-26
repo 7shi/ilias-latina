@@ -11,7 +11,7 @@
 | 353 | 353 | Armavit fortes Agamemnonis ira Pelasgos, |  |
 | 354 | 354 | Et dolor in pugnam cunctos communis agebat. |  |
 | 355 | 355 | Bellum ingens oritur, multumque Utrimque cruoris | 355 |
-| 356 | 356 | Funditur, et totis stemuntur corpora campis, |  |
+| 356 | 356 | Funditur, et totis sternuntur corpora campis, |  |
 | 357 | 357 | Inque vicem Troumque cadunt Danaumque catervae : |  |
 | 358 | 358 | Nec requies datur ulla viris, sonat undique Mavors, |  |
 

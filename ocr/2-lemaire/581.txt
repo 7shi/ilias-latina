@@ -1,12 +1,12 @@
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 645 | 647 | Trojae, contemptum duro se reddit ab hoste. |  |
-| 646 | 648 | Interea Danai conflisi caede suorum |  |
+| 646 | 648 | Interea Danai confusi caede suorum |  |
 | 647 | 649 | Ingentes struxere pyras, collectaque passim |  |
 | 648 | 650 | Fortia tradiderunt sociorum corpora flammis. | 650 |
 | 649 | 651 | Tunc renovant fossas, et vallum robore cingunt. |  |
 | 650 | 652 | VIII. Ut nitidum Titan radiis patefecerat orbem , |  |
-| 651 | 653 | Convocat in coetum Superos Jovis, et movet omnes, |  |
+| 651 | 653 | Convocat in coetum Superos Jovis, et monet omnes, |  |
 | 652 | 654 | Ne contra sua dicta velint contendere Divi. |  |
 | 653 | 655 | Ipse per aethereas caeli delabitur auras, | 655 |
 | 654 | 656 | Umbrosisque simul consedit montibus Idae : |  |

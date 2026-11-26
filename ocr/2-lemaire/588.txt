@@ -1,13 +1,13 @@
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 731 | 733 | Obtruncant, spoliantque viros, fusosque per herbam |  |
-| 732 | 734 | Exaniinant socios : tam tristi caede peracta |  |
+| 732 | 734 | Exanimant socios : tam tristi caede peracta |  |
 | 733 | 735 | Praeda humeros onerant, multo candore nitentes | 735 |
 | — | 736 | [Rhesi ventigenas secum adduxere jugales] |  |
-| 734 | 737 | Thracis equos rapiunt, quos nec prsecederet Eurus, |  |
+| 734 | 737 | Thracis equos rapiunt, quos nec praecederet Eurus, |  |
 | 735 | 738 | Nec posset volucri cursu superare sagitta. |  |
 | 736 | 739 | Inde iterum Argolicas primae sub tempore lucis |  |
-| 737 | 740 | Ad classes redeunt, quos Nestoris accipit setas, | 740 |
+| 737 | 740 | Ad classes redeunt, quos Nestoris accipit aetas, | 740 |
 
 ### Notes
 

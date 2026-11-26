@@ -261,7 +261,7 @@ PDF page 534.
 | 95 | 94 | Tu solare tui moerentia pectora nati». |  |
 | 96 | 95 | Dixit ; at illa leves caeli delapsa per auras | 95 |
 | 97 | 96 | Litus adit patrium gratasque sororibus undas. |  |
-| 98 | 97 | Offensa est Juno, aTantumque, ait, optime conjux, |  |
+| 98 | 97 | Offensa est Juno, «Tantumque, ait, optime conjux, |  |
 | 99 | 98 | Doride nata valet, tantum debetur Achilli, |  |
 | 100 | 99 | Ut mihi, quae conjux dicor tua , quaeque sororis |  |
 | 101 | 100 | Dulce fero nomen, dilectos fundere Achivos, | 100 |
@@ -478,7 +478,7 @@ PDF page 541.
 
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 183 | 182 | Instruxere rates omatas milite forti. |  |
+| 183 | 182 | Instruxere rates ornatas milite forti. |  |
 | 184 | 183 | Euryalus, Sthenelusque ferox, et fortis in armis |  |
 | 185 | 184 | Tydides, valido pulsarunt remige pontum, |  |
 | 186 | 185 | Bisque quadragenas onerarunt milite puppes: | 185 |
@@ -552,7 +552,7 @@ PDF page 544.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 205 | 204 | Quam sequitur totidem ratibus Telamonius Ajax , |  |
-| 206 | 205 | Egregia virtute polens : simul ordine Guneus | 205 |
+| 206 | 205 | Egregia virtute potens : simul ordine Guneus | 205 |
 | 207 | 206 | Ire bis undenis tentabat in arma carinis. |  |
 | 208 | 207 | Idomeneus et Meriones, Cretaeus uterque |  |
 | 209 | 208 | Bis quadragenis muniti navibus ibant; |  |
@@ -921,7 +921,7 @@ PDF page 556.
 | 353 | 353 | Armavit fortes Agamemnonis ira Pelasgos, |  |
 | 354 | 354 | Et dolor in pugnam cunctos communis agebat. |  |
 | 355 | 355 | Bellum ingens oritur, multumque Utrimque cruoris | 355 |
-| 356 | 356 | Funditur, et totis stemuntur corpora campis, |  |
+| 356 | 356 | Funditur, et totis sternuntur corpora campis, |  |
 | 357 | 357 | Inque vicem Troumque cadunt Danaumque catervae : |  |
 | 358 | 358 | Nec requies datur ulla viris, sonat undique Mavors, |  |
 
@@ -1005,7 +1005,7 @@ PDF page 559.
 
 - **374** Transadigit, quod H. et G. 2 habent, aptius mihi visum est, quam vulgatum transfixit. G. 2 simul adponit transegit. — Vagina ensem eripit est dictio Virgiliana, Aen. IV, 579, sed huic loco parum apta; nam nulla alia pugna paratur.
 - **376** Conscidit pro Concidit habet G. 2. Vulgatae Occidit. Malim hic legere cum Dussenio p. 24, moribundo vertice, quia Ovidium expressisse videtur, qui Met. V, 84: « Et resupinus humum moribundo vertice pulsat »; et ibidem, XII, 118: « Quo plangente gravem moribundo vertice terram ».
-- **377** In vulgatis haec valde mendosa sunt: Post haec Aegaeum saxi dejecerat ictu Impiger Umbrasides. Helmst. ponit dejecit ab ictu, non male. Sed si seriem narrationis apud Homerum, IV, 517, conferimus, hoc loco Amaryncidem Diorem saxo percussit Pirus Imbrasides, et de hoc loqui Nostrum, residuum nomen Umbrasides, vero prorsus simile, declarat. Quoniam vero Homerus, II, 615, de Diore, ut et de Amphimacho, Thalpio et Polyxeno dicit, habitasse eos Elida nobilem, hinc cl. Bondamius, p. 157, existimat, Diorem Nostro appellari potuisse Eleum, atque hinc corrigit: Post haec Eleum saxi dejecerat ictu Impiger Imbrasides. Mihi vero haec longius petita ratio emendandi videtur, magisque placet quae a consultiss. Dorpio, Obs. p. 117, adlata medela est, quando ex ipsis Homeri versibus, IV, 517 et 520 hanc lectionem constituit: Jamque Amaryncidem saxi dejecerat ictu Piros Imbrasides. Fulcit hanc emendationem cod. G. 2, qui, quamvis absurda in lectione, rudera verae servat, et scribit Inque mare Egeum saxi, quomodo et in aliis duobus MSS legi adfirmat Dorpius. Praeterea vulgatum Impiger facile proficisci e genuino Piros potuit; quamquam non diffiteor manere posse Impiger, et sufficere, Piron solo nomine patronymico hic appellatum, ut cum Diore factum est.
+- **377** In vulgatis haec valde mendosa sunt: Post haec Aegaeum saxi dejecerat ictu Impiger Umbrasides. Helmst. ponit dejecit ab ictu, non male. Sed si seriem narrationis apud Homerum, IV, 517, conferimus, hoc loco Amarynciden Diorem saxo percussit Pirus Imbrasides, et de hoc loqui Nostrum, residuum nomen Umbrasides, vero prorsus simile, declarat. Quoniam vero Homerus, II, 615, de Diore, ut et de Amphimacho, Thalpio et Polyxeno dicit, habitasse eos Elida nobilem, hinc cl. Bondamius, p. 157, existimat, Diorem Nostro appellari potuisse Eleum, atque hinc corrigit: Post haec Eleum saxi dejecerat ictu Impiger Imbrasides. Mihi vero haec longius petita ratio emendandi videtur, magisque placet quae a consultiss. Dorpio, Obs. p. 117, adlata medela est, quando ex ipsis Homeri versibus, IV, 517 et 520 hanc lectionem constituit: Jamque Amaryncidem saxi dejecerat ictu Piros Imbrasides. Fulcit hanc emendationem cod. G. 2, qui, quamvis absurda in lectione, rudera verae servat, et scribit Inque mare Egeum saxi, quomodo et in aliis duobus MSS legi adfirmat Dorpius. Praeterea vulgatum Impiger facile proficisci e genuino Piros potuit; quamquam non diffiteor manere posse Impiger, et sufficere, Piron solo nomine patronymico hic appellatum, ut cum Diore factum est.
 - **379** Vulgatis leg. Tuncque avidus. G. 2 Dumque avidus. A. Dumque avidus praedo. Sed scribere malui cum Helmst. Dum cupidus.
 - **381** Annosaque tempora H. falso. annosaque pectora A. et L. animosaque pectora Tor. et Sp. Scapulas vocabulum, quo Noster saepius utitur, nemo heroicorum poetarum, quantum opinor, usurpavit; puto, quia vulgare id et plebeium haberetur, quando quidem etiam apud Comicos inprimis reperitur. Noster eam rationem aut neglexit sciens,
 
@@ -1056,7 +1056,7 @@ PDF page 561.
 | 400 | 400 | Virginis armigerae monitis et numine tutus. | 400 |
 | 401 | 401 | Conversi dant terga Phryges ; fugientibus ille |  |
 | 402 | 402 | Instat, et exstructos morientum calcat acervos. |  |
-| 403 | 403 | Dumque furit stemitque viros, videt ecce Daretis |  |
+| 403 | 403 | Dumque furit sternitque viros, videt ecce Daretis |  |
 | 404 | 404 | Adverso stantes furibundus in agmine natos, |  |
 | 405 | 405 | Phegeum Idaeumque simul, quem cuspide praeceps | 405 |
 | 406 | 406 | Occupat ille gravi, sed vulnera depulit umbo, |  |
@@ -1371,7 +1371,7 @@ PDF page 571.
 | 527 | 527 | Sarpedon, fraudisque subit commentor Ulysses, |  |
 | 528 | 528 | Et septem juvenum pulcherrima corpora fundit. |  |
 | 529 | 529 | Hinc pugnat patriae culmen, Mavortius Hector, |  |
-| 530 | 530 | Illic Tydides : stemuntur utrimque virorum | 530 |
+| 530 | 530 | Illinc Tydides : sternuntur utrimque virorum | 530 |
 | 531 | 531 | Corpora per campos, et sanguine prata rigantur. |  |
 | 532 | 532 | Pugnat bellipotens casta cum Pallade Mavors , |  |
 | 533 | 533 | Ingentemque movet clypeum, quem sancta virago |  |
@@ -1426,7 +1426,7 @@ PDF page 573.
 | 548 | 548 | Protinus armatas innuptae Palladis arces |  |
 | 549 | 549 | Iliades subeunt, festisque altaria sertis |  |
 | 550 | 550 | Exornant, caeduntque sacras de more bidentes. | 550 |
-| 551 | 551 | Duroque preces Hecubae supplex ad templa Minervae |  |
+| 551 | 551 | Dumque preces Hecube supplex ad templa Minervae |  |
 | 552 | 552 | Pro charis genitrix natis et conjuge fundit, |  |
 | 553 | 553 | Interea Glaucus stricto contendere ferro |  |
 | 554 | 554 | Cum Diomede parat, nomenque genusque roganti, |  |
@@ -1585,7 +1585,7 @@ PDF page 578.
 - **605 (LL 603)** Quaque petiti H. male.
 - **608 (LL 606)** Hic scripturam codicis H. sequi malui, quam editionum et A. quae submittit, et umbone repellit. Post hunc versum in G. 2 intruditur alius absurdus: Cedebat juveni paullum Mavortius heros, qui sane nil aliud, quam absonam interpretationem verborum praecedentium tergaque submisit prae se fert.
 - **609 (LL 607)** Perlabitur oras scribit H. quod rectius esse puto, quam quod editi habent, dilabitur.
-- **611 (LL 609)** Acrius in pugnam H. Actior in pugnam G. 2. Acrius in pugna A. Hinc forte scribendum est « Acrius impugnans, rursus consurgit in hostem ».
+- **611 (LL 609)** Acrius in pugnam H. Acrior in pugnam G. 2. Acrius in pugna A. Hinc forte scribendum est « Acrius impugnans, rursus consurgit in hostem ».
 - **614 (LL 612)** Ingentis clypei H. perperam: depulit ictum G. 2: vulgatae reppulit. Clypeo septemplice secundum Ovidium, qui Met. XIII, 2 ait, « clypei dominus septemplicis Ajax »; et ejusdem libri, v. 346: « frustra Telamone creatus Gestasset laeva taurorum tergora septem ». Virgilius, XII, 925, de Turno: « orasque recludit Loricae, et clypei extremos septemplicis orbes ».
 - **616 (LL 614)** Quem levat exceptum G. 2 et Annab. Vulgatae exemptum.
 - **617 (LL 615)** Integrat ac animum G. 2.
@@ -1603,7 +1603,7 @@ PDF page 579.
 | 620 | 622 | Deponunt animos : tum bello maximus Hector : |  |
 | 621 | 623 | «Quae te terra virum, qui te genuere parentes? |  |
 | 622 | 624 | Viribus es proles generosa atque inclyta?» dixit. |  |
-| 623 | 625 | Contra haec dicta referre paratTelamoniusAjax: | 625 |
+| 623 | 625 | Contra haec dicta referre parat Telamonius Ajax: | 625 |
 | 624 | 626 | «Hesiona de matre vides Telamone creatum, |  |
 | 625 | 627 | Nobilis illa domus fama, et generosa propago». |  |
 | 626 | 628 | Hector ut Hesionae nomen casusque recordat, |  |
@@ -1666,12 +1666,12 @@ PDF page 581.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 645 | 647 | Trojae, contemptum duro se reddit ab hoste. |  |
-| 646 | 648 | Interea Danai conflisi caede suorum |  |
+| 646 | 648 | Interea Danai confusi caede suorum |  |
 | 647 | 649 | Ingentes struxere pyras, collectaque passim |  |
 | 648 | 650 | Fortia tradiderunt sociorum corpora flammis. | 650 |
 | 649 | 651 | Tunc renovant fossas, et vallum robore cingunt. |  |
 | 650 | 652 | VIII. Ut nitidum Titan radiis patefecerat orbem , |  |
-| 651 | 653 | Convocat in coetum Superos Jovis, et movet omnes, |  |
+| 651 | 653 | Convocat in coetum Superos Jovis, et monet omnes, |  |
 | 652 | 654 | Ne contra sua dicta velint contendere Divi. |  |
 | 653 | 655 | Ipse per aethereas caeli delabitur auras, | 655 |
 | 654 | 656 | Umbrosisque simul consedit montibus Idae : |  |
@@ -1694,7 +1694,7 @@ PDF page 582.
 
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 655 | 657 | Inde acies videt Iliacas, dextraqiie potenti |  |
+| 655 | 657 | Inde acies videt Iliacas, dextraque potenti |  |
 | 656 | 658 | Sustinet auratas aequato pondere lances, |  |
 | 657 | 659 | Fataque dura Phrygum , casusque expendit Achivum , |  |
 | 658 | 660 | Et Graium clades gravibus praeponderat armis. | 660 |
@@ -1804,7 +1804,7 @@ PDF page 585.
 | 703 | 705 | Dumque iter horrendum loca per secreta vagantes | 705 |
 | 704 | 706 | Carpebant, venit ecce Dolon, quem Troica pubes |  |
 | 705 | 707 | Miserat, ut Danaum solerti pectore vires |  |
-| 706 | 708 | Perspicerel, sensusque ducum plebisque referret. |  |
+| 706 | 708 | Perspiceret, sensusque ducum plebisque referret. |  |
 | 707 | 709 | Quem procul ut vidit socius Diomedis Ulysses, |  |
 
 ### Notes
@@ -1824,14 +1824,14 @@ PDF page 586.
 
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 708 | 710 | Abdiderunt occultantcs sua corpora furtim | 710 |
+| 708 | 710 | Abdiderunt occultantes sua corpora furtim | 710 |
 | 709 | 711 | Post densos frutices, durn spe percussus inani |  |
 | 710 | 712 | Tros Eumedides cursu praecederet illos, |  |
 | 711 | 713 | Ne facile, oppressus, gressum in sua castra referret |  |
-| 712 | 714 | Post ubi transierat fidens animoque mauuque, |  |
-| 713 | 715 | Prosiluere viri, juveuemque evadere cursu | 715 |
+| 712 | 714 | Post ubi transierat fidens animoque manuque, |  |
+| 713 | 715 | Prosiluere viri, juvenemque evadere cursu | 715 |
 | 714 | 716 | Conantem capiunt, ferroque manuque minantur |  |
-| 715 | 717 | Ille timore pavens, ccYitam concedite, dixit, |  |
+| 715 | 717 | Ille timore pavens, «Vitam concedite, dixit, |  |
 | 716 | 718 | Hoc unum satis est : quod si perstatis in ira, |  |
 | 717 | 719 | Quanta ex morte mea capietis praemia laudis? |  |
 | 718 | 720 | At si, cur veniam tacitis, exquiritis, umbris, | 720 |
@@ -1861,11 +1861,11 @@ PDF page 587.
 | 723 | 725 | Per mare, per Ditis fluctus obtestor opaci, | 725 |
 | 724 | 726 | Ne rapere hanc animam crudeli caede velitis. |  |
 | 725 | 727 | Haec pro concessa referetis dona salute, |  |
-| 726 | 728 | G)nsilium Priami regis, remque ordine gentis |  |
+| 726 | 728 | Consilium Priami regis, remque ordine gentis |  |
 | 727 | 729 | Expediam Phrygiae ». Postquam quid Troja pararet |  |
-| 728 | 730 | G)gnovere viri, fauces mucrone reclusas | 730 |
+| 728 | 730 | Cognovere viri, fauces mucrone reclusas | 730 |
 | 729 | 731 | Detrudunt juvenis. Post haec tentoria Rhesi |  |
-| 730 | 732 | Intravit , atque ipsum somno vinoque sepultum |  |
+| 730 | 732 | Intrant , atque ipsum somno vinoque sepultum |  |
 
 ### Notes
 
@@ -1884,13 +1884,13 @@ PDF page 588.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 731 | 733 | Obtruncant, spoliantque viros, fusosque per herbam |  |
-| 732 | 734 | Exaniinant socios : tam tristi caede peracta |  |
+| 732 | 734 | Exanimant socios : tam tristi caede peracta |  |
 | 733 | 735 | Praeda humeros onerant, multo candore nitentes | 735 |
 | — | 736 | [Rhesi ventigenas secum adduxere jugales] |  |
-| 734 | 737 | Thracis equos rapiunt, quos nec prsecederet Eurus, |  |
+| 734 | 737 | Thracis equos rapiunt, quos nec praecederet Eurus, |  |
 | 735 | 738 | Nec posset volucri cursu superare sagitta. |  |
 | 736 | 739 | Inde iterum Argolicas primae sub tempore lucis |  |
-| 737 | 740 | Ad classes redeunt, quos Nestoris accipit setas, | 740 |
+| 737 | 740 | Ad classes redeunt, quos Nestoris accipit aetas, | 740 |
 
 ### Notes
 
@@ -1917,10 +1917,10 @@ PDF page 589.
 | 742 | 745 | Instaurantque animos recreato milite pugnae | 745 |
 | 743 | 746 | Dardanidum Danaumque duces : volat undique nubes |  |
 | 744 | 747 | Telorum , et ferro ferrum sonat : undique mixtis |  |
-| 745 | 748 | Inter se strident mucronibus, instat utriroque |  |
+| 745 | 748 | Inter se strident mucronibus, instat utrimque |  |
 | 746 | 749 | Densa acies, mixtusque fluit cum sanguine sudor. |  |
 | 747 | 750 | Tandem ferventi Danaum rex concitus ira | 750 |
-| 748 | 751 | Antiphonem iagenti prostratum vulnere fundit, |  |
+| 748 | 751 | Antiphonem ingenti prostratum vulnere fundit, |  |
 | 749 | 752 | Pisandrumque simul , fratremque ad bella ruentem |  |
 | 750 | 753 | Hippolochum , post hos gladio petit Iphidamanta : |  |
 | 751 | 754 | Hinc frater regis dextram ferit , ille dolore |  |
@@ -1943,14 +1943,14 @@ PDF page 590.
 
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 752 | 755 | Acrior acoepto fugientem Antenore natum | 755 |
+| 752 | 755 | Acrior accepto fugientem Antenore natum | 755 |
 | 753 | 756 | Persequitur, traxitque ferox cum vulnere poenas. |  |
 | 754 | 757 | Hector tunc pugnae subit acri concitus ira |  |
 | 755 | 758 | Priamides, mox perculsos agit undique Graios, |  |
 | 756 | 759 | Nec Paris hostiles cessat prosternere turmas, |  |
 | 757 | 760 | Eurypylique femur contento vulnerat arcu. | 760 |
 | 758 | 761 | XII. Incumbunt Troes, fugiunt in castra Pelasgi |  |
-| 759 | 762 | Yiribus exhaustis, et vastis undique firmant |  |
+| 759 | 762 | Viribus exhaustis, et vastis undique firmant |  |
 | 760 | 763 | Obicibus muros ; tum saxo Martius Hector |  |
 | 761 | 764 | Perfringit portas, ferrataque robora laxat. |  |
 | 762 | 765 | Irrumpunt aditus Phryges, atque in limine primo | 765 |
@@ -2008,8 +2008,8 @@ PDF page 592.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 775 | 778 | Amphimachum obtruncat; nec non occumbit in armis |  |
-| 776 | 779 | Anchisae gener Alcathous, quem foederat ense |  |
-| 777 | 780 | Magnanimus ductor Cretum; tunc fervidas hasta | 780 |
+| 776 | 779 | Anchisae gener Alcathous, quem fuderat ense |  |
+| 777 | 780 | Magnanimus ductor Cretum; tunc fervidus hasta | 780 |
 | 778 | 781 | Deiphobus ferit Ascalaphum , mergitque sub umbras. |  |
 | 779 | 782 | XIV. Hector ubique ferox violento pectore saevit, |  |
 | 780 | 783 | Quem saxo ingenti percussum maximus Ajax |  |
@@ -2039,7 +2039,7 @@ PDF page 593.
 
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 787 | 790 | Archelochumque Antenoriden Teiamonius Ajax, | 790 |
+| 787 | 790 | Archelochumque Antenoriden Telamonius Ajax, | 790 |
 | 788 | 791 | Boeotumque Acamas Promachum, quem sternit atrocem |  |
 | 789 | 792 | Penelei dextra , inde cadit Priameia pubes. |  |
 | 790 | 793 | XV. Acrius insurgunt Troes ad Achaica bella, |  |
@@ -2149,10 +2149,10 @@ PDF page 596.
 | 833 | 837 | Pugnantem falsis postquam deprendit in armis, |  |
 | 834 | 838 | Irruit, et juvenem , nudato pectore , ferro |  |
 | 835 | 839 | Trajicit, et victo Vulcania detrahit arma. |  |
-| 836 | 840 | XVII. Vindicat exstincti corpus Telamonius Ajax, | 840 |
+| 836 | 840 | XVII. Vendicat exstincti corpus Telamonius Ajax, | 840 |
 | 837 | 841 | Oppositoque tegit clypeo. Priameia pubes |  |
 | 838 | 842 | Laetitia exsultat; Danai sua funera moerent. |  |
-| 839 | 843 | Interea juvenis tristi cum pube suonim |  |
+| 839 | 843 | Interea juvenis tristi cum pube suorum |  |
 | 840 | 844 | Nestorides in castra refert miserabile corpus. |  |
 | 841 | 845 | XVIII. Tunc ut Pelidae rumor deverberataures, | 845 |
 
@@ -2160,7 +2160,7 @@ PDF page 596.
 
 - **(cont.)** Sic et gratiam referre in malam partem pro ultione aut talione dicitur. Terent. Eun. V, 3, 2: « qui referam illi sacrilego gratiam ». Ed.
 - **831 (LL —)** Objicit. Deest hic versus in G. 1, et in H. ponitur margini adscriptus. Multo et magno cum pondere G. 2.
-- **833 (LL 829)** Cominus armis Inter se pugnant H. annis G. 1.
+- **833 (LL 829)** Cominus armis Inter se pugnant H. armis G. 1.
 - **835 (LL 831)** Simulantis pandit A. et L.
 - **838 (LL 834)** Nudato pectore. Barthius, Adv. p. 2808, legendum putat pectora. Sed pectore probum esse arbitror, et nudato pectore esse ablativos absolutos. Nempe juvenem ferro trajicit, postquam ejus pectus nudatum erat ab Apolline, ut dixit versu 836. Etenim Homerus narrat, arma Patroclo detracta ab Apolline: Homerista, eum deserens, detracta dicit ab Hectore.
 - **839 (LL 835)** Trajicit, et victor edd. et victo G. 1. Transfigit, victor H. detulit arma G. 1, sed superscriptum detrahit.
@@ -2258,7 +2258,7 @@ PDF page 600.
 - **(cont.)** forte substitui ductum vel fusum. Ovid. Met. I, 12: « Et circumfuso pendebat in aere tellus ». — Videtur subinde cingere usurpari a poetis pro circumducere, circum adponere vel adjungere. Sic Silius, VIII, 617: « Non totidem Ilva viros, sed lectos cingere ferrum »; quamquam ibi legere malunt gignere ferrum, vel stringere. Sed plane ut Noster τὸ cingere usurpavisse videtur Mela, lib. III, cap. 1: « Restat ille circuitus, quem, ut initio diximus, cingit Oceanus », id est, circumducit. Sed hic etiam Barthius emendare vult gignit. Vid. adnot. nostra ad Avieni Descript. Orbis, v. 78, quae tomo sequenti inseretur. Ed.
 - **871 (LL 865)** Annorumque vices scripsimus cum vulgatis (Astrorumque G. 1), et dimensaque cum G. 1 et 2. Vulgatae diversaque. G. 2 utramque lectionem exhibet.
 - **872 (LL 866)** Arcton ab Austro habent editi: correxi Arctos.
-- **874 (LL 868)** Unde suis et Hesperus G. 2. — Unus et alter A. et L. sed rectum est, quod caeteri habent unus uterque. Nam poetae Luciferum et Hesperum nominibus quidem distinguunt, sed unam stellam agnoscunt. — Vid. quae ad Eleg. in obit. Maec. in Excursu diximus, vs. 129-132, huj. op. t. II, p. 232 et sqq. Ed. — Clare hoc indicat Seneca in Hippol. 750: « Qualis est primas referens tenebras Nuntius noctis, modo lotus undis Hesperus, pulsis iterum tenebris Lucifer idem ». Quod eumdem esse significant, propterea eum desultorio vel mutato equo uti dicunt, quando alius procedit. Diserte Statius, Theb. VI, 237: « Roscida jam novies caelo dimiserat astra Lucifer, et totidem Lunae praevenerat ignes Mutato nocturnus equo; nec conscia fallit Sidera, et alterno deprenditur unus in ortu ». Quoniam igitur mutatis equis discernuntur Lucifer et Hesperus, hinc Noster utrumque suis equis exoriri dicit, quamvis alii, et in his Lips. et G. 2 aquis scribant, idque praeferre velit cl. Anton. de Rooy, p. 99. Caeterum observavi in Lucilii Aetna legi versus, ad quos adludere hic Noster videatur. Nam ille v. 168: « Hinc furtim Borea atque Noto, nunc unus uterque »; et v. 239, « Lucifer unde micet, quave Hesperus, unde Bootes ». Alium similem Lucilii ad versum sequentem adducimus. Facile possis inde argumentum ducere lecti ab auctore nostro Lucilii.
+- **874 (LL 868)** Unde suis et Hesperus G. 2. — Unus et alter A. et L. sed rectum est, quod caeteri habent unus uterque. Nam poetae Luciferum et Hesperum nominibus quidem distinguunt, sed unam stellam agnoscunt. — Vid. quae ad Eleg. in obit. Maec. in Excursu diximus, vs. 129-132, huj. op. t. II, p. 232 et sqq. Ed. — Clare hoc indicat Seneca in Hippol. 750: « Qualis est primas referens tenebras Nuntius noctis, modo lotus undis Hesperus, pulsis iterum tenebris Lucifer idem ». Quod eumdem esse significant, propterea eum desultorio vel mutato equo uti dicunt, quando alius procedit. Diserte Statius, Theb. VI, 237: « Roscida jam novies caelo dimiserat astra Lucifer, et totidem Lunae praevenerat ignes Mutato nocturnus equo; nec conscia fallit Sidera, et alterno deprenditur unus in ortu ». Quoniam igitur mutatis equis discernuntur Lucifer et Hesperus, hinc Noster utrumque suis equis exoriri dicit, quamvis alii, et in his Lips. et G. 2 aquis scribant, idque praeferre velit cl. Anton. de {{Rooy}}, p. 99. Caeterum observavi in Lucilii Aetna legi versus, ad quos adludere hic Noster videatur. Nam ille v. 168: « Hinc furtim Borea atque Noto, nunc unus uterque »; et v. 239, « Lucifer unde micet, quave Hesperus, unde Bootes ». Alium similem Lucilii ad versum sequentem adducimus. Facile possis inde argumentum ducere lecti ab auctore nostro Lucilii.
 - **875 (LL 869)** Exoriatur equis habent editi, sed judice Dorpio, p. 129, praestat legere Exoreretur, quod ille in cod. Leid. exstare dicit, et ego in Helmst. et G. 1 invenio; proxima etiam verba distaret, mearet, lustraret poscunt. Porro et quantus in orbe mearet legunt H. et G. 1; et quantum in orbe A. et L. nec tamen quo referendum sit quantus, potest perspici, quum de praecedente Hespero intelligi nequeat, et sequatur
 
 ## p. 591
@@ -2651,7 +2651,7 @@ PDF page 614.
 | 1016 | 1021 | Troja sonat planctu; fundit miseranda querelas  |  |
 | 1017 | 1022 | Infelix Hecube, saevisque arat unguibus ora, |  |
 | 1018 | 1023 | Andromacheque suas scindit de pectore vestes, |  |
-| 1019 | 1024 | Heu! tanto spoliata viroruit omnis in uno |  |
+| 1019 | 1024 | Heu! tanto spoliata viro: ruit omnis in uno |  |
 | 1020 | 1025 | Hectore caussa Phrygum, cecidit defessa senectus | 1025 |
 | 1021 | 1026 | Adflicti miseranda patris, quem nec sua conjux |  |
 | 1022 | 1027 | Turbaque natorum , nec magni gloria regni |  |
@@ -2761,7 +2761,7 @@ PDF page 618.
 | 1060 | 1065 | Tristis turba rapit : contra tamen usque resistit, | 1065 |
 | 1061 | 1066 | Donec collapsae ceciderunt robora flammae, |  |
 | 1062 | 1067 | Inque leves abiit tantus dux ille favillas. |  |
-| 1063 | 1068 | Sed jam siste gradum, finemque impone iabori, |  |
+| 1063 | 1068 | Sed jam siste gradum, finemque impone labori, |  |
 
 ### Notes
 
