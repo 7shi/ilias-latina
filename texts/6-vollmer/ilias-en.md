@@ -1959,7 +1959,7 @@ PDF page 202.
 | 870 |  | Luna cava et nitida lustraret lampade caelum; | 870 |
 | 871 | — | addideratque fretis sua numina: Nerea magnum |  |
 | 872 | — | Oceanumque senem nec eundem Protea semper, |  |
-| 873 | — | Tritonasque feros et amantem Dorida fluctus; |  |
+| 873 | — | Tritonasque feros et amantem Dorida fluctus: |  |
 
 ### Testimonia
 

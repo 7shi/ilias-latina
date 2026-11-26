@@ -7109,7 +7109,7 @@
 - [4] 873 Tritonesque feros et amantem Dorida fluctus;
   - Dorida (DORIS; ドリス): Dorida:波を愛するドリス
   - Tritones (TRITONES; トリトンたち): Tritones feros:ウルカヌスが盾に猛きトリトンたちを作っていた
-- [6] 873 Tritonasque feros et amantem Dorida fluctus;
+- [6] 873 Tritonasque feros et amantem Dorida fluctus:
   - Dorida (Doris; ドリス): amantem Dorida fluctus 873
   - Tritonas (Triton; トリトン): Tritonas (-es trad.) . . . feros 873
 

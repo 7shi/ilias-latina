@@ -526,7 +526,7 @@ these two files, and rebuilt from them; do not correct it by hand.
 | 868 | — | — | Lucifer unde suis, unde Hesperus unus uterque |
 | 871 | — | — | addideratque fretis sua numina: Nerea magnum |
 | 872 | — | — | Oceanumque senem nec eundem Protea semper, |
-| 873 | — | — | Tritonasque feros et amantem Dorida fluctus; |
+| 873 | — | — | Tritonasque feros et amantem Dorida fluctus: |
 | 874 | — | — | fecerat et liquidas mira Nereidas arte. |
 | 875 | — | — | terra gerit silvas horrendaque monstra ferarum |
 | 876 | Σ 490 | 18.490 | fluminaque et montes cumque altis oppida muris, |

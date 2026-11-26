@@ -7137,7 +7137,7 @@ correct it by hand.
 - [4] 873 Tritonesque feros et amantem Dorida fluctus;
   - Dorida (DORIS; Doris): Dorida: Doris, loving the waves
   - Tritones (TRITONES; Tritons): Tritones feros: Vulcan had made the fierce Tritons on the shield
-- [6] 873 Tritonasque feros et amantem Dorida fluctus;
+- [6] 873 Tritonasque feros et amantem Dorida fluctus:
   - Dorida (Doris; Doris): amantem Dorida fluctus 873
   - Tritonas (Triton; Triton): Tritonas (-es trad.) . . . feros 873
 

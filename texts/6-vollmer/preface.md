@@ -36,11 +36,11 @@ horum omnium mihi praeter MN, quos et ipse contuli, praesto sunt photographa: Ba
 
 Baehrensium fugerat codex D, de quo iam a. 1872 plene relatum erat; post editionem innotuerunt AWPCR.
 
-A folium ultimum pulchri codicis saec. Xⁱ, quo nunc involutus est cod. Brüssel Bibl. Roy. 4344; v. Thomas, Catal. des Mss. de class. lat. de la Bibl. Roy. de Brux. 1896 n. 29 p. 13; Vollmer, Festschrift f. Vahlen 1900 p. 477. leguntur hodie soli v. 1048—57 et 1065—70.
+A folium ultimum pulchri codicis saec. Xⁱ, quo nunc involutus est cod. Brüssel Bibl. Roy. 4344; v. Thomas, Catal. des Mss. de class. lat. de la Bibl. Roy. de Brux. 1896 n. 29 p. 13; Vollmer. Festschrift f. Vahlen 1900 p. 477. leguntur hodie soli v. 1048—57 et 1065—70.
 
 W cod. Valenciennes, bibl. publ. 448 (420) olim S. Amandi saec. X—XI, descriptus a Mangeart, Catal. des manuscrits de la bibl. publ. de V. 1849 p. 415; Catalogue général d. bibl. publ. d. l. Fr., départ. XXV p. 384; Vollmer Festschrift f. Vahlen p. 469 s. LIBER HOMERI POETAE occupat fol. 100ᵛ—116ᵛ. Verba a W¹ scripta correxerunt vel mutaverunt W² fere saec. XII° et W³ fere saec. XIV°. multi locis W¹ hodie plane periit.
 
-P cod. Antuerpen, Musée Plantin-Moretus 89 (= D 66) saec. X—XI. quem librum fuse descripsi Festschrift f. Vahlen p. 468 ss.: antea erat monasterii Koningsdaal prope
+P cod. Antwerpen, Musée Plantin-Moretus 89 (= D 66) saec. X—XI. quem librum fuse descripsi Festschrift f. Vahlen p. 468 ss.: antea erat monasterii Koningsdaal prope
 
 ## p. VI
 
@@ -50,7 +50,7 @@ Gent. Homerus legitur fol. 17ᵛ—35ᵛ. aliqua correxit P² brevi post P¹, ra
 
 C cod. St. Claude (Dép. Jura), bibl. mun. 2, saec. fere XIⁱ ineuntis, breviter descriptus in libro Catalogue des Dép. XXI, 1893, p. 139 s., fusius a me in Sitz.-Ber. 1913, Abh. 3 p. 5—7; habet Homerum fol. 75ᵛ—95ᵛ.
 
-D cod. Prag, bibl. univ. 1625 (VIII H 7) saec. XIIⁱ, descripsit Kelle, Abh. d. Böhm. Ges. d. Wiss. VI. Folge Band V (1872) p. 37 s., post Truhlár catal. I p. 604; leguntur Homeri v. 1—337 sine titulo fol. 12ᵛᴮ—14ᵛ, correcti hic illic a D² fere saec. XIII° et a D³ fere saec. XV°.
+D cod. Prag. bibl. univ. 1625 (VIII H 7) saec. XIIⁱ, descripsit Kelle, Abh. d. Böhm. Ges. d. Wiss. VI. Folge Band V (1872) p. 37 s., post Truhlár catal. I p. 604; leguntur Homeri v. 1—337 sine titulo fol. 12ᵛᴮ—14ᵛ, correcti hic illic a D² fere saec. XIII° et a D³ fere saec. XV°.
 
 R cod. Regensburg, Proske'sche Musik-Bibl. sine numero, repertus a. 1863 in archio monasterii Obermünster, saec. fere X—XI, ex quo non servati sunt nisi v. 497—586 et v. 648—906; codex nondum absolutus erat, desunt initiales v. 648—735, 849—906; descripsit J. Stiglmayr, Prager Studien a. d. G. d. kl. Altertumswiss. Heft 3, 1894, p. 3 ss.
 

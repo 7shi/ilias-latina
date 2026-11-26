@@ -7135,7 +7135,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 - [4] 873 Tritonesque feros et amantem Dorida fluctus;
   - Dorida (DORIS): Dorida fluctus amantem
   - Tritones (TRITONES): Tritones feros fecerat Vulcanius in clipeo
-- [6] 873 Tritonasque feros et amantem Dorida fluctus;
+- [6] 873 Tritonasque feros et amantem Dorida fluctus:
   - Dorida (Doris): amantem Dorida fluctus 873
   - Tritonas (Triton): Tritonas (-es trad.) . . . feros 873
 
