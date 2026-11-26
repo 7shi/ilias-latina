@@ -194,7 +194,7 @@ PDF page 15.
 - **77** cauta G. T. Suringar
 - **79** Mentibus FLV | contenta L; intenta Hoeufftius | manuque Higtius
 - **80** lacunam unius uersus significaui
-- **82** Ne = L | se Plistheniden Bergkius Philol. XVI p. 623: se (eras. N) plus thetis (t prior ex corr. L) 0; incredibilia anteriores proposuere | cōtra ita ut cō ex corr. sit B = = tra N; num Plisthenidis probro ?
+- **82** Ne = L | se Plistheniden Bergkius Philol. XVI p. 623: se (eras. N) plus thetis (t prior ex corr. L) 0; incredibilia anteriores proposuere | cōtra ita ut cō ex {{corr.}} sit B = = tra N; num Plisthenidis probro ?
 - **84** iuxta petit et monet armis E: praeteruolat inde per auras E m. 2 suprascr., et ita in textu ceteri omnes (p̄ceps uolat V), qui u. 85 omittunt
 - **85** solus E habet a m. 1 post 82 additum; huc reuocauit Ritschelius | dextra e congressuq; inde scripsi: dextre congressū inde E dextram congressuque; inde Ritschelius (dextram et congressibus Bergkius)
 - **86** aetherias EFV
@@ -244,7 +244,7 @@ PDF page 16.
 - **106** seposito (se in ras) L | Ignipotente Higtius: omnipotente 0
 - **107** et 109 in 0 inter se locum mutare iussit L. Muellerus
 - **107** demittit E | ab aula uulgo: olimpo E, et L qui m. 1 corr. in olimpi, quod habent ceteri (holimpi B, olympi V a m. 2 add.); totum u. interpolatum habet Schenkelius
-- **II** Lib. mg. rtihr. E Explicit lib. I Incipit lib. II fere BFNV, om. GM, spatium in L
+- **II** Lib. mg. rubr. E Explicit lib. I Incipit lib. II fere BFNV, om. GM, spatium in L
 - **111** cęlo — toto E toto — mundo († celo suprascr. m. 2) L toto — celo BV
 - **112** requiem — tenebant E
 
@@ -339,7 +339,7 @@ PDF page 18.
 - **150** puto extremam in nat.
 - **151** Tunc BFLN | inde FGV | senex prioribus adiungunt; correxi | remoror scripsi: moneor F moneo = L moneo ceteri (etiam E); maneo uulgo | remoramini scripsi: remoneboq; (q; m. 1 supra lin. EL) codd. praeter F remonebor et M reminiscor exhibentes; remaneteque uulgo
 - **152** quem calcas (chalcas) dix. NV (M u. 152 om.)
-- **153** cadet ec scripsi: caderet 0 (cideret N; an recidet?) | cadėret danaum uiaᶜtr. E
+- **153** cadet ec scripsi: caderet 0 (cideret N; an recidet?) | cadėret danȧum uiaᶜtr. E
 - **154** Assens. 0: Consens. E
 - **155** Consiliumq; codd. praeter EG
 - **156** Dux omnis iubet atque scripsi: Dux iubet atque animos 0 (Rex pro Dux ς) | aptari (et supra lin. add.) G: aptare et 0 | corpora Higtius: pectora 0
@@ -546,7 +546,7 @@ PDF page 23.
 - **233** nec (= nec tamen) scripsi: tunc, suprascr. m. 1 non, E tunc ceteri (nisi quod in L quid m. 2 restituerit [qã = quam ?] quidque deleuerit non ita claret) | fortibus armis Kootenus
 - **235** Deiphebusq; (Deif.) 0, nisi quod que om. FMN
 - **236** cō = tissima (ō e corr.) B gratissima ς
-- **237** Archilocusq; BLMV (et om. que F) -lomusq; N | achamasq; 0 | creti FL, sup7'a ras. m. 1 E, in ras. V, suprascr. M: nati BMN
+- **237** Archilocusq; BLMV (et om. que F) -lomusq; N | achamasq; 0 | creti FL, supra ras. m. 1 E, in ras. V, suprascr. M: nati BMN
 - **240** Amphiusque Bondamus: Amphionq; 0 (q; om. N; Anph. F Anf. L) | et addidi: om. 0 | adrastusq; FLMN | ausius MNV ansius F | Pylaeus Bondamus: ephialtes 0 (fialtes N = = altes, epi supra ras., L)
 - **241** Ibat et BL: Ibant MNV Ibat F Ibant et E | amphimacus BFMN anphimacrus V | Nastesque Bondamus: nactesq; E nactisq; L natusq; B M naucius N naciusq; F nautiusq; V
 - **242** Hodiusque Bondamus: rodiusq; 0 (q; om. FMN, supra lin. m. 1 L) | epistrophus B: epistropus 0 (-peius E, -fus, sed f ex corr. L)
@@ -675,7 +675,7 @@ PDF page 26.
 - **293** ni 0: nisi V ni, suprascr. m. 1 si, L | uasti f. pectus achiui E
 - **294** tunc uersus V (E m. 2)
 - **295** galea galeam E galeam terit galea MN
-- **296** Contingit m. 2 corr. L Contingens ex corr. B | stridetque] q; supra Un. m. 1 E, om. L
+- **296** Contingit m. 2 corr. L Contingens ex corr. B | stridetque] q; supra lin. m. 1 E, om. L
 - **297** spurium seclusit L. Muellerus
 - **298** de] pro MN
 - **299** auram E
@@ -855,7 +855,7 @@ PDF page 30.
 ### Apparatus
 
 - **371** cf. Gesta Ber. II 213 | moribundis Higtius
-- **372** Atridae loco cum Vlixem nominet Homerus, Hinc Laertiades Bondamus Imp. Aeolides Higtius Imp. ast Ithacus Weytinghius coniecere
+- **372** Atridae loco cum Ulixem nominet Homerus, Hinc Laertiades Bondamus Imp. Aeolides Higtius Imp. ast Ithacus Weytinghius coniecere
 - **373** Democoonta Bondamus: Demophonta 0 (-phoonta E V -phota B)
 - **374** Timpora 0, corr. E m. 2 | transadigit L: transadiit BFV transegit MN (hic e ex corr.) et (egit in ras.) E | uaginaq; et F uagina et V
 - **376** moribundo Dussenus: moribundus 0 gemibundus ς
@@ -1141,7 +1141,7 @@ PDF page 36.
 - **497** animos MN
 - **500—504** : cf. Gesta Bereng. I 207—210
 - **505** Infestamq; — turmam MN; Infestaque uel Infestusque Kootenus | perturbat BV
-- **509** eneā 0 (eneamq; E enea V) | inmisso] iñ (= inde) misso MN dimisso V admisso E m. 2 | contondere B contendere F | curū L m. 1
+- **509** eneā 0 (eneamq; E enea V) | inmisso] iñ (= inde) misso MN dimisso V admisso E m. 2 | contondere B contendere F | cura L m. 1
 - **511** Apparat B Et parat F | quantas Hoeufftius: quantum 0 (quantus L m. 2 ex corr.) quantis Higtius | mouebat BFN (in hoc n supra u): monebat ceteri
 - **512** detulit Schraderus et Higtius: depulit 0
 - **515** fundit m. 1 ex fudit corr. E fudit MN
@@ -1166,7 +1166,7 @@ PDF page 37.
 | 528 | 528 | Et septem iuuenum pulcherrima corpora fundit. |  |  |
 | 529 | 529 | Hinc pugnat patriae columen Mauortius Hector, |  |  |
 | 530 | 530 | Illinc Tydides: sternuntur utrimque uirorum | 530 |  |
-| 531 | 531 | Corpora per campos et sanguine prata rigantur. |  |  |
+| 531 | 531 | Corpora per campos et sanguine prata rigantur; |  |  |
 | 532 | 532 | Pugnat bellipotens casta cum Pallade Mauors |  |  |
 | 533 | 533 | Ingentemque mouet clipeum, quem sancta uirago |  |  |
 | 534 | 534 | Egit et extrema percussum cuspide caedit |  |  |
@@ -1176,7 +1176,7 @@ PDF page 37.
 - **518** Tersilocumq; 0 (Tors. B Thers. L Thersilochumq; E), corr. Bondamus | pro funere BFV | uictus B (sic): uictor 0
 - **519** Paflagonum B: Paflagonem 0 (Plasf. MN falagonum E m. 2 suprascr.) | condidit EFL (corr. m. 2) V
 - **520** Antilocumq; (-chumq; E) milon 0, corr. Bondamus
-- **521** subiit funestaq; prelia B: in bella subiit funestaq; E (cf. u. seq.) = = bella = = = = funestaq; praelia L (bellum corr. m. 2) in bella funesta prelia MN bellumq; & funera praelia F bellum funestaq; prelia V; apparat glossam in bella additam ad subiit turbarum fuisse causam
+- **521** subiit funestaq; prelia B: in bella subit funestaq; E (cf. u. seq.) = = bella = = = = funestaq; praelia L (bellum corr. m. 2) in bella funesta prelia MN bellumq; & funera praelia F bellum funestaq; prelia V; apparat glossam in bella additam ad subiit turbarum fuisse causam
 - **522** Prelia quem contra non equis uiribus audet E latius serpente interpolatione
 - **523** Str = = tolomus B Sriptolemus (Triptolomus corr. m. 1) E Striptolopus F Striptolemus L Triptolomus MN Triptolemus V; corr. Bondamus
 - **525** tenuem (q; add. m. 2) E tenuem daret et B
@@ -1239,11 +1239,11 @@ PDF page 39.
 | Verse | Baehrens | Text | Printed | Book |
 |---|---|---|---|---|
 | 556 | 556 | Mittere temptabat, temptanti Aetolius heros |  |  |
-| 557 | 557 | 'Quo ruis?' exclamat, 'quae te, scelerate, furentem |  |  |
+| 557 | 557 | 'Quo ruis?' exclamat 'quae te, scelerate, furentem |  |  |
 | 558 | 558 | Mens agit inparibus mecum concurrere telis? |  |  |
 | 559 | 559 | Hospitis arma uides, Ueneris qui uulnere dextram |  |  |
 | 560 | 560 | Perculit et summo pupugit certamine Martem. | 560 |  |
-| 561 | 561 | Pone truces animos infestaque tela coerce'. |  |  |
+| 561 | 561 | Pone truces animos infestaque tela coherce'. |  |  |
 | 562 | 562 | Post haec inter se posito certamine pugnae |  |  |
 | 563 | 563 | Commutant clipeos inimicaque praelia lincunt. |  |  |
 | 564 | 564 | Colloquium petit interea fidissima coniunx |  |  |
@@ -1271,7 +1271,7 @@ PDF page 39.
 - **567** cara (uel pura) scripsi: parua 0 (praua F) e u. 565
 - **569** cristamq; comantem FV comantes m. 1 ex -tas corr. E
 - **570** Atque et E et L m. 1
-- **572** pater in ras. m. 1 add. E O pater supra lin. m. 1 L, m. rec. N precor o precor F rector precor V precor iupiter B
+- **572** pater in ras. m. 1 add. E o pater supra lin. m. 1 L, m. rec. N precor o precor F rector precor V precor iupiter B
 - **573** Ut m̄s LV Unicus B
 - **Lib. VII** om. 0: cf. ad 563
 - **575** bellum E
@@ -1350,7 +1350,7 @@ PDF page 41.
 ### Apparatus
 
 - **598** tremunt Kootenus: premunt 0 (petunt MN; terga premunt supra ras. B) | spumant MN spumamq; B | fera scripsi: per 0
-- **599** Fumiferas (e supra as m. 2) E Fumigere (g et alt. e ex corr.) L | concrescunt scripsi: concretaq; 0 (cō = = ctaq B concreta MN et crebri E m. 2) | fulgura et ig. E: fulguraq; ig. BFL fulgura in ig. V fulmina et ig. MN (fulminis ig. E m. 2)
+- **599** Fumiferas (e supra as {{m.}} 2) E Fumigere (g et alt. e ex corr.) L | concrescunt scripsi: concretaq; 0 (cō = = ctaq B concreta MN et crebri E m. 2) | fulgura et ig. E: fulguraq; ig. BFL fulgura in ig. V fulmina et ig. MN (fulminis ig. E m. 2)
 - **600** magnoque impl. murm. L (et sic E m. 2 corr.): impl. magno quoque murm. E magno impl. (inpl.) sic murm. BFV (in hoc sic supra lin. m. 2) magno inpl. tum murm. MN
 - **601** spurium agnouere Schraderus et Higtius (similis F, M m. 1; q; m. 1 sub lin. add. L)
 - **602** animo MN | armisq; E: teloq; ceteri (telo ex corr. m. 2 L)
@@ -1713,7 +1713,7 @@ PDF page 49.
 | 772 | 772 | Neptunus uires Danais animumque ministrat. |  | XIII |
 | 773 | 773 | Pugna ingens oritur, furit istinc hostis et illinc, |  |  |
 | 774 | 774 | Dextraque Idomenei cadit Asius; Hector atrocem |  |  |
-| 775 | 775 | Amphimachum obtruncat, necnon occumbit in armis | 775 |  |
+| 775 | 775 | Amphimachum obtruncat, nec non occumbit in armis | 775 |  |
 | 776 | 776 | Anchisae gener Alcathous, quem fuderat ense |  |  |
 | 777 | 777 | Magnanimus ductor Rhythieus; tum feruidus hasta |  |  |
 | 778 | 778 | Deiphobus ferit Ascalaphum mergitque sub umbras. |  |  |
@@ -1764,7 +1764,7 @@ PDF page 50.
 | 796 | 796 | Atque inde aduersis propellunt uiribus hostem. |  |  |
 | 797 | 797 | Fit pugna ante rates; saeuit Mauortius Hector |  |  |
 | 798 | 798 | Et poscit flammas totamque incendere classem |  |  |
-| 799 | 799 | Apparat: huic ualidis obsistere uiribus Aiax, |  |  |
+| 799 | 799 | Apparat; huic ualidis obsistere uiribus Aiax, |  |  |
 | 800 | 800 | Stans prima in puppi, clipeoque incendia saeua | 800 |  |
 | 801 | 801 | Sustinet et solus defendit mille carinas. |  |  |
 | 802 | 802 | Hinc iaciunt Danai robustae cuspidis hastas, |  |  |
@@ -1811,7 +1811,7 @@ PDF page 51.
 | 821 | 821 | Nam licet ipse suis Mauors te protegat armis, |  |  |
 | 822 | 822 | Inuito tamen haec perimet te dextera Marte'. |  |  |
 | 823 | 823 | Ille silet spernitque minas animosaque dicta, |  |  |
-| 824 | 824 | Ut quem mentitur uerus credatur Achilles, |  |  |
+| 824 | 824 | Ut quem mentitur uerus credatur Achilles. |  |  |
 | 825 | 825 | Tunc prior intorquet collectis uiribus hastam | 825 |  |
 | 826 | 826 | Dardanides, quam prolapsam celere excipit actu |  |  |
 | 827 | 827 | Patroclus redditque uices et mutua dona; |  |  |
@@ -1874,7 +1874,7 @@ PDF page 52.
 - **836** Uendicat 0 | thelam. E
 - **837** priamea L
 - **838** uulnera BMN
-- **Lib. XVIII** XVIII EL, XVII F, XVI V, om. reliqui
+- **Lib. XVIII** XVIII EL, XVII F XVI V, om. reliqui
 - **840** Nect. L | refert FG tulit M
 - **841** Hic BEN: Tunc FGMV Nunc L | Pelidae aures ut dirus uerberat scripsi: ut pelid(a)e (-des m. 1 in -dis corr. E) aures diuerberat 0 (pelide hic aures G, di ≡ uerberat N) ut Pelidae deuenerat horror ad aures Kootenus (a. u. P. deuenerat h. L. Muellerus)
 - **842** iuuenis om. F (unde subitus calor Schenkelius)

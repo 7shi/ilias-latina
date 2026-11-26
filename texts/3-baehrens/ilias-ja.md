@@ -337,7 +337,7 @@ PDF page 18.
 - **150** nat. の末尾音節と思われる
 - **151** Tunc BFLN | inde FGV | senex を前の語句につなげているが、私が訂正 | remoror 私の校訂: moneor F moneo = L moneo 他の諸本（E も含む）。maneo 通俗本 | remoramini 私の校訂: remoneboq;（EL では第1筆が行上に q;）写本（F は remonebor、M は reminiscor を示す）を除く。remaneteque 通俗本
 - **152** quem calcas（chalcas）dix. NV（M は 152 行を省略）
-- **153** cadet ec 私の校訂: caderet 0（cideret N。recidet か？） | cadėret danaum uiaᶜtr. E
+- **153** cadet ec 私の校訂: caderet 0（cideret N。recidet か？） | cadėret danȧum uiaᶜtr. E
 - **154** Assens. 0: Consens. E
 - **155** EG を除き諸写本は Consiliumq;
 - **156** Dux omnis iubet atque 私の校訂: Dux iubet atque animos 0（Dux の代わりに Rex ς） | aptari（行上に et を追加）G: aptare et 0 | corpora Higt: pectora 0
@@ -1139,7 +1139,7 @@ PDF page 36.
 - **497** animos MN
 - **500—504** : 『ベレンガリウス事績録』I 207–210 参照
 - **505** Infestamq; — turmam MN; Infestaque または Infestusque Kooten | perturbat BV
-- **509** eneā 0（eneamq; E enea V） | inmisso] iñ（= inde）misso MN dimisso V admisso E 第2筆 | contondere B contendere F | curū L 第1筆
+- **509** eneā 0（eneamq; E enea V） | inmisso] iñ（= inde）misso MN dimisso V admisso E 第2筆 | contondere B contendere F | cura L 第1筆
 - **511** Apparat B Et parat F | quantas Hoeufft: quantum 0（quantus L 第2筆訂正による）quantis Higt | mouebat BFN（これにおいて u の上に n）: monebat 他の諸本
 - **512** detulit Schrader と Higt: depulit 0
 - **515** fundit 第1筆により fudit から訂正 E fudit MN
@@ -1164,7 +1164,7 @@ PDF page 37.
 | 528 | 528 | Et septem iuuenum pulcherrima corpora fundit. |  |  |
 | 529 | 529 | Hinc pugnat patriae columen Mauortius Hector, |  |  |
 | 530 | 530 | Illinc Tydides: sternuntur utrimque uirorum | 530 |  |
-| 531 | 531 | Corpora per campos et sanguine prata rigantur. |  |  |
+| 531 | 531 | Corpora per campos et sanguine prata rigantur; |  |  |
 | 532 | 532 | Pugnat bellipotens casta cum Pallade Mauors |  |  |
 | 533 | 533 | Ingentemque mouet clipeum, quem sancta uirago |  |  |
 | 534 | 534 | Egit et extrema percussum cuspide caedit |  |  |
@@ -1174,7 +1174,7 @@ PDF page 37.
 - **518** Tersilocumq; 0（Tors. B Thers. L Thersilochumq; E）、Bondam により訂正 | pro funere BFV | uictus B（ママ）: uictor 0
 - **519** Paflagonum B: Paflagonem 0（Plasf. MN、E では第2筆が行間に falagonum を記入） | condidit EFL（第2筆訂正）V
 - **520** Antilocumq;（-chumq; E）milon 0、Bondam により訂正
-- **521** subiit funestaq; prelia B: in bella subiit funestaq; E（次行参照）= = bella = = = = funestaq; praelia L（第2筆により bellum に訂正）in bella funesta prelia MN bellumq; & funera praelia F bellum funestaq; prelia V。subiit に付加された注釈 in bella が混乱の原因であったことが見て取れる
+- **521** subiit funestaq; prelia B: in bella subit funestaq; E（次行参照）= = bella = = = = funestaq; praelia L（第2筆により bellum に訂正）in bella funesta prelia MN bellumq; & funera praelia F bellum funestaq; prelia V。subiit に付加された注釈 in bella が混乱の原因であったことが見て取れる
 - **522** Prelia quem contra non equis uiribus audet E 改竄がさらに広く蔓延している
 - **523** Str = = tolomus B Sriptolemus（第1筆により Triptolomus に訂正）E Striptolopus F Striptolemus L Triptolomus MN Triptolemus V; Bondam により訂正
 - **525** tenuem（第2筆が q; を追加）E tenuem daret et B
@@ -1237,11 +1237,11 @@ PDF page 39.
 | Verse | Baehrens | Text | Printed | Book |
 |---|---|---|---|---|
 | 556 | 556 | Mittere temptabat, temptanti Aetolius heros |  |  |
-| 557 | 557 | 'Quo ruis?' exclamat, 'quae te, scelerate, furentem |  |  |
+| 557 | 557 | 'Quo ruis?' exclamat 'quae te, scelerate, furentem |  |  |
 | 558 | 558 | Mens agit inparibus mecum concurrere telis? |  |  |
 | 559 | 559 | Hospitis arma uides, Ueneris qui uulnere dextram |  |  |
 | 560 | 560 | Perculit et summo pupugit certamine Martem. | 560 |  |
-| 561 | 561 | Pone truces animos infestaque tela coerce'. |  |  |
+| 561 | 561 | Pone truces animos infestaque tela coherce'. |  |  |
 | 562 | 562 | Post haec inter se posito certamine pugnae |  |  |
 | 563 | 563 | Commutant clipeos inimicaque praelia lincunt. |  |  |
 | 564 | 564 | Colloquium petit interea fidissima coniunx |  |  |
@@ -1269,7 +1269,7 @@ PDF page 39.
 - **567** cara（または pura）私の校訂: 565 行から parua 0（praua F）
 - **569** cristamq; comantem FV comantes は第1筆により -tas から訂正 E
 - **570** Atque et E および L 第1筆
-- **572** 第1筆により削去箇所に pater を追加 E O pater 第1筆により行上に追加 L、後の筆 N precor o precor F rector precor V precor iupiter B
+- **572** 第1筆により削去箇所に pater を追加 E o pater 第1筆により行上に追加 L、後の筆 N precor o precor F rector precor V precor iupiter B
 - **573** Ut m̄s LV Unicus B
 - **Lib. VII** 0 は省略。563 の注を参照
 - **575** bellum E
@@ -1711,7 +1711,7 @@ PDF page 49.
 | 772 | 772 | Neptunus uires Danais animumque ministrat. |  | XIII |
 | 773 | 773 | Pugna ingens oritur, furit istinc hostis et illinc, |  |  |
 | 774 | 774 | Dextraque Idomenei cadit Asius; Hector atrocem |  |  |
-| 775 | 775 | Amphimachum obtruncat, necnon occumbit in armis | 775 |  |
+| 775 | 775 | Amphimachum obtruncat, nec non occumbit in armis | 775 |  |
 | 776 | 776 | Anchisae gener Alcathous, quem fuderat ense |  |  |
 | 777 | 777 | Magnanimus ductor Rhythieus; tum feruidus hasta |  |  |
 | 778 | 778 | Deiphobus ferit Ascalaphum mergitque sub umbras. |  |  |
@@ -1762,7 +1762,7 @@ PDF page 50.
 | 796 | 796 | Atque inde aduersis propellunt uiribus hostem. |  |  |
 | 797 | 797 | Fit pugna ante rates; saeuit Mauortius Hector |  |  |
 | 798 | 798 | Et poscit flammas totamque incendere classem |  |  |
-| 799 | 799 | Apparat: huic ualidis obsistere uiribus Aiax, |  |  |
+| 799 | 799 | Apparat; huic ualidis obsistere uiribus Aiax, |  |  |
 | 800 | 800 | Stans prima in puppi, clipeoque incendia saeua | 800 |  |
 | 801 | 801 | Sustinet et solus defendit mille carinas. |  |  |
 | 802 | 802 | Hinc iaciunt Danai robustae cuspidis hastas, |  |  |
@@ -1809,7 +1809,7 @@ PDF page 51.
 | 821 | 821 | Nam licet ipse suis Mauors te protegat armis, |  |  |
 | 822 | 822 | Inuito tamen haec perimet te dextera Marte'. |  |  |
 | 823 | 823 | Ille silet spernitque minas animosaque dicta, |  |  |
-| 824 | 824 | Ut quem mentitur uerus credatur Achilles, |  |  |
+| 824 | 824 | Ut quem mentitur uerus credatur Achilles. |  |  |
 | 825 | 825 | Tunc prior intorquet collectis uiribus hastam | 825 |  |
 | 826 | 826 | Dardanides, quam prolapsam celere excipit actu |  |  |
 | 827 | 827 | Patroclus redditque uices et mutua dona; |  |  |
@@ -1872,7 +1872,7 @@ PDF page 52.
 - **836** Uendicat 0 | thelam. E
 - **837** priamea L
 - **838** uulnera BMN
-- **Lib. XVIII** XVIII EL、XVII F、XVI V、残りの諸本は省略
+- **Lib. XVIII** XVIII EL、XVII F XVI V、残りの諸本は省略
 - **840** Nect. L | refert FG tulit M
 - **841** Hic BEN: Tunc FGMV Nunc L | Pelidae aures ut dirus uerberat 私の校訂: ut pelid(a)e（E では第1筆により -des から -dis に訂正）aures diuerberat 0（pelide hic aures G、di ≡ uerberat N）ut Pelidae deuenerat horror ad aures Kooten（L. Mueller は a. u. P. deuenerat h.）
 - **842** iuuenis は F が省略（ここから subitus calor Schenkl）

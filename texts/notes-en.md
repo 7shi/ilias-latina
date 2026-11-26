@@ -4383,7 +4383,7 @@ correct it by hand.
 
 531 corpora per campos et sanguine prata rigantur.
 - [2] 531 Corpora per campos, et sanguine prata rigantur.
-- [3] 531 Corpora per campos et sanguine prata rigantur.
+- [3] 531 Corpora per campos et sanguine prata rigantur;
 - [4] 531 Corpora per campos et sanguine prata rigantur.
 - [6] 531 corpora per campos et sanguine prata rigantur;
 
@@ -4600,7 +4600,7 @@ correct it by hand.
 557 "Quo ruis?" - exclamat - "quae te, scelerate, furentem
 - [2] 557 « Quo ruis! exclamat; quae te, scelerate, furentem
   - *Te, scelerate* [You, villain!]: this is indeed harsher than accords with the courteous speech of Diomedes in Homer, *Iliad* VI, 123 ff.; … — But Barth, *Adv.* XXV, 15, observes that *sceleratus* is often used for troublesome/grievous and impious; as indeed Virgil said « sceleratum frigus » [*Georg.* II, 256], and Rutilius: « Obruerint citius scelerata oblivia solem » [*De reditu suo* I, 137]. Ed.
-- [3] 557 'Quo ruis?' exclamat, 'quae te, scelerate, furentem
+- [3] 557 'Quo ruis?' exclamat 'quae te, scelerate, furentem
 - [4] 557 « Quo ruis? » exclamat « quae te, scelerate, furentem
 - [6] 557 'quo ruis?' exclamat 'quae te, scelerate, furentem
 
@@ -4632,7 +4632,7 @@ correct it by hand.
 
 561 Pone truces animos infestaque tela coerce."
 - [2] 561 Pone truces animos, infestaque tela coerce».
-- [3] 561 Pone truces animos infestaque tela coerce'.
+- [3] 561 Pone truces animos infestaque tela coherce'.
 - [4] 561 Pone truces animos infestaque tela coerce ».
 - [6] 561 pone truces animos infestaque tela coerce'.
 
@@ -6324,7 +6324,7 @@ correct it by hand.
 
 775 Amphimachum obtruncat nec non occumbit in armis
 - [2] 778 Amphimachum obtruncat; nec non occumbit in armis
-- [3] 775 Amphimachum obtruncat, necnon occumbit in armis
+- [3] 775 Amphimachum obtruncat, nec non occumbit in armis
 - [4] 775 Amphimachum obtruncat, nec non occumbit in armis
 - [6] 775 Amphimachum obtruncat nec non occumbit in armis
   - Amphimachum (Amphimachus 1; Amphimachus 1): Hector atrocem -um obtruncat 775
@@ -6530,7 +6530,7 @@ correct it by hand.
 
 799 apparat. Huic ualidis obsistit uiribus Aiax,
 - [2] 802 Adparat : huic validis obsistit viribus Ajax
-- [3] 799 Apparat: huic ualidis obsistere uiribus Aiax,
+- [3] 799 Apparat; huic ualidis obsistere uiribus Aiax,
 - [4] 799 Apparat; huic validis obsistit viribus Ajax,
   - Ajax (AJAX Telamonis filius; Ajax, son of Telamon): — alone defends the ships
 - [6] 799 apparat; huic validis obsistit viribus Aiax,
@@ -6718,7 +6718,7 @@ correct it by hand.
 
 824 ut quem mentitur uerus credatur Achilles.
 - [2] 827 Ut , quem mentitur, verus credatur Achilles.
-- [3] 824 Ut quem mentitur uerus credatur Achilles,
+- [3] 824 Ut quem mentitur uerus credatur Achilles.
 - [4] 824 Ut quem mentitur verus credatur Achilles.
   - Achilles (ACHILLES; Achilles): nominative, as predicate: Patroclus is silent so that he may be believed by Hector to be the true Achilles
 - [6] 824 ut quem mentitur verus credatur Achilles.

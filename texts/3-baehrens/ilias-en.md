@@ -337,7 +337,7 @@ PDF page 18.
 - **150** I think the last [syllable] in nat.
 - **151** Tunc BFLN | inde FGV | they join senex to what precedes; I have corrected | remoror I have written: moneor F moneo = L moneo the others (also E); maneo vulgate | remoramini I have written: remoneboq; (q; by m. 1 above the line EL) manuscripts except F exhibiting remonebor and M reminiscor; remaneteque vulgate
 - **152** quem calcas (chalcas) dix. NV (M omits v. 152)
-- **153** cadet ec I have written: caderet 0 (cideret N; perhaps recidet?) | cadėret danaum uiaᶜtr. E
+- **153** cadet ec I have written: caderet 0 (cideret N; perhaps recidet?) | cadėret danȧum uiaᶜtr. E
 - **154** Assens. 0: Consens. E
 - **155** Consiliumq; manuscripts except EG
 - **156** Dux omnis iubet atque I have written: Dux iubet atque animos 0 (Rex for Dux ς) | aptari (added et above the line) G: aptare et 0 | corpora Higt: pectora 0
@@ -1139,7 +1139,7 @@ PDF page 36.
 - **497** animos MN
 - **500—504** : cf. Gesta Berengarii I 207–210
 - **505** Infestamq; — turmam MN; Infestaque or Infestusque Kooten | perturbat BV
-- **509** eneā 0 (eneamq; E enea V) | inmisso] iñ (= inde) misso MN dimisso V admisso E m. 2 | contondere B contendere F | curū L m. 1
+- **509** eneā 0 (eneamq; E enea V) | inmisso] iñ (= inde) misso MN dimisso V admisso E m. 2 | contondere B contendere F | cura L m. 1
 - **511** Apparat B Et parat F | quantas Hoeufft: quantum 0 (quantus L m. 2 from correction) quantis Higt | mouebat BFN (in this n above u): monebat the others
 - **512** detulit Schrader and Higt: depulit 0
 - **515** fundit corrected from fudit by m. 1 E fudit MN
@@ -1164,7 +1164,7 @@ PDF page 37.
 | 528 | 528 | Et septem iuuenum pulcherrima corpora fundit. |  |  |
 | 529 | 529 | Hinc pugnat patriae columen Mauortius Hector, |  |  |
 | 530 | 530 | Illinc Tydides: sternuntur utrimque uirorum | 530 |  |
-| 531 | 531 | Corpora per campos et sanguine prata rigantur. |  |  |
+| 531 | 531 | Corpora per campos et sanguine prata rigantur; |  |  |
 | 532 | 532 | Pugnat bellipotens casta cum Pallade Mauors |  |  |
 | 533 | 533 | Ingentemque mouet clipeum, quem sancta uirago |  |  |
 | 534 | 534 | Egit et extrema percussum cuspide caedit |  |  |
@@ -1174,7 +1174,7 @@ PDF page 37.
 - **518** Tersilocumq; 0 (Tors. B Thers. L Thersilochumq; E), corrected by Bondam | pro funere BFV | uictus B (so): uictor 0
 - **519** Paflagonum B: Paflagonem 0 (Plasf. MN falagonum written above by m. 2 E) | condidit EFL (corrected by m. 2) V
 - **520** Antilocumq; (-chumq; E) milon 0, corrected by Bondam
-- **521** subiit funestaq; prelia B: in bella subiit funestaq; E (cf. the following verse) = = bella = = = = funestaq; praelia L (corrected to bellum by m. 2) in bella funesta prelia MN bellumq; & funera praelia F bellum funestaq; prelia V; it is apparent that the gloss in bella added to subiit was the cause of the confusions
+- **521** subiit funestaq; prelia B: in bella subit funestaq; E (cf. the following verse) = = bella = = = = funestaq; praelia L (corrected to bellum by m. 2) in bella funesta prelia MN bellumq; & funera praelia F bellum funestaq; prelia V; it is apparent that the gloss in bella added to subiit was the cause of the confusions
 - **522** Prelia quem contra non equis uiribus audet E with the interpolation creeping more widely
 - **523** Str = = tolomus B Sriptolemus (corrected to Triptolomus by m. 1) E Striptolopus F Striptolemus L Triptolomus MN Triptolemus V; corrected by Bondam
 - **525** tenuem (q; added by m. 2) E tenuem daret et B
@@ -1237,11 +1237,11 @@ PDF page 39.
 | Verse | Baehrens | Text | Printed | Book |
 |---|---|---|---|---|
 | 556 | 556 | Mittere temptabat, temptanti Aetolius heros |  |  |
-| 557 | 557 | 'Quo ruis?' exclamat, 'quae te, scelerate, furentem |  |  |
+| 557 | 557 | 'Quo ruis?' exclamat 'quae te, scelerate, furentem |  |  |
 | 558 | 558 | Mens agit inparibus mecum concurrere telis? |  |  |
 | 559 | 559 | Hospitis arma uides, Ueneris qui uulnere dextram |  |  |
 | 560 | 560 | Perculit et summo pupugit certamine Martem. | 560 |  |
-| 561 | 561 | Pone truces animos infestaque tela coerce'. |  |  |
+| 561 | 561 | Pone truces animos infestaque tela coherce'. |  |  |
 | 562 | 562 | Post haec inter se posito certamine pugnae |  |  |
 | 563 | 563 | Commutant clipeos inimicaque praelia lincunt. |  |  |
 | 564 | 564 | Colloquium petit interea fidissima coniunx |  |  |
@@ -1269,7 +1269,7 @@ PDF page 39.
 - **567** cara (or pura) I have written: parua 0 (praua F) from v. 565
 - **569** cristamq; comantem FV comantes corrected from -tas by m. 1 E
 - **570** Atque et E and L m. 1
-- **572** pater added in an erasure by m. 1 E O pater above the line by m. 1 L, by a recent hand N precor o precor F rector precor V precor iupiter B
+- **572** pater added in an erasure by m. 1 E o pater above the line by m. 1 L, by a recent hand N precor o precor F rector precor V precor iupiter B
 - **573** Ut m̄s LV Unicus B
 - **Lib. VII** omitted by 0: cf. on 563
 - **575** bellum E
@@ -1711,7 +1711,7 @@ PDF page 49.
 | 772 | 772 | Neptunus uires Danais animumque ministrat. |  | XIII |
 | 773 | 773 | Pugna ingens oritur, furit istinc hostis et illinc, |  |  |
 | 774 | 774 | Dextraque Idomenei cadit Asius; Hector atrocem |  |  |
-| 775 | 775 | Amphimachum obtruncat, necnon occumbit in armis | 775 |  |
+| 775 | 775 | Amphimachum obtruncat, nec non occumbit in armis | 775 |  |
 | 776 | 776 | Anchisae gener Alcathous, quem fuderat ense |  |  |
 | 777 | 777 | Magnanimus ductor Rhythieus; tum feruidus hasta |  |  |
 | 778 | 778 | Deiphobus ferit Ascalaphum mergitque sub umbras. |  |  |
@@ -1762,7 +1762,7 @@ PDF page 50.
 | 796 | 796 | Atque inde aduersis propellunt uiribus hostem. |  |  |
 | 797 | 797 | Fit pugna ante rates; saeuit Mauortius Hector |  |  |
 | 798 | 798 | Et poscit flammas totamque incendere classem |  |  |
-| 799 | 799 | Apparat: huic ualidis obsistere uiribus Aiax, |  |  |
+| 799 | 799 | Apparat; huic ualidis obsistere uiribus Aiax, |  |  |
 | 800 | 800 | Stans prima in puppi, clipeoque incendia saeua | 800 |  |
 | 801 | 801 | Sustinet et solus defendit mille carinas. |  |  |
 | 802 | 802 | Hinc iaciunt Danai robustae cuspidis hastas, |  |  |
@@ -1809,7 +1809,7 @@ PDF page 51.
 | 821 | 821 | Nam licet ipse suis Mauors te protegat armis, |  |  |
 | 822 | 822 | Inuito tamen haec perimet te dextera Marte'. |  |  |
 | 823 | 823 | Ille silet spernitque minas animosaque dicta, |  |  |
-| 824 | 824 | Ut quem mentitur uerus credatur Achilles, |  |  |
+| 824 | 824 | Ut quem mentitur uerus credatur Achilles. |  |  |
 | 825 | 825 | Tunc prior intorquet collectis uiribus hastam | 825 |  |
 | 826 | 826 | Dardanides, quam prolapsam celere excipit actu |  |  |
 | 827 | 827 | Patroclus redditque uices et mutua dona; |  |  |
@@ -1872,7 +1872,7 @@ PDF page 52.
 - **836** Uendicat 0 | thelam. E
 - **837** priamea L
 - **838** uulnera BMN
-- **Lib. XVIII** XVIII EL, XVII F, XVI V, omitted by the rest
+- **Lib. XVIII** XVIII EL, XVII F XVI V, omitted by the rest
 - **840** Nect. L | refert FG tulit M
 - **841** Hic BEN: Tunc FGMV Nunc L | Pelidae aures ut dirus uerberat I have written: ut pelid(a)e (-des corrected to -dis by m. 1 E) aures diuerberat 0 (pelide hic aures G, di ≡ uerberat N) ut Pelidae deuenerat horror ad aures Kooten (a. u. P. deuenerat h. L. Mueller)
 - **842** iuuenis omitted by F (whence subitus calor Schenkl)

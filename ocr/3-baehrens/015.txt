@@ -29,7 +29,7 @@
 - **77** cauta G. T. Suringar
 - **79** Mentibus FLV | contenta L; intenta Hoeufftius | manuque Higtius
 - **80** lacunam unius uersus significaui
-- **82** Ne = L | se Plistheniden Bergkius Philol. XVI p. 623: se (eras. N) plus thetis (t prior ex corr. L) 0; incredibilia anteriores proposuere | cōtra ita ut cō ex corr. sit B = = tra N; num Plisthenidis probro ?
+- **82** Ne = L | se Plistheniden Bergkius Philol. XVI p. 623: se (eras. N) plus thetis (t prior ex corr. L) 0; incredibilia anteriores proposuere | cōtra ita ut cō ex {{corr.}} sit B = = tra N; num Plisthenidis probro ?
 - **84** iuxta petit et monet armis E: praeteruolat inde per auras E m. 2 suprascr., et ita in textu ceteri omnes (p̄ceps uolat V), qui u. 85 omittunt
 - **85** solus E habet a m. 1 post 82 additum; huc reuocauit Ritschelius | dextra e congressuq; inde scripsi: dextre congressū inde E dextram congressuque; inde Ritschelius (dextram et congressibus Bergkius)
 - **86** aetherias EFV

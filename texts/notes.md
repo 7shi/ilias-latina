@@ -3133,7 +3133,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 - [2] 372 Impiger Atrides casu commotus amici
   - **372–373** … est. Qui hic casu amici, nempe Leuci, commotus dicitur, apud Homerum non Atrides, sed Ulysses est. Ibi Leucus dicitur Ὀδυσσέος ἐσθλὸς ἑταῖρος, Il. IV, 491, atque Ulysses ob hunc interfectum valde iratus, in aciem processisse, et Democoonta, sibi obvium, percussisse. … — Teloque trabali, i. e. hasta magna. Virg. Aen. XII, 294.
 - [3] 372 Impiger Atrides casu commotus amici
-  - Atridae loco cum Vlixem nominet Homerus, …
+  - Atridae loco cum Ulixem nominet Homerus, …
 - [4] 372 Impiger Atrides casu commotus amici
   - Atrides (AGAMEMNON): — impiger Democoonta petit
 - [6] 372 † impiger † Atrides casu concussus amici
@@ -4381,7 +4381,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 
 531 corpora per campos et sanguine prata rigantur.
 - [2] 531 Corpora per campos, et sanguine prata rigantur.
-- [3] 531 Corpora per campos et sanguine prata rigantur.
+- [3] 531 Corpora per campos et sanguine prata rigantur;
 - [4] 531 Corpora per campos et sanguine prata rigantur.
 - [6] 531 corpora per campos et sanguine prata rigantur;
 
@@ -4598,7 +4598,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 557 "Quo ruis?" - exclamat - "quae te, scelerate, furentem
 - [2] 557 « Quo ruis! exclamat; quae te, scelerate, furentem
   - Te, scelerate: hoc profecto durius est, quam pro blanda oratione Diomedis, quae est apud Homerum, Iliad. VI, 123 seqq. … — Sed sceleratum saepe pro molesto et impio adhiberi monet Barthius, Adv. XXV, 15; ut Virgilius quidem « sceleratum frigus » dixit, et Rutilius: « Obruerint citius scelerata oblivia solem ». Ed.
-- [3] 557 'Quo ruis?' exclamat, 'quae te, scelerate, furentem
+- [3] 557 'Quo ruis?' exclamat 'quae te, scelerate, furentem
 - [4] 557 « Quo ruis? » exclamat « quae te, scelerate, furentem
 - [6] 557 'quo ruis?' exclamat 'quae te, scelerate, furentem
 
@@ -4630,7 +4630,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 
 561 Pone truces animos infestaque tela coerce."
 - [2] 561 Pone truces animos, infestaque tela coerce».
-- [3] 561 Pone truces animos infestaque tela coerce'.
+- [3] 561 Pone truces animos infestaque tela coherce'.
 - [4] 561 Pone truces animos infestaque tela coerce ».
 - [6] 561 pone truces animos infestaque tela coerce'.
 
@@ -6322,7 +6322,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 
 775 Amphimachum obtruncat nec non occumbit in armis
 - [2] 778 Amphimachum obtruncat; nec non occumbit in armis
-- [3] 775 Amphimachum obtruncat, necnon occumbit in armis
+- [3] 775 Amphimachum obtruncat, nec non occumbit in armis
 - [4] 775 Amphimachum obtruncat, nec non occumbit in armis
 - [6] 775 Amphimachum obtruncat nec non occumbit in armis
   - Amphimachum (Amphimachus 1): Hector atrocem -um obtruncat 775
@@ -6528,7 +6528,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 
 799 apparat. Huic ualidis obsistit uiribus Aiax,
 - [2] 802 Adparat : huic validis obsistit viribus Ajax
-- [3] 799 Apparat: huic ualidis obsistere uiribus Aiax,
+- [3] 799 Apparat; huic ualidis obsistere uiribus Aiax,
 - [4] 799 Apparat; huic validis obsistit viribus Ajax,
   - Ajax (AJAX Telamonis filius): — solus naves defendit
 - [6] 799 apparat; huic validis obsistit viribus Aiax,
@@ -6716,7 +6716,7 @@ Translations: [en](notes-en.md), [ja](notes-ja.md).
 
 824 ut quem mentitur uerus credatur Achilles.
 - [2] 827 Ut , quem mentitur, verus credatur Achilles.
-- [3] 824 Ut quem mentitur uerus credatur Achilles,
+- [3] 824 Ut quem mentitur uerus credatur Achilles.
 - [4] 824 Ut quem mentitur verus credatur Achilles.
   - Achilles (ACHILLES): nominativ. praedicatus Patroclus silet ut verus Achilles ab Hectore credatur
 - [6] 824 ut quem mentitur verus credatur Achilles.

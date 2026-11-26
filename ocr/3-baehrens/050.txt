@@ -11,7 +11,7 @@
 | 796 | 796 | Atque inde aduersis propellunt uiribus hostem. |  |  |
 | 797 | 797 | Fit pugna ante rates; saeuit Mauortius Hector |  |  |
 | 798 | 798 | Et poscit flammas totamque incendere classem |  |  |
-| 799 | 799 | Apparat: huic ualidis obsistere uiribus Aiax, |  |  |
+| 799 | 799 | Apparat; huic ualidis obsistere uiribus Aiax, |  |  |
 | 800 | 800 | Stans prima in puppi, clipeoque incendia saeua | 800 |  |
 | 801 | 801 | Sustinet et solus defendit mille carinas. |  |  |
 | 802 | 802 | Hinc iaciunt Danai robustae cuspidis hastas, |  |  |

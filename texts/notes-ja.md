@@ -4355,7 +4355,7 @@
 
 531 corpora per campos et sanguine prata rigantur.
 - [2] 531 Corpora per campos, et sanguine prata rigantur.
-- [3] 531 Corpora per campos et sanguine prata rigantur.
+- [3] 531 Corpora per campos et sanguine prata rigantur;
 - [4] 531 Corpora per campos et sanguine prata rigantur.
 - [6] 531 corpora per campos et sanguine prata rigantur;
 
@@ -4572,7 +4572,7 @@
 557 "Quo ruis?" - exclamat - "quae te, scelerate, furentem
 - [2] 557 « Quo ruis! exclamat; quae te, scelerate, furentem
   - *Te, scelerate*（汝、悪漢よ）: これはホメロスの Iliad. VI, 123 以下のディオメデスの穏やかな弁舌に比して確かに厳しすぎる。…――しかしバルトは Adv. XXV, 15 で、*sceleratus* はしばしば「厄介な、過酷な（molestus）」や「不敬な」の意で用いられると注意を促している。実際ウェルギリウスも « sceleratum frigus »（酷い寒さ）と言い、ルティリウスも « Obruerint citius scelerata oblivia solem »（忌まわしき忘却のほうが早く太陽を覆い尽くそう）と述べている。パリ編者。
-- [3] 557 'Quo ruis?' exclamat, 'quae te, scelerate, furentem
+- [3] 557 'Quo ruis?' exclamat 'quae te, scelerate, furentem
 - [4] 557 « Quo ruis? » exclamat « quae te, scelerate, furentem
 - [6] 557 'quo ruis?' exclamat 'quae te, scelerate, furentem
 
@@ -4604,7 +4604,7 @@
 
 561 Pone truces animos infestaque tela coerce."
 - [2] 561 Pone truces animos, infestaque tela coerce».
-- [3] 561 Pone truces animos infestaque tela coerce'.
+- [3] 561 Pone truces animos infestaque tela coherce'.
 - [4] 561 Pone truces animos infestaque tela coerce ».
 - [6] 561 pone truces animos infestaque tela coerce'.
 
@@ -6296,7 +6296,7 @@
 
 775 Amphimachum obtruncat nec non occumbit in armis
 - [2] 778 Amphimachum obtruncat; nec non occumbit in armis
-- [3] 775 Amphimachum obtruncat, necnon occumbit in armis
+- [3] 775 Amphimachum obtruncat, nec non occumbit in armis
 - [4] 775 Amphimachum obtruncat, nec non occumbit in armis
 - [6] 775 Amphimachum obtruncat nec non occumbit in armis
   - Amphimachum (Amphimachus 1; アムピマコス 1): Hector atrocem -um obtruncat 775
@@ -6502,7 +6502,7 @@
 
 799 apparat. Huic ualidis obsistit uiribus Aiax,
 - [2] 802 Adparat : huic validis obsistit viribus Ajax
-- [3] 799 Apparat: huic ualidis obsistere uiribus Aiax,
+- [3] 799 Apparat; huic ualidis obsistere uiribus Aiax,
 - [4] 799 Apparat; huic validis obsistit viribus Ajax,
   - Ajax (AJAX Telamonis filius; アイアス、テラモンの子): — ただ一人で船を守る
 - [6] 799 apparat; huic validis obsistit viribus Aiax,
@@ -6690,7 +6690,7 @@
 
 824 ut quem mentitur uerus credatur Achilles.
 - [2] 827 Ut , quem mentitur, verus credatur Achilles.
-- [3] 824 Ut quem mentitur uerus credatur Achilles,
+- [3] 824 Ut quem mentitur uerus credatur Achilles.
 - [4] 824 Ut quem mentitur verus credatur Achilles.
   - Achilles (ACHILLES; アキレウス): 主格、述語として:パトロクロスは、ヘクトルに本物のアキレウスと信じられるよう沈黙する
 - [6] 824 ut quem mentitur verus credatur Achilles.

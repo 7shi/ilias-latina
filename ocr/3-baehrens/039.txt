@@ -1,11 +1,11 @@
 | Verse | Baehrens | Text | Printed | Book |
 |---|---|---|---|---|
 | 556 | 556 | Mittere temptabat, temptanti Aetolius heros |  |  |
-| 557 | 557 | 'Quo ruis?' exclamat, 'quae te, scelerate, furentem |  |  |
+| 557 | 557 | 'Quo ruis?' exclamat 'quae te, scelerate, furentem |  |  |
 | 558 | 558 | Mens agit inparibus mecum concurrere telis? |  |  |
 | 559 | 559 | Hospitis arma uides, Ueneris qui uulnere dextram |  |  |
 | 560 | 560 | Perculit et summo pupugit certamine Martem. | 560 |  |
-| 561 | 561 | Pone truces animos infestaque tela coerce'. |  |  |
+| 561 | 561 | Pone truces animos infestaque tela coherce'. |  |  |
 | 562 | 562 | Post haec inter se posito certamine pugnae |  |  |
 | 563 | 563 | Commutant clipeos inimicaque praelia lincunt. |  |  |
 | 564 | 564 | Colloquium petit interea fidissima coniunx |  |  |
@@ -33,7 +33,7 @@
 - **567** cara (uel pura) scripsi: parua 0 (praua F) e u. 565
 - **569** cristamq; comantem FV comantes m. 1 ex -tas corr. E
 - **570** Atque et E et L m. 1
-- **572** pater in ras. m. 1 add. E O pater supra lin. m. 1 L, m. rec. N precor o precor F rector precor V precor iupiter B
+- **572** pater in ras. m. 1 add. E o pater supra lin. m. 1 L, m. rec. N precor o precor F rector precor V precor iupiter B
 - **573** Ut m̄s LV Unicus B
 - **Lib. VII** om. 0: cf. ad 563
 - **575** bellum E

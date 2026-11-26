@@ -6,7 +6,7 @@
 | 772 | 772 | Neptunus uires Danais animumque ministrat. |  | XIII |
 | 773 | 773 | Pugna ingens oritur, furit istinc hostis et illinc, |  |  |
 | 774 | 774 | Dextraque Idomenei cadit Asius; Hector atrocem |  |  |
-| 775 | 775 | Amphimachum obtruncat, necnon occumbit in armis | 775 |  |
+| 775 | 775 | Amphimachum obtruncat, nec non occumbit in armis | 775 |  |
 | 776 | 776 | Anchisae gener Alcathous, quem fuderat ense |  |  |
 | 777 | 777 | Magnanimus ductor Rhythieus; tum feruidus hasta |  |  |
 | 778 | 778 | Deiphobus ferit Ascalaphum mergitque sub umbras. |  |  |
