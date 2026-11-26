@@ -2,12 +2,16 @@
 
 Scripts that build the Latin text, organize the public-domain editions
 for reference, set the Greek of the *Iliad* beside the verses, and build
-the Portuguese translation and the parallel text.  All outputs go into `tmp/` (ignored by git), except `make text`,
-which writes the published text `../texts/ilias.txt`, and `make
-vollmer`, `make baehrens`, `make plessis` and `make lemaire`, which
-write `../texts/6-vollmer/`, `../texts/3-baehrens/`, `../texts/4-plessis/`
-and `../texts/2-lemaire/` once, and `make concordance`, which writes
-`../texts/concordance.md` once.  The full tables of contents of the four
+the Portuguese translation and the parallel text.  The scripts are in
+[scripts/](scripts/), and all outputs go into `../tmp/` (ignored by
+git), except `make text`, which writes the published text
+`../texts/ilias.txt`, and `make concordance`, which writes
+`../texts/concordance.md` once.  `make vollmer`, `make baehrens`,
+`make plessis` and `make lemaire` extracted the editions from the scans
+once into `../texts/`; those texts were split into the page files of
+[../ocr/](../ocr/README.md), corrected there, and are now built from
+them (`make join` in `../texts/`), so these targets write to
+`../tmp/EDITION/` for reference only.  The full tables of contents of the four
 edition scans (printed pages and PDF pages) are in [INDEX.md](INDEX.md).
 The files derived from these within `../texts/` are built by the scripts
 there (see [../texts/README.md](../texts/README.md)).
@@ -20,13 +24,13 @@ Run the commands in this directory.  `make` with no target shows the help.
 make                # show help
 make all            # download the Latin text and number the verses
 make text           # add the book headings (../texts/ilias.txt)
-make vollmer        # extract Vollmer's edition once (../texts/6-vollmer/)
-make baehrens       # extract Baehrens's edition once (../texts/3-baehrens/)
-make plessis        # extract Plessis's edition once (../texts/4-plessis/)
-make lemaire        # extract Lemaire's edition once (../texts/2-lemaire/)
+make vollmer        # extract Vollmer's edition for reference (../tmp/6-vollmer/)
+make baehrens       # extract Baehrens's edition for reference (../tmp/3-baehrens/)
+make plessis        # extract Plessis's edition for reference (../tmp/4-plessis/)
+make lemaire        # extract Lemaire's edition for reference (../tmp/2-lemaire/)
 make concordance    # build the verse concordance once (../texts/concordance.md)
-make homer          # download the Greek Iliad for reference (tmp/iliad-grc.xml)
-make greek          # put the Greek lines beside the verses (tmp/greek.md)
+make homer          # download the Greek Iliad for reference (../tmp/iliad-grc.xml)
+make greek          # put the Greek lines beside the verses (../tmp/greek.md)
 ```
 
 `make homer` downloads the Greek text of the *Iliad* from the Perseus
@@ -34,7 +38,7 @@ Digital Library ([canonical-greekLit](https://github.com/PerseusDL/canonical-gre
 `tlg0012.tlg001.perseus-grc2.xml`): the edition of Monro and Allen,
 *Homeri Opera*, 3rd ed. (Oxford, 1908–1920), which is in the public
 domain, in Perseus's TEI encoding, licensed CC BY-SA 4.0.  It is used
-only for reference while processing and stays in `tmp/`; it is not
+only for reference while processing and stays in `../tmp/`; it is not
 part of this repository.  `make greek` divides the verses of The Latin
 Library into sections at the lines of the *Iliad* in Vollmer's margin
 (`../texts/iliad.md`) and at the first verse of each book, gives each
@@ -42,16 +46,16 @@ verse the lines it renders and each section the notes and the Greek of
 those lines (`../commentary/alignment.tsv`), with the notes of the editions
 that apply to the text (`../commentary/commentary-en.tsv`), for reference in
 translating and for checking the context given to an LLM; as it quotes
-the Perseus text, it also stays in `tmp/`.
+the Perseus text, it also stays in `../tmp/`.
 
 To process the Portuguese edition, put the PDF anywhere (for example in
-`tmp/`) and pass its path with `PDF=`.  Quote it if the name contains
+`../tmp/`) and pass its path with `PDF=`.  Quote it if the name contains
 spaces.  `make pt` also downloads and numbers the Latin text if it is
 not there yet.
 
 ```sh
-make pt    PDF="tmp/book.pdf"   # numbered translation and parallel text
-make parts PDF="tmp/book.pdf"   # split the whole book into sections
+make pt    PDF="../tmp/book.pdf"   # numbered translation and parallel text
+make parts PDF="../tmp/book.pdf"   # split the whole book into sections
 ```
 
 `make check-pt` has an LLM check that each translated line matches its
@@ -66,17 +70,17 @@ make check-pt MODEL="gpt-5.6-terra"
 
 ### Targets and outputs
 
-| Target | Output (in `tmp/`, except `text`) | Script |
+| Target | Output (in `../tmp/`, except `text` and `concordance`) | Script |
 |---|---|---|
 | `download` | `ilias.html` — the page from The Latin Library | — |
 | `homer` | `iliad-grc.xml` — the Greek *Iliad* from Perseus (TEI, one `<l n>` per line in each book) | — |
 | `greek` | `greek.md` — the verses of The Latin Library in sections, with the Greek lines they render | `greek.py` |
 | `all` | `ilias.txt` — Latin text, `N TEXT` per verse | `extract.py` |
 | `text` | `../texts/ilias.txt` — the same with `## N` book headings at the first verses in `../texts/books.tsv` | `books.py` |
-| `vollmer` | `../texts/6-vollmer/*.md` — Vollmer's edition by page (downloads the scan to `tmp/`) | `vollmer.py` |
-| `baehrens` | `../texts/3-baehrens/*.md` — Baehrens's edition by page (downloads the scan to `tmp/`) | `baehrens.py` |
-| `plessis` | `../texts/4-plessis/*.md` — Plessis's edition by page (downloads the scan to `tmp/`) | `plessis.py` |
-| `lemaire` | `../texts/2-lemaire/*.md` — Lemaire's edition by page (downloads the OCR of the scan to `tmp/`) | `lemaire.py` |
+| `vollmer` | `../tmp/6-vollmer/*.md` — Vollmer's edition by page (downloads the scan to `../tmp/`) | `vollmer.py` |
+| `baehrens` | `../tmp/3-baehrens/*.md` — Baehrens's edition by page (downloads the scan to `../tmp/`) | `baehrens.py` |
+| `plessis` | `../tmp/4-plessis/*.md` — Plessis's edition by page (downloads the scan to `../tmp/`) | `plessis.py` |
+| `lemaire` | `../tmp/2-lemaire/*.md` — Lemaire's edition by page (downloads the OCR of the scan to `../tmp/`) | `lemaire.py` |
 | `concordance` | `../texts/concordance.md` — the verses of the four editions keyed to The Latin Library; `concordance_check.txt` — the rows to check | `concordance.py` |
 | `pt` | `ilias_pt.txt` — Portuguese translation, `LABEL TEXT` per verse | `extract_pt.py` |
 | | `ilias_la_pt.txt` — Latin and Portuguese interleaved | `parallel.py` |
@@ -87,17 +91,17 @@ The scripts can also be run directly; see the docstring at the top of each
 file for details.
 
 ```sh
-uv run python extract.py tmp/ilias.html tmp/ilias.txt
-uv run python books.py tmp/ilias.txt ../texts/books.tsv ../texts/ilias.txt
-uv run python vollmer.py tmp/6-p1poetaelatinimi02baeh.pdf tmp/ilias.txt ../texts/6-vollmer
-uv run python baehrens.py tmp/3-poetaelatinimino34baeh.pdf tmp/ilias.txt ../texts/3-baehrens
-uv run python plessis.py tmp/4-italiciiliaslati00plesuoft.pdf tmp/ilias.txt ../texts/4-plessis
-uv run python lemaire.py tmp/2-poetaelatinimin00unkngoog_hocr.html tmp/ilias.txt ../texts/2-lemaire
-uv run python concordance.py ../texts ../texts/concordance.md tmp/concordance_check.txt
-uv run python greek.py tmp/iliad-grc.xml ../texts tmp/greek.md
-uv run python extract_pt.py [-v] BOOK.pdf tmp/ilias_pt.txt
-uv run python parallel.py tmp/ilias.txt tmp/ilias_pt.txt tmp/ilias_la_pt.txt
-uv run python split_pt.py BOOK.pdf tmp/parts
+uv run python scripts/extract.py ../tmp/ilias.html ../tmp/ilias.txt
+uv run python scripts/books.py ../tmp/ilias.txt ../texts/books.tsv ../texts/ilias.txt
+uv run python scripts/vollmer.py ../tmp/6-p1poetaelatinimi02baeh.pdf ../tmp/ilias.txt ../tmp/6-vollmer
+uv run python scripts/baehrens.py ../tmp/3-poetaelatinimino34baeh.pdf ../tmp/ilias.txt ../tmp/3-baehrens
+uv run python scripts/plessis.py ../tmp/4-italiciiliaslati00plesuoft.pdf ../tmp/ilias.txt ../tmp/4-plessis
+uv run python scripts/lemaire.py ../tmp/2-poetaelatinimin00unkngoog_hocr.html ../tmp/ilias.txt ../tmp/2-lemaire
+uv run python scripts/concordance.py ../texts ../texts/concordance.md ../tmp/concordance_check.txt
+uv run python scripts/greek.py ../tmp/iliad-grc.xml ../texts ../tmp/greek.md
+uv run python scripts/extract_pt.py [-v] BOOK.pdf ../tmp/ilias_pt.txt
+uv run python scripts/parallel.py ../tmp/ilias.txt ../tmp/ilias_pt.txt ../tmp/ilias_la_pt.txt
+uv run python scripts/split_pt.py BOOK.pdf ../tmp/parts
 ```
 
 ### Example of the parallel text
@@ -141,7 +145,7 @@ with the position of every word (`pdftotext -bbox-layout`).
 
 - On a text page the OCR gives the verses and the notes the same size,
   so they are told apart by their content: a verse row matches a verse
-  of The Latin Library (`tmp/ilias.txt`), a note row does not and has
+  of The Latin Library (`../tmp/ilias.txt`), a note row does not and has
   sigla, numbers or brackets.  The notes begin where the fewest rows are
   out of place; among equal places, at the widest gap (the rule).
 - Words left of the verses are the margin (*Iliad* lines), words at the
@@ -155,10 +159,11 @@ with the position of every word (`pdftotext -bbox-layout`).
   left edge and continues in indented rows.
 - The few cases the rules get wrong are fixed by hand in the script
   (`NOTES_START`, `VERSE_FIXES`).
-- The script is run only once.  The output is then corrected by hand
-  against the page images and committed, so `make vollmer` does nothing
-  when `../texts/6-vollmer/ilias.md` exists; running `vollmer.py`
-  directly overwrites the corrections.
+- The script was run only once into `../texts/`.  The output was then
+  corrected by hand against the page images and split into the page
+  files of `../ocr/6-vollmer/`, from which the texts are now built;
+  `make vollmer` now writes to `../tmp/6-vollmer/` and does nothing
+  when `../tmp/6-vollmer/ilias.md` exists.
 
 ## Baehrens's edition
 
@@ -182,7 +187,7 @@ matching, splitting verses from notes).  What differs:
   the page, taking the longest ascending series of such numbers so that
   a misread number does not hide the rest.
 - As with Vollmer, `make baehrens` does nothing when
-  `../texts/3-baehrens/ilias.md` exists.
+  `../tmp/3-baehrens/ilias.md` exists.
 
 ## Plessis's edition
 
@@ -218,7 +223,7 @@ slanted page from `baehrens.py`.  What differs:
 - The list of manuscripts (p. 2) is not in the text layer and is left
   to be transcribed by hand.
 - As with Vollmer, `make plessis` does nothing when
-  `../texts/4-plessis/ilias.md` exists.
+  `../tmp/4-plessis/ilias.md` exists.
 
 ## Lemaire's edition
 
@@ -253,12 +258,12 @@ lines and blocks.  It imports `Numberer` and the text helpers from
   kept one per line.  ABBYY's own paragraphs are not used, as they join
   quotations to the prose around them.
 - As with Vollmer, `make lemaire` does nothing when
-  `../texts/2-lemaire/ilias.md` exists.
+  `../tmp/2-lemaire/ilias.md` exists.
 
 ## Concordance
 
 `concordance.py` reads `../texts/ilias.txt` and the verse tables of the
-four editions (`../texts/*/ilias.md`), not the scans, so the corrections
+four editions (`../texts/*/NNN-ilias.md`), not the scans, so the corrections
 made there are carried over.
 
 - Each row of an edition goes to the verse of The Latin Library in its
@@ -273,7 +278,7 @@ made there are carried over.
   follows; his own "863 bis" (verse 874) is kept.
 - Each row's text is compared with the verse of The Latin Library
   (ignoring case, punctuation, u/v and i/j), and the rows below 0.75 are
-  written to `tmp/concordance_check.txt`, least alike first.
+  written to `../tmp/concordance_check.txt`, least alike first.
 - As with the editions, `make concordance` does nothing when
   `../texts/concordance.md` exists.
 
@@ -287,7 +292,7 @@ next line without indentation, so between two anchors the shortest lines
 are taken as continuations.  The few cases where this guess is wrong are
 corrected by hand in the script (`MARKER_FIXES`, `STARTS`,
 `CONTINUATIONS`).  Run it with `-v` to review the choices, and check the
-result against the Latin text in `tmp/ilias_la_pt.txt`.
+result against the Latin text in `../tmp/ilias_la_pt.txt`.
 
 The page ranges, sizes and headings used by `extract_pt.py` and
 `split_pt.py` are specific to this edition of the PDF.

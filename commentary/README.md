@@ -75,8 +75,8 @@ interpretation of the Latin text.
 
 ## Generation
 
-`make generate MODEL=...` in this directory ([generate.py](generate.py))
-takes the sections of `../src/tmp/greek.md` (`make greek` in src/),
+`make generate MODEL=...` in this directory ([scripts/generate.py](scripts/generate.py))
+takes the sections of `../tmp/greek.md` (`make greek` in src/),
 which begin at the lines of the *Iliad* in Vollmer's margin and at the
 first verse of each book.  `BOOKS=1-3` limits the run to some books;
 `VERSE=9`, for testing, generates only the section of verse 9, with
@@ -130,8 +130,8 @@ while The Latin Library has *infestam regi pestem*.
 [commentary-en.tsv](commentary-en.tsv) keeps the notes that apply to the
 text of The Latin Library, as curated context for translating it into
 English.  It was made once from the items of the editions'
-commentaries in [texts/notes-en.md](../texts/notes-en.md) (then
-`COMMENTARY-en.md`, before the rows of the indexes were put in it),
+commentaries in [translations/en/notes.md](../translations/en/notes.md) (then
+the English `COMMENTARY.md` files, before the rows of the indexes were put in it),
 and is corrected by hand from then on; it is not rebuilt when the
 editions' files change.
 
@@ -146,7 +146,7 @@ recorded in [ja/DONE.md](ja/DONE.md#translation-and-tsv-review) and
 [ja/PROOFREADING.md](ja/PROOFREADING.md).
 
 - Columns: `verse` (The Latin Library), `edition` (2 Lemaire, 3
-  Baehrens, 4 Plessis, 6 Vollmer), `note`, in the order of notes-en.md.
+  Baehrens, 4 Plessis, 6 Vollmer), `note`, in the order of the English notes.md.
   A note continued from the previous page ("(cont.)") is joined to the
   note it continues, and the label of a range of verses is kept at the
   start of the note ("432-433: …").
@@ -158,8 +158,8 @@ recorded in [ja/DONE.md](ja/DONE.md#translation-and-tsv-review) and
   *Ipsorum* for *Illorum*).
 - The notes were chosen by comparing each edition's verse with that of
   The Latin Library and checking whether the words a note discusses
-  are there, reading the full notes in the editions' `ilias-en.md`
-  where notes-en.md cuts them.
+  are there, reading the full notes in the English `NNN-ilias.md` of the editions
+  where the English notes.md cuts them.
 - Wernsdorf's references to other verses of the poem are given in the
   numbering of The Latin Library, found by their content: his figures
   do not always follow his own numbering (at 28 his "v. 1012", *arat
@@ -169,18 +169,18 @@ recorded in [ja/DONE.md](ja/DONE.md#translation-and-tsv-review) and
 ## Index
 
 [index-en.tsv](index-en.tsv) gives, verse by verse, the rows of the indexes
-of Plessis and Vollmer (their `INDEX-en.tsv` in texts/), for checking
+of Plessis and Vollmer (their English `INDEX.tsv` in translations/en/), for checking
 the names of the translation and the commentary: whom a name,
 patronymic or periphrasis means, and how the editors describe the
-person.  It was made once from the editions' `INDEX-en.tsv`, placing
+person.  It was made once from the editions' English `INDEX.tsv`, placing
 the rows at their verses as `make notes` in texts/
-([notes.py](../texts/notes.py)) does for
-[texts/notes-en.md](../texts/notes-en.md), after the sections
+([notes.py](../texts/scripts/notes.py)) does for
+[translations/en/notes.md](../translations/en/notes.md), after the sections
 had been generated and checked, and is corrected by hand from then on;
 it is not rebuilt when the editions' files change.
 
 [index-ja.tsv](index-ja.tsv) contains the corresponding Japanese rows
-from the editions' `INDEX-ja.tsv`, in the same order as index-en.tsv.
+from the editions' Japanese `INDEX.tsv`, in the same order as index-en.tsv.
 Its columns are `verse`, `edition`, `headword`, `headword-ja`, `form`
 and `description`: the Latin headword, verse and quoted form are shared
 with the English table; the translated headword and description are
@@ -190,10 +190,10 @@ by hand and are not rebuilt when those files change.
 
 - Columns: `verse` (The Latin Library; "245a" a verse it does not
   have), `edition` (4 Plessis, 6 Vollmer), `headword`, `headword-en`,
-  `form` and `description` as in `INDEX-en.tsv`: the headword in Latin
+  `form` and `description` as in the English `INDEX.tsv`: the headword in Latin
   and English, the form of the word in the edition's verse (empty where
   the verse does not have it) and the description in English.  The rows
-  of a verse are in the order of notes-en.md: Plessis before
+  of a verse are in the order of the English notes.md: Plessis before
   Vollmer, each in the order of its index.
 - A row citing a range of verses is at the first of them, though the
   word may be in a later one (184, *Tydides* in 185); a row citing

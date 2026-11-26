@@ -17,6 +17,18 @@ reference in its own directory:
 - [6-vollmer/](6-vollmer/README.md) — Vollmer's edition: preface, text
   with the *Iliad* lines in the margin and the apparatus, index of names.
 
+The texts of the editions are built from the page files in
+[../ocr/](../ocr/README.md), which are corrected against the page images:
+`make join` in this directory ([scripts/join.py](scripts/join.py)) joins
+the pages of each edition into its section files, numbered in the order
+of the book (`001-preface.md`, `002-ilias.md`, ...), each page introduced
+by `<!-- p. N (NNN) -->`, the printed page and the PDF page; each
+directory's `INDEX.md` lists the pages of its files.  These files are
+never corrected by hand.  This directory holds only the Latin; the
+translations are in [../translations/](../translations/), as
+`../translations/LANG/EDITION/` with the same file names (see
+[Translations](#translations)).
+
 [PROOFREADING.md](PROOFREADING.md) records the OCR each edition was
 taken from and how the texts were proofread against the page images.
 
@@ -28,10 +40,10 @@ the order of The Latin Library, giving the verse of each edition with
 the items of its `COMMENTARY.md` (the notes on the interpretation,
 without the readings and conjectures; see [Commentary](#commentary))
 and, for Plessis and Vollmer, the rows of its index (`INDEX.tsv`).
-Its translations [notes-en.md](notes-en.md) and
-[notes-ja.md](notes-ja.md) are built in the same way from the
-editions' `COMMENTARY-en.md`, `COMMENTARY-ja.md`, `INDEX-en.tsv` and
-`INDEX-ja.tsv`.
+Its translations [../translations/en/notes.md](../translations/en/notes.md) and
+[../translations/ja/notes.md](../translations/ja/notes.md) are built in the same way from the
+translations of the editions' `COMMENTARY.md` and `INDEX.tsv` in
+`../translations/LANG/EDITION/`.
 [../commentary/commentary-en.tsv](../commentary/commentary-en.tsv) selects and adapts
 the English notes to the text of The Latin Library, as context for
 translating it, and [../commentary/index-en.tsv](../commentary/index-en.tsv)
@@ -49,8 +61,8 @@ for translating (see [commentary/](../commentary/README.md#alignment)).
 excursus and indexes of the four editions together into one essay in
 Latin, keeping the editors' words where possible and linking each point
 to the page; it is translated into English
-([overview-en.md](overview-en.md)) and Japanese
-([overview-ja.md](overview-ja.md)).
+([../translations/en/overview.md](../translations/en/overview.md)) and Japanese
+([../translations/ja/overview.md](../translations/ja/overview.md)).
 
 [MEMO.md](MEMO.md) records findings from checking the texts against
 each other, e.g. that the text of The Latin Library is based on
@@ -58,14 +70,16 @@ Vollmer's edition.
 
 ## Translations
 
-In the edition directories, the files have translations into English (`-en.md`) and Japanese
-(`-ja.md`) next to them, e.g. [4-plessis/introduction-en.md](4-plessis/introduction-en.md)
-and [4-plessis/introduction-ja.md](4-plessis/introduction-ja.md); for `ilias.md`, the
+The files of the editions have translations into English and Japanese
+in [../translations/](../translations/), under the same names in
+`LANG/EDITION/`, e.g. [../translations/en/4-plessis/002-introduction.md](../translations/en/4-plessis/002-introduction.md)
+and [../translations/ja/4-plessis/002-introduction.md](../translations/ja/4-plessis/002-introduction.md); for `NNN-ilias.md`, the
 verse tables are kept verbatim and the apparatus and notes are translated, and
-the translations of `COMMENTARY.md` quote the same notes from those of `ilias.md`,
+the translations of `COMMENTARY.md` quote the same notes from those of `NNN-ilias.md`,
 cut at the same places.  Each
-directory's README links them from its table of files.  The headings
-(`## p. N`), the `PDF page N.` lines, the paragraphs, the footnotes and
+directory's README links them from its table of files.  The page
+markers (`<!-- p. N (NNN) -->`, taken from the originals), the
+headings, the paragraphs, the footnotes and
 the index entries follow the original one for one, so that a passage can
 be found in both.  Latin and Greek quoted as readings, headwords or
 examples are kept as they are, with a translation where needed.  The
@@ -84,8 +98,8 @@ given in [books.tsv](books.tsv).
 [concordance.md](concordance.md) begins with a table of the book
 divisions, followed by a table for each book of The Latin Library, with
 a row for each of its verses.  The verse tables were generated once by
-`make concordance` in [src/](../src/README.md) (`concordance.py`) from
-the Verse columns of the editions' `ilias.md`, and are corrected by
+`make concordance` in [src/](../src/README.md) (`scripts/concordance.py`) from
+the Verse columns of the editions' `NNN-ilias.md`, and are corrected by
 hand from then on; the table of the book divisions was added by hand.
 
 ### Book divisions
@@ -106,7 +120,7 @@ page.
   in his margin the *Iliad* passes to book 17 (Ρ 125) at 835 and to
   book 18 (Σ 2) at 839 (p. 42; checked against the page image).
 - **Baehrens**: the book numbers in the right margin (the Book column of
-  [3-baehrens/ilias.md](3-baehrens/ilias.md)); book 1 has none, "(1)".
+  [3-baehrens/002-ilias.md](3-baehrens/002-ilias.md)); book 1 has none, "(1)".
   At 563 his apparatus says that the manuscripts begin book 7 after
   563, by an error, the number having stood after 574 in the archetype
   (*post 563 librum VII incipiunt 0 …, per errorem cum in archetypo
@@ -144,7 +158,7 @@ Only the numbers are compared, not the text: each edition's text is its
 own, and a row says only that the verses correspond.  Where the text of
 an edition differs much from The Latin Library, the correspondence was
 taken from the matching of the text and should be checked in the
-edition's `ilias.md`; the rows least like The Latin Library (a variant
+edition's `NNN-ilias.md`; the rows least like The Latin Library (a variant
 verse, a misread line) were listed when the file was generated.
 
 ## Commentary
@@ -152,7 +166,7 @@ verse, a misread line) were listed when the file was generated.
 The project introduces the poem to a general audience, so the notes of
 the editions are read for the interpretation of the text rather than for
 the manuscripts.  Each edition directory has a `COMMENTARY.md` that keeps
-only the notes on the interpretation, quoted from its `ilias.md`, and
+only the notes on the interpretation, quoted from its `NNN-ilias.md`, and
 leaves out the readings of the manuscripts and the conjectures:
 
 | Edition | Notes kept | What remains |
@@ -188,8 +202,8 @@ following the rows of [concordance.md](concordance.md):
   without a verse, are left out.
 
 It is built by `make notes` in this directory
-([notes.py](notes.py)) from [ilias.txt](ilias.txt),
-[concordance.md](concordance.md), the verse tables (`ilias.md`)
+([scripts/notes.py](scripts/notes.py)) from [ilias.txt](ilias.txt),
+[concordance.md](concordance.md), the verse tables (`NNN-ilias.md`)
 and `COMMENTARY.md` of the four editions, and the `INDEX.tsv` of
 Plessis and Vollmer, and rebuilt whenever they
 change, so it is not corrected by hand; corrections go into the
@@ -197,7 +211,7 @@ editions' files.
 
 - The rows follow the concordance, including its rows "—"; each
   edition's number of the verse is taken from its cell, and the text
-  from the row of its ilias.md with the same verse and page.
+  from the row of its NNN-ilias.md with the same verse and page.
 - A commentary item goes to the verse of its label: Lemaire's labels
   give the verse of The Latin Library ("(LL n)"), and his "(cont.)" goes
   with the last note of the previous page; the numbers of Baehrens,
@@ -212,8 +226,8 @@ editions' files.
 ## Iliad
 
 [iliad.md](iliad.md) is built by `make iliad` in this directory
-([iliad.py](iliad.py)) from the Margin column of Vollmer's
-[ilias.md](6-vollmer/ilias.md) and the book headings of
+([scripts/iliad.py](scripts/iliad.py)) from the Margin column of Vollmer's
+[002-ilias.md](6-vollmer/002-ilias.md) and the book headings of
 [ilias.txt](ilias.txt), and rebuilt whenever they change, so it is not
 corrected by hand.
 

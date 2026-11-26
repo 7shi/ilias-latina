@@ -4,7 +4,7 @@ A pattern for having an agent harness (a coding agent with its own
 model, such as the Antigravity CLI) do the work of a script that calls a
 model through an API, while the script keeps what must stay
 deterministic. It was worked out for the Japanese readings of
-[reading/](reading/), whose [generate.py](reading/generate.py) drafts
+[reading/](reading/), whose [generate.py](reading/scripts/generate.py) drafts
 each section through an API; from book 15 the readings were drafted
 in a harness instead, on its subscription quota.
 
@@ -25,7 +25,7 @@ writing, checking and correcting.
 ## The contract
 
 1. **The prompt is a file.** `make prompt` writes the messages of one
-   item to `tmp/prompt.md`, as they would be sent through the API, and
+   item to `tmp/reading/prompt.md`, as they would be sent through the API, and
    the harness is told to read only that file. A harness that gathers
    its own context reads different things each time.
 2. **The prompt names the output.** It ends with an instruction to write
@@ -40,7 +40,7 @@ writing, checking and correcting.
 4. **One item at a time.** The prompt of an item holds the output of the
    previous one, so the harness runs `make prompt` again for each item
    instead of writing several at once.
-5. **The check logs.** Each failed check is appended to `tmp/errors.tsv`
+5. **The check logs.** Each failed check is appended to `tmp/reading/errors.tsv`
    in the same form as the failed rounds of the script, with the model
    given as `MODEL=` and the number of the check, so the retries of the
    harness can be compared with those of the script. Checks run only to
@@ -52,7 +52,7 @@ The instruction given to the harness is short and mostly about scope:
 
 - the loop: run `make prompt`, write the file it names, run
   `make check` until it passes, repeat until there is nothing to make;
-- read only `tmp/prompt.md`, write only the output files, change no
+- read only `tmp/reading/prompt.md`, write only the output files, change no
   script and run no git command;
 - a final `make check` over the whole batch.
 
@@ -78,7 +78,7 @@ herdr agent prompt ilias-claude "..."  # the drafter reports or asks
 
 ### The drafter's instruction
 
-The instruction is a file, `reading/tmp/en/harness.md` (not tracked),
+The instruction is a file, `tmp/reading/en/harness.md` (not tracked),
 written by the reviewer and read again by the drafter at each batch.
 Besides the loop and the scope above, it holds:
 
@@ -113,7 +113,7 @@ again. `N` is the book, `VVVV` a section.
    sections and first verse), in batches of five; this batch, the next
    five missing sections, then stop and report.
 2. **Steps.** (1) `make prompt READING=en BOOKS=N`; (2) read
-   `tmp/en/prompt.md`, list the doubtful points (adjective and noun,
+   `tmp/reading/en/prompt.md`, list the doubtful points (adjective and noun,
    case, ellipsis, what *-que* or *et* joins, pronoun, identification),
    check them against the commentary's translation, ask if any is
    unsettled, then write `reading/en/NN/VVVV.md`; (3)
@@ -127,7 +127,7 @@ again. `N` is the book, `VVVV` a section.
      `herdr agent prompt ilias-claude "Question: <section, Latin words, readings weighed>"`
      and stop until the answer comes as a new prompt.
    - One section at a time, in order; read only the instruction and
-     `tmp/en/prompt.md`; write only `reading/en/NN/`; change no script,
+     `tmp/reading/en/prompt.md`; write only `reading/en/NN/`; change no script,
      commentary or existing reading; run no git command.
    - Reread each section for broken sentences and typos; say that the
      book ends only in its last section ("which ends the Nth book as
@@ -274,7 +274,7 @@ to the drafter:
 
 ```sh
 cd reading
-make prompt BOOKS=18                         # tmp/prompt.md for the next section
+make prompt BOOKS=18                         # ../tmp/reading/prompt.md for the next section
 make check VERSE=839 MODEL=gemini-3.8-flash  # check one section, logging errors
 make check BOOKS=18 NO_LOG=1                 # inspect a book without logging
 make prompt READING=en BOOKS=16              # the same for the English readings

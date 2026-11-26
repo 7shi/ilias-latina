@@ -200,12 +200,14 @@ be read side by side. Both cover all 24 books; they were drafted by
 models, partly in an agent harness ([HARNESS.md](HARNESS.md)), and
 corrected by hand.
 
-[ocr/](ocr/README.md) holds the transcriptions of the four editions in
-[texts/](texts/README.md) split page by page, restricted to the 440
-pages of the *Ilias Latina*, with independent OCR readings (GLM-OCR and
-Tesseract) and scripts for checking the transcriptions against the page
-scans word by word; the method is described in
-[ocr/GUIDE.md](ocr/GUIDE.md).
+[ocr/](ocr/README.md) holds the transcriptions of the four editions
+page by page, restricted to the 440 pages of the *Ilias Latina*, with
+independent OCR readings (GLM-OCR and Tesseract) and scripts for
+checking the transcriptions against the page scans word by word; the
+method is described in [ocr/GUIDE.md](ocr/GUIDE.md).  The page files
+are the source of the editions in [texts/](texts/README.md), which are
+joined from them by a script and hold only the Latin; their English
+and Japanese translations are in [translations/](translations/README.md).
 
 ## References
 

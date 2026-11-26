@@ -96,7 +96,7 @@ check is to be adjusted on a few sections before it is run on the
 rest.
 
 For new generation, the rule and the two-subject limit may be added to
-the instructions of [generate.py](generate.py), but that changes how the
+the instructions of [scripts/generate.py](scripts/generate.py), but that changes how the
 sections are made and is not part of this check.
  
 This review has now been completed across all 24 books of the *Ilias Latina*,

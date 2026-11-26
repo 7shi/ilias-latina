@@ -7,20 +7,28 @@ Internet Archive scan [p1poetaelatinimi02baeh](https://archive.org/details/p1poe
 The scan is in the public domain.
 
 The files were extracted once by `make vollmer` in
-[src/](../../src/README.md) (`vollmer.py`) and are corrected by hand
-from then on.  They are arranged by the page numbers printed in the book, with
+[src/](../../src/README.md) (`scripts/vollmer.py`) and corrected by hand;
+they were then split into the page files of
+[../../ocr/6-vollmer/](../../ocr/6-vollmer/), which are now the source: corrections
+are made there, and the section files (`NNN-*.md`) are rebuilt by
+`make join` in texts/ ([../scripts/join.py](../scripts/join.py)).  Each page
+begins with `<!-- p. N (NNN) -->`, the printed page and the PDF page;
+[INDEX.md](INDEX.md) lists the pages of each file.  The translations are
+in [../../translations/en/6-vollmer/](../../translations/en/6-vollmer/) and
+[../../translations/ja/6-vollmer/](../../translations/ja/6-vollmer/), written en/ and ja/
+below.  They are arranged by the page numbers printed in the book, with
 the page of the PDF for looking up the page image.
 
 | File | Contents | Pages |
 |---|---|---|
-| [preface.md](preface.md) ([en](preface-en.md), [ja](preface-ja.md)) | Preface and list of manuscripts (*conspectus codicum*) | IV–X |
-| [ilias.md](ilias.md) ([en](ilias-en.md), [ja](ilias-ja.md)) | Text, margins, testimonia and apparatus | 1–55 |
-| [COMMENTARY.md](COMMENTARY.md) ([en](COMMENTARY-en.md), [ja](COMMENTARY-ja.md)) | The testimonia, and the glosses and parallels of the apparatus, without the readings and conjectures | 1–54 |
-| [index.md](index.md) ([en](index-en.md), [ja](index-ja.md)) | Index of names (*index nominum*), one entry per line | 56–65 |
+| [001-preface.md](001-preface.md) ([en](../../translations/en/6-vollmer/001-preface.md), [ja](../../translations/ja/6-vollmer/001-preface.md)) | Preface and list of manuscripts (*conspectus codicum*) | IV–X |
+| [002-ilias.md](002-ilias.md) ([en](../../translations/en/6-vollmer/002-ilias.md), [ja](../../translations/ja/6-vollmer/002-ilias.md)) | Text, margins, testimonia and apparatus | 1–55 |
+| [COMMENTARY.md](COMMENTARY.md) ([en](../../translations/en/6-vollmer/COMMENTARY.md), [ja](../../translations/ja/6-vollmer/COMMENTARY.md)) | The testimonia, and the glosses and parallels of the apparatus, without the readings and conjectures | 1–54 |
+| [003-index.md](003-index.md) ([en](../../translations/en/6-vollmer/003-index.md), [ja](../../translations/ja/6-vollmer/003-index.md)) | Index of names (*index nominum*), one entry per line | 56–65 |
 | [INDEX.tsv](INDEX.tsv) | The index as a table of headword, verse, form and description, one row per place cited (see [below](#indextsv)) | 56–65 |
-| [INDEX-en.tsv](INDEX-en.tsv), [INDEX-ja.tsv](INDEX-ja.tsv) | INDEX.tsv with the description in English and Japanese, cut from index-en.md and index-ja.md, and the headword translated (see [below](#index-entsv-and-index-jatsv)) | 56–65 |
+| [../../translations/en/6-vollmer/INDEX.tsv](../../translations/en/6-vollmer/INDEX.tsv), [../../translations/ja/6-vollmer/INDEX.tsv](../../translations/ja/6-vollmer/INDEX.tsv) | INDEX.tsv with the description in English and Japanese, cut from en/003-index.md and ja/003-index.md, and the headword translated (see [below](#enindextsv-and-jaindextsv)) | 56–65 |
 
-## ilias.md
+## 002-ilias.md
 
 Each page has a table of the verses and lists of the notes below them.
 
@@ -56,8 +64,8 @@ Each page has a table of the verses and lists of the notes below them.
 
 ## Accuracy
 
-All files in this directory ([preface.md](preface.md), [ilias.md](ilias.md),
-and [index.md](index.md)) have been proofread and corrected against the page
+All files in this directory ([001-preface.md](001-preface.md), [002-ilias.md](002-ilias.md),
+and [003-index.md](003-index.md)) have been proofread and corrected against the page
 images of the scan.
 
 Misread letters, sigla (e.g. "Sl" or "il" for Ω), numbers, Greek letters,
@@ -94,7 +102,7 @@ header row and four columns:
   share one row, written "860,995", and "1—8" is written "1-8".  A
   cross-reference ("v. Graecus") has no verse.
 - **form**: the word of the verse that the row cites, as it stands in
-  ilias.md, without an enclitic -que, one for each verse; for a phrase
+  002-ilias.md, without an enclitic -que, one for each verse; for a phrase
   without the name ("nati", "pio . . . patri") the word that stands for
   the person.  It is empty where the verse does not have the word: the
   acrostic (1-8), Priamus [983], Pelopeus 791 (not in the text),
@@ -106,7 +114,7 @@ header row and four columns:
   it is in the headword.  A remark after a colon (": Diomedes") stays
   with the phrase it follows.
 
-The misprints of the index are corrected in double braces in index.md
+The misprints of the index are corrected in double braces in 003-index.md
 and its translations: "saevi duo {{robora}} belli" (Epistrophus 1,
 printed "rubora"), and three verses that do not have the word,
 Amaryncides {{377}} (printed 337), Doris {{873}} (874) and Phoebus
@@ -115,19 +123,19 @@ corrections without braces, in the verse and the description.
 
 The verses are Vollmer's own numbers.  They are those of The Latin
 Library except at 957 and 958, which he prints in the other order and
-numbers in his order: 958 is *saevus . . . Achilles*, where ilias.md,
+numbers in his order: 958 is *saevus . . . Achilles*, where 002-ilias.md,
 numbered by The Latin Library, has 957.  The index also cites phrases
 that run on into the next verse, kept as printed with the form taken
 from that verse: Agamemnon 10 (*regi* in 11), Priamides 754 (in 755),
 Tydides 415 (in 416), and occasus and ortus 866 (in 867).  At 645 the index reads *Troica* with *Troiae* as a variant,
 but the text prints *Troiae*, which is given as the form.
 
-The table was drafted once by [index.py](index.py), which splits each
+The table was drafted once by [../scripts/vollmer_index.py](../scripts/vollmer_index.py), which splits each
 entry at its verse numbers and matches the first letters of the
 headword or the phrase against the words of the verse; the draft was
 then checked row by row and corrected by hand.
 
-### INDEX-en.tsv and INDEX-ja.tsv
+### en/INDEX.tsv and ja/INDEX.tsv
 
 INDEX.tsv in English and Japanese: the same rows in the same order,
 with headword, verse and form in Latin as in INDEX.tsv.  After the
@@ -139,8 +147,8 @@ headword a column is added, and the description is translated:
   The translations of the index have no headwords, so these were added
   by hand, following the names used in the translations and in
   Plessis's INDEX-{en,ja}.tsv.
-- **description**: the translation of the row, cut from index-en.md or
-  index-ja.md at the same verses where INDEX.tsv cuts index.md, not
+- **description**: the translation of the row, cut from en/003-index.md or
+  ja/003-index.md at the same verses where INDEX.tsv cuts 003-index.md, not
   translated anew.  The translations keep Vollmer's phrases in Latin
   and translate his notes, so the description keeps the verse numbers
   and marks as in INDEX.tsv, with "v." as "see" or 「を参照」 and "f."
@@ -148,8 +156,8 @@ headword a column is added, and the description is translated:
   it refers to ("patri 23. patrem 42. … vatis 44 を参照"); it is put
   on the row that has "v." or "cf." in the Latin.
 
-The files were drafted once by [../index_translations.py](../index_translations.py),
-which uses the verse numbers of each entry, the same in index.md and
-its translations, as anchors, and repeats the cut on index.md to check
+The files were drafted once by [../scripts/index_translations.py](../scripts/index_translations.py),
+which uses the verse numbers of each entry, the same in 003-index.md and
+its translations, as anchors, and repeats the cut on 003-index.md to check
 it against INDEX.tsv; the drafts were then checked row by row and
 corrected by hand.

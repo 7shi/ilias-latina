@@ -22,53 +22,53 @@ pages as in [concordance.md](concordance.md)).
 
 **LL 7**
 
-- Wernsdorf ([7, p. 516](2-lemaire/ilias.md#p-516)): Ex quo
+- Wernsdorf ([7, p. 516](2-lemaire/003-ilias.md#p-516)): Ex quo
   contulerant discordi pectore pugnas.  The note gives Pertulerant ex
   quo discordia pectora pugnas from Guelf. 1.
-- Baehrens ([7, p. 8](3-baehrens/ilias.md#p-8)): Ut primum tulerant
+- Baehrens ([7, p. 8](3-baehrens/002-ilias.md#p-8)): Ut primum tulerant
   discordi pectore pugnas (scripsi).
-- Plessis ([7, p. 3](4-plessis/ilias.md#p-3)): Volverunt ex quo
+- Plessis ([7, p. 3](4-plessis/003-ilias.md#p-3)): Volverunt ex quo
   discordi pectore turbas, after Havet.
-- Vollmer ([7, p. 1](6-vollmer/ilias.md#p-1)): † Protulerant ex quo
+- Vollmer ([7, p. 1](6-vollmer/002-ilias.md#p-1)): † Protulerant ex quo
   discordia pectora turbas.  Protulerant is the reading of PW; the
   apparatus says "versus incipiebat ab V littera, emendatio incerta".
 
 **LL 890**
 
-- Wernsdorf ([895, p. 592](2-lemaire/ilias.md#p-592)): Diva potens
+- Wernsdorf ([895, p. 592](2-lemaire/003-ilias.md#p-592)): Diva potens
   Atropos circa, reliquaeque sedebant, from Guelf. 1.
-- Baehrens ([890, p. 51](3-baehrens/ilias.md#p-51)): Post quem diua
+- Baehrens ([890, p. 51](3-baehrens/002-ilias.md#p-51)): Post quem diua
   potens belli; circaque sedebant (belli scripsi).
-- Plessis ([890, p. 70](4-plessis/ilias.md#p-70)): the same, after
+- Plessis ([890, p. 70](4-plessis/003-ilias.md#p-70)): the same, after
   Baehrens.
-- Vollmer ([890, p. 46](6-vollmer/ilias.md#p-46)): quem diva †poesis
+- Vollmer ([890, p. 46](6-vollmer/002-ilias.md#p-46)): quem diva †poesis
   †reliquae circaque sedebant; he conjectures Diva potens bellique;
   Atropos c. q. s.
 
 **LL 1008**
 
-- Wernsdorf ([1013, p. 603](2-lemaire/ilias.md#p-603)): Tydides circi
+- Wernsdorf ([1013, p. 603](2-lemaire/003-ilias.md#p-603)): Tydides circi
   cursu, pedibusque ferorum, his own conjecture; the note calls the
   verse corrupt in all the books.
-- Baehrens ([1008, p. 56](3-baehrens/ilias.md#p-56)): Tydides cunctos
+- Baehrens ([1008, p. 56](3-baehrens/002-ilias.md#p-56)): Tydides cunctos
   curru pedibusque feroces (cunctos scripsi), calling tyrsin and the
   like "monachale commentum".
-- Plessis ([1008, p. 80](4-plessis/ilias.md#p-80)): Tydides cunctos
+- Plessis ([1008, p. 80](4-plessis/003-ilias.md#p-80)): Tydides cunctos
   curru pedibusque ferorum.
-- Vollmer ([1008, p. 52](6-vollmer/ilias.md#p-52)): Tydides †tyrsin
+- Vollmer ([1008, p. 52](6-vollmer/002-ilias.md#p-52)): Tydides †tyrsin
   cursu pedibusque ferocem, followed by a row of dots; tyrsin is the
   reading of PE, and he conjectures Trosin (equis) and "post 1008 unum
   vel duos versus deesse puto".
 
 **LL 1037**
 
-- Wernsdorf ([1042, p. 605](2-lemaire/ilias.md#p-605)): Non vitam
+- Wernsdorf ([1042, p. 605](2-lemaire/003-ilias.md#p-605)): Non vitam
   mihi, nec magnos concedere honores.
-- Baehrens ([1037, p. 58](3-baehrens/ilias.md#p-58)): Non uitam mihi
+- Baehrens ([1037, p. 58](3-baehrens/002-ilias.md#p-58)): Non uitam mihi
   nec magnos concede fauores (fauores scripsi).
-- Plessis ([1037, p. 83](4-plessis/ilias.md#p-83)): Non vitam mihi nec
+- Plessis ([1037, p. 83](4-plessis/003-ilias.md#p-83)): Non vitam mihi nec
   magnos concedere honores; concedere is the reading of LGA.
-- Vollmer ([1037, p. 53](6-vollmer/ilias.md#p-53)): nec vitam mihi nec
+- Vollmer ([1037, p. 53](6-vollmer/002-ilias.md#p-53)): nec vitam mihi nec
   magnos concedere honores, without a dagger, followed by a row of
   dots: "post 1037 excidit versus ut opinor".
 
@@ -78,7 +78,7 @@ On the page images of Vollmer (PDF pages 159, 204, 210 and 211) the
 dagger stands once before each suspected word: †Protulerant (7),
 †poesis †reliquae (890), †tyrsin (1008).  Verse 1037 has no dagger,
 only the row of dots for a lost verse after it.  The transcription in
-[6-vollmer/ilias.md](6-vollmer/ilias.md) agrees with the images in all
+[6-vollmer/002-ilias.md](6-vollmer/002-ilias.md) agrees with the images in all
 four verses, including the rows of dots after 1008 and 1037.
 
 The asterisks of The Latin Library are not a copy of these daggers:

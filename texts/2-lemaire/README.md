@@ -10,8 +10,16 @@ Archive scan
 The scan is in the public domain.
 
 The files were extracted once by `make lemaire` in
-[src/](../../src/README.md) (`lemaire.py`) and are corrected by hand
-from then on.  The PDF of the scan has no text layer; the OCR is the
+[src/](../../src/README.md) (`scripts/lemaire.py`) and corrected by hand;
+they were then split into the page files of
+[../../ocr/2-lemaire/](../../ocr/2-lemaire/), which are now the source: corrections
+are made there, and the section files (`NNN-*.md`) are rebuilt by
+`make join` in texts/ ([../scripts/join.py](../scripts/join.py)).  Each page
+begins with `<!-- p. N (NNN) -->`, the printed page and the PDF page;
+[INDEX.md](INDEX.md) lists the pages of each file.  The translations are
+in [../../translations/en/2-lemaire/](../../translations/en/2-lemaire/) and
+[../../translations/ja/2-lemaire/](../../translations/ja/2-lemaire/), written en/ and ja/
+below.  The PDF of the scan has no text layer; the OCR is the
 hOCR file of the same scan on archive.org.  The files are arranged by
 the page numbers printed in the book, with the page of the PDF for
 looking up the page image (the printed page is the PDF page minus 10
@@ -19,13 +27,13 @@ throughout).
 
 | File | Contents | Pages |
 |---|---|---|
-| [prooemium.md](prooemium.md) ([en](prooemium-en.md), [ja](prooemium-ja.md)) | Half-title, and Wernsdorf's prooemium on the poem, its author, the name Pindarus, the Latin translators of Homer and the editions | [453], 455–507 |
-| [testimonia.md](testimonia.md) ([en](testimonia-en.md), [ja](testimonia-ja.md)) | *De Epitome Iliados Homeri ejusque auctore testimonia auctorum ac judicia*, with notes | 508–514 |
-| [ilias.md](ilias.md) ([en](ilias-en.md), [ja](ilias-ja.md)) | Text and notes | 515–610 |
-| [COMMENTARY.md](COMMENTARY.md) ([en](COMMENTARY-en.md), [ja](COMMENTARY-ja.md)) | The notes of ilias.md on the interpretation (Homer, Latin models, persons, language), without the readings and conjectures | 515–610 |
-| [excursus.md](excursus.md) ([en](excursus-en.md), [ja](excursus-ja.md)) | Excursus I–IV on verses 690 seq., 867–870, 894–896 and 919–921 (Wernsdorf's numbers) | 611–620 |
+| [001-prooemium.md](001-prooemium.md) ([en](../../translations/en/2-lemaire/001-prooemium.md), [ja](../../translations/ja/2-lemaire/001-prooemium.md)) | Half-title, and Wernsdorf's prooemium on the poem, its author, the name Pindarus, the Latin translators of Homer and the editions | [453], 455–507 |
+| [002-testimonia.md](002-testimonia.md) ([en](../../translations/en/2-lemaire/002-testimonia.md), [ja](../../translations/ja/2-lemaire/002-testimonia.md)) | *De Epitome Iliados Homeri ejusque auctore testimonia auctorum ac judicia*, with notes | 508–514 |
+| [003-ilias.md](003-ilias.md) ([en](../../translations/en/2-lemaire/003-ilias.md), [ja](../../translations/ja/2-lemaire/003-ilias.md)) | Text and notes | 515–610 |
+| [COMMENTARY.md](COMMENTARY.md) ([en](../../translations/en/2-lemaire/COMMENTARY.md), [ja](../../translations/ja/2-lemaire/COMMENTARY.md)) | The notes of 003-ilias.md on the interpretation (Homer, Latin models, persons, language), without the readings and conjectures | 515–610 |
+| [004-excursus.md](004-excursus.md) ([en](../../translations/en/2-lemaire/004-excursus.md), [ja](../../translations/ja/2-lemaire/004-excursus.md)) | Excursus I–IV on verses 690 seq., 867–870, 894–896 and 919–921 (Wernsdorf's numbers) | 611–620 |
 
-## prooemium.md
+## 001-prooemium.md
 
 The half-title (p. [453], unnumbered) reads *Incerti auctoris, fortasse
 Rufi Festi Avieni, Epitome Iliados Homeri … Accedit T. Petronii Arbitri
@@ -47,7 +55,7 @@ named by the running heads, are:
 The running heads were checked against the page images; they are not in the files.
 The footnotes ("(1) …") are given as paragraphs at the end of the page.
 
-## ilias.md
+## 003-ilias.md
 
 Each page has a table of the verses and a list of the notes below it.
 The first page begins with the title as printed in the book.
@@ -116,7 +124,7 @@ does not keep the italics).
 - The manuscripts and editions cited (G. 1, G. 2, H., A., L. and
   others) are described in the prooemium, pp. 498–505.
 
-## testimonia.md and excursus.md
+## 002-testimonia.md and 004-excursus.md
 
 Paragraphs as in the prooemium.  The quoted verses, set in smaller type
 and indented, are given one per line.  The notes of the testimonia (two
@@ -126,9 +134,9 @@ footnote.
 
 ## Accuracy
 
-All four files in this directory ([prooemium.md](prooemium.md),
-[testimonia.md](testimonia.md), [ilias.md](ilias.md), and
-[excursus.md](excursus.md)) have been completely proofread and corrected
+All four files in this directory ([001-prooemium.md](001-prooemium.md),
+[002-testimonia.md](002-testimonia.md), [003-ilias.md](003-ilias.md), and
+[004-excursus.md](004-excursus.md)) have been completely proofread and corrected
 against the page images of the Google Books scan.
 
 All typographical and OCR errors, misread Greek quotations, note labels,

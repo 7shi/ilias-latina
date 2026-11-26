@@ -30,7 +30,7 @@ given to the model with every section, together with the commentary of
 the section and the corrected reading of the previous one.
 
 - The Japanese readings of books 1–14 were drafted through an API by
-  [generate.py](generate.py), some with a review by a second model;
+  [scripts/generate.py](scripts/generate.py), some with a review by a second model;
   from book 15 they were drafted in an agent harness.
 - The English readings were drafted in an agent harness from the
   first book, five sections at a time, each batch corrected before the
@@ -49,7 +49,7 @@ readings (Japanese is the default).
 
 ```sh
 make generate MODEL=... BOOKS=3          # draft through an API
-make prompt BOOKS=3                      # tmp/prompt.md for a harness
+make prompt BOOKS=3                      # ../tmp/reading/prompt.md for a harness
 make check BOOKS=1-24 NO_LOG=1           # check the readings
 make check READING=en BOOKS=1-24 NO_LOG=1
 ```
@@ -62,7 +62,7 @@ were also read against the commentary and corrected by hand.
 
 | File or directory | Contents |
 |---|---|
-| [generate.py](generate.py) | Drafts, reviews and checks the readings; writes the prompt for a harness. |
+| [scripts/generate.py](scripts/generate.py) | Drafts, reviews and checks the readings; writes the prompt for a harness. |
 | [Makefile](Makefile) | The targets `generate`, `prompt` and `check`. |
 | `ja/`, `en/` | The readings, `NN/VVVV.md` with the same filenames as in `commentary/{ja,en}/`, and the example and its construction. |
-| `tmp/` | Drafts, prompts, the instruction to the harness and the logs of errors (`tmp/en/` for English); not tracked. |
+| `../tmp/reading/` | Drafts, prompts, the instruction to the harness and the logs of errors (`../tmp/reading/en/` for English); not tracked. |

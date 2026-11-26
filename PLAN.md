@@ -7,7 +7,8 @@ commentary/README.md, texts/README.md and src/README.md first.
 
 The English and Japanese translations with commentary are complete
 and checked in all 24 books. Reviewed names and notes have been carried
-over to the corresponding edition files in texts/, and the derived
+over to the corresponding edition files (the Latin in ocr/, from which
+texts/ is built, the translations in translations/), and the derived
 notes and local Greek context have been rebuilt.
 
 Completed checks and decisions are recorded in
@@ -59,7 +60,7 @@ Each step depends only on the ones before it.
   numbering and book divisions (texts/books.tsv).
 - The Portuguese translation (Almeida, Coimbra 2021, on Scaffai's
   edition), from a PDF the user has, is extracted and paired with LL
-  line by line by `make pt` in src/ (src/tmp/ilias_la_pt.txt, not
+  line by line by `make pt` in src/ (tmp/ilias_la_pt.txt, not
   committed); `make check-pt` confirmed that the pairing holds
   throughout, and src/PORTUGUESE.md records the places where the
   translation departs from LL (75–76 and 100–101 transposed, 827a,
@@ -76,19 +77,19 @@ Each step depends only on the ones before it.
 ### 2. The indexes
 
 - Plessis and Vollmer have indexes of proper names (Lemaire and
-  Baehrens have none).  Their index.md is compared letter by letter
+  Baehrens have none).  Their NNN-index.md is compared letter by letter
   with the page images (texts/PROOFREADING.md, step 8) and turned into
   INDEX.tsv: headword, verse, form and description (see the README of
   each edition).
-- INDEX-en.tsv and INDEX-ja.tsv are made from INDEX.tsv and
-  index-{en,ja}.md by texts/index_translations.py.
+- translations/{en,ja}/EDITION/INDEX.tsv are made from INDEX.tsv and
+  the translations of NNN-index.md by texts/scripts/index_translations.py.
 - `make notes` in texts/ places the verses of the editions, their
   commentaries and the rows of their indexes side by side, verse by
-  verse, in texts/notes{,-en,-ja}.md.
+  verse, in texts/notes.md and translations/{en,ja}/notes.md.
 
 ### 3. The data for the commentary
 
-In commentary/, made by hand or once from texts/notes-en.md and
+In commentary/, made by hand or once from translations/en/notes.md and
 corrected by hand from then on (see commentary/README.md):
 
 - alignment.tsv: the lines of the *Iliad* each verse renders
@@ -104,7 +105,7 @@ corrected by hand from then on (see commentary/README.md):
 
 ### 4. The sections
 
-`make greek` in src/ builds src/tmp/greek.md from LL, alignment.tsv
+`make greek` in src/ builds tmp/greek.md from LL, alignment.tsv
 and commentary-en.tsv: the sections of the poem, each with its verses,
 the lines of the *Iliad* they render, the notes that apply and the
 Greek.
@@ -117,7 +118,7 @@ translation and checking workflow is recorded in
 ## Correcting the data
 
 - A note in commentary-en.tsv or commentary-ja.tsv that seems wrong
-  is checked against the original in the edition's `ilias.md` (and the page images if the
+  is checked against the original in the edition's `NNN-ilias.md` (and the page images if the
   text itself is in doubt) before the translation follows or departs
   from it.  The notes are translations of the editions' Latin
   (or French) notes, and the bracketed glosses of a lemma were added
@@ -128,11 +129,12 @@ translation and checking workflow is recorded in
   open to question is left as it is, since the translation does not
   have to follow it.  When the user agrees, it is corrected in every
   affected copy: commentary-{en,ja}.tsv, the edition's
-  `ilias-{en,ja}.md` and `COMMENTARY-{en,ja}.md`; then `make notes` in
-  texts/. Sections translated after the wrong note are corrected too.
-- An index row that seems wrong is checked in the edition's index.md
-  and ilias.md (the page images as a last resort) and reported.  It is
-  corrected in double braces in index.md and index-{en,ja}.md, without
+  `NNN-ilias.md` and `COMMENTARY.md` in translations/{en,ja}/; then
+  `make notes` in texts/. Sections translated after the wrong note are corrected too.
+- An index row that seems wrong is checked in the edition's NNN-index.md
+  and NNN-ilias.md (the page images as a last resort) and reported.  It is
+  corrected in double braces in the page file of the index in ocr/ (then
+  `make join` in texts/) and in its translations, without
   braces in INDEX*.tsv, and by hand in commentary/index-{en,ja}.tsv; then
   `make notes` in texts/.
 - The translations of the editions' files remain drafts outside the
@@ -168,10 +170,11 @@ translation and checking workflow is recorded in
   as such.  Modern editions and commentaries (Scaffai, Kennedy,
   Perkins, Falcone & Schubert, Green) may be cited, not copied.
 - The spelling of the English is American.
-- The root README does not mention src/tmp or download steps, and lists
+- The root README does not mention tmp/ or download steps, and lists
   as requirements only uv, make, curl and poppler-utils.
-- Page images are a last resort: `src/tmp/<number>-<id>/NNN.jpg` (150
-  dpi, NNN = PDF page; Vollmer p. 1 = PDF 159), or render with
+- Page images are a last resort: `ocr/<edition>/NNN.jpg` or
+  `tmp/<number>-<id>/NNN.jpg` (150 dpi, NNN = PDF page; Vollmer p. 1 =
+  PDF 159), or render with
   `pdftoppm -r 300..600` and crop with Pillow.
 - Problems are reported first; nothing is edited until the user asks.
   Commit only after the user has reviewed, with /commit (staged files

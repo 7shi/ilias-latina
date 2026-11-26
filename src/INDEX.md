@@ -12,8 +12,9 @@ against the PDF pages:
   *Poetae Latini Minores*, vols. III–IV (Leipzig: Teubner, 1881–1882):
   57 pages in `../texts/3-baehrens/` (PDF 007–063).
 - **4. Plessis** (`4-italiciiliaslati00plesuoft`, 174 PDF pages) —
-  *Italici Ilias Latina* (Paris: Hachette, 1885): 146 pages in
-  `../texts/4-plessis/` (PDF 015–017, 019–065, 068–151, 153–164).
+  *Italici Ilias Latina* (Paris: Hachette, 1885): 144 pages in
+  `../texts/4-plessis/` (PDF 015–017, 019–031, 033–053, 055–065, 068–151,
+  153–164).
 - **6. Vollmer** (`6-p1poetaelatinimi02baeh`, 228 PDF pages) —
   *Poetae Latini Minores*, vol. II, fasc. 1–3 (Leipzig: Teubner,
   1911–1923): 72 pages in `../texts/6-vollmer/` (PDF 152–223).
@@ -73,12 +74,12 @@ cited only for background and are not included here.)
 | 374–407 | 384–417 | **XI–XII. *Epithalamia***: *Praefatio ad Epithalamia* (pp. 374–385); XI. *Patricii Epithalamium Auspicii et Aellae* (pp. 386–395); XII. *Incerti Epithalamium Laurentii et Mariae* (pp. 396–403); *Fragmenta Epithalamiorum veterum* (I Gallienus, p. 404; II Avitus, p. 406; III Incertus, p. 407) | — |
 | 408–451 | 418–461 | **XIII. Licentius, *Carmen ad Augustinum praeceptorem***: *Praefatio* (pp. 408–419), text and notes (pp. 420–441), *Excursus I–II* (pp. 442–451) | — |
 | [452] | 462 | Blank verso | — |
-| **[453]** | **463** | **XIV. *Incerti auctoris, fortasse Rufi Festi Avieni, Epitome Iliados Homeri … Accedit T. Petronii Arbitri Trojae Halosis*** (half-title) | [`2-lemaire/prooemium.md`](../texts/2-lemaire/prooemium.md) |
+| **[453]** | **463** | **XIV. *Incerti auctoris, fortasse Rufi Festi Avieni, Epitome Iliados Homeri … Accedit T. Petronii Arbitri Trojae Halosis*** (half-title) | [`2-lemaire/prooemium.md`](../texts/2-lemaire/001-prooemium.md) |
 | [454] | 464 | Blank verso of the half-title | — (skipped) |
-| **455–507** | **465–517** | **XIV. *Prooemium de Iliados Epitome Latina ejusque auctore, ubi simul Homeristae Latini antiquiores cum eorum fragmentis recensentur*** | [`2-lemaire/prooemium.md`](../texts/2-lemaire/prooemium.md) |
-| **508–514** | **518–524** | ***De Epitome Iliados Homeri ejusque auctore testimonia auctorum ac judicia*** | [`2-lemaire/testimonia.md`](../texts/2-lemaire/testimonia.md) |
-| **515–610** | **525–620** | ***Incerti auctoris (vulgo Pindari Thebani) Epitome Iliados Homeri*** (text, vv. 1–1075, and Wernsdorf's/Lemaire's notes) | [`2-lemaire/ilias.md`](../texts/2-lemaire/ilias.md) |
-| **611–620** | **621–630** | ***Excursus I–IV ad Epitomen Iliados Homeri*** (I on v. 690 seq., p. 611; II on vv. 867–870, p. 617; III on vv. 894–896, p. 618; IV on vv. 919–921, p. 619) | [`2-lemaire/excursus.md`](../texts/2-lemaire/excursus.md) |
+| **455–507** | **465–517** | **XIV. *Prooemium de Iliados Epitome Latina ejusque auctore, ubi simul Homeristae Latini antiquiores cum eorum fragmentis recensentur*** | [`2-lemaire/prooemium.md`](../texts/2-lemaire/001-prooemium.md) |
+| **508–514** | **518–524** | ***De Epitome Iliados Homeri ejusque auctore testimonia auctorum ac judicia*** | [`2-lemaire/testimonia.md`](../texts/2-lemaire/002-testimonia.md) |
+| **515–610** | **525–620** | ***Incerti auctoris (vulgo Pindari Thebani) Epitome Iliados Homeri*** (text, vv. 1–1075, and Wernsdorf's/Lemaire's notes) | [`2-lemaire/ilias.md`](../texts/2-lemaire/003-ilias.md) |
+| **611–620** | **621–630** | ***Excursus I–IV ad Epitomen Iliados Homeri*** (I on v. 690 seq., p. 611; II on vv. 867–870, p. 617; III on vv. 894–896, p. 618; IV on vv. 919–921, p. 619) | [`2-lemaire/excursus.md`](../texts/2-lemaire/004-excursus.md) |
 | 621–643 | 631–653 | *Ausonii Burdigalensis Periochae in Homeri Iliadem* (pp. 621–637) and *Epitaphia heroum qui bello Troico interfuerunt* (pp. 638–643) | — |
 | 644–657 | 654–667 | *T. Petronii Arbitri Trojae Halosis* (printed as p. 655 on PDF 667) | — |
 | 658–660 | 668–670 | *Tabula rerum quae in hoc tertio volumine continentur* (ends at item XII; the final page listing XIII–XIV is absent from the scan) | — |
@@ -107,8 +108,8 @@ cited only for background and are not included here.)
 | Printed Pages | PDF Pages | Poem / Section | In `texts/` |
 |---|---|---|---|
 | — | 001–006 | Blank flyleaf (001), Campbell Collection bookplate (002–003), Internet Archive notice (004), *Volumen III* title page and Teubner imprint (005–006) | — |
-| **3–7** | **007–011** | **XVIII. *Italici Ilias Latina* — Preface** | [`3-baehrens/preface.md`](../texts/3-baehrens/preface.md) |
-| **7–59** | **011–063** | **XVIII. *Italici Ilias Latina* — Text and apparatus** (vv. 1–1070) | [`3-baehrens/ilias.md`](../texts/3-baehrens/ilias.md) |
+| **3–7** | **007–011** | **XVIII. *Italici Ilias Latina* — Preface** | [`3-baehrens/preface.md`](../texts/3-baehrens/001-preface.md) |
+| **7–59** | **011–063** | **XVIII. *Italici Ilias Latina* — Text and apparatus** (vv. 1–1070) | [`3-baehrens/ilias.md`](../texts/3-baehrens/002-ilias.md) |
 | 60–64 | 064–068 | XVIIII. *Incerti Carmina Bucolica* (Einsiedeln Eclogues I–II) | — |
 | 65–102 | 069–106 | XX. *Calpurnii Eclogae* (preface pp. 65–68; Eclogues I–VII pp. 69–102) | — |
 | 103–158 | 107–162 | XXI. *Q. Sereni Sammonici Liber Medicinalis* (preface pp. 103–106; text LXIII chapters pp. 107–158) | — |
@@ -163,25 +164,25 @@ cited only for background and are not included here.)
     `PDF page = Roman page + 14` (pp. [I]–LI; p. [IV] = PDF 018, p. [XVIII] = PDF 032, and p. [XL] = PDF 054 are blank versos).
   - **Arabic-paginated text, index and table of contents** (PDF 067–166):
     `PDF page = printed page + 66` (pp. [1]–100; p. [86] = PDF 152 is a blank verso).
-- **In `../texts/4-plessis/`**: PDF 015–017, 019–065, 068–151, 153–164
-  (146 pages; note that the blank versos inside *De Italici Iliade Latina*
-  at PDF 032 and 054 are kept as empty page headings in
-  `introduction.md`).
+- **In `../texts/4-plessis/`**: PDF 015–017, 019–031, 033–053, 055–065,
+  068–151, 153–164 (144 pages; the blank versos inside *De Italici Iliade
+  Latina* at PDF 032 and 054 have no page file in `../ocr/4-plessis/` and
+  are left out of `002-introduction.md`).
 
 ### Front Matter and Introduction (*De Italici Iliade Latina*)
 
 | Printed Pages | PDF Pages | Section | In `texts/` |
 |---|---|---|---|
 | — | 001–014 | Cover and flyleaves (001–006), half-title and printer's imprint (007–008), title page and blank verso (009–010), dedication *Patris carissimi piis manibus sacrum* and verso (011–012), section half-title *De Italici Iliade Latina* and verso (013–014) | — |
-| **[I]–III** | **015–017** | ***Prooemium*** (Preface) | [`4-plessis/preface.md`](../texts/4-plessis/preface.md) |
+| **[I]–III** | **015–017** | ***Prooemium*** (Preface) | [`4-plessis/preface.md`](../texts/4-plessis/001-preface.md) |
 | [IV] | 018 | Blank verso | — (skipped) |
-| **[V]–VI** | **019–020** | **Pars Prima, Caput I**: *Quo nomine noster fuerit* | [`4-plessis/introduction.md`](../texts/4-plessis/introduction.md) |
-| **VII–XIV** | **021–028** | **Pars Prima, Caput II**: *Quo tempore Epitomam scripserit* | [`4-plessis/introduction.md`](../texts/4-plessis/introduction.md) |
-| **XV–XVII** | **029–031** | **Pars Prima, Caput III**: *Num Silius Italicus?* (with blank verso p. [XVIII] = PDF 032) | [`4-plessis/introduction.md`](../texts/4-plessis/introduction.md) |
-| **[XIX]–XXIX** | **033–043** | **Pars II, Caput I**: *De illis qui apud Romanos usque ad nostrum Homeri carmina Latine reddiderunt* | [`4-plessis/introduction.md`](../texts/4-plessis/introduction.md) |
-| **XXX–XXXIX** | **044–053** | **Pars II, Caput II**: *Qua ratione, quo ingenio, quo consilio scripta sit Ilias Latina* (with blank verso p. [XL] = PDF 054) | [`4-plessis/introduction.md`](../texts/4-plessis/introduction.md) |
-| **[XLI]–XLVII** | **055–061** | **Pars III, Caput I**: *De libris manu scriptis et impressis* | [`4-plessis/introduction.md`](../texts/4-plessis/introduction.md) |
-| **XLVIII–LI** | **062–065** | **Pars III, Caput II**: *De Pindaro falso nomine* | [`4-plessis/introduction.md`](../texts/4-plessis/introduction.md) |
+| **[V]–VI** | **019–020** | **Pars Prima, Caput I**: *Quo nomine noster fuerit* | [`4-plessis/introduction.md`](../texts/4-plessis/002-introduction.md) |
+| **VII–XIV** | **021–028** | **Pars Prima, Caput II**: *Quo tempore Epitomam scripserit* | [`4-plessis/introduction.md`](../texts/4-plessis/002-introduction.md) |
+| **XV–XVII** | **029–031** | **Pars Prima, Caput III**: *Num Silius Italicus?* (with blank verso p. [XVIII] = PDF 032) | [`4-plessis/introduction.md`](../texts/4-plessis/002-introduction.md) |
+| **[XIX]–XXIX** | **033–043** | **Pars II, Caput I**: *De illis qui apud Romanos usque ad nostrum Homeri carmina Latine reddiderunt* | [`4-plessis/introduction.md`](../texts/4-plessis/002-introduction.md) |
+| **XXX–XXXIX** | **044–053** | **Pars II, Caput II**: *Qua ratione, quo ingenio, quo consilio scripta sit Ilias Latina* (with blank verso p. [XL] = PDF 054) | [`4-plessis/introduction.md`](../texts/4-plessis/002-introduction.md) |
+| **[XLI]–XLVII** | **055–061** | **Pars III, Caput I**: *De libris manu scriptis et impressis* | [`4-plessis/introduction.md`](../texts/4-plessis/002-introduction.md) |
+| **XLVIII–LI** | **062–065** | **Pars III, Caput II**: *De Pindaro falso nomine* | [`4-plessis/introduction.md`](../texts/4-plessis/002-introduction.md) |
 | [LII] | 066 | Blank verso | — (skipped) |
 
 ### Text (*Italici Ilias Latina*), Index, and *Summa*
@@ -189,32 +190,32 @@ cited only for background and are not included here.)
 | Printed Pages | PDF Pages | Section / Book | In `texts/` |
 |---|---|---|---|
 | [1] | 067 | Section half-title: *Italici Ilias Latina* | — (skipped) |
-| **2** | **068** | **List of manuscripts (*Codices*)** (E L F V M N B G Y R A I S T C D; absent from the PDF text layer, transcribed from the scan) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **3–9** | **069–075** | **Liber I** (vv. 1–110) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **10–19** | **076–085** | **Liber II** (vv. 111–251) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **20–25** | **086–091** | **Liber III** (vv. 252–343) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **26–29** | **092–095** | **Liber IV** (vv. 344–388) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **30–39** | **096–105** | **Liber V** (vv. 389–537) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **40–42** | **106–108** | **Liber VI** (vv. 538–574) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **43–48** | **109–114** | **Liber VII** (vv. 575–649) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **49–51** | **115–117** | **Liber VIII** (vv. 650–685) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **52** | **118** | **Liber IX** (vv. 686–695) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **53–55** | **119–121** | **Liber X** (vv. 696–740) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **56–57** | **122–123** | **Liber XI** (vv. 741–759) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **58** | **124** | **Liber XII** (vv. 760–772) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **59** | **125** | **Liber XIII** (vv. 773–785) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **60** | **126** | **Liber XIV** (vv. 786–789) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **61–62** | **127–128** | **Liber XV** (vv. 790–804) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **63–65** | **129–131** | **Liber XVI** (vv. 805–838) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **66** | **132** | **Liber XVII** (vv. 839–847) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **67–70** | **133–136** | **Liber XVIII** (vv. 848–891) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **71–72** | **137–138** | **Liber XIX–XX** (vv. 892–902) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **73–74** | **139–140** | **Liber XXI** (vv. 903–924) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **75–79** | **141–145** | **Liber XXII** (vv. 925–994) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **80–81** | **146–147** | **Liber XXIII** (vv. 995–1014) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
-| **82–85** | **148–151** | **Liber XXIV** (vv. 1015–1070) | [`4-plessis/ilias.md`](../texts/4-plessis/ilias.md) |
+| **2** | **068** | **List of manuscripts (*Codices*)** (E L F V M N B G Y R A I S T C D; absent from the PDF text layer, transcribed from the scan) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **3–9** | **069–075** | **Liber I** (vv. 1–110) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **10–19** | **076–085** | **Liber II** (vv. 111–251) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **20–25** | **086–091** | **Liber III** (vv. 252–343) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **26–29** | **092–095** | **Liber IV** (vv. 344–388) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **30–39** | **096–105** | **Liber V** (vv. 389–537) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **40–42** | **106–108** | **Liber VI** (vv. 538–574) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **43–48** | **109–114** | **Liber VII** (vv. 575–649) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **49–51** | **115–117** | **Liber VIII** (vv. 650–685) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **52** | **118** | **Liber IX** (vv. 686–695) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **53–55** | **119–121** | **Liber X** (vv. 696–740) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **56–57** | **122–123** | **Liber XI** (vv. 741–759) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **58** | **124** | **Liber XII** (vv. 760–772) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **59** | **125** | **Liber XIII** (vv. 773–785) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **60** | **126** | **Liber XIV** (vv. 786–789) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **61–62** | **127–128** | **Liber XV** (vv. 790–804) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **63–65** | **129–131** | **Liber XVI** (vv. 805–838) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **66** | **132** | **Liber XVII** (vv. 839–847) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **67–70** | **133–136** | **Liber XVIII** (vv. 848–891) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **71–72** | **137–138** | **Liber XIX–XX** (vv. 892–902) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **73–74** | **139–140** | **Liber XXI** (vv. 903–924) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **75–79** | **141–145** | **Liber XXII** (vv. 925–994) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **80–81** | **146–147** | **Liber XXIII** (vv. 995–1014) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
+| **82–85** | **148–151** | **Liber XXIV** (vv. 1015–1070) | [`4-plessis/ilias.md`](../texts/4-plessis/003-ilias.md) |
 | [86] | 152 | Blank verso | — (skipped) |
-| **[87]–98** | **153–164** | ***Index nominum et rerum*** | [`4-plessis/index.md`](../texts/4-plessis/index.md) |
+| **[87]–98** | **153–164** | ***Index nominum et rerum*** | [`4-plessis/index.md`](../texts/4-plessis/004-index.md) |
 | [99]–100 | 165–166 | *Summa* (printed table of contents) and printer's colophon | — |
 | — | 167–174 | Blank endleaves and library pocket (173) | — |
 
@@ -272,8 +273,8 @@ cited only for background and are not included here.)
 | Printed Pages | PDF Pages | Section / Work | In `texts/` |
 |---|---|---|---|
 | [I]–[III] | 149–151 | Series title page, Teubner imprint (149–150), *II Fasc. 3: Homerus Latinus, id est Baebi Italici Ilias Latina* title page (151) | — |
-| **[IV]–IX** | **152–157** | ***Praefatio*** (author's name Baebius Italicus, manuscripts, book division table on pp. VII–VIII, editions) | [`6-vollmer/preface.md`](../texts/6-vollmer/preface.md) |
-| **X** | **158** | ***Conspectus codicum*** | [`6-vollmer/preface.md`](../texts/6-vollmer/preface.md) |
-| **1–55** | **159–213** | ***Baebi Italici Ilias*** (text, vv. 1–1070, with *Iliad* line numbers in the left margin, testimonia, and apparatus) | [`6-vollmer/ilias.md`](../texts/6-vollmer/ilias.md) |
-| **56–65** | **214–223** | ***Index nominum*** | [`6-vollmer/index.md`](../texts/6-vollmer/index.md) |
+| **[IV]–IX** | **152–157** | ***Praefatio*** (author's name Baebius Italicus, manuscripts, book division table on pp. VII–VIII, editions) | [`6-vollmer/preface.md`](../texts/6-vollmer/001-preface.md) |
+| **X** | **158** | ***Conspectus codicum*** | [`6-vollmer/preface.md`](../texts/6-vollmer/001-preface.md) |
+| **1–55** | **159–213** | ***Baebi Italici Ilias*** (text, vv. 1–1070, with *Iliad* line numbers in the left margin, testimonia, and apparatus) | [`6-vollmer/ilias.md`](../texts/6-vollmer/002-ilias.md) |
+| **56–65** | **214–223** | ***Index nominum*** | [`6-vollmer/index.md`](../texts/6-vollmer/003-index.md) |
 | — | 224–228 | Blank endleaves and University of Toronto library card pocket (227) | — |

@@ -10,7 +10,7 @@ from the English commentary, not translated from the Japanese ones.
 
 The readings were drafted in an agent harness from the first book, with
 `make prompt READING=en` and `make check READING=en` giving it the
-messages and the checks of [generate.py](../generate.py);
+messages and the checks of [generate.py](../scripts/generate.py);
 [HARNESS.md](../../HARNESS.md) describes the pattern, and
 [PLAN.md](PLAN.md) the plan these readings followed. All 24 books are
 complete and corrected by hand; [../README.md](../README.md) gives an
@@ -333,4 +333,4 @@ three words were reduced.
 
 The drafts, the prompt of the harness, its instruction and the errors
 of failed `make check` runs (`errors.tsv`) are kept locally in
-`../tmp/en/`, which is not tracked.
+`../../tmp/reading/en/`, which is not tracked.

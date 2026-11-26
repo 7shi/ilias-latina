@@ -7,21 +7,29 @@ The *Ilias Latina* in F. Plessis's edition, *Italici Ilias Latina*
 The scan is in the public domain.
 
 The files were extracted once by `make plessis` in
-[src/](../../src/README.md) (`plessis.py`) and are corrected by hand
-from then on.  They are arranged by the page numbers printed in the
+[src/](../../src/README.md) (`scripts/plessis.py`) and corrected by hand;
+they were then split into the page files of
+[../../ocr/4-plessis/](../../ocr/4-plessis/), which are now the source: corrections
+are made there, and the section files (`NNN-*.md`) are rebuilt by
+`make join` in texts/ ([../scripts/join.py](../scripts/join.py)).  Each page
+begins with `<!-- p. N (NNN) -->`, the printed page and the PDF page;
+[INDEX.md](INDEX.md) lists the pages of each file.  The translations are
+in [../../translations/en/4-plessis/](../../translations/en/4-plessis/) and
+[../../translations/ja/4-plessis/](../../translations/ja/4-plessis/), written en/ and ja/
+below.  They are arranged by the page numbers printed in the
 book, with the page of the PDF for looking up the page image.
 
 | File | Contents | Pages |
 |---|---|---|
-| [preface.md](preface.md) ([en](preface-en.md), [ja](preface-ja.md)) | Preface (*prooemium*) | I–III |
-| [introduction.md](introduction.md) ([en](introduction-en.md), [ja](introduction-ja.md)) | Introduction, *De Italici Iliade Latina*: the name of the author, the date, the Silius Italicus question; Latin translations of Homer; the method and purpose of the poem; manuscripts and editions; the name Pindarus | V–LI |
-| [ilias.md](ilias.md) ([en](ilias-en.md), [ja](ilias-ja.md)) | List of manuscripts, text, verses printed below the text, readings of the manuscripts and notes | 2–85 |
-| [COMMENTARY.md](COMMENTARY.md) ([en](COMMENTARY-en.md), [ja](COMMENTARY-ja.md)) | The references to the *Iliad* and the Latin parallels in the notes of ilias.md, without the readings and conjectures | 3–74 |
-| [index.md](index.md) ([en](index-en.md), [ja](index-ja.md)) | Index of names and subjects (*index nominum et rerum*), one entry per line | 87–98 |
+| [001-preface.md](001-preface.md) ([en](../../translations/en/4-plessis/001-preface.md), [ja](../../translations/ja/4-plessis/001-preface.md)) | Preface (*prooemium*) | I–III |
+| [002-introduction.md](002-introduction.md) ([en](../../translations/en/4-plessis/002-introduction.md), [ja](../../translations/ja/4-plessis/002-introduction.md)) | Introduction, *De Italici Iliade Latina*: the name of the author, the date, the Silius Italicus question; Latin translations of Homer; the method and purpose of the poem; manuscripts and editions; the name Pindarus | V–LI |
+| [003-ilias.md](003-ilias.md) ([en](../../translations/en/4-plessis/003-ilias.md), [ja](../../translations/ja/4-plessis/003-ilias.md)) | List of manuscripts, text, verses printed below the text, readings of the manuscripts and notes | 2–85 |
+| [COMMENTARY.md](COMMENTARY.md) ([en](../../translations/en/4-plessis/COMMENTARY.md), [ja](../../translations/ja/4-plessis/COMMENTARY.md)) | The references to the *Iliad* and the Latin parallels in the notes of 003-ilias.md, without the readings and conjectures | 3–74 |
+| [004-index.md](004-index.md) ([en](../../translations/en/4-plessis/004-index.md), [ja](../../translations/ja/4-plessis/004-index.md)) | Index of names and subjects (*index nominum et rerum*), one entry per line | 87–98 |
 | [INDEX.tsv](INDEX.tsv) | The index as a table of headword, verse, form and description, one row per place cited (see [below](#indextsv)) | 87–98 |
-| [INDEX-en.tsv](INDEX-en.tsv), [INDEX-ja.tsv](INDEX-ja.tsv) | INDEX.tsv with the description in English and Japanese, cut from index-en.md and index-ja.md, and the headword translated (see [below](#index-entsv-and-index-jatsv)) | 87–98 |
+| [../../translations/en/4-plessis/INDEX.tsv](../../translations/en/4-plessis/INDEX.tsv), [../../translations/ja/4-plessis/INDEX.tsv](../../translations/ja/4-plessis/INDEX.tsv) | INDEX.tsv with the description in English and Japanese, cut from en/004-index.md and ja/004-index.md, and the headword translated (see [below](#enindextsv-and-jaindextsv)) | 87–98 |
 
-## ilias.md
+## 003-ilias.md
 
 p. 2 is the list of manuscripts (E L F V M N B G Y R A I S T C D),
 which is not in the text layer and was transcribed from the page image.
@@ -92,7 +100,7 @@ header row and four columns:
   cited together ("248 et 520") share one row as "248,520".  A
   cross-reference ("ACHIVI cf. Grai.") has no verse.
 - **form**: the word of the verse that the row cites, as it stands in
-  ilias.md; for a range, the word in one of its verses, and for a list,
+  003-ilias.md; for a range, the word in one of its verses, and for a list,
   one form for each verse.  It is empty where the verse does not have
   the word: at 151 the vulgate reading *Achivi*, where Plessis reads
   *Pelasgi*, and at 257-258, which describe Paris without naming him.
@@ -102,7 +110,7 @@ header row and four columns:
   for the form last named, as in the index.  Brackets are closed within
   the row: [ ] marks a verse Plessis rejects, < > a supplement.
 
-The misprints of the index are corrected in double braces in index.md:
+The misprints of the index are corrected in double braces in 004-index.md:
 {{Amphimachus}} (ELIS, printed "Amphimacus"), {{MESTHLES}}
 ("MESTHLFS"), {{naves}} (NESTOR, "navec"), {{Idomeneus}} (PHAESTUS,
 "Idemeneus") and {{Ithacus}} (ULIXES, "Itachus"), and two verses,
@@ -114,15 +122,15 @@ translations give the corrections without braces.
 The verses are Plessis's own numbers.  They are those of The Latin
 Library except at 873 and 874, which he prints in the other order and
 numbers in his order: 873 is *Nereidas* and 874 *Tritones … Dorida*,
-where ilias.md, numbered by The Latin Library, has 874 and 873.
+where 003-ilias.md, numbered by The Latin Library, has 874 and 873.
 
-The table was drafted once by [index.py](index.py), and the form added
-by [index_forms.py](index_forms.py), which matches the first letters of
+The table was drafted once by [../scripts/plessis_index.py](../scripts/plessis_index.py), and the form added
+by [../scripts/plessis_index_forms.py](../scripts/plessis_index_forms.py), which matches the first letters of
 the headword, the description or the form of the row before against the
 words of the verse; both drafts were then checked row by row and
 corrected by hand.
 
-### INDEX-en.tsv and INDEX-ja.tsv
+### en/INDEX.tsv and ja/INDEX.tsv
 
 INDEX.tsv in English and Japanese: the same rows in the same order,
 with headword, verse and form in Latin as in INDEX.tsv.  After the
@@ -130,14 +138,14 @@ headword a column is added, and the description is translated:
 
 - **headword-en**, **headword-ja**: the headword in the language of the
   file.  The Japanese is the reading given in brackets after the
-  headword in index-ja.md ("ABAS(アバース)" gives アバース), and for
+  headword in ja/004-index.md ("ABAS(アバース)" gives アバース), and for
   homonyms the description of the heading ("アカマース、アンテーノールの子");
-  the English of homonyms is taken from the heading of index-en.md
+  the English of homonyms is taken from the heading of en/004-index.md
   ("Acamas, son of Antenor").  The other English headwords, which
-  index-en.md leaves in Latin, were added by hand, following the names
+  en/004-index.md leaves in Latin, were added by hand, following the names
   used in the translations.
-- **description**: the translation of the row, cut from index-en.md or
-  index-ja.md at the same verses where INDEX.tsv cuts index.md, not
+- **description**: the translation of the row, cut from en/004-index.md or
+  ja/004-index.md at the same verses where INDEX.tsv cuts 004-index.md, not
   translated anew.  Like the Latin it leaves out the verse and the
   headword that begins the entry; the Latin forms that the translations
   keep ("Abanta: Diomedes kills him") and the dash (—) for the form last
@@ -147,9 +155,9 @@ headword a column is added, and the description is translated:
 The braces of the misprints are dropped, as in INDEX.tsv ("Ithacus
 Ithaci").
 
-The files were drafted once by [../index_translations.py](../index_translations.py),
-which uses the verse numbers of each entry, the same in index.md and
-its translations, as anchors, and repeats the cut on index.md to check
+The files were drafted once by [../scripts/index_translations.py](../scripts/index_translations.py),
+which uses the verse numbers of each entry, the same in 004-index.md and
+its translations, as anchors, and repeats the cut on 004-index.md to check
 it against INDEX.tsv; the drafts were then checked row by row and
 corrected by hand.
 
@@ -179,9 +187,9 @@ corrected by hand.
 
 ## Accuracy
 
-All files in this directory ([preface.md](preface.md),
-[introduction.md](introduction.md), [ilias.md](ilias.md), and
-[index.md](index.md)) have been checked against the page images of the
+All files in this directory ([001-preface.md](001-preface.md),
+[002-introduction.md](002-introduction.md), [003-ilias.md](003-ilias.md), and
+[004-index.md](004-index.md)) have been checked against the page images of the
 scan.  The full image recheck in
 [PROOFREADING.md](../PROOFREADING.md), step 10, includes every verse and
 note, including readings that form valid Latin words.  Suspected errors

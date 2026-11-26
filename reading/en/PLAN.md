@@ -2,7 +2,7 @@
 
 Notes for the sessions that work on `reading/en/`. Read this file,
 [../ja/README.md](../ja/README.md), [../ja/ONESHOT.md](../ja/ONESHOT.md),
-[../../HARNESS.md](../../HARNESS.md) and [../generate.py](../generate.py)
+[../../HARNESS.md](../../HARNESS.md) and [../scripts/generate.py](../scripts/generate.py)
 first. The work is complete: all 24 books have been drafted, corrected
 and recorded in [README.md](README.md), which says what was corrected
 book by book; the steps below record how it was done.

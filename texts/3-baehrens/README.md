@@ -7,19 +7,27 @@ Internet Archive scan [poetaelatinimino34baeh](https://archive.org/details/poeta
 The scan is in the public domain.
 
 The files were extracted once by `make baehrens` in
-[src/](../../src/README.md) (`baehrens.py`) and are corrected by hand
-from then on.  They are arranged by the page numbers printed in the
+[src/](../../src/README.md) (`scripts/baehrens.py`) and corrected by hand;
+they were then split into the page files of
+[../../ocr/3-baehrens/](../../ocr/3-baehrens/), which are now the source: corrections
+are made there, and the section files (`NNN-*.md`) are rebuilt by
+`make join` in texts/ ([../scripts/join.py](../scripts/join.py)).  Each page
+begins with `<!-- p. N (NNN) -->`, the printed page and the PDF page;
+[INDEX.md](INDEX.md) lists the pages of each file.  The translations are
+in [../../translations/en/3-baehrens/](../../translations/en/3-baehrens/) and
+[../../translations/ja/3-baehrens/](../../translations/ja/3-baehrens/), written en/ and ja/
+below.  They are arranged by the page numbers printed in the
 book, with the page of the PDF for looking up the page image.
 
 | File | Contents | Pages |
 |---|---|---|
-| [preface.md](preface.md) ([en](preface-en.md), [ja](preface-ja.md)) | Preface: author, date, medieval reception, the manuscripts B E F G L M N V, earlier editions | 3–7 |
-| [ilias.md](ilias.md) ([en](ilias-en.md), [ja](ilias-ja.md)) | Text, right margin and apparatus | 7–59 |
-| [COMMENTARY.md](COMMENTARY.md) ([en](COMMENTARY-en.md), [ja](COMMENTARY-ja.md)) | The few items of the apparatus on the interpretation and the later borrowings, without the readings and conjectures | 20–59 |
+| [001-preface.md](001-preface.md) ([en](../../translations/en/3-baehrens/001-preface.md), [ja](../../translations/ja/3-baehrens/001-preface.md)) | Preface: author, date, medieval reception, the manuscripts B E F G L M N V, earlier editions | 3–7 |
+| [002-ilias.md](002-ilias.md) ([en](../../translations/en/3-baehrens/002-ilias.md), [ja](../../translations/ja/3-baehrens/002-ilias.md)) | Text, right margin and apparatus | 7–59 |
+| [COMMENTARY.md](COMMENTARY.md) ([en](../../translations/en/3-baehrens/COMMENTARY.md), [ja](../../translations/ja/3-baehrens/COMMENTARY.md)) | The few items of the apparatus on the interpretation and the later borrowings, without the readings and conjectures | 20–59 |
 
 There is no index for this poem.
 
-## ilias.md
+## 002-ilias.md
 
 Each page has a table of the verses and a list of the apparatus items
 below it.
@@ -83,8 +91,8 @@ below it.
 
 ## Accuracy
 
-Both files in this directory ([preface.md](preface.md) and
-[ilias.md](ilias.md)) have been proofread and corrected against the page
+Both files in this directory ([001-preface.md](001-preface.md) and
+[002-ilias.md](002-ilias.md)) have been proofread and corrected against the page
 images of the scan.  Misread letters, sigla, numbers, and marks (e.g.
 "\\" or "jj" for the double bar ‖, "|" for the single bar between
 readings) have been corrected against the page images.

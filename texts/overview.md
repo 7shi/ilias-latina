@@ -3,7 +3,7 @@
 Haec commentatio ex praefationibus, prooemiis, testimoniis, excursibus
 indicibusque quattuor editionum, quae in hoc indice digestae sunt,
 conflata est et eodem ordine procedit quo
-[overview-en.md](overview-en.md).  Editorum verba, ubi fieri potuit,
+[../translations/en/overview.md](../translations/en/overview.md).  Editorum verba, ubi fieri potuit,
 retinuimus, sed in orationem continuam redegimus; quae ad verbum
 afferuntur, signis « » inclusa sunt et scripturam editorum servant.
 Paginae ad editiones referuntur et cum locis ipsis coniunctae sunt.
@@ -14,25 +14,25 @@ praecedente huius documenti (a08b98f) collecti sunt.
 
 | Editor | Editio | Fontes |
 |---|---|---|
-| Io. Christ. Wernsdorf | *Poetae Latini Minores* IV (Helmstadii 1784), a Lemairio repetiti, vol. III (Parisiis 1824) | [prooemium](2-lemaire/prooemium.md), [testimonia](2-lemaire/testimonia.md), [excursus](2-lemaire/excursus.md) |
-| Aem. Baehrens | *Poetae Latini Minores* III (Lipsiae 1881) | [praefatio](3-baehrens/preface.md) |
-| Frid. Plessis | *Italici Ilias Latina* (Parisiis 1885) | [praefatio](4-plessis/preface.md), [disputatio](4-plessis/introduction.md), [index](4-plessis/index.md) |
-| Frid. Vollmer | *Poetae Latini Minores* II 3, *Homerus Latinus* (Lipsiae 1913) | [praefatio](6-vollmer/preface.md), [index](6-vollmer/index.md) |
+| Io. Christ. Wernsdorf | *Poetae Latini Minores* IV (Helmstadii 1784), a Lemairio repetiti, vol. III (Parisiis 1824) | [prooemium](2-lemaire/001-prooemium.md), [testimonia](2-lemaire/002-testimonia.md), [excursus](2-lemaire/004-excursus.md) |
+| Aem. Baehrens | *Poetae Latini Minores* III (Lipsiae 1881) | [praefatio](3-baehrens/001-preface.md) |
+| Frid. Plessis | *Italici Ilias Latina* (Parisiis 1885) | [praefatio](4-plessis/001-preface.md), [disputatio](4-plessis/002-introduction.md), [index](4-plessis/004-index.md) |
+| Frid. Vollmer | *Poetae Latini Minores* II 3, *Homerus Latinus* (Lipsiae 1913) | [praefatio](6-vollmer/001-preface.md), [index](6-vollmer/003-index.md) |
 
 ## 1. De carmine
 
 Exstat Ilias hexametris Latinis contracta mille et septuaginta
 versuum (Wernsdorfio mille septuaginta quinque), « cui falsus saepe
 inscribitur titulus Homerus latinus vel Pindarus Thebanus »
-([Plessis, praef. p. I](4-plessis/preface.md#p-i)).  In his omnes
+([Plessis, praef. p. I](4-plessis/001-preface.md#p-i)).  In his omnes
 editores consentiunt: auctorem ex Iliade nihil fere praeter nudam
 factorum seriem sumpsisse, cetera aut suo ingenio finxisse aut e
 Vergilio et Ovidio accommodasse
-([Wernsdorf p. 456](2-lemaire/prooemium.md#p-456)); carmen medio aevo
+([Wernsdorf p. 456](2-lemaire/001-prooemium.md#p-456)); carmen medio aevo
 in scholis praelectum esse; denique, ut Plessis ait, « Ex tot autem
 latinis poetis qui versus Homeri in latinos transferre non veriti sunt,
 Italici unius opus integrum superest »
-([p. LI](4-plessis/introduction.md#p-li)).  De ceteris fere omnibus
+([p. LI](4-plessis/002-introduction.md#p-li)).  De ceteris fere omnibus
 dissentiunt: de nomine auctoris, de aetate, de condicione, de consilio,
 de pretio operis.
 
@@ -41,20 +41,20 @@ de pretio operis.
 ### Inscriptiones codicum
 
 Antiquitus carmen « simpliciter Homerus » dictum videtur
-([Wernsdorf p. 457](2-lemaire/prooemium.md#p-457)).  Ermenricus
+([Wernsdorf p. 457](2-lemaire/001-prooemium.md#p-457)).  Ermenricus
 Ellwangensis, cum circa annum 850 versum septimum laudaret, his tantum
 verbis usus est: « ut apud Homerum in Iliade »; in catalogis quoque
 codicum saeculis IX–XI compositis Omerus saepius commemoratur
-([Baehrens pp. 3–4](3-baehrens/preface.md#p-3);
-[Plessis p. XLIX](4-plessis/introduction.md#p-xlix)).  Codices
+([Baehrens pp. 3–4](3-baehrens/001-preface.md#p-3);
+[Plessis p. XLIX](4-plessis/002-introduction.md#p-xlix)).  Codices
 inscribunt *incipit liber homeri* (Erfurtanus), *incipit liber omeri*
 (Leidensis), *incipit Homerus* (Guelferbytanus), *de bello troyano
 homerus* (Monacensis 19462), *LIBER HOMERI POETAE* (Valentianensis)
-([Plessis p. XLIX](4-plessis/introduction.md#p-xlix);
-[Vollmer p. V](6-vollmer/preface.md#p-v)).  Recentiores codices et
+([Plessis p. XLIX](4-plessis/002-introduction.md#p-xlix);
+[Vollmer p. V](6-vollmer/001-preface.md#p-v)).  Recentiores codices et
 editiones titulos addunt *Homerus de bello Trojano*, *de destructione
 Trojae*, *Homeri Iliadum opus*, *Epitome ac summa universae Iliados
-Homeri* ([Wernsdorf p. 457](2-lemaire/prooemium.md#p-457)).
+Homeri* ([Wernsdorf p. 457](2-lemaire/001-prooemium.md#p-457)).
 
 ### Acrostichis ITALICVS SCRIPSIT
 
@@ -74,19 +74,19 @@ bini versus emendandi sint.
   genuina lectione in textum irruperit; *pugnas* nihil nisi commentum
   esse, *turmas* veram lectionem indicare.  Sic *Volverunt — turbas*
   reposuit: « Unde fit ITALICVS »
-  ([Plessis pp. V–VI](4-plessis/introduction.md#p-v)).
+  ([Plessis pp. V–VI](4-plessis/002-introduction.md#p-v)).
 - **Versus 1065.**  In codicibus a littera Q incipit, cum R
   desideretur.  Baehrens *remis* a fine in initium traiecit; Plessis
   primum *Raptim* coniecerat, Havet *Raris* scribendum satius duxit
-  ([Plessis p. VI](4-plessis/introduction.md#p-vi)).
+  ([Plessis p. VI](4-plessis/002-introduction.md#p-vi)).
 - **Hertz** *Ex quo* retinuit versumque nonum ita mutavit ut
   παραστιχὶς *Italice Sili* exprimeretur, quasi opus Silio Italico
   dicatum esset.  Plessis respondet posteriorem παραστιχίδα *scripsit*
   in priore nominativum requirere, non vocativum
-  ([Plessis p. VI](4-plessis/introduction.md#p-vi)).
+  ([Plessis p. VI](4-plessis/002-introduction.md#p-vi)).
 
 Baehrens primus editorum nomen Italici libello inscribere non dubitavit
-([Plessis p. V](4-plessis/introduction.md#p-v)); post Haveti
+([Plessis p. V](4-plessis/002-introduction.md#p-v)); post Haveti
 emendationes Plessis nomen extra dubitationem positum esse censet.
 
 ### Baebius Italicus
@@ -99,8 +99,8 @@ qui acrostichide non perspecta iustum cognomen ITALICVS proferre
 potuerit, si etiam gentile BEBIVS addat, « utrumque ex bono puroque
 hauserit fonte, scilicet ex codice carminis deperdito ».  Itaque poetam
 Baebium Italicum appellat
-([Vollmer p. IV, adn. 1](6-vollmer/preface.md#p-iv);
-[p. VI](6-vollmer/preface.md#p-vi)).
+([Vollmer p. IV, adn. 1](6-vollmer/001-preface.md#p-iv);
+[p. VI](6-vollmer/001-preface.md#p-vi)).
 
 ### Num Silius Italicus fuerit
 
@@ -112,7 +112,7 @@ defendit.
 - **Baehrens** hanc sententiam reicit: ex Martiali (VII 63) constare
   Silium post demum Neronis mortem poeticam auspicatum esse, hoc autem
   carmen, « si non ante, certe uiuo adhuc Nerone » prodiisse
-  ([Baehrens p. 3](3-baehrens/preface.md#p-3)).
+  ([Baehrens p. 3](3-baehrens/001-preface.md#p-3)).
 - **Plessis** temporum rationem non repugnare concedit (Silius enim
   anno 25 natus, 101 mortuus est), neque Martialem efficere putat ut
   Silius ne iuvenis quidem versiculos scriptitaverit.  Sed nihil neque
@@ -123,7 +123,7 @@ defendit.
   poetae Romani aliena verba libenter sibi sumerent.  Poetam ipsum ludi
   magistrum fuisse putat, fortasse humilem et pauperem, et Luciani
   Muelleri verbis concludit: « Est etiam quaedam virtus nesciendi »
-  ([Plessis pp. XV–XVII](4-plessis/introduction.md#p-xv)).
+  ([Plessis pp. XV–XVII](4-plessis/002-introduction.md#p-xv)).
 
 ### Wernsdorfii Avienus
 
@@ -131,9 +131,9 @@ Wernsdorf, qui acrostichides nondum noverat, auctorem carminis quasi
 ignoti quaesivit.  Primum Pentadium proposuit, deinde sententiam
 deseruit, quod Pentadius « lusibus ingenii et artificio difficili »
 poesin implicuerit neque sub nomine *Pindari* in recentioribus codicibus
-latere possit ([Wernsdorf p. 468](2-lemaire/prooemium.md#p-468)).
+latere possit ([Wernsdorf p. 468](2-lemaire/001-prooemium.md#p-468)).
 Postremo Rufium Festum Avienum auctorem proposuit his rationibus
-([Wernsdorf pp. 457–468](2-lemaire/prooemium.md#p-457)):
+([Wernsdorf pp. 457–468](2-lemaire/001-prooemium.md#p-457)):
 
 - Auctorem Romanum fuisse ex versu 902 [907] colligit, ubi *Non clarae
   gentis nobis mansisset origo* legitur, et ex eo quod ubique poetas
@@ -146,7 +146,7 @@ Postremo Rufium Festum Avienum auctorem proposuit his rationibus
   Imagines quoque navigationis, quibus Epitome clauditur (carina,
   remi, litora, vv. 1063 sqq.), eandem villam indicare putabat.  Ipsum
   epigramma cum notis et emendationibus inter
-  [testimonia](2-lemaire/testimonia.md) primum locum obtinet.
+  [testimonia](2-lemaire/002-testimonia.md) primum locum obtinet.
 - Avienum multa carmina scripsisse testari monumentum Deae Nortiae
   dedicatum; eum Aratum et Dionysium non tam convertisse quam
   interpolasse, eodem modo quo Epitome Homerum tractat; Servium tradere
@@ -157,11 +157,11 @@ Postremo Rufium Festum Avienum auctorem proposuit his rationibus
 
 Editor Lemairianus adnotat Wernsdorfium ipsum postea sententiam
 retractasse qua Avienum poetam cum Festo proconsule confuderat
-([p. 465, adn.](2-lemaire/prooemium.md#p-465)).  Plessis totam
+([p. 465, adn.](2-lemaire/001-prooemium.md#p-465)).  Plessis totam
 opinionem e re metrica refellit (vide [De aetate](#3-de-aetate)), et
 imaginem nobilis otiosi, quae in Silium aeque quadraret, reicit: poetam
 enim humilem ludi magistrum fuisse
-([Plessis p. XVI](4-plessis/introduction.md#p-xvi)).
+([Plessis p. XVI](4-plessis/002-introduction.md#p-xvi)).
 
 ### De falso Pindari nomine
 
@@ -172,8 +172,8 @@ ferebatur.  Testimonia ab editoribus collecta haec sunt:
   inter scriptores Romanos nominat; Hugo Trimbergensis saeculo XIII
   Homerum dicit, « quem Pindarus philosophus fertur transtulisse
   latinisque doctoribus in metrum convertisse »
-  ([Baehrens p. 4](3-baehrens/preface.md#p-4);
-  [Plessis p. XLIX](4-plessis/introduction.md#p-xlix)).
+  ([Baehrens p. 4](3-baehrens/001-preface.md#p-4);
+  [Plessis p. XLIX](4-plessis/002-introduction.md#p-xlix)).
 - Vaticanus Reginensis 1708, saeculi XIII–XIV, inscribitur *Incipit
   liber pindari translatoris homeri* et subscribitur *Pindarus hunc
   librum fecit sectatus homerum; / Grecus homerus erat, sed pindarus
@@ -183,13 +183,13 @@ ferebatur.  Testimonia ab editoribus collecta haec sunt:
   *Pindarus*, Parisinus lat. 8413 (a. 1403) plures eiusmodi versus.
 - Vossius codicem Patavinum inscriptum *Pindarus Thebanus de
   destructione Trojae* commemorat, quem anni 1390 esse et in testimoniis
-  ([p. 514](2-lemaire/testimonia.md#p-514)) et in prooemio Wernsdorfiano
-  ([p. 469](2-lemaire/prooemium.md#p-469)) legimus.
+  ([p. 514](2-lemaire/002-testimonia.md#p-514)) et in prooemio Wernsdorfiano
+  ([p. 469](2-lemaire/001-prooemium.md#p-469)) legimus.
   Editiones inde ab anno 1492 hoc nomen usurpant.
 
 Nominis origo varie explicatur:
 
-- **Wernsdorf** ([pp. 469–472](2-lemaire/prooemium.md#p-469)) nomen
+- **Wernsdorf** ([pp. 469–472](2-lemaire/001-prooemium.md#p-469)) nomen
   saeculo demum XIV inventum putat, quia Eberhardus Bethuniensis
   saeculo XIII solum Homerum nominat.  Duas rationes proponit: aut
   grammaticum Alexandrinum Ptolemaeum cognomento Pindarionem, qui de
@@ -199,12 +199,12 @@ Nominis origo varie explicatur:
   Daretis, Troili Alberti Stadensis, deinde a librariis in notius
   *Pindari* nomen mutatum.  Addit in Guelferbytano secundo duobus locis
   Pandari nomini *Pindari* pro varia lectione appositum esse.
-- **Baehrens** ([p. 4 et adn.](3-baehrens/preface.md#p-4)) respondet
+- **Baehrens** ([p. 4 et adn.](3-baehrens/001-preface.md#p-4)) respondet
   *Pindarum* longe antiquioribus testibus confirmari, *Pandarum* autem
   facili errore novove commento provenisse, et cum Luciano Mueller nomen
   « ad solam monachorum inscitiam » refert, qui, cum Homerum apud
   Graecos vixisse legerent, quaesiverint quis eum Latine expressisset.
-- **Plessis** ([pp. XLVIII–L](4-plessis/introduction.md#p-xlviii))
+- **Plessis** ([pp. XLVIII–L](4-plessis/002-introduction.md#p-xlviii))
   Baehrensium sequitur in *Pindaro* e Santeniano pro *Pandaro*
   restituendo, et Benzonis testimonio nomen undecimo saeculo iam
   vulgatum esse ostendit.  E duabus Wernsdorfii rationibus Pandarum
@@ -221,14 +221,14 @@ Nominis origo varie explicatur:
   fluctibus qui Dyrrachio Brundisium separant potius allusisse quam
   mari inter Dubras et Caletum, et versum septimum iam ab Ermenrico
   circa annum 850 laudari
-  ([Plessis pp. VII–VIII](4-plessis/introduction.md#p-vii)).
+  ([Plessis pp. VII–VIII](4-plessis/002-introduction.md#p-vii)).
 
 ## 3. De aetate
 
 ### Wernsdorf: saeculum quartum
 
 Wernsdorf Epitomen in aetatem « a Constantino M. ad Theodosiana usque
-tempora » collocavit ([pp. 465–466](2-lemaire/prooemium.md#p-465)).
+tempora » collocavit ([pp. 465–466](2-lemaire/001-prooemium.md#p-465)).
 In oratione eius cadentis Latinitatis indicia agnoscebat, et ipsum
 consilium Iliadis in parvum poema contrahendae aetati breviariorum et
 epitomarum (Eutropii, Aurelii Victoris, Vegetii) convenire.  Versum
@@ -236,13 +236,13 @@ quoque 902 [907] adhibuit: auctorem generis Caesarum ab Aenea deducti
 non meminisse, si post imperium ipsum exstinctum scripsisset.  Plessis
 hanc sententiam ita describit ut carmen « quarto post Chr. natum
 ineunti saeculo vel tertio exeunti » adscribat
-([p. VIII](4-plessis/introduction.md#p-viii)).
+([p. VIII](4-plessis/002-introduction.md#p-viii)).
 
 ### Lachmann, Mueller, Baehrens, Plessis: ante Neronis mortem
 
 Lachmann primus viam monstravit, Lucianus Mueller (1857) et Baehrens
-([p. 3](3-baehrens/preface.md#p-3)) secuti sunt.  Plessis rem
-accuratius persequitur ([pp. VIII–XIV](4-plessis/introduction.md#p-viii)):
+([p. 3](3-baehrens/001-preface.md#p-3)) secuti sunt.  Plessis rem
+accuratius persequitur ([pp. VIII–XIV](4-plessis/002-introduction.md#p-viii)):
 
 - **E re metrica.**  Italicus vocem iambicam ne in gravi quidem
   syllaba elidit neque creticam; in fine hexametri monosyllabam non
@@ -268,13 +268,13 @@ accuratius persequitur ([pp. VIII–XIV](4-plessis/introduction.md#p-viii)):
 Plessis igitur Epitomen ante annum 68 compositam esse concludit,
 fortasse, ut Lachmannus censet, ante Tiberium mortuum, certe priore
 parte saeculi, « ac Phaedro potius quam Lucano Italicum aequalem
-vixisse » ([p. XIV](4-plessis/introduction.md#p-xiv)).  Baehrens et
+vixisse » ([p. XIV](4-plessis/002-introduction.md#p-xiv)).  Baehrens et
 Vollmer tempus ante Neronis mortem accipiunt.
 
 ## 4. De Homeri interpretibus Latinis
 
-Et Wernsdorf ([pp. 474–498](2-lemaire/prooemium.md#p-474)) et Plessis
-([pp. XIX–XXIX](4-plessis/introduction.md#p-xix)) eos recensent qui
+Et Wernsdorf ([pp. 474–498](2-lemaire/001-prooemium.md#p-474)) et Plessis
+([pp. XIX–XXIX](4-plessis/002-introduction.md#p-xix)) eos recensent qui
 ante Italicum Homerum Latine reddiderunt, ut quem locum Epitome
 obtineat rectius aestimetur.  In nominibus consentiunt, in nonnullis
 tribuendis dissentiunt.
@@ -301,7 +301,7 @@ conviviis divitum carmina Homeri, interdum Latina, recitabant
 
 ### Num poeta Homerum ipsum legerit
 
-- **Wernsdorf** ([pp. 472–473](2-lemaire/prooemium.md#p-472))
+- **Wernsdorf** ([pp. 472–473](2-lemaire/001-prooemium.md#p-472))
   suspicatur auctorem « non ipsum Homeri Graecum opus », sed
   antiquiorem eius traductionem Latinam, interpolatam et ad Vergilii
   sensum accommodatam, ante oculos habuisse.  Argumentum ducit ex
@@ -310,7 +310,7 @@ conviviis divitum carmina Homeri, interdum Latina, recitabant
   preces ad Achillem de corpore Hectoris reddendo), alia autem habent
   quae ex Epitome sumi non potuerunt.  Utrasque igitur ex ampliore
   Iliade, Latine versa et Vergilio conformata, fluxisse.
-- **Plessis** ([p. XXXI](4-plessis/introduction.md#p-xxxi)) nodum
+- **Plessis** ([p. XXXI](4-plessis/002-introduction.md#p-xxxi)) nodum
   expediri non posse fatetur, sed suspicatur poetam, magistri officiis
   distentum, subsicivo tempore carmen per partes, memoria praesertim
   iuvante, scripsisse, et Latinorum magis quam Graecorum consuetudinem
@@ -320,12 +320,12 @@ conviviis divitum carmina Homeri, interdum Latina, recitabant
 - **Vollmer** in margine singulis versibus Graecos quos epitomator
   repetit adspersit, ut simul eluceat « quibus in partibus propriam
   artem et inventionem praestiterit »
-  ([p. VIII](6-vollmer/preface.md#p-viii)).
+  ([p. VIII](6-vollmer/001-preface.md#p-viii)).
 
 ### Ubi ab Homero recesserit
 
 Plessis praecipuos locos enumerat
-([pp. XXXI–XXXII](4-plessis/introduction.md#p-xxxi)):
+([pp. XXXI–XXXII](4-plessis/002-introduction.md#p-xxxi)):
 
 | Versus | Epitome | Ilias |
 |---|---|---|
@@ -342,17 +342,17 @@ Aetnam et Hectorem circa muros tractum ex Aeneide irrupisse facile
 agnoscitur; unde Plessis colligit Italicum Vergilium potius ducem quam
 Homerum sibi elegisse.  Indicem quoque suum eo consilio composuit ut
 « quibus in rebus ab Homero Italicus recessit statim deprehendere »
-liceat ([praef. p. II](4-plessis/preface.md#p-ii)).
+liceat ([praef. p. II](4-plessis/001-preface.md#p-ii)).
 
 ### De imitatione Vergilii et Ovidii
 
 In hac re omnes editores consentiunt.  Wernsdorf poetam tam studiose
 veteres imitari dicit « ut saepe Homerum deserere, propter illustrem
 aliquem veteris poetae locum eo transferendum, videatur »
-([pp. 456–457](2-lemaire/prooemium.md#p-456)), et in commentario locos
+([pp. 456–457](2-lemaire/001-prooemium.md#p-456)), et in commentario locos
 similes apposuit, quod ante eum van Kooten fecerat
-([Plessis p. XLVI](4-plessis/introduction.md#p-xlvi)).  Plessis exempla
-selecta profert ([pp. XXXIII–XXXIV](4-plessis/introduction.md#p-xxxiii)):
+([Plessis p. XLVI](4-plessis/002-introduction.md#p-xlvi)).  Plessis exempla
+selecta profert ([pp. XXXIII–XXXIV](4-plessis/002-introduction.md#p-xxxiii)):
 
 | Versus | Epitome | Exemplar |
 |---|---|---|
@@ -366,7 +366,7 @@ selecta profert ([pp. XXXIII–XXXIV](4-plessis/introduction.md#p-xxxiii)):
 | 111 | *Nox erat et toto fulgebant sidera mundo* | Hor. Epod. 15, 1 |
 | 857 | *Aetnaeos calidis fornacibus ignes* | Lucr. VI 681 |
 
-Wernsdorfii [excursus](2-lemaire/excursus.md) ostendunt quantum haec
+Wernsdorfii [excursus](2-lemaire/004-excursus.md) ostendunt quantum haec
 imitatio ad textum constituendum valeat.  Descriptionem clipei Achillei
 (862–865 [867–870]) ex Ovidii regia Solis (Met. II 5 sqq.) expressam
 esse monet, et duos medios versus de Nymphis et Nereidibus, qui
@@ -382,7 +382,7 @@ traditus sensui non convenit: *mox hoste repulsi* pro *repulso*
 ### De proportione librorum
 
 Iliadem valde inaequaliter contraxit
-([Plessis pp. XXX–XXXI](4-plessis/introduction.md#p-xxx)):
+([Plessis pp. XXX–XXXI](4-plessis/002-introduction.md#p-xxx)):
 
 | Liber | Ilias | Epitome | | Liber | Ilias | Epitome |
 |---|---|---|---|---|---|---|
@@ -409,7 +409,7 @@ contrahendi leges eum sibi statuisse.
 Codices carmen in XXIV libros ad Iliadis exemplum dividunt, sed non
 semper eodem loco.  Wernsdorf libros Homeri in Epitome ipse
 distinxit numerisque in principio appositis indicavit, collatione cum
-Homero facta ([p. 498](2-lemaire/prooemium.md#p-498)).  Vollmer hanc
+Homero facta ([p. 498](2-lemaire/001-prooemium.md#p-498)).  Vollmer hanc
 divisionem reicit: tantum abesse ut ipsum Italicum eam praecepisse
 credat, ut « exeunte imperio Romano tum cum in Italia adhuc
 evolvebantur libri Graeci iam magistellum aliquem epitomen in usum
@@ -417,7 +417,7 @@ scholarum redegisse » concludat.  Itaque codicum de librorum finibus
 et initiis adnotationes in apparatum non recepit, indicem in margine
 imo addidit, et « pro hac inutili divisione quae nec cum Homero semper
 concinit » versus Graecos in margine apposuit
-([pp. VII–VIII](6-vollmer/preface.md#p-vii)).  Index eius (de libris
+([pp. VII–VIII](6-vollmer/001-preface.md#p-vii)).  Index eius (de libris
 XVI–XVIII, quorum numeri mendo typographico corrupti videntur, vide
 [README.md](README.md#book-divisions)):
 
@@ -444,18 +444,18 @@ Plessis in proportione supra posita.  Divisiones quattuor editionum in
   apparet auctor bono ingenio et judicio praeditus, a vitiis
   scriptorum sequioris aevi, ut a tumore et acuminum affectatione,
   alienus », etsi verbis interdum vulgaribus utatur
-  ([pp. 456–457](2-lemaire/prooemium.md#p-456)).  Epicum tamen poetam
+  ([pp. 456–457](2-lemaire/001-prooemium.md#p-456)).  Epicum tamen poetam
   appellare non audet, quod in serie factorum nimium angustus et exilis,
   in episodiis intempestive luculentus sit
-  ([p. 499](2-lemaire/prooemium.md#p-499)).
+  ([p. 499](2-lemaire/001-prooemium.md#p-499)).
 - **Priorum iudicia** in testimoniis collecta sunt: Laurentius Valla,
   teste Pontano, poetam Vergilio anteferendum dixit; Lindenbrog eum ne
   Accio Labeone quidem ineptiorem putavit; Barthius « auctor antiquus et
   ingenio satis bono » appellavit et Iscanio longe antiquiorem iudicavit;
   Bondam cum Barthio ex versu 902 [907] Romanum fuisse coniecit
-  ([testimonia pp. 511–514](2-lemaire/testimonia.md#p-511)).
+  ([testimonia pp. 511–514](2-lemaire/002-testimonia.md#p-511)).
 - **Plessis** acerbissime iudicat
-  ([pp. XXXV–XXXVII](4-plessis/introduction.md#p-xxxv)).  Italicum
+  ([pp. XXXV–XXXVII](4-plessis/002-introduction.md#p-xxxv)).  Italicum
   « mera bella » narrare, « pugnas et caedes, impetus et fugas », nihil
   quod ad intimos animi sensus pertineat.  Achillem durum militem esse
   qui numquam de morte sua loquatur; Phoenicem ne nominari quidem;
@@ -472,8 +472,8 @@ Plessis in proportione supra posita.  Divisiones quattuor editionum in
 
 Baehrens opusculum iam antiquo tempore in scholas migrasse ex
 Lactantio concludit, « quarum usui fortasse compositum erat »
-([p. 3](3-baehrens/preface.md#p-3)).  In hoc Plessis defensionem suam
-aedificat ([pp. XXXVII–XXXIX](4-plessis/introduction.md#p-xxxvii)).
+([p. 3](3-baehrens/001-preface.md#p-3)).  In hoc Plessis defensionem suam
+aedificat ([pp. XXXVII–XXXIX](4-plessis/002-introduction.md#p-xxxvii)).
 Pueros Romanos Homerum Graece legisse, magistrum autem Latina
 translatione uti solitum esse; cum Liviana Odyssea paulo post Horatium
 exolevisset, magistrum aliquem fabulas Homericas libello Latino breviter
@@ -485,7 +485,7 @@ Medio autem aevo homines, nisi hanc parvulam Iliadis imaginem
 recepissent, Homerici carminis plane ignaros victuros fuisse.
 Wernsdorf contra de nobilis viri otio cogitabat (vide supra) et de
 hominibus aetatis suae, qui « magnum adeo Homerum in epitome, tamquam in
-nuce, devorare volebant » ([p. 499](2-lemaire/prooemium.md#p-499)).
+nuce, devorare volebant » ([p. 499](2-lemaire/001-prooemium.md#p-499)).
 
 ## 8. De memoria carminis
 
@@ -493,53 +493,53 @@ nuce, devorare volebant » ([p. 499](2-lemaire/prooemium.md#p-499)).
 
 - **Lactantius Placidus**, Statii interpres, tres versus de funere
   Hectoris (1048 sqq.) tamquam Homeri affert
-  ([testimonia p. 511](2-lemaire/testimonia.md#p-511);
-  [Baehrens p. 3](3-baehrens/preface.md#p-3)).  Wernsdorf eum sexto
+  ([testimonia p. 511](2-lemaire/002-testimonia.md#p-511);
+  [Baehrens p. 3](3-baehrens/001-preface.md#p-3)).  Wernsdorf eum sexto
   saeculo vixisse et primum testem esse putabat.  Quod M. Schmidt
   vestigium carminis in Hygini fabulis deprehendisse sibi visus est,
   Baehrens non ita exploratum esse dicit.
 - **Ermenricus Ellwangensis** in epistula ad Grimoldum (850–855)
   versum septimum laudat, lectionibus quae verae scripturae vestigia
-  servant ([Baehrens p. 3](3-baehrens/preface.md#p-3);
-  [Plessis p. VI](4-plessis/introduction.md#p-vi)).
+  servant ([Baehrens p. 3](3-baehrens/001-preface.md#p-3);
+  [Plessis p. VI](4-plessis/002-introduction.md#p-vi)).
 - **Gesta Berengarii** (saec. X) haud paucas carminis particulas
   mutuantur, quarum graviores Baehrens in notis excripsit; eas iam
   easdem fere corruptelas habere quibus codices hodie superstites
-  laborant ([p. 4](3-baehrens/preface.md#p-4)).
+  laborant ([p. 4](3-baehrens/001-preface.md#p-4)).
 - **Eberhardus Bethuniensis**, Labyrinthi tract. III 45 sq. (saec.
   XIII), Homerum inter auctores in scholis praelectos nominat
-  ([testimonia p. 511](2-lemaire/testimonia.md#p-511)); Albertus
+  ([testimonia p. 511](2-lemaire/002-testimonia.md#p-511)); Albertus
   Stadensis et grammaticus quidam a Maio editus carmine usi sunt
-  ([Baehrens p. 5](3-baehrens/preface.md#p-5)).
+  ([Baehrens p. 5](3-baehrens/001-preface.md#p-5)).
 
 Ex frequenti scholarum usu factum est ut et textus depravatio in dies
 augeretur et vetusta exemplaria detrita evanescerent, « fato
 simillimo eius quod Ouidii metamorphoses subierunt »
-([Baehrens p. 5](3-baehrens/preface.md#p-5)).  Plessis librarios
+([Baehrens p. 5](3-baehrens/001-preface.md#p-5)).  Plessis librarios
 saeculorum XI–XIII culpat, unde « illa nominum graecorum monstra »,
 verba translata, spurii versus; Italos autem, qui medicas manus
 adhibere potuissent, carmen neglexisse, quo tempore vix in ludis
-Germanicis tractabatur ([p. XLV](4-plessis/introduction.md#p-xlv)).
+Germanicis tractabatur ([p. XLV](4-plessis/002-introduction.md#p-xlv)).
 
 ### Codices
 
 Singuli editores plures codices quam priores adhibuerunt et aliter de
 eis iudicaverunt.
 
-- **Wernsdorf** ([pp. 499–501](2-lemaire/prooemium.md#p-499)) quattuor
+- **Wernsdorf** ([pp. 499–501](2-lemaire/001-prooemium.md#p-499)) quattuor
   recentioribus usus est: duobus Guelferbytanis (altero saeculi XIII, a
   v. 180 ad 628 mutilo; altero saeculi XV exeuntis), Helmstadiensi
   (saec. XIV, a v. 266 incipiente), Annabergensi scholiis obruto, cuius
   titulus est *Homerus grecus per Pindarum insignem oratorem … traductus*.
   Recensionem suam editioni Basileensi anni 1541 superstruxit.
-- **Baehrens** ([pp. 5–7](3-baehrens/preface.md#p-5)) octo elegit, B
+- **Baehrens** ([pp. 5–7](3-baehrens/001-preface.md#p-5)) octo elegit, B
   (Londiniensem), E (Erfurtanum), F (Florentinum), G (Guelferbytanum),
   L (Leidensem), M et N (Monacenses), V (Venetum), quos ita cognatos
   putat ut ex uno exemplari fortasse Gallico EL, ex altero Germanico
   MN, ex tertio Italico FV fluxerint, BG autem mixti sint; E et L
   sinceritate scripturae prae ceteris eminere.  Recentiores, etiam
   Bruxellensem 2718, nil boni praebere.
-- **Plessis** ([pp. XLI–XLV](4-plessis/introduction.md#p-xli))
+- **Plessis** ([pp. XLI–XLV](4-plessis/002-introduction.md#p-xli))
   Baehrensii apparatum bona ex parte repetivit, nullo codice ipse
   inspecto.  Addidit Burmannianum (R), qui ad v. 644 tantum pertinet et
   cuius librarius litteras exemplaris religiosissime reddidit,
@@ -547,14 +547,14 @@ eis iudicaverunt.
   secundum (Y), et lectiones trium aliorum sibi collatorum: Bruxellensis
   2718 (T), Parisini lat. 8413 (C, a. 1403), Parisini lat. 14909 (D).
   Sedecim eius sigla cum Vollmerianis partim confunduntur.
-- **Vollmer** ([pp. IV–VII, X](6-vollmer/preface.md#p-iv)) quattuordecim
+- **Vollmer** ([pp. IV–VII, X](6-vollmer/001-preface.md#p-iv)) quattuordecim
   aut ipse contulit aut ad photographa recognovit, et Baehrensium
   « solito neglegentius » egisse dicit, praecipue de M et N multa falsa
   referentem.  Addidit D (Pragensem), quem Baehrens neglexerat, et
   quinque postea repertos, AWPCR; ex his A, W, P, R, saeculi X vel
   X–XI, antiquissimi carminis testes sunt.
 
-Conspectus codicum Vollmerianus ([p. X](6-vollmer/preface.md#p-x)):
+Conspectus codicum Vollmerianus ([p. X](6-vollmer/001-preface.md#p-x)):
 
 | Siglum | Codex |
 |---|---|
@@ -573,7 +573,7 @@ Conspectus codicum Vollmerianus ([p. X](6-vollmer/preface.md#p-x)):
 | R | Regensburg bibl. Proske saec. X—XI; servati: v. 497—586, 648—906 |
 | V | Venedig lat. 497 saec. XII |
 
-De memoria Vollmer haec docet ([p. VII](6-vollmer/preface.md#p-vii)):
+De memoria Vollmer haec docet ([p. VII](6-vollmer/001-preface.md#p-vii)):
 ad Carolinos pervenisse unum exemplar vetustum, fortasse ex Hispania,
 quod descriptum copiam apographorum generaverit, qua magistri inde a
 nono fere saeculo in ludis utebantur.  Duas familias hodieque dinosci:
@@ -583,14 +583,14 @@ et plures in id unde CFV deducti sunt translatas esse.  Recentiores, ut
 B, G, Helmstadiensem, omnes mixti generis esse.  Circiter quinquaginta
 recentiores novit, e quibus solum Helmstadiensem saepius laudat;
 Vindobonensem propter titulum tantum nominat
-([p. VI](6-vollmer/preface.md#p-vi)).  Aetates quoque mutatae sunt:
+([p. VI](6-vollmer/001-preface.md#p-vi)).  Aetates quoque mutatae sunt:
 E et L Baehrens saeculo XII, Vollmer XI adscribit.
 
 ### Editiones
 
 Quae editio princeps fuerit, iam Wernsdorfio et Plessisio obscurum
 erat.  Wernsdorf eiusque editor Lemairianus
-([pp. 502–505](2-lemaire/prooemium.md#p-502)) inter alias has
+([pp. 502–505](2-lemaire/001-prooemium.md#p-502)) inter alias has
 enumerant: Florentinam sine anno, *Homerus de bello Trojano*
 inscriptam; Parmensem Ugoleti (1492), in cuius titulo Pindarus epitomen
 ad institutionem filii sui fecisse dicitur; Lipsienses Martini
@@ -602,7 +602,7 @@ in VIII libros divisam; Haganoensem Secerii (1531); Basileensem Torini
 Pisaurensem (1766).  Vollmer quinque contulit: α (1477, sine loco,
 « editionem principem ut videtur »), β (Ugoleti 1492), δ (Denidel
 1498), φ (Fanensem 1505), λ (Lipsiensem 1509)
-([pp. VI–VII](6-vollmer/preface.md#p-vi)).  Ex antiquis solam Fanensem
+([pp. VI–VII](6-vollmer/001-preface.md#p-vi)).  Ex antiquis solam Fanensem
 Baehrens, Mueller, Plessis alicuius pretii habent.
 
 ## 9. De studiis virorum doctorum
@@ -612,32 +612,32 @@ de altero tulit:
 
 - **Renatis litteris.**  Vallae laudes immodicae; Barthii emendationes
   et elogia in Adversariis et in commentario ad Statium (testimonia;
-  [Wernsdorf p. 501](2-lemaire/prooemium.md#p-501)).
+  [Wernsdorf p. 501](2-lemaire/001-prooemium.md#p-501)).
 - **Batavi saeculi XVIII.**  Bondam (*Variae lectiones*, 1759, praecipue
   in nominibus propriis restituendis), van Dorp et Schrader
   (*Observationes*), Higt, van der Dussen (*Prodromus*, 1769, qui partem
   Higtii inventorum furtim surripuisse suspectus est), de Rooy
   (*Spicilegia critica*, 1771).  Vollmer: « fors tulit ut Nederlandici
-  optima et plurima perficerent » ([p. VIII](6-vollmer/preface.md#p-viii)).
+  optima et plurima perficerent » ([p. VIII](6-vollmer/001-preface.md#p-viii)).
 - **Wernsdorf** (1784) priorum studia congessit suisque adauxit.
   Plessis: etsi codicibus parum bonis usus manuque festinante nonnulla
   egerit, « longe praeclarius quam qui ipsum antecederunt promeritus
-  est » ([p. XLVI](4-plessis/introduction.md#p-xlvi)).
+  est » ([p. XLVI](4-plessis/002-introduction.md#p-xlvi)).
 - **Van Kooten et Weytingh** (Lugduni Batavorum et Amstelaedami 1809;
   Baehrens Amstelodami 1806 dicit).  Van Kooten Leidensem evolvit,
   complura laudabili coniectura sanavit, locos Vergilii, Ovidii, Homeri
-  notavit; Weytingh parum addidit ([Plessis p. XLVI](4-plessis/introduction.md#p-xlvi)).
+  notavit; Weytingh parum addidit ([Plessis p. XLVI](4-plessis/002-introduction.md#p-xlvi)).
 - **L. Mueller** (Berolini 1857) Erfurtanum Leidensi adiunxit et
   « fundamentum criticum verum constituit »; Plessis tamen eum leviter
   reprehendit quod e codicibus pravis supervacaneam varietatem
-  excerpserit ([pp. XLVI–XLVII](4-plessis/introduction.md#p-xlvi)).
+  excerpserit ([pp. XLVI–XLVII](4-plessis/002-introduction.md#p-xlvi)).
   Vollmer eum versus edidisse dicit « ita ut non ad vivom resecaret ».
 - **Baehrens** (1881) primus vulgatam lectionem expulit et fidem
   codicum substituit (Vollmer); Plessis eum nimis ad coniecturam
   confugisse, Vollmer in conferendo neglegentius egisse iudicat.
 - **Plessis** (1885), Havetio adiutore.  Vollmer: « fere nihil
   praestitit », et recte de libro iudicasse R. Ehwald
-  ([p. VIII](6-vollmer/preface.md#p-viii)).
+  ([p. VIII](6-vollmer/001-preface.md#p-viii)).
 - **Vollmer** (1913), qui codicum lectiones plenius in *Sitz.-Ber. d.
   Münch. Akad.* 1913, Abh. 3 exposuit, et H. C. Remme, qui eo auctore de
   codicum fatis scripsit (1906).
@@ -647,14 +647,14 @@ de altero tulit:
 Duae editiones indicibus diversi generis clauduntur:
 
 - **Plessisii index nominum et rerum**
-  ([index.md](4-plessis/index.md)) singula nomina per casus digerit et
+  ([004-index.md](4-plessis/004-index.md)) singula nomina per casus digerit et
   ad singulos versus argumentum breviter narrat, ut Achillis ab ira in
   Agamemnonem (8) usque ad Priami preces (1043), cum lemmatis separatis
   *Aeacides*, *Pelides*, *Nereius*, *Thetideius heros*.  Epitheta quae
   ornantia dicuntur litteris crassioribus descripsit, ut appareat quanto
   magis Latinorum quam Graecorum consuetudinem poeta secutus sit
-  ([p. XXXI, adn. 2](4-plessis/introduction.md#p-xxxi)).
-- **Vollmeri index nominum** ([index.md](6-vollmer/index.md)) brevior
+  ([p. XXXI, adn. 2](4-plessis/002-introduction.md#p-xxxi)).
+- **Vollmeri index nominum** ([003-index.md](6-vollmer/003-index.md)) brevior
   et magis philologus est: verba carminis Latine affert, personas
   (patronymicis et formis Homericis additis) definit, locos emendatos
   asterisco notat, lectionem traditam (*trad.*) adicit.  Multa ex his
