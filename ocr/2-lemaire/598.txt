@@ -8,12 +8,12 @@
 | 851 | 856 | Hector , ait, magnasque meo, violente, dolori |  |
 | 852 | 857 | Persolves poenas, atque istis victor in armis, |  |
 | 853 | 858 | In quibus exsultas, fuso moriere cruore ». |  |
-| 854 | 859 | Post haec accensus furiis decurrit ad aequor. |  |
+| 854 | 859 | Post haec accensus furiis decurrit ad aequor, |  |
 
 ### Notes
 
 - **(cont.)** dendi vestes in luctu Barthius multis locis commentariorum suorum, maximeque ad hunc locum Statii probavit, Theb. IX, 353: « Exsiliit furibunda comis, ac verbere crebro Oraque, pectoraque, et viridem scidit horrida vestem ». Conferantur ejusdem adnotata ad Stat. Silv. II, 1, 171. Addere est Sil. Ital. XIII, 389: « Pulsato lacerat violenter pectore amictus ».
-- **853 (LL 849)** Ubi deponit questum H. ubi depulsi questus G. 1; ubi depositi gemitus G. 2. Praeferendum videtur gemitus, quia questus modo adfuit.
+- **853 (LL 849)** Ubi deponit questum H. ubi depulsi questus G. 1; ubi depositi gemitus G. 2. Praeferendum videtur gemitus, quia questus modo adfuit:
 - **854 (LL —)** Tristis ait. Versus hic sine dubio insititius et spurius est. Nam a cod. Helmst. et G. 1 abest, et in G. 2 post versum 858 ponitur aeque inepte, manifesto signo interpolationis. Et verbum ait versu 856 repetitum demonstrat, idem hoc loco falso insertum esse. Itaque offendi non debebat Barthius, Adv. pag. 2753, verbo cruciabere, quod hoc versu occurrit, tamquam pro dolebis posito, et barbarismum incurrente; neque necesse est, ut cum cl. Anton. de Rooy, Spic. crit. p. 99, corrigere tentemus in obtruncabere: namque totus potius versus ejiciendus est, et verbum cruciabere hoc sensu redolere mihi nescio quid plebeii et barbari sermonis videtur.
 - **856 (LL 851)** Magnasque meo, violente, dolori Persolves poenas. Sic optime Helmst. cui adludunt G. 1 et 2, magnoque ..... dolore. Quanto deterius vulgatae! magnoque meo, violento, labore Persolves poenas. Caeterum Barthius, Adv. p. 2753, putat auctorem violentum convicii et criminis loco voluisse accipi, eoque videri eo saeculo scripsisse, quo talia secius atque par erat usurpari consueverunt. Ego vero frustra hic quaeri convicium et crimen existimo; sed tamquam violentus increpatur, qui audax et temerarius est, et viribus suis male utitur. Certe non aliter Ovidius, quem et hic sequutus scriptor videtur, Met. IX, 121: « Quo te fiducia, clamat, Vana pedum, violente, rapit ». — Nec aliter de ipso Marte Tibullus, IV, 2, 3: « at tu, violente, caveto Ne tibi miranti turpiter arma cadant ». Et Ovidius, in Ibin, v. 20: « At tibi, calcasti qui me, violente, jacentem ». Ed.
 - **857 (LL 852)** Persolvas poenas L. Pro victor nescio an melius fuerit victus: sed MSS conspirant.

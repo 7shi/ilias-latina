@@ -10,7 +10,7 @@
 | 479 | 479 | Quadrupedis tergo pronus ruit : illius ense |  |
 | 480 | 480 | Dejectum longe caput a cervice cucurrit; | 480 |
 | 481 | 481 | Hic jacet exanimis fuso super arma cerebro. |  |
-| 482 | 482 | Sanguine manat humus, campi sudore madescunt, |  |
+| 482 | 482 | Sanguine manat humus, campi sudore madescunt. |  |
 | 483 | 483 | Emicat interea Veneris pulcherrima proles, |  |
 | 484 | 484 | Densaque Graiorum premit agmina, nudaque late |  |
 | 485 | 485 | Terga metit gladio, funestaque praelia miscet. | 485 |

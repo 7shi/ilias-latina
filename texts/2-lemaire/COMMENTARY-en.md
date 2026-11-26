@@ -68,7 +68,7 @@ conjectures and the arguments for them are left out.
 
 ## p. 521
 
-- **(cont.)** [phrase suitably or not,] I shall not dispute; the phrase itself can be defended. That *intrare portum* [to enter port] is good enough and customary, no one will deny, and Virgil and Ovid have used it. And *portus salutis* [harbor of safety] is from the same Ovid, who in *Rem. amoris*, v. 610, has: « Inque suae portu poene salutis erat »."
+- **(cont.)** [phrase suitably or not,] I shall not dispute; the phrase itself can be defended. That *intrare portum* [to enter port] is good enough and customary, no one will deny, and Virgil and Ovid have used it. And *portus salutis* [harbor of safety] is from the same Ovid, who in *Rem. amoris*, v. 610, has: « Inque suae portu paene salutis erat »."
 - **61** *Convicia suffert* [He endures reproaches]. Compare below vv. 104 and 537.
 - **62** *Confremuere omnes* [All murmured loudly]. The celebrated Bondam observes that this is a hemistich of Ovid, *Met.* I, 199.
 - **63** … *invitos amores* [unwilling love], which the vulgate editions have, is correct, because Chryseis was unwillingly with Agamemnon, and he is here said to release her sorrowfully (*aeger*). Propertius, III, 20, 30: « Atridae magno quum stetit alter amor ».
@@ -489,7 +489,7 @@ conjectures and the arguments for them are left out.
 ## p. 575
 
 - **(cont.)** (cont.) -ration begins, and in the following verse *pars tertia noctis* [the third part of the night] is added, *alterius noctis* [of another night]—which the vulgate editions seem to connect with the preceding *lenique sopore*—cannot have a place here; rather, the author intended to signify the second part of that night in which the events mentioned above had occurred, and to which he soon subjoins the third. …
-- **699 (LL 697)** … and this is confirmed by Homer's lines from which these were translated, *Iliad* X, 252: Ἄστρα δὲ δὴ προβέβηκε· παρῴχηκεν δὲ πλέων νὺξ Τῶν δύο μοιράων, τριτάτη δ᾽ ἔτι μοῖρα λέλειπται.
+- **699 (LL 697)** … and this is confirmed by Homer's lines from which these were translated, *Iliad* X, 252: Ἄστρα δὲ δὴ προβέβηκε· παρῴχηκέν τε πλέων νὺξ Τῶν δύο μοιράων, τριτάτη δ᾽ ἔτι μοῖρα λέλειπται.
 - **702 (LL 700)** … Virg. *Aen.* IX, 373: « sublustri noctis in umbra ».
 - **708 (LL 706)** … — *Sensus*, as Barth notes, p. 2808, are counsels, judgment. So frequently in Claudian, as *de III Cons. Honor.* 187: « non corrumpentia sensus Dona valent ». The same author, *de IV Cons. Hon.* 300: « nec sic inflectere sensus Humanos edicta valent, ut vita regentis ». The same author, *de Laud. Stilich.* III, 10: « magnanimum pectus, quo frena reguntur Imperii, cujus libratur sensibus orbis ».
 
@@ -608,7 +608,7 @@ conjectures and the arguments for them are left out.
 
 ## p. 593
 
-- **(cont.)** (cont.) [He seems to have alluded to] the hemistich of Virgil, *Aen.* III, 64: « Caeruleis maestae vittis ». — And of the Fates, Catullus, in *Epithal. Pel.* p. 186 Voss.: « At roseae niveo residebant vertice vittae ». Ed.
+- **(cont.)** (cont.) [He seems to have alluded to] the hemistich of Virgil, *Aen.* III, 64: « Caeruleis moestae vittis ». — And of the Fates, Catullus, in *Epithal. Pel.* p. 186 Voss.: « At roseae niveo residebant vertice vittae ». Ed.
 - **901 (LL 896)** … Thus in Maro, *Aen.* V, 809, Neptune says: « Pelidae forti Congressum Aeneam, nec Dis, nec viribus aequis ».
 - **902 (LL 897)** … But Barth observes on this passage, *Adv.* p. 2809, that the author shortened the syllable in *compar*, according to the custom of later Latinity, just as Prudentius does in *Romanus*: « Meatus unus impar ad laudes Dei ». And Avianus similarly shortened it in two passages, *Fab.* XI, 5: « Dispar erat fragili et solidae concordia motus »; and *Fab.* XVIII, 10: « Tantorum solus viribus impar erat ».
 - **904 (LL 899)** *Rector aquarum* [the ruler of the waters], Neptune, by whom Aeneas, having engaged with Achilles, was saved and snatched from the combat, as Homer relates, *Il.* XX, 325 ff., and Neptune himself boasts in Virgil, *Aen.* V, 804 ff.
@@ -617,7 +617,7 @@ conjectures and the arguments for them are left out.
 ## p. 594
 
 - **906 (LL 901)** … *Submitteret astris* can be explained from this as 'send into the stars' or 'introduce to the stars through fame and glory'; yet I would prefer to interpret it as meaning that he brought the Augustan race into life and beneath the heavens, just as Virgil speaks of the Augustan line in *Aeneid* VI, 790: « Hic Caesar et omnis Iuli Progenies, magnum caeli ventura sub axem ». … Furthermore, Barth *loc. cit.* deduces, not without reason, from this verse that this poem was written by a Roman, and while Rome was still flourishing under the ruling Augusti. — Wernsdorf reported this opinion of Barth in the *Prooemium* on the *Epitome Iliados*, at the beginning. Ed.
-- **907 (LL 902)** … Moreover, the Julian clan was called *clara* preeminently (κατ᾽ ἐξοχὴν), because it was considered to have been especially proclaimed by the appearance of the Julian star, or the Dionean star, as Horace and Virgil call it. — Our author calls Aeneas the origin of the Julian race after the manner of Virgil, who says in *Aeneid* XII, v. 166: « Hinc pater Aeneas Romanae stirpis origo »; and *Aen.* I, 286: « Nascetur pulchra Trojanus origine Caesar Julius, a magno demissum nomen Iulo ».
+- **907 (LL 902)** … Moreover, the Julian clan was called *clara* preeminently (κατ᾽ ἐξοχὴν), because it was considered to have been especially proclaimed by the appearance of the Julian star, or the Dionean star, as Horace and Virgil call it. — Our author calls Aeneas the origin of the Julian race after the manner of Virgil, who says in *Aeneid* XII, v. 166: « Hinc pater Aeneas Romanae stirpis origo »; and *Aen.* I, 286: « Nascetur pulchra Trojanus origine Caesar Julius; a magno demissum nomen Iulo ».
 - **909 (LL 904)** … and *modus* is repeatedly used for any magnitude or measure, as by Horace, *Sat.* II, 2, 36: « Scilicet illis Majorem natura modum dedit »; and II, 6, 1: « modus agri non ita magnus ».
 
 ## p. 595

@@ -143,7 +143,7 @@ PDF page 530.
 | 50 | 50 | Tunc Danaum proceres in coetum clarus Achilles | 50 |
 | 51 | 51 | Convocat, et caussas hortatur pestis iniquae |  |
 | 52 | 52 | Edere Thestoridem. Tunc Calchas numina Divum |  |
-| 53 | 53 | Consulit,et caussas pariter finemque malorum |  |
+| 53 | 53 | Consulit, et caussas pariter finemque malorum |  |
 | 54 | 54 | Invenit, effarique verens , ope tutus Achillis |  |
 | 55 | 55 | Haec ait : « Infesti placemus numina Phoebi , | 55 |
 | 56 | 56 | Reddamusque pio castam Chryseida patri, |  |
@@ -179,7 +179,7 @@ PDF page 531.
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）語句を適切に用いたか否かについては論争しないが、この語句自体は擁護することができる。*intrare portum*（港に入る）が十分に優れており一般的であることは誰も否定しないであろうし、ウェルギリウスもオウィディウスもこれを用いている。また *portus salutis*（救いの港）も同じオウィディウスに由来し、彼は Rem. amoris, v. 610 でこう述べている: « Inque suae portu poene salutis erat »」。
+- **(cont.)** （前頁からの続き）語句を適切に用いたか否かについては論争しないが、この語句自体は擁護することができる。*intrare portum*（港に入る）が十分に優れており一般的であることは誰も否定しないであろうし、ウェルギリウスもオウィディウスもこれを用いている。また *portus salutis*（救いの港）も同じオウィディウスに由来し、彼は Rem. amoris, v. 610 でこう述べている: « Inque suae portu paene salutis erat »」。
 - **59** *Primum compellat*（彼がまず呼びかける）。G. 2 は *primo compellit* と持つ。
 - **60** *Magnumque incusat*（そして大いなる…を非難する）：流布本はこのようである。G. 1 はより良く *te magnum incusat Achillem*（大いなるアキレウスよ、そなたを非難する）と持つ。
 - **61** *Convicia suffert*（罵詈雑言に耐える）。下の 104 行および 537 行と比較せよ。
@@ -258,7 +258,7 @@ PDF page 534.
 | 95 | 94 | Tu solare tui moerentia pectora nati». |  |
 | 96 | 95 | Dixit ; at illa leves caeli delapsa per auras | 95 |
 | 97 | 96 | Litus adit patrium gratasque sororibus undas. |  |
-| 98 | 97 | Offensa est Juno, aTantumque, ait, optime conjux, |  |
+| 98 | 97 | Offensa est Juno, «Tantumque, ait, optime conjux, |  |
 | 99 | 98 | Doride nata valet, tantum debetur Achilli, |  |
 | 100 | 99 | Ut mihi, quae conjux dicor tua , quaeque sororis |  |
 | 101 | 100 | Dulce fero nomen, dilectos fundere Achivos, | 100 |
@@ -344,10 +344,10 @@ PDF page 537.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 128 | 127 | Et petere Iliacos instructo milite campos ». |  |
-| 129 | 128 | Dixit et has repetit, per quas modo venerat, auras. |  |
+| 129 | 128 | Dixit, et has repetit, per quas modo venerat, auras. |  |
 | 130 | 129 | Interea lucem terris dedit ignea lampas ; |  |
 | 131 | 130 | Convocat attonitus jussis Pelopeius heros | 130 |
-| 132 | 131 | In coetum proceres, remque omnibus ordine pandit |  |
+| 132 | 131 | In coetum proceres, remque omnibus ordine pandit. |  |
 | 133 | 132 | Cuncti promittunt socias in praelia vires , |  |
 | 134 | 133 | Hortanturque ducem : quorum rex fortia dictis |  |
 | 135 | 134 | Pectora collaudat , grates agit omnibus aequas. |  |
@@ -421,7 +421,7 @@ PDF page 539.
 | 164 | 163 | Dicamus, quot quisque rates ad Pergama duxit, |  |
 | 165 | 164 | Et coeptum peragamus opus, sitque auctor Apollo, |  |
 | 166 | 165 | Adspiretque libens operi per singula nostro. | 165 |
-| 167 | 166 | Peneleus princeps, et bello Leitus acer. |  |
+| 167 | 166 | Peneleus princeps, et bello Leitus acer, |  |
 
 ### 注釈
 
@@ -452,7 +452,7 @@ PDF page 540.
 | 176 | 175 | Quos juxta fidus solerti pectore Nestor, | 175 |
 | 177 | 176 | Consilioque potens, gemina cum prole suorum |  |
 | 178 | 177 | It ter tricenis munitus in arma carinis. |  |
-| 179 | 178 | At Schedius virtute potens et Epistrophus ingens |  |
+| 179 | 178 | At Schedius virtute potens et Epistrophus ingens, |  |
 | 180 | 179 | Gloria Myrmidonum, saevi duo robora belli, |  |
 | 181 | 180 | Longa quater denis pulsarunt aequora proris. | 180 |
 | 182 | 181 | At bis vicenas Polypoetes atque Leonteus |  |
@@ -475,7 +475,7 @@ PDF page 541.
 
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 183 | 182 | Instruxere rates omatas milite forti. |  |
+| 183 | 182 | Instruxere rates ornatas milite forti. |  |
 | 184 | 183 | Euryalus, Sthenelusque ferox, et fortis in armis |  |
 | 185 | 184 | Tydides, valido pulsarunt remige pontum, |  |
 | 186 | 185 | Bisque quadragenas onerarunt milite puppes: | 185 |
@@ -549,7 +549,7 @@ PDF page 544.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 205 | 204 | Quam sequitur totidem ratibus Telamonius Ajax , |  |
-| 206 | 205 | Egregia virtute polens : simul ordine Guneus | 205 |
+| 206 | 205 | Egregia virtute potens : simul ordine Guneus | 205 |
 | 207 | 206 | Ire bis undenis tentabat in arma carinis. |  |
 | 208 | 207 | Idomeneus et Meriones, Cretaeus uterque |  |
 | 209 | 208 | Bis quadragenis muniti navibus ibant; |  |
@@ -613,14 +613,14 @@ PDF page 546.
 
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 232 | 231 | Crura tegunt ocrea, quales decet Hectoris esse. |  |
+| 232 | 231 | Crura tegunt ocreae, quales decet Hectoris esse. |  |
 | 233 | 232 | Hunc sequitur forma melior, non fortis in armis, |  |
 | 234 | 233 | Belli caussa Paris, patriae funesta ruina, |  |
 | 235 | 234 | Deiphobusque , Helenusque simul, fortisque Polites, |  |
 | 236 | 235 | Et sacer Aeneas, Veneris certissima proles, | 235 |
 | 237 | 236 | Archilochusque, Acamasque ferox, Antenore nati: |  |
 | 238 | 237 | Nec non et proles generosa Lycaonis ibat |  |
-| 239 | 238 | Pandarus , et magn» virtutis Glaucus in armis , |  |
+| 239 | 238 | Pandarus , et magnae virtutis Glaucus in armis , |  |
 | 240 | 239 | Amphionque, Adrastus, et Asius, atque Pylaeus. |  |
 | 241 | 240 | Ibat et Amphimachus, Nastesque, insignis uterque, | 240 |
 | 242 | 241 | Magnanimique duces Hodius et Epistrophus ingens, |  |
@@ -669,7 +669,7 @@ PDF page 548.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 251 | 250 | Vicissetque dolos Danaum , nisi fata vetassent. | 250 |
-| 252 | 251 | III. Jamque duae stabant acies fulgentibus armis |  |
+| 252 | 251 | III. Jamque duae stabant acies fulgentibus armis, |  |
 | 253 | 252 | Quum Paris, exitium Trojae funestaque flamma, |  |
 | 254 | 253 | Armatum adverso Menelaum ex agmine vidit, |  |
 | 255 | 254 | Seque velut viso perterritus angue recepit |  |
@@ -843,14 +843,14 @@ PDF page 554.
 |---|---|---|---|
 | 317 | 317 | Ipsa dehinc Helenam muris arcessit ab altis, |  |
 | 318 | 318 | Dardanioque suos Paridi deducit amores. |  |
-| 319 | 319 | Quam tali postquam conspexit voce loquuta est |  |
+| 319 | 319 | Quam tali postquam conspexit voce loquuta est : |  |
 | 320 | 320 | « Venisti, mea flamma, Paris superatus ab armis | 320 |
 | 321 | 321 | Conjugis antiqui : vidi, puduitque videre, |  |
 | 322 | 322 | Arreptum quum te traheret violentus Atrides, |  |
 | 323 | 323 | Iliacoque tuos foedaret pulvere crines : |  |
 | 324 | 324 | Nostraque ( me miseram ! ) timui ne Doricus ensis |  |
 | 325 | 325 | Oscula discuteret : totus mihi mente relicta | 325 |
-| 326 | 326 | Fugerat ore coior, sanguisque reliquerat artus. |  |
+| 326 | 326 | Fugerat ore color, sanguisque reliquerat artus. |  |
 | 327 | 327 | Quis te cum saevo contendere jussit Atrida? |  |
 | 328 | 328 | An nondum vaga fama tuas pervenit ad aures |  |
 | 329 | 329 | De virtute viri? moneo, ne rursus iniquae |  |
@@ -917,8 +917,8 @@ PDF page 556.
 | 352 | 352 | Atque iterum in caedes horrendaque praelia mittit. |  |
 | 353 | 353 | Armavit fortes Agamemnonis ira Pelasgos, |  |
 | 354 | 354 | Et dolor in pugnam cunctos communis agebat. |  |
-| 355 | 355 | Bellum ingens oritur, multumque Utrimque cruoris | 355 |
-| 356 | 356 | Funditur, et totis stemuntur corpora campis, |  |
+| 355 | 355 | Bellum ingens oritur, multumque utrimque cruoris | 355 |
+| 356 | 356 | Funditur, et totis sternuntur corpora campis, |  |
 | 357 | 357 | Inque vicem Troumque cadunt Danaumque catervae : |  |
 | 358 | 358 | Nec requies datur ulla viris, sonat undique Mavors, |  |
 
@@ -1025,7 +1025,7 @@ PDF page 560.
 | 392 | 392 | Irruit, et versas prosternit caede phalanges, |  |
 | 393 | 393 | Huc illuc ensemque ferox hastamque coruscat. |  |
 | 394 | 394 | Bellica Pallas adest, flagrantiaque ignibus arma |  |
-| 395 | 395 | Adjuvat, atque animos juveni viresque ministrat | 395 |
+| 395 | 395 | Adjuvat, atque animos juveni viresque ministrat. | 395 |
 | 396 | 396 | Ille, boum veluti viso grege saeva leaena, |  |
 
 ### 注釈
@@ -1053,7 +1053,7 @@ PDF page 561.
 | 400 | 400 | Virginis armigerae monitis et numine tutus. | 400 |
 | 401 | 401 | Conversi dant terga Phryges ; fugientibus ille |  |
 | 402 | 402 | Instat, et exstructos morientum calcat acervos. |  |
-| 403 | 403 | Dumque furit stemitque viros, videt ecce Daretis |  |
+| 403 | 403 | Dumque furit sternitque viros, videt ecce Daretis |  |
 | 404 | 404 | Adverso stantes furibundus in agmine natos, |  |
 | 405 | 405 | Phegeum Idaeumque simul, quem cuspide praeceps | 405 |
 | 406 | 406 | Occupat ille gravi, sed vulnera depulit umbo, |  |
@@ -1072,7 +1072,7 @@ PDF page 561.
 - **406** *Occupat ille*（彼が機先を制する）：H. 写本の権威によりこのように記した。流布本は A. とともに *Occupat ante* とする。
 - **407** *Vibratumque solo*（地面に突き刺さり震える）。ヘルムシュテット写本（H.）は *Vitatumque*（そして躱された）と読んでおり、そちらを優先すべきではないかとも思われる。――*Stetit*（立った、刺さった）はラオコオンの槍についてのウェルギリウス Aen. II, 52 から採られている: « stetit illa tremens »。パリ編者。
 - **408** *Ingentem torquet* 等（巨大な［槍を］投げつける）は、『アエネーイス』の引用箇所におけるウェルギリウス自身の言葉である。
-- **409** A. および T. は *Transfoditque*（そして突き通した）。H. は *Transadiitque* であり、そこからわれわれは *Transadigit*（そして突き通す）を置いた。Virg. Aen. IX, 544: « pectora duro Transfossi ligno »。
+- **409** A. および T. は *Transfoditque*（そして突き通した）。H. は *Transadiitque* であり、そこからわれわれは *Transadigit*（そして突き通す）を置いた。Virg. Aen. IX, 544: « pectora duro {{Transfossi}} ligno »。
 
 ## p. 552
 
@@ -1092,7 +1092,7 @@ PDF page 562.
 | 419 | 419 | Auxilium nec ferre suo valet anxia nato, |  |
 | 420 | 420 | Quodque potest , levibus plangit sua pectora pennis ; | 420 |
 | 421 | 421 | Sic hostem Idaeus germani caede superbum |  |
-| 422 | 422 | Spectat atrox, miseroque nequit succurrere fratri. |  |
+| 422 | 422 | Spectat atrox, miseroque nequit succurrere fratri, |  |
 
 ### 注釈
 
@@ -1115,7 +1115,7 @@ PDF page 563.
 | 423 | 423 | Et nisi cessisset, dextra cecidisset eadem. |  |
 | 424 | 424 | Nec minus in Teucros armis furit acer Atrides , |  |
 | 425 | 425 | Insequiturque acies, et ferro vulnera miscet. | 425 |
-| 426 | 426 | Obvius huic Fatis occurrit ductus iniquis |  |
+| 426 | 426 | Obvius huic fatis occurrit ductus iniquis |  |
 | 427 | 427 | Infelix Hodius, quem vasto cuspidis ictu |  |
 | 428 | 428 | Sternit, et ingenti scapulas transverberat hasta. |  |
 | 429 | 429 | Hinc petit Idomeneus adversa parte ruentem |  |
@@ -1205,13 +1205,13 @@ PDF page 566.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 458 | 458 | Postquam utrique diu steterant, nec vulnera magnus |  |
-| 459 | 459 | Qua daret infesto Tydides ense Videbat, |  |
+| 459 | 459 | Qua daret infesto Tydides ense videbat, |  |
 | 460 | 460 | Saxum ingens, medio quod forte jacebat in agro, | 460 |
 | 461 | 461 | Bisseni quod vix juvenes tellure levarent, |  |
 | 462 | 462 | Sustulit, et magno conamine misit in hostem. |  |
 | 463 | 463 | Ille ruit prostratus humi cum fortibus armis, |  |
 | 464 | 464 | Quem Venus aethereas genitrix delapsa per auras |  |
-| 465 | 465 | Accipit, et nigra corpus caligine condit | 465 |
+| 465 | 465 | Accipit, et nigra corpus caligine condit. | 465 |
 | 466 | 466 | Non tulit OEnides animo, nebulasque per ipsas |  |
 | 467 | 467 | Fertur, et in Venerem flagrantibus irruit armis, |  |
 | 468 | 468 | Et neque, quem demens ferro petat, inspicit ante, |  |
@@ -1249,7 +1249,7 @@ PDF page 567.
 | 479 | 479 | Quadrupedis tergo pronus ruit : illius ense |  |
 | 480 | 480 | Dejectum longe caput a cervice cucurrit; | 480 |
 | 481 | 481 | Hic jacet exanimis fuso super arma cerebro. |  |
-| 482 | 482 | Sanguine manat humus, campi sudore madescunt, |  |
+| 482 | 482 | Sanguine manat humus, campi sudore madescunt. |  |
 | 483 | 483 | Emicat interea Veneris pulcherrima proles, |  |
 | 484 | 484 | Densaque Graiorum premit agmina, nudaque late |  |
 | 485 | 485 | Terga metit gladio, funestaque praelia miscet. | 485 |
@@ -1299,7 +1299,7 @@ PDF page 569.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 496 | 496 | Rex Danaum, sublimis equo volat agmina circum, |  |
-| 497 | 497 | Hortaturque duces , animosque in praelia armat. |  |
+| 497 | 497 | Hortaturque duces , animosque in praelia firmat. |  |
 | 498 | 498 | Mox ipse in medios audax se proripit hostes , |  |
 | 499 | 499 | Oppositasque acies stricto diverberat ense. |  |
 | 500 | 500 | Ut Libycus quum forte leo procul agmina vidit | 500 |
@@ -1368,7 +1368,7 @@ PDF page 571.
 | 527 | 527 | Sarpedon, fraudisque subit commentor Ulysses, |  |
 | 528 | 528 | Et septem juvenum pulcherrima corpora fundit. |  |
 | 529 | 529 | Hinc pugnat patriae culmen, Mavortius Hector, |  |
-| 530 | 530 | Illic Tydides : stemuntur utrimque virorum | 530 |
+| 530 | 530 | Illinc Tydides : sternuntur utrimque virorum | 530 |
 | 531 | 531 | Corpora per campos, et sanguine prata rigantur. |  |
 | 532 | 532 | Pugnat bellipotens casta cum Pallade Mavors , |  |
 | 533 | 533 | Ingentemque movet clypeum, quem sancta virago |  |
@@ -1423,7 +1423,7 @@ PDF page 573.
 | 548 | 548 | Protinus armatas innuptae Palladis arces |  |
 | 549 | 549 | Iliades subeunt, festisque altaria sertis |  |
 | 550 | 550 | Exornant, caeduntque sacras de more bidentes. | 550 |
-| 551 | 551 | Duroque preces Hecubae supplex ad templa Minervae |  |
+| 551 | 551 | Dumque preces Hecube supplex ad templa Minervae |  |
 | 552 | 552 | Pro charis genitrix natis et conjuge fundit, |  |
 | 553 | 553 | Interea Glaucus stricto contendere ferro |  |
 | 554 | 554 | Cum Diomede parat, nomenque genusque roganti, |  |
@@ -1455,7 +1455,7 @@ PDF page 574.
 | 561 | 561 | Pone truces animos, infestaque tela coerce». |  |
 | 562 | 562 | Post haec inter se posito certamine pugnae |  |
 | 563 | 563 | Commutant clypeos, inimicaque praelia linquunt. |  |
-| 564 | 564 | Colloquium petit interea fidissima conjux. |  |
+| 564 | 564 | Colloquium petit interea fidissima conjux |  |
 | 565 | 565 | Hectoris Andromache, parvumque ad pectora natum | 565 |
 | 566 | 566 | Astyanacta tenet, cujus dum maximus heros |  |
 | 567 | 567 | Oscula parva petit, subito perterritus infans |  |
@@ -1463,7 +1463,7 @@ PDF page 574.
 | 569 | 569 | Terribilemque fugit galeam , cristamque micantem. |  |
 | 570 | 570 | Utque caput juvenis posito detexerat aere , | 570 |
 | 571 | 571 | Protinus infantem geminis amplectitur ulnis, |  |
-| 572 | 572 | Attollensque manus : «Precor, o pater optime, dixit. |  |
+| 572 | 572 | Attollensque manus : «Precor, o pater optime, dixit, |  |
 
 ### 注釈
 
@@ -1600,7 +1600,7 @@ PDF page 579.
 | 620 | 622 | Deponunt animos : tum bello maximus Hector : |  |
 | 621 | 623 | «Quae te terra virum, qui te genuere parentes? |  |
 | 622 | 624 | Viribus es proles generosa atque inclyta?» dixit. |  |
-| 623 | 625 | Contra haec dicta referre paratTelamoniusAjax: | 625 |
+| 623 | 625 | Contra haec dicta referre parat Telamonius Ajax: | 625 |
 | 624 | 626 | «Hesiona de matre vides Telamone creatum, |  |
 | 625 | 627 | Nobilis illa domus fama, et generosa propago». |  |
 | 626 | 628 | Hector ut Hesionae nomen casusque recordat, |  |
@@ -1663,12 +1663,12 @@ PDF page 581.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 645 | 647 | Trojae, contemptum duro se reddit ab hoste. |  |
-| 646 | 648 | Interea Danai conflisi caede suorum |  |
+| 646 | 648 | Interea Danai confusi caede suorum |  |
 | 647 | 649 | Ingentes struxere pyras, collectaque passim |  |
 | 648 | 650 | Fortia tradiderunt sociorum corpora flammis. | 650 |
-| 649 | 651 | Tunc renovant fossas, et vallum robore cingunt. |  |
+| 649 | 651 | Tum renovant fossas, et vallum robore cingunt. |  |
 | 650 | 652 | VIII. Ut nitidum Titan radiis patefecerat orbem , |  |
-| 651 | 653 | Convocat in coetum Superos Jovis, et movet omnes, |  |
+| 651 | 653 | Convocat in coetum Superos Jovis, et monet omnes, |  |
 | 652 | 654 | Ne contra sua dicta velint contendere Divi. |  |
 | 653 | 655 | Ipse per aethereas caeli delabitur auras, | 655 |
 | 654 | 656 | Umbrosisque simul consedit montibus Idae : |  |
@@ -1691,7 +1691,7 @@ PDF page 582.
 
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 655 | 657 | Inde acies videt Iliacas, dextraqiie potenti |  |
+| 655 | 657 | Inde acies videt Iliacas, dextraque potenti |  |
 | 656 | 658 | Sustinet auratas aequato pondere lances, |  |
 | 657 | 659 | Fataque dura Phrygum , casusque expendit Achivum , |  |
 | 658 | 660 | Et Graium clades gravibus praeponderat armis. | 660 |
@@ -1704,7 +1704,7 @@ PDF page 582.
 | 665 | 667 | Princeps Tydides ardentibus emicat armis, |  |
 | 666 | 668 | Per mediosque hostes immani turbine fertur. |  |
 | 667 | 669 | Hic illi occurrit fatis Agelaus iniquis |  |
-| 668 | 670 | Telum immane manu quatiens, quem maximus heros, | 670 |
+| 668 | 670 | Telum immane manu quatiens, quem maximus heros | 670 |
 | 669 | 671 | Occupat , et duro medium transverberat ense. |  |
 | 670 | 672 | Hinc Phrygas Ajacis vastis protectus in armis |  |
 
@@ -1771,10 +1771,10 @@ PDF page 584.
 | 690 | 692 | Ut ferat auxilium miseris. Thetideius heros |  |
 | 691 | 693 | Nec Danaum capit aure preces, nec munera regis |  |
 | 692 | 694 | Ulla referre cupit : neque enim illum redditus ignis |  |
-| 693 | 695 | Aut infacta suo Briseis corpore movit. | 695 |
+| 693 | 695 | Aut intacta suo Briseis corpore movit. | 695 |
 | 694 | 696 | Irrita legati referunt responsa Pelasgis : |  |
 | 695 | 697 | Hinc dapibus curant animos lenique sopore. |  |
-| 696 | 698 | X. Altera transierat tarde labentibus astris. |  |
+| 696 | 698 | X. Altera transierat tarde labentibus astris, |  |
 
 ### 注釈
 
@@ -1801,13 +1801,13 @@ PDF page 585.
 | 703 | 705 | Dumque iter horrendum loca per secreta vagantes | 705 |
 | 704 | 706 | Carpebant, venit ecce Dolon, quem Troica pubes |  |
 | 705 | 707 | Miserat, ut Danaum solerti pectore vires |  |
-| 706 | 708 | Perspicerel, sensusque ducum plebisque referret. |  |
+| 706 | 708 | Perspiceret, sensusque ducum plebisque referret. |  |
 | 707 | 709 | Quem procul ut vidit socius Diomedis Ulysses, |  |
 
 ### 注釈
 
 - **(cont.)** （前頁からの続き）―が始まり、後続の行で *pars tertia noctis*（夜の第三の部分）が付け加えられているからには、流布本が直前の *lenique sopore* と結びつけているように見える *alterius noctis*（別の夜の）は、ここに位置を占めることができない。むしろ作者は、上に述べられた事柄が起きたその夜の、まもなく第三の部分を付け加えることになる第二の部分（もうひとつの部分）を意味しようとしたのである。したがって、私は次のように読むべきであると考える：*Altera transibat*、すなわち *pars noctis*（夜の別の部分が過ぎ去りつつあった）、あるいはこれを好むならば *Altera transierat*（過ぎ去っていた）。この読異は、写本群の筆跡の痕跡である *Alterius tenebrae* から難なく引き出すことができる。
-- **699 (LL 697)** 刊本は確かに *pars altera noctis* と読んでいるが、これは明白な改竄である。私の手稿（写本）はすべて *pars tertia noctis* としており、これが翻訳元のホメロスの詩行（*Iliad* X, 252: Ἄστρα δὲ δὴ προβέβηκε· παρῴχηκεν δὲ πλέων νὺξ Τῶν δύο μοιράων, τριτάτη δ᾽ ἔτι μοῖρα λέλειπται）によっても裏づけられている。
+- **699 (LL 697)** 刊本は確かに *pars altera noctis* と読んでいるが、これは明白な改竄である。私の手稿（写本）はすべて *pars tertia noctis* としており、これが翻訳元のホメロスの詩行（*Iliad* X, 252: Ἄστρα δὲ δὴ προβέβηκε· παρῴχηκέν τε πλέων νὺξ Τῶν δύο μοιράων, τριτάτη δ᾽ ἔτι μοῖρα λέλειπται）によっても裏づけられている。
 - **700 (LL 698)** 刊本は *Tunc Danaum* を有し、G. 2 は *Tum Danaum* とするが、私はヘルムシュテット写本（H.）および G. 1 に基づき *Quum Danaum* を復元すべきであると判断した。なぜなら、これは先行する時の表示に関係づけられるべきであり、私が述べたようにそれが翻案された元のホメーロスの詩行は、ここで話題となっているまさにその遠征にディオメーデースとともに出発しようとするオデュッセウスによって語られているからである。*Aetolius* の代わりに、A. は *Idomeneius heros* を有する。
 - **702 (LL 700)** G. 1、2、A. および L. は *Secum tacite* とするが、*tacito* は後続の *studio* に係っている。Virg. Aen. IX, 373: « sublustri noctis in umbra »。
 - **704 (LL 702)** G. 2 は *Quid vel agunt, quantasve parent* とするが、誤りである。
@@ -1821,14 +1821,14 @@ PDF page 586.
 
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 708 | 710 | Abdiderunt occultantcs sua corpora furtim | 710 |
-| 709 | 711 | Post densos frutices, durn spe percussus inani |  |
+| 708 | 710 | Abdiderunt occultantes sua corpora furtim | 710 |
+| 709 | 711 | Post densos frutices, dum spe percussus inani |  |
 | 710 | 712 | Tros Eumedides cursu praecederet illos, |  |
-| 711 | 713 | Ne facile, oppressus, gressum in sua castra referret |  |
-| 712 | 714 | Post ubi transierat fidens animoque mauuque, |  |
-| 713 | 715 | Prosiluere viri, juveuemque evadere cursu | 715 |
-| 714 | 716 | Conantem capiunt, ferroque manuque minantur |  |
-| 715 | 717 | Ille timore pavens, ccYitam concedite, dixit, |  |
+| 711 | 713 | Ne facile, oppressus, gressum in sua castra referret. |  |
+| 712 | 714 | Post ubi transierat fidens animoque manuque, |  |
+| 713 | 715 | Prosiluere viri, juvenemque evadere cursu | 715 |
+| 714 | 716 | Conantem capiunt, ferroque manuque minantur. |  |
+| 715 | 717 | Ille timore pavens, «Vitam concedite, dixit, |  |
 | 716 | 718 | Hoc unum satis est : quod si perstatis in ira, |  |
 | 717 | 719 | Quanta ex morte mea capietis praemia laudis? |  |
 | 718 | 720 | At si, cur veniam tacitis, exquiritis, umbris, | 720 |
@@ -1858,11 +1858,11 @@ PDF page 587.
 | 723 | 725 | Per mare, per Ditis fluctus obtestor opaci, | 725 |
 | 724 | 726 | Ne rapere hanc animam crudeli caede velitis. |  |
 | 725 | 727 | Haec pro concessa referetis dona salute, |  |
-| 726 | 728 | G)nsilium Priami regis, remque ordine gentis |  |
+| 726 | 728 | Consilium Priami regis, remque ordine gentis |  |
 | 727 | 729 | Expediam Phrygiae ». Postquam quid Troja pararet |  |
-| 728 | 730 | G)gnovere viri, fauces mucrone reclusas | 730 |
+| 728 | 730 | Cognovere viri, fauces mucrone reclusas | 730 |
 | 729 | 731 | Detrudunt juvenis. Post haec tentoria Rhesi |  |
-| 730 | 732 | Intravit , atque ipsum somno vinoque sepultum |  |
+| 730 | 732 | Intrant , atque ipsum somno vinoque sepultum |  |
 
 ### 注釈
 
@@ -1881,13 +1881,13 @@ PDF page 588.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 731 | 733 | Obtruncant, spoliantque viros, fusosque per herbam |  |
-| 732 | 734 | Exaniinant socios : tam tristi caede peracta |  |
+| 732 | 734 | Exanimant socios : tam tristi caede peracta |  |
 | 733 | 735 | Praeda humeros onerant, multo candore nitentes | 735 |
 | — | 736 | [Rhesi ventigenas secum adduxere jugales] |  |
-| 734 | 737 | Thracis equos rapiunt, quos nec prsecederet Eurus, |  |
+| 734 | 737 | Thracis equos rapiunt, quos nec praecederet Eurus, |  |
 | 735 | 738 | Nec posset volucri cursu superare sagitta. |  |
 | 736 | 739 | Inde iterum Argolicas primae sub tempore lucis |  |
-| 737 | 740 | Ad classes redeunt, quos Nestoris accipit setas, | 740 |
+| 737 | 740 | Ad classes redeunt, quos Nestoris accipit aetas, | 740 |
 
 ### 注釈
 
@@ -1914,10 +1914,10 @@ PDF page 589.
 | 742 | 745 | Instaurantque animos recreato milite pugnae | 745 |
 | 743 | 746 | Dardanidum Danaumque duces : volat undique nubes |  |
 | 744 | 747 | Telorum , et ferro ferrum sonat : undique mixtis |  |
-| 745 | 748 | Inter se strident mucronibus, instat utriroque |  |
+| 745 | 748 | Inter se strident mucronibus, instat utrimque |  |
 | 746 | 749 | Densa acies, mixtusque fluit cum sanguine sudor. |  |
 | 747 | 750 | Tandem ferventi Danaum rex concitus ira | 750 |
-| 748 | 751 | Antiphonem iagenti prostratum vulnere fundit, |  |
+| 748 | 751 | Antiphonem ingenti prostratum vulnere fundit, |  |
 | 749 | 752 | Pisandrumque simul , fratremque ad bella ruentem |  |
 | 750 | 753 | Hippolochum , post hos gladio petit Iphidamanta : |  |
 | 751 | 754 | Hinc frater regis dextram ferit , ille dolore |  |
@@ -1940,14 +1940,14 @@ PDF page 590.
 
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 752 | 755 | Acrior acoepto fugientem Antenore natum | 755 |
+| 752 | 755 | Acrior accepto fugientem Antenore natum | 755 |
 | 753 | 756 | Persequitur, traxitque ferox cum vulnere poenas. |  |
 | 754 | 757 | Hector tunc pugnae subit acri concitus ira |  |
 | 755 | 758 | Priamides, mox perculsos agit undique Graios, |  |
 | 756 | 759 | Nec Paris hostiles cessat prosternere turmas, |  |
 | 757 | 760 | Eurypylique femur contento vulnerat arcu. | 760 |
 | 758 | 761 | XII. Incumbunt Troes, fugiunt in castra Pelasgi |  |
-| 759 | 762 | Yiribus exhaustis, et vastis undique firmant |  |
+| 759 | 762 | Viribus exhaustis, et vastis undique firmant |  |
 | 760 | 763 | Obicibus muros ; tum saxo Martius Hector |  |
 | 761 | 764 | Perfringit portas, ferrataque robora laxat. |  |
 | 762 | 765 | Irrumpunt aditus Phryges, atque in limine primo | 765 |
@@ -1982,7 +1982,7 @@ PDF page 591.
 | 770 | 773 | Et scandunt puppes; urget Trojana juventus , |  |
 | 771 | 774 | Telaque crebra jacit: resonat clamoribus aether. |  |
 | 772 | 775 | XIII. Neptunus vires Danais animumque ministrat : | 775 |
-| 773 | 776 | Pugna ingens oritur; furit istinc hostis et illinc, |  |
+| 773 | 776 | Pugna ingens oritur; furit istinc hostis et illinc. |  |
 | 774 | 777 | Idomenei dextra cadit Asius; Hector atrocem |  |
 
 ### 注釈
@@ -2005,8 +2005,8 @@ PDF page 592.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 775 | 778 | Amphimachum obtruncat; nec non occumbit in armis |  |
-| 776 | 779 | Anchisae gener Alcathous, quem foederat ense |  |
-| 777 | 780 | Magnanimus ductor Cretum; tunc fervidas hasta | 780 |
+| 776 | 779 | Anchisae gener Alcathous, quem fuderat ense |  |
+| 777 | 780 | Magnanimus ductor Cretum; tunc fervidus hasta | 780 |
 | 778 | 781 | Deiphobus ferit Ascalaphum , mergitque sub umbras. |  |
 | 779 | 782 | XIV. Hector ubique ferox violento pectore saevit, |  |
 | 780 | 783 | Quem saxo ingenti percussum maximus Ajax |  |
@@ -2036,7 +2036,7 @@ PDF page 593.
 
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 787 | 790 | Archelochumque Antenoriden Teiamonius Ajax, | 790 |
+| 787 | 790 | Archelochumque Antenoriden Telamonius Ajax, | 790 |
 | 788 | 791 | Boeotumque Acamas Promachum, quem sternit atrocem |  |
 | 789 | 792 | Penelei dextra , inde cadit Priameia pubes. |  |
 | 790 | 793 | XV. Acrius insurgunt Troes ad Achaica bella, |  |
@@ -2070,7 +2070,7 @@ PDF page 594.
 | 800 | 803 | Stans prima in puppi , clypeoque incendia saeva |  |
 | 801 | 804 | Sustinet, et solus defendit mille carinas. |  |
 | 802 | 805 | Hinc jaciunt Danai robustae cuspidis hastas, | 805 |
-| 803 | 806 | Illinc ardentes taedas Phryges undique jactant, |  |
+| 803 | 806 | Illinc ardentes taedas Phryges undique jactant. |  |
 | 804 | 807 | Per vastos sudor pugnantum defluit artus. |  |
 | 805 | 808 | XVI. Non valet ulterius cladem spectare suorum |  |
 | 806 | 809 | Patroclus, subitoque armis munitus Achillis |  |
@@ -2079,7 +2079,7 @@ PDF page 594.
 | 809 | 812 | Nunc trepidi fugiunt : fugientibus imminet ille, |  |
 | 810 | 813 | Perturbatque ferox aciem , vastumque per agmen |  |
 | 811 | 814 | Fertur, et ingenti Sarpedona vulnere fundit; |  |
-| 812 | 815 | Et nunc hos cursu nunc illos praeterit ardens, | 815 |
+| 812 | 815 | Et nunc hos cursu, nunc illos praeterit ardens, | 815 |
 
 ### 注釈
 
@@ -2099,7 +2099,7 @@ PDF page 595.
 
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 813 | 816 | Praeliaque horrendi sub imagine versat Achillis.' |  |
+| 813 | 816 | Praeliaque horrendi sub imagine versat Achillis. |  |
 | 814 | 817 | Quem postquam socias miscentem caede catervas, |  |
 | 815 | 818 | Turbantemque acies conspexit fervidus Hector, |  |
 | 816 | 819 | Tollit atrox animos, vastisque immanis in armis |  |
@@ -2138,7 +2138,7 @@ PDF page 596.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | — | 831 | Objicit et saxum multo cum pondere missum, |  |
-| 828 | 832 | Quod clypeo excussum viridi tellure resedit |  |
+| 828 | 832 | Quod clypeo excussum viridi tellure resedit. |  |
 | 829 | 833 | Tunc rigidos stringunt enses, et cominus arma |  |
 | 830 | 834 | Inter se miscent, donec Trojanus Apollo |  |
 | 831 | 835 | Mentitos vultus simulati pandit Achillis, | 835 |
@@ -2146,12 +2146,12 @@ PDF page 596.
 | 833 | 837 | Pugnantem falsis postquam deprendit in armis, |  |
 | 834 | 838 | Irruit, et juvenem , nudato pectore , ferro |  |
 | 835 | 839 | Trajicit, et victo Vulcania detrahit arma. |  |
-| 836 | 840 | XVII. Vindicat exstincti corpus Telamonius Ajax, | 840 |
+| 836 | 840 | XVII. Vendicat exstincti corpus Telamonius Ajax, | 840 |
 | 837 | 841 | Oppositoque tegit clypeo. Priameia pubes |  |
 | 838 | 842 | Laetitia exsultat; Danai sua funera moerent. |  |
-| 839 | 843 | Interea juvenis tristi cum pube suonim |  |
+| 839 | 843 | Interea juvenis tristi cum pube suorum |  |
 | 840 | 844 | Nestorides in castra refert miserabile corpus. |  |
-| 841 | 845 | XVIII. Tunc ut Pelidae rumor deverberataures, | 845 |
+| 841 | 845 | XVIII. Tunc ut Pelidae rumor deverberat aures, | 845 |
 
 ### 注釈
 
@@ -2200,7 +2200,7 @@ PDF page 598.
 | 851 | 856 | Hector , ait, magnasque meo, violente, dolori |  |
 | 852 | 857 | Persolves poenas, atque istis victor in armis, |  |
 | 853 | 858 | In quibus exsultas, fuso moriere cruore ». |  |
-| 854 | 859 | Post haec accensus furiis decurrit ad aequor. |  |
+| 854 | 859 | Post haec accensus furiis decurrit ad aequor, |  |
 
 ### 注釈
 
@@ -2218,7 +2218,7 @@ PDF page 599.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 855 | 860 | Fortiaque arma Thetin supplex rogat : illa relictis | 860 |
-| 856 | 861 | Fluctibus, auxilium Vulcani protinus orat, |  |
+| 856 | 861 | Fluctibus, auxilium Vulcani protinus orat. |  |
 | 857 | 862 | Excitat Aetnaeos calidis fornacibus ignes |  |
 | 858 | 863 | Mulciber, et validis fulvum domat ignibus aurum. |  |
 | 859 | 864 | Mox effecta refert divinis artibus arma, |  |
@@ -2227,7 +2227,7 @@ PDF page 599.
 | 862 | 867 | Illic Ignipotens mundi caelaverat axem, |  |
 | 863 | 868 | Sideraque, et [liquidas redimitas undique Nymphas. |  |
 | 874 | 869 | Fecerat et mira liquidas Nereidas arte, |  |
-| 864 | 870 | Oceanum ] terras , et euntem Nerea circum , | 870 |
+| 864 | 870 | Oceanum] terras , et euntem Nerea circum , | 870 |
 
 ### 注釈
 
@@ -2337,7 +2337,7 @@ PDF page 603.
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）ウェルギリウスの半行（*Aen.* III, 64: « Caeruleis maestae vittis »）をほのめかしているように思われる。――また運命の女神たち（パルカたち）について、カトゥルスは『ペレウスの祝婚歌』(*Epithal. Pel.*) p. 186 Voss. で次のように述べている: « At roseae niveo residebant vertice vittae »。パリ編者。
+- **(cont.)** （前頁からの続き）ウェルギリウスの半行（*Aen.* III, 64: « Caeruleis moestae vittis »）をほのめかしているように思われる。――また運命の女神たち（パルカたち）について、カトゥルスは『ペレウスの祝婚歌』(*Epithal. Pel.*) p. 186 Voss. で次のように述べている: « At roseae niveo residebant vertice vittae »。パリ編者。
 - **898 (LL 893)** *Immani turbine*（恐るべき旋風をもって）。ヘルムシュテット写本（H.）は *cum magno turbine* とする。G. 2 ではこの詩行が誤って 901 行の後に置かれている。
 - **899 (LL 894)** G. 1 および G. 2 は *Cum casta Pallade* とする。G. 2 は *Praebent* を掲げる。
 - **900 (LL 895)** G. 1 は *Dant animos* とする。ヘルムシュテット写本（H.）は *Hunc contra Cythereius* を持つ。
@@ -2352,7 +2352,7 @@ PDF page 604.
 
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 901 | 906 | Augustumque genus caeli submitteret astris , ' |  |
+| 901 | 906 | Augustumque genus caeli submitteret astris , |  |
 | 902 | 907 | Non clarae gentis nobis mansisset origo. |  |
 | 903 | 908 | Inde agit Aeacides infesta cuspide Teucros, |  |
 | 904 | 909 | Ingentemque manum prosternit caede virorum, |  |
@@ -2365,7 +2365,7 @@ PDF page 604.
 ### 注釈
 
 - **906 (LL 901)** ヘルムシュテット写本（H.）は *Claris committeret astris* とするが、これはより劣る。*Submitteret astris* は、ここから「星々へと送り出す」、あるいは「名声と栄光によって星々へと導く」と解釈することもできるが、私はむしろ、アウグストゥスの血統を生命の中へ、天の下へと生み出すことを意味すると解釈したい。ウェルギリウスが Aeneid. VI, 790 でアウグストゥスの血統について次のように述べているのと同様である: « Hic Caesar et omnis Iuli Progenies, magnum caeli ventura sub axem »。この箇所の用例に倣って、私はわれらの詩行において *caeli submitteret astris* と読むべきであると考えた。実のところ、*submittere* は時に「生み出す、上方へと芽生えさせる」ことを意味する。ここから詩人たちにおいては *submissae manus* あるいは *palmae*、すなわち掲げられた手がしばしば現れる（例えば Sil. Ital. XII, 640）。またプロペルティウスも I, 2, 9 で花々について次のように歌う: « Adspice quot submittat humus formosa colores »。なお、バルトは前掲箇所でこの詩行から、この詩がローマ人によって、そしてローマが君臨するアウグストゥスたちの下でなお繁栄していた時代に書かれたものであると、根拠をもって推論している。――バルトのこの見解は、ヴェルンスドルフが『イリアス梗概』序論（*Prooemium*）の冒頭で報告している。パリ編者。
-- **907 (LL 902)** G. 2 は誤って *Nec clarae* とし、そこに次の不適切な詩行を付け加えている: « Ni se proriperet curru quoque invisus abiret »。これはホメーロスに反する注釈（グロッサー）である。バルトは前掲箇所でその *clarae* を是認せず、その背後に別の何かが隠されていると考え、*Non Latiae*、あるいは *Non Iulae gentis* とした。しかしユリウス氏族を、名辞的な形容詞 *clarae*（輝かしい、名高き）以外の名で指し示す必要はなかった。なぜなら直前の *Augustumque genus*（アウグストゥスの血統）からそれと十分理解できるからである。なお、ユリウス氏族が卓越して（κατ᾽ ἐξοχὴν）*clara*（輝かしい）と呼ばれたのは、ホラティウスやウェルギリウスが言う「ユリウスの星（カエサルの彗星）」あるいは「ディオネの星」の出現によって、ひときわ明示されたと考えられていたからである。――われらの詩人は、ウェルギリウスの流儀に倣ってアイネイアスをユリウス氏族の始祖と呼んでいる。ウェルギリウスは Aeneid. XII, v. 166 で « Hinc pater Aeneas Romanae stirpis origo » と歌い、また Aen. I, 286 では « Nascetur pulchra Trojanus origine Caesar Julius, a magno demissum nomen Iulo » と歌っている。
+- **907 (LL 902)** G. 2 は誤って *Nec clarae* とし、そこに次の不適切な詩行を付け加えている: « Ni se proriperet curru quoque invisus abiret »。これはホメーロスに反する注釈（グロッサー）である。バルトは前掲箇所でその *clarae* を是認せず、その背後に別の何かが隠されていると考え、*Non Latiae*、あるいは *Non Iulae gentis* とした。しかしユリウス氏族を、名辞的な形容詞 *clarae*（輝かしい、名高き）以外の名で指し示す必要はなかった。なぜなら直前の *Augustumque genus*（アウグストゥスの血統）からそれと十分理解できるからである。なお、ユリウス氏族が卓越して（κατ᾽ ἐξοχὴν）*clara*（輝かしい）と呼ばれたのは、ホラティウスやウェルギリウスが言う「ユリウスの星（カエサルの彗星）」あるいは「ディオネの星」の出現によって、ひときわ明示されたと考えられていたからである。――われらの詩人は、ウェルギリウスの流儀に倣ってアイネイアスをユリウス氏族の始祖と呼んでいる。ウェルギリウスは Aeneid. XII, v. 166 で « Hinc pater Aeneas Romanae stirpis origo » と歌い、また Aen. I, 286 では « Nascetur pulchra Trojanus origine Caesar Julius; a magno demissum nomen Iulo » と歌っている。
 - **909 (LL 904)** 私の写本はすべて *Ingentemque modum* と読んでおり、私はこれを退けるべきではないと考える。*modus* はしばしばいかなる大きさや尺度に対しても用いられる語であり、ホラティウスが Sat. II, 2, 36 で « Scilicet illis Majorem natura modum dedit »、同 II, 6, 1 で « modus agri non ita magnus » としているのと同様である。
 - **913 (LL 908)** ヘルムシュテット写本（H.）は *In mediis bellatur* とする。
 - **914 (LL 909)** ヘルムシュテット写本（H.）は *Stringuntur sanguine* とし、小ブルマンも『ラテン選集』(*Anthol.*) 第 1 巻 p. 73 で、ライデン図書館の 2 つの写本にそう読まれると証言している。他の諸本は *Tinguntur* を持つが、私はこれを退けた。
@@ -2376,7 +2376,7 @@ PDF page 605.
 
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 910 | 915 | Sparsaque per totos volvuntur corpora fiuctus. | 915 |
+| 910 | 915 | Sparsaque per totos volvuntur corpora fluctus. | 915 |
 | 911 | 916 | At Venus et Phrygiae gentis tutator Apollo |  |
 | 912 | 917 | Cogunt in Danaos Xanthi consurgere fluctus , |  |
 | 913 | 918 | Ut fera terribili miscentem praelia dextra |  |
@@ -2413,7 +2413,7 @@ PDF page 606.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 927 | 932 | Pectora pugnando; vires successus adauget. |  |
-| 928 | 933 | Perculsi dubitant trepida. formidine Troes, |  |
+| 928 | 933 | Perculsi dubitant trepida formidine Troes, |  |
 | 929 | 934 | Atque intra muros exhausta paene salute |  |
 | 930 | 935 | Confugiunt, portasque objecto robore firmant. | 935 |
 | 931 | 936 | XXII. Unus, tota salus in quo Trojana manebat, |  |
@@ -2627,7 +2627,7 @@ PDF page 613.
 - **(cont.)** （前頁からの続き）「アキレウス」（*Achille*）、注 H において、ウェルギリウス以後の詩人の中でこれを伝えているのは唯一『イリアス・ラティナ』の作者のみであると指摘し、さらにアウソニウスもホメロス『イリアス』第22巻の要約（ペリオカ）で同じことを行っており、そのためにマリアンジェロ［・アックルシオ］から非難されたと付言している。このような特異な点におけるアウソニウスとわれらのホメロス詩人との一致は、仮にこの要約詩（エピトメー）の作者がアウソニウス自身でないとしても、少なくとも『ペリオカ』の作者と同一人物であると推測させ得るほどのものである（もっとも『ペリオカ』がアウソニウスに帰属されること自体、それほど確実というわけではないが）。
 - **1005 (LL 1000)** *Fert domini successus equos*（主人の成功が馬たちを高揚させる）。バルトは『雑考』(*Adv.*) 2809 頁で、これは見事に、またホメロス風に表現されていると考えている。というのも詩人たちは英雄の馬たちを、ある種の未来の予兆を知るものとするからである。バルトは Stat. Theb. I, 275、および『プロセルピナの略奪』(*de Raptu Proserp.*) 第1巻の最終行への注でも同様のことを記している。クラウディアヌスの de Cons. Olybr. 4行の次の句にも同様の言いまわしが見られる：« Blandius elato surgant temone jugales »。ライプツィヒ版は前行で *altior ipsos* と記し、本行では G. 1 が *dum maximus* とする。
 - **1007 (LL 1002)** H. は *Deflent sua funera* とするが、これは 983 行からここへ移入されたものと思われる。ヴォルフェンビュッテル第2写本（G. 2）は *deflent simul et plangunt* を掲げ、異読として *funera* と *corpora* を示している。
-- **1008 (LL 1003)** H. は *Deflent cum corpore victo*、G. 1 は *Cum funere maesti*、G. 2 は *Captum deflent cum funere corpus* とする。これらはすべて流布本の読異に勝るものでは全くない。
+- **1008 (LL 1003)** H. は *Deflent cum corpore victo*、G. 1 は *Cum funere moesti*、G. 2 は *Captum deflent cum funere corpus* とする。これらはすべて流布本の読異に勝るものでは全くない。
 - **1009 (LL 1004)** 刊本は *Defletum* とするが、G. 1 および G. 2 が持つ *defleti corpus* のほうがより正しい。
 - **1010 (LL 1005)** *Pompasque ad funera ducit*（葬礼へと行列を導く）。Virg. Georg. III, 22: « solennes ducere pompas Ad delubra juvat »。
 - **1011 (LL 1006)** ここでは確かに、流布本の読異はヘクトルの四肢がパトロクロスの塚の周りを三度引きずり回されたと述べており、ホメロス自身も Iliad. XXIV, 16 でそう述べている。しかし私の手元にある最も優れた諸写本はその *ter*（三度）を認めておらず、ヘルムシュテット写本は *Tunc circa tumulum, etc.*、ヴォルフェンビュッテル第1写本は *Tum circa tumulos* と読んでいる。私はこれらに従うべきであると考える。なぜなら、後代の詩人たちがウェルギリウスに従って、ホメロスの伝えるパトロクロスの塚の周りの3度の引きずり回しから、トロイアの城壁の周りの同数の引きずり回しを作り出した可能性が高いからである。われらの詩人は上にすでにそれを述べている以上、この箇所で再びそれを示したとは考えられないからである。
@@ -2648,7 +2648,7 @@ PDF page 614.
 | 1016 | 1021 | Troja sonat planctu; fundit miseranda querelas  |  |
 | 1017 | 1022 | Infelix Hecube, saevisque arat unguibus ora, |  |
 | 1018 | 1023 | Andromacheque suas scindit de pectore vestes, |  |
-| 1019 | 1024 | Heu! tanto spoliata viroruit omnis in uno |  |
+| 1019 | 1024 | Heu! tanto spoliata viro: ruit omnis in uno |  |
 | 1020 | 1025 | Hectore caussa Phrygum, cecidit defessa senectus | 1025 |
 | 1021 | 1026 | Adflicti miseranda patris, quem nec sua conjux |  |
 | 1022 | 1027 | Turbaque natorum , nec magni gloria regni |  |
@@ -2684,7 +2684,7 @@ PDF page 615.
 | 1034 | 1039 | Accipias : sin nec precibus, nec flecteris auro, |  |
 | 1035 | 1040 | In senis extremos tua dextera saeviat annos : | 1040 |
 | 1036 | 1041 | Saltem saeva pater comitabor funera nati. |  |
-| 1037 | 1042 | Non vitam mihi, nec magnos concedere honores. |  |
+| 1037 | 1042 | Non vitam mihi, nec magnos concedere honores, |  |
 
 ### 注釈
 
@@ -2730,7 +2730,7 @@ PDF page 617.
 | 1046 | 1051 | In patriam Priamus , tristesque ex more suorum |  |
 | 1047 | 1052 | Comparat exsequias , supremaque funera ducit. |  |
 | 1048 | 1053 | Tunc pyra construitur, quo bis sex corpora Graium |  |
-| 1049 | 1054 | Quadrupedesque adduntur equi, currusque, tubaeque. |  |
+| 1049 | 1054 | Quadrupedesque adduntur equi, currusque, tubaeque, |  |
 
 ### 注釈
 
@@ -2758,7 +2758,7 @@ PDF page 618.
 | 1060 | 1065 | Tristis turba rapit : contra tamen usque resistit, | 1065 |
 | 1061 | 1066 | Donec collapsae ceciderunt robora flammae, |  |
 | 1062 | 1067 | Inque leves abiit tantus dux ille favillas. |  |
-| 1063 | 1068 | Sed jam siste gradum, finemque impone iabori, |  |
+| 1063 | 1068 | Sed jam siste gradum, finemque impone labori, |  |
 
 ### 注釈
 

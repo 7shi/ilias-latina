@@ -1,7 +1,7 @@
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 855 | 860 | Fortiaque arma Thetin supplex rogat : illa relictis | 860 |
-| 856 | 861 | Fluctibus, auxilium Vulcani protinus orat, |  |
+| 856 | 861 | Fluctibus, auxilium Vulcani protinus orat. |  |
 | 857 | 862 | Excitat Aetnaeos calidis fornacibus ignes |  |
 | 858 | 863 | Mulciber, et validis fulvum domat ignibus aurum. |  |
 | 859 | 864 | Mox effecta refert divinis artibus arma, |  |
@@ -10,7 +10,7 @@
 | 862 | 867 | Illic Ignipotens mundi caelaverat axem, |  |
 | 863 | 868 | Sideraque, et [liquidas redimitas undique Nymphas. |  |
 | 874 | 869 | Fecerat et mira liquidas Nereidas arte, |  |
-| 864 | 870 | Oceanum ] terras , et euntem Nerea circum , | 870 |
+| 864 | 870 | Oceanum] terras , et euntem Nerea circum , | 870 |
 
 ### Notes
 

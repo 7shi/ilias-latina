@@ -13,7 +13,7 @@
 | 665 | 667 | Princeps Tydides ardentibus emicat armis, |  |
 | 666 | 668 | Per mediosque hostes immani turbine fertur. |  |
 | 667 | 669 | Hic illi occurrit fatis Agelaus iniquis |  |
-| 668 | 670 | Telum immane manu quatiens, quem maximus heros, | 670 |
+| 668 | 670 | Telum immane manu quatiens, quem maximus heros | 670 |
 | 669 | 671 | Occupat , et duro medium transverberat ense. |  |
 | 670 | 672 | Hinc Phrygas Ajacis vastis protectus in armis |  |
 

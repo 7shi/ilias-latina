@@ -6,7 +6,7 @@
 | 800 | 803 | Stans prima in puppi , clypeoque incendia saeva |  |
 | 801 | 804 | Sustinet, et solus defendit mille carinas. |  |
 | 802 | 805 | Hinc jaciunt Danai robustae cuspidis hastas, | 805 |
-| 803 | 806 | Illinc ardentes taedas Phryges undique jactant, |  |
+| 803 | 806 | Illinc ardentes taedas Phryges undique jactant. |  |
 | 804 | 807 | Per vastos sudor pugnantum defluit artus. |  |
 | 805 | 808 | XVI. Non valet ulterius cladem spectare suorum |  |
 | 806 | 809 | Patroclus, subitoque armis munitus Achillis |  |
@@ -15,16 +15,16 @@
 | 809 | 812 | Nunc trepidi fugiunt : fugientibus imminet ille, |  |
 | 810 | 813 | Perturbatque ferox aciem , vastumque per agmen |  |
 | 811 | 814 | Fertur, et ingenti Sarpedona vulnere fundit; |  |
-| 812 | 815 | Et nunc hos cursu nunc illos praeterit ardens, | 815 |
+| 812 | 815 | Et nunc hos cursu, nunc illos praeterit ardens, | 815 |
 
 ### Notes
 
 - **802 (LL 799)** Obsistere viribus G. 1.
-- **803 (LL 800)** Stans celsa in puppi, habent edd. sumptum e Virgilio, Aeneid. III, 527, sed Stans prima in puppi G. 1 et 2, quod huic loco aptius videtur. — Incendia saeva Sustinet. Sic Ovidius, Ajacem loquentem inducens, Met. XIII, 7: « non Hectoreis dubitavit cedere flammis Quas ego sustinui ». Ed.
+- **803 (LL 800)** Stans celsa in puppi, habent edd. sumptum e Virgilio, Aeneid. III, 527, sed Stans prima in puppi G. 1 et 2, quod huic loco aptius videtur. — Incendia saeva Sustinet. Sic Ovidius, Ajacem loquentem inducens, Met. XIII, 7; « non Hectoreis dubitavit cedere flammis Quas ego sustinui ». Ed.
 - **804 (LL 801)** Defendit mille carinas. Apud Ovid. loco cit. « Nempe ego mille meo protexi pectore puppes ».
 - **809 (LL 806)** Armis protectus G. 2.
 - **810 (LL 807)** Advolat vulgatae cum G. 1. Provolat H. utrumque profert G. 2: et falsa conterret H. et G. 1, pro vulgato convertit. Una terrentur et conterret G. 2.
-- **812 (LL 809)** Trepidi et timidi G. 2. Fugientibus eminet L.
+- **812 (LL 809)** Trepidi et timidi G. 2. Fugientibus eminet L
 - **813 (LL 810)** Perturbat velox acies hic legunt vulgatae. Cel. Bondam. p. 161, antefert Proturbat, id est, procul turbat et dejicit acies sive hostes a navibus. Mihi tamen hoc loco stare posse videtur Perturbat, quod etiam scripti firmant. Perturbatque ferox aciem H. G. 2 et A. quae vera est lectio et constructioni apta, e qua vulgata corrupta est. In G. 1 hic tres versus desunt.
 - **814 (LL 811)** Pergit et ingenti H.
 - **815 (LL 812)** Vulgatae sic: Et nunc hos gladio, nunc illos proterit arcu. Ubi verbi Proterit plane insolens usus esse videtur de occisis per sagittas, traductusque huc e versu 677, ubi tamen proterit referendum est ad saxum, quod jaciebat Hector. Melior igitur hoc loco scriptio est codicis H. et G. 2: « Et nunc hos cursu, nunc illos praeterit ardens ». Quo versu respexisse Maronem videtur Aen. IV, 157: « jamque hos cursu, jam praeterit illos ».

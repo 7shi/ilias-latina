@@ -5,7 +5,7 @@
 | 1046 | 1051 | In patriam Priamus , tristesque ex more suorum |  |
 | 1047 | 1052 | Comparat exsequias , supremaque funera ducit. |  |
 | 1048 | 1053 | Tunc pyra construitur, quo bis sex corpora Graium |  |
-| 1049 | 1054 | Quadrupedesque adduntur equi, currusque, tubaeque. |  |
+| 1049 | 1054 | Quadrupedesque adduntur equi, currusque, tubaeque, |  |
 
 ### Notes
 

@@ -3,7 +3,7 @@
 | 423 | 423 | Et nisi cessisset, dextra cecidisset eadem. |  |
 | 424 | 424 | Nec minus in Teucros armis furit acer Atrides , |  |
 | 425 | 425 | Insequiturque acies, et ferro vulnera miscet. | 425 |
-| 426 | 426 | Obvius huic Fatis occurrit ductus iniquis |  |
+| 426 | 426 | Obvius huic fatis occurrit ductus iniquis |  |
 | 427 | 427 | Infelix Hodius, quem vasto cuspidis ictu |  |
 | 428 | 428 | Sternit, et ingenti scapulas transverberat hasta. |  |
 | 429 | 429 | Hinc petit Idomeneus adversa parte ruentem |  |

@@ -1,7 +1,7 @@
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 251 | 250 | Vicissetque dolos Danaum , nisi fata vetassent. | 250 |
-| 252 | 251 | III. Jamque duae stabant acies fulgentibus armis |  |
+| 252 | 251 | III. Jamque duae stabant acies fulgentibus armis, |  |
 | 253 | 252 | Quum Paris, exitium Trojae funestaque flamma, |  |
 | 254 | 253 | Armatum adverso Menelaum ex agmine vidit, |  |
 | 255 | 254 | Seque velut viso perterritus angue recepit |  |

@@ -11,7 +11,7 @@
 | 176 | 175 | Quos juxta fidus solerti pectore Nestor, | 175 |
 | 177 | 176 | Consilioque potens, gemina cum prole suorum |  |
 | 178 | 177 | It ter tricenis munitus in arma carinis. |  |
-| 179 | 178 | At Schedius virtute potens et Epistrophus ingens |  |
+| 179 | 178 | At Schedius virtute potens et Epistrophus ingens, |  |
 | 180 | 179 | Gloria Myrmidonum, saevi duo robora belli, |  |
 | 181 | 180 | Longa quater denis pulsarunt aequora proris. | 180 |
 | 182 | 181 | At bis vicenas Polypoetes atque Leonteus |  |

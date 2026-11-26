@@ -56,7 +56,7 @@
 
 ## p. 521
 
-- **(cont.)** （前頁からの続き）語句を適切に用いたか否かについては論争しないが、この語句自体は擁護することができる。*intrare portum*（港に入る）が十分に優れており一般的であることは誰も否定しないであろうし、ウェルギリウスもオウィディウスもこれを用いている。また *portus salutis*（救いの港）も同じオウィディウスに由来し、彼は Rem. amoris, v. 610 でこう述べている: « Inque suae portu poene salutis erat »」。
+- **(cont.)** （前頁からの続き）語句を適切に用いたか否かについては論争しないが、この語句自体は擁護することができる。*intrare portum*（港に入る）が十分に優れており一般的であることは誰も否定しないであろうし、ウェルギリウスもオウィディウスもこれを用いている。また *portus salutis*（救いの港）も同じオウィディウスに由来し、彼は Rem. amoris, v. 610 でこう述べている: « Inque suae portu paene salutis erat »」。
 - **61** *Convicia suffert*（罵詈雑言に耐える）。下の 104 行および 537 行と比較せよ。
 - **62** *Confremuere omnes*（一同はざわめいた）。名高いボンダムは、これがオウィディウスの Met. I, 199 の半詩行（ヘミスティキオン）であると指摘している。
 - **63** … 流布本が持つ *invitos amores*（不本意な愛）が正しい。なぜならクリュセイスは不本意ながらアガメムノンのもとにいたのであり、ここで彼が彼女を痛心して（*aeger*）解放すると言われているからである。Propert. III, 20, 30: « Atridae magno quum stetit alter amor »。
@@ -477,7 +477,7 @@
 ## p. 575
 
 - **(cont.)** （前頁からの続き）―が始まり、後続の行で *pars tertia noctis*（夜の第三の部分）が付け加えられているからには、流布本が直前の *lenique sopore* と結びつけているように見える *alterius noctis*（別の夜の）は、ここに位置を占めることができない。むしろ作者は、上に述べられた事柄が起きたその夜の、まもなく第三の部分を付け加えることになる第二の部分（もうひとつの部分）を意味しようとしたのである。…
-- **699 (LL 697)** … これが翻訳元のホメロスの詩行（*Iliad* X, 252: Ἄστρα δὲ δὴ προβέβηκε· παρῴχηκεν δὲ πλέων νὺξ Τῶν δύο μοιράων, τριτάτη δ᾽ ἔτι μοῖρα λέλειπται）によっても裏づけられている。
+- **699 (LL 697)** … これが翻訳元のホメロスの詩行（*Iliad* X, 252: Ἄστρα δὲ δὴ προβέβηκε· παρῴχηκέν τε πλέων νὺξ Τῶν δύο μοιράων, τριτάτη δ᾽ ἔτι μοῖρα λέλειπται）によっても裏づけられている。
 - **702 (LL 700)** … Virg. Aen. IX, 373: « sublustri noctis in umbra »。
 - **708 (LL 706)** … ――バルトの注記（2808 頁）によれば、*sensus* とは計画・思慮（*consilia*）、判断力（*judicium*）のことである。クラウディアヌスにおいてもしばしば同様であり、例えば de III Cons. Honor. 187: « non corrumpentia sensus Dona valent »。同 de IV Cons. Hon. 300: « nec sic inflectere sensus Humanos edicta valent, ut vita regentis ». 同 de Laud. Stilich. III, 10: « magnanimum pectus, quo frena reguntur Imperii, cujus libratur sensibus orbis »。
 
@@ -596,7 +596,7 @@
 
 ## p. 593
 
-- **(cont.)** （前頁からの続き）ウェルギリウスの半行（*Aen.* III, 64: « Caeruleis maestae vittis »）をほのめかしているように思われる。――また運命の女神たち（パルカたち）について、カトゥルスは『ペレウスの祝婚歌』(*Epithal. Pel.*) p. 186 Voss. で次のように述べている: « At roseae niveo residebant vertice vittae »。パリ編者。
+- **(cont.)** （前頁からの続き）ウェルギリウスの半行（*Aen.* III, 64: « Caeruleis moestae vittis »）をほのめかしているように思われる。――また運命の女神たち（パルカたち）について、カトゥルスは『ペレウスの祝婚歌』(*Epithal. Pel.*) p. 186 Voss. で次のように述べている: « At roseae niveo residebant vertice vittae »。パリ編者。
 - **901 (LL 896)** … 同様にマロー（ウェルギリウス）の Aen. V, 809 で、ネプトゥヌスが次のように述べている: « Pelidae forti Congressum Aeneam, nec Dis, nec viribus aequis »。
 - **902 (LL 897)** … だがバルトはこの箇所について『雑考』(*Adv.*) p. 2809 で、作者が後代のラテン語の慣習に従って *compar* の音節を短縮したのだと指摘している。プルデンティウスが『ロマヌス歌』で « Meatus unus impar ad laudes Dei » としているのと同様である。アウィアヌスも二箇所で同様にこの音節を短縮している。すなわち寓話第 11 篇 5 行: « Dispar erat fragili et solidae concordia motus »、および寓話第 18 篇 10 行: « Tantorum solus viribus impar erat »。
 - **904 (LL 899)** *Rector aquarum*（水の支配者）、すなわちネプトゥヌス。アイネイアスがアキレウスと交戦した際に、彼によって救われ戦いから救出されたことは、ホメロスが『イリアス』XX, 325 以下で語り、ウェルギリウスの Aen. V, 804 以下でもネプトゥヌス自身が誇らしげに語っている。
@@ -605,7 +605,7 @@
 ## p. 594
 
 - **906 (LL 901)** … *Submitteret astris* は、ここから「星々へと送り出す」、あるいは「名声と栄光によって星々へと導く」と解釈することもできるが、私はむしろ、アウグストゥスの血統を生命の中へ、天の下へと生み出すことを意味すると解釈したい。ウェルギリウスが Aeneid. VI, 790 でアウグストゥスの血統について次のように述べているのと同様である: « Hic Caesar et omnis Iuli Progenies, magnum caeli ventura sub axem »。…なお、バルトは前掲箇所でこの詩行から、この詩がローマ人によって、そしてローマが君臨するアウグストゥスたちの下でなお繁栄していた時代に書かれたものであると、根拠をもって推論している。――バルトのこの見解は、ヴェルンスドルフが『イリアス梗概』序論（*Prooemium*）の冒頭で報告している。パリ編者。
-- **907 (LL 902)** … なお、ユリウス氏族が卓越して（κατ᾽ ἐξοχὴν）*clara*（輝かしい）と呼ばれたのは、ホラティウスやウェルギリウスが言う「ユリウスの星（カエサルの彗星）」あるいは「ディオネの星」の出現によって、ひときわ明示されたと考えられていたからである。――われらの詩人は、ウェルギリウスの流儀に倣ってアイネイアスをユリウス氏族の始祖と呼んでいる。ウェルギリウスは Aeneid. XII, v. 166 で « Hinc pater Aeneas Romanae stirpis origo » と歌い、また Aen. I, 286 では « Nascetur pulchra Trojanus origine Caesar Julius, a magno demissum nomen Iulo » と歌っている。
+- **907 (LL 902)** … なお、ユリウス氏族が卓越して（κατ᾽ ἐξοχὴν）*clara*（輝かしい）と呼ばれたのは、ホラティウスやウェルギリウスが言う「ユリウスの星（カエサルの彗星）」あるいは「ディオネの星」の出現によって、ひときわ明示されたと考えられていたからである。――われらの詩人は、ウェルギリウスの流儀に倣ってアイネイアスをユリウス氏族の始祖と呼んでいる。ウェルギリウスは Aeneid. XII, v. 166 で « Hinc pater Aeneas Romanae stirpis origo » と歌い、また Aen. I, 286 では « Nascetur pulchra Trojanus origine Caesar Julius; a magno demissum nomen Iulo » と歌っている。
 - **909 (LL 904)** … *modus* はしばしばいかなる大きさや尺度に対しても用いられる語であり、ホラティウスが Sat. II, 2, 36 で « Scilicet illis Majorem natura modum dedit »、同 II, 6, 1 で « modus agri non ita magnus » としているのと同様である。
 
 ## p. 595

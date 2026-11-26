@@ -1,13 +1,13 @@
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 232 | 231 | Crura tegunt ocrea, quales decet Hectoris esse. |  |
+| 232 | 231 | Crura tegunt ocreae, quales decet Hectoris esse. |  |
 | 233 | 232 | Hunc sequitur forma melior, non fortis in armis, |  |
 | 234 | 233 | Belli caussa Paris, patriae funesta ruina, |  |
 | 235 | 234 | Deiphobusque , Helenusque simul, fortisque Polites, |  |
 | 236 | 235 | Et sacer Aeneas, Veneris certissima proles, | 235 |
 | 237 | 236 | Archilochusque, Acamasque ferox, Antenore nati: |  |
 | 238 | 237 | Nec non et proles generosa Lycaonis ibat |  |
-| 239 | 238 | Pandarus , et magn» virtutis Glaucus in armis , |  |
+| 239 | 238 | Pandarus , et magnae virtutis Glaucus in armis , |  |
 | 240 | 239 | Amphionque, Adrastus, et Asius, atque Pylaeus. |  |
 | 241 | 240 | Ibat et Amphimachus, Nastesque, insignis uterque, | 240 |
 | 242 | 241 | Magnanimique duces Hodius et Epistrophus ingens, |  |

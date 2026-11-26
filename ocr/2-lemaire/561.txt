@@ -25,4 +25,4 @@
 - **406** Occupat ille: sic scripsi auctoritate codicis H. Vulgatae cum A. Occupat ante.
 - **407** Vibratumque solo. Helmst. legit Vitatumque, quod nescio an praeferendum sit. — Stetit e Virgil. Aen. II, 52, de hasta Laocoontis, « stetit illa tremens ». Ed.
 - **408** Ingentem torquet, etc. sunt ipsa verba Virgilii, Aeneidos loco citato.
-- **409** Transfoditque A. et T. Transadiitque H. unde Transadigit dedimus. Virg. Aen. IX, 544: « pectora duro Transfossi ligno ».
+- **409** Transfoditque A. et T. Transadiitque H. unde Transadigit dedimus. Virg. Aen. IX, 544: « pectora duro {{Transfossi}} ligno ».

@@ -1,7 +1,7 @@
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 927 | 932 | Pectora pugnando; vires successus adauget. |  |
-| 928 | 933 | Perculsi dubitant trepida. formidine Troes, |  |
+| 928 | 933 | Perculsi dubitant trepida formidine Troes, |  |
 | 929 | 934 | Atque intra muros exhausta paene salute |  |
 | 930 | 935 | Confugiunt, portasque objecto robore firmant. | 935 |
 | 931 | 936 | XXII. Unus, tota salus in quo Trojana manebat, |  |

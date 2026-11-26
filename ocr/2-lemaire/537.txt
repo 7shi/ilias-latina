@@ -1,10 +1,10 @@
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 128 | 127 | Et petere Iliacos instructo milite campos ». |  |
-| 129 | 128 | Dixit et has repetit, per quas modo venerat, auras. |  |
+| 129 | 128 | Dixit, et has repetit, per quas modo venerat, auras. |  |
 | 130 | 129 | Interea lucem terris dedit ignea lampas ; |  |
 | 131 | 130 | Convocat attonitus jussis Pelopeius heros | 130 |
-| 132 | 131 | In coetum proceres, remque omnibus ordine pandit |  |
+| 132 | 131 | In coetum proceres, remque omnibus ordine pandit. |  |
 | 133 | 132 | Cuncti promittunt socias in praelia vires , |  |
 | 134 | 133 | Hortanturque ducem : quorum rex fortia dictis |  |
 | 135 | 134 | Pectora collaudat , grates agit omnibus aequas. |  |

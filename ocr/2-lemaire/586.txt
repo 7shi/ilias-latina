@@ -1,12 +1,12 @@
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 708 | 710 | Abdiderunt occultantes sua corpora furtim | 710 |
-| 709 | 711 | Post densos frutices, durn spe percussus inani |  |
+| 709 | 711 | Post densos frutices, dum spe percussus inani |  |
 | 710 | 712 | Tros Eumedides cursu praecederet illos, |  |
-| 711 | 713 | Ne facile, oppressus, gressum in sua castra referret |  |
+| 711 | 713 | Ne facile, oppressus, gressum in sua castra referret. |  |
 | 712 | 714 | Post ubi transierat fidens animoque manuque, |  |
 | 713 | 715 | Prosiluere viri, juvenemque evadere cursu | 715 |
-| 714 | 716 | Conantem capiunt, ferroque manuque minantur |  |
+| 714 | 716 | Conantem capiunt, ferroque manuque minantur. |  |
 | 715 | 717 | Ille timore pavens, «Vitam concedite, dixit, |  |
 | 716 | 718 | Hoc unum satis est : quod si perstatis in ira, |  |
 | 717 | 719 | Quanta ex morte mea capietis praemia laudis? |  |

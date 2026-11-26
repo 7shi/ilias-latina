@@ -1,7 +1,7 @@
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | — | 831 | Objicit et saxum multo cum pondere missum, |  |
-| 828 | 832 | Quod clypeo excussum viridi tellure resedit |  |
+| 828 | 832 | Quod clypeo excussum viridi tellure resedit. |  |
 | 829 | 833 | Tunc rigidos stringunt enses, et cominus arma |  |
 | 830 | 834 | Inter se miscent, donec Trojanus Apollo |  |
 | 831 | 835 | Mentitos vultus simulati pandit Achillis, | 835 |
@@ -14,7 +14,7 @@
 | 838 | 842 | Laetitia exsultat; Danai sua funera moerent. |  |
 | 839 | 843 | Interea juvenis tristi cum pube suorum |  |
 | 840 | 844 | Nestorides in castra refert miserabile corpus. |  |
-| 841 | 845 | XVIII. Tunc ut Pelidae rumor deverberataures, | 845 |
+| 841 | 845 | XVIII. Tunc ut Pelidae rumor deverberat aures, | 845 |
 
 ### Notes
 

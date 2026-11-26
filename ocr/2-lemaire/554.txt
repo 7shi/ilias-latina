@@ -2,14 +2,14 @@
 |---|---|---|---|
 | 317 | 317 | Ipsa dehinc Helenam muris arcessit ab altis, |  |
 | 318 | 318 | Dardanioque suos Paridi deducit amores. |  |
-| 319 | 319 | Quam tali postquam conspexit voce loquuta est |  |
+| 319 | 319 | Quam tali postquam conspexit voce loquuta est : |  |
 | 320 | 320 | « Venisti, mea flamma, Paris superatus ab armis | 320 |
 | 321 | 321 | Conjugis antiqui : vidi, puduitque videre, |  |
 | 322 | 322 | Arreptum quum te traheret violentus Atrides, |  |
 | 323 | 323 | Iliacoque tuos foedaret pulvere crines : |  |
 | 324 | 324 | Nostraque ( me miseram ! ) timui ne Doricus ensis |  |
 | 325 | 325 | Oscula discuteret : totus mihi mente relicta | 325 |
-| 326 | 326 | Fugerat ore coior, sanguisque reliquerat artus. |  |
+| 326 | 326 | Fugerat ore color, sanguisque reliquerat artus. |  |
 | 327 | 327 | Quis te cum saevo contendere jussit Atrida? |  |
 | 328 | 328 | An nondum vaga fama tuas pervenit ad aures |  |
 | 329 | 329 | De virtute viri? moneo, ne rursus iniquae |  |

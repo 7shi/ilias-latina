@@ -13,7 +13,7 @@
 | 392 | 392 | Irruit, et versas prosternit caede phalanges, |  |
 | 393 | 393 | Huc illuc ensemque ferox hastamque coruscat. |  |
 | 394 | 394 | Bellica Pallas adest, flagrantiaque ignibus arma |  |
-| 395 | 395 | Adjuvat, atque animos juveni viresque ministrat | 395 |
+| 395 | 395 | Adjuvat, atque animos juveni viresque ministrat. | 395 |
 | 396 | 396 | Ille, boum veluti viso grege saeva leaena, |  |
 
 ### Notes

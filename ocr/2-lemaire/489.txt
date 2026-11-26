@@ -1,6 +1,6 @@
 rant ejus libri praesertim philosophici, in quibus loca Homeri et testimonia Latina reddita passim profert.
 
-I. Libro II de Divinat. cap. 30, locum longiorem Homeri adducens, praemonet ita se recitaturum, uti ipse quondam otiosus converterit. Est vero ille Iliados lib. II, 299 seqq. quo Agamemnon refert, Calchantem vatem e portento draconis, octo pullos avium cum matre devorantis, annos belli Trojani auguratum esse. Quem nunc subjicimus:
+1. Libro II de Divinat. cap. 30, locum longiorem Homeri adducens, praemonet ita se recitaturum, uti ipse quondam otiosus converterit. Est vero ille Iliados lib. II, 299 seqq. quo Agamemnon refert, Calchantem vatem e portento draconis, octo pullos avium cum matre devorantis, annos belli Trojani auguratum esse. Quem nunc subjicimus:
 
 Ferte, viri, et duros animo tolerate labores,
 
@@ -37,7 +37,7 @@ Abdidit, et duro formavit tegmine saxi.
 Nos autem timidi stantes mirabile monstrum
 Vidimus in mediis Divum versarier aris.
 
-Tum Calchas haec est fidenti voce locutus :
+Tum Calchas haec est fidenti voce loquutus :
 Quidnam torpentes subito obstupuistis, Achivi?
 Nobis haec portenta Deum dedit ipse creator
 Tarda et sera nimis ; sed fama ac laude perenni.

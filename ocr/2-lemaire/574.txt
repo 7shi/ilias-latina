@@ -4,7 +4,7 @@
 | 561 | 561 | Pone truces animos, infestaque tela coerce». |  |
 | 562 | 562 | Post haec inter se posito certamine pugnae |  |
 | 563 | 563 | Commutant clypeos, inimicaque praelia linquunt. |  |
-| 564 | 564 | Colloquium petit interea fidissima conjux. |  |
+| 564 | 564 | Colloquium petit interea fidissima conjux |  |
 | 565 | 565 | Hectoris Andromache, parvumque ad pectora natum | 565 |
 | 566 | 566 | Astyanacta tenet, cujus dum maximus heros |  |
 | 567 | 567 | Oscula parva petit, subito perterritus infans |  |
@@ -12,7 +12,7 @@
 | 569 | 569 | Terribilemque fugit galeam , cristamque micantem. |  |
 | 570 | 570 | Utque caput juvenis posito detexerat aere , | 570 |
 | 571 | 571 | Protinus infantem geminis amplectitur ulnis, |  |
-| 572 | 572 | Attollensque manus : «Precor, o pater optime, dixit. |  |
+| 572 | 572 | Attollensque manus : «Precor, o pater optime, dixit, |  |
 
 ### Notes
 

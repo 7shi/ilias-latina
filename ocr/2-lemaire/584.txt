@@ -7,10 +7,10 @@
 | 690 | 692 | Ut ferat auxilium miseris. Thetideius heros |  |
 | 691 | 693 | Nec Danaum capit aure preces, nec munera regis |  |
 | 692 | 694 | Ulla referre cupit : neque enim illum redditus ignis |  |
-| 693 | 695 | Aut infacta suo Briseis corpore movit. | 695 |
+| 693 | 695 | Aut intacta suo Briseis corpore movit. | 695 |
 | 694 | 696 | Irrita legati referunt responsa Pelasgis : |  |
 | 695 | 697 | Hinc dapibus curant animos lenique sopore. |  |
-| 696 | 698 | X. Altera transierat tarde labentibus astris. |  |
+| 696 | 698 | X. Altera transierat tarde labentibus astris, |  |
 
 ### Notes
 

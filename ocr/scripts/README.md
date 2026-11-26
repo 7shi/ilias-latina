@@ -10,6 +10,7 @@ root `pyproject.toml`:
 | `cmpread.py DIR RETYPE [-t TESS] [-g GLM] [-i IA] [-o OUT] [PAGE...]` | Aligns `DIR/PAGE.txt` (base), `RETYPE/PAGE.txt` (e.g. `DIR/glm-ocr`), and `TESS/PAGE.tsv` word by word; classifies differences as **A** (Tesseract agrees with `RETYPE` against base), **B** (`RETYPE` alone differs), or **C** (length difference >= `--run`, default 6). |
 | `wordcrop.py DIR OUT SPEC... [-t TESS]` | Crops horizontal bands of `DIR/PAGE.jpg` (or `.png`) around words (`PAGE:TEXT[:N]`, the Nth match in `TESS/PAGE.tsv`) and stacks them into `OUT` under yellow labels. |
 | `txtfix.py DIR FIXES [-n]` | Applies `PAGE:LINE<TAB>old<TAB>new` fixes to `DIR/PAGE.txt` (`old` must appear once on that line; `-n` checks without writing). |
+| `txtsync.py DIR [-r REV] [-n]` | Copies lines of `DIR/PAGE.txt` changed since `REV` (default `HEAD`; `:` for the index) to `../texts/DIR/*.md` (each old line must occur there once), and lists other files in `../texts/` that contain the changed words. |
 | `findline.py DIR FLAGS [-o OUT] [--min R]` | Locates flagged phrases (`page<TAB>phrase<TAB>reason`) in `DIR/PAGE.txt` (ignoring case, punctuation, emphasis, and line-end hyphens, and searching across page breaks). |
 | `checkrep.py FILE...` | Detects repetitive output in `.txt` files (e.g. runaway `glm-ocr/*.txt`) using `llm7shi.detect_repetition` and optionally deletes them. |
 | `check_outlier.py FILE...` | Lists `.txt` files whose byte size or line count exceeds the `1.5 * IQR` upper fence. |

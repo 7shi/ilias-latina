@@ -1,13 +1,13 @@
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 458 | 458 | Postquam utrique diu steterant, nec vulnera magnus |  |
-| 459 | 459 | Qua daret infesto Tydides ense Videbat, |  |
+| 459 | 459 | Qua daret infesto Tydides ense videbat, |  |
 | 460 | 460 | Saxum ingens, medio quod forte jacebat in agro, | 460 |
 | 461 | 461 | Bisseni quod vix juvenes tellure levarent, |  |
 | 462 | 462 | Sustulit, et magno conamine misit in hostem. |  |
 | 463 | 463 | Ille ruit prostratus humi cum fortibus armis, |  |
 | 464 | 464 | Quem Venus aethereas genitrix delapsa per auras |  |
-| 465 | 465 | Accipit, et nigra corpus caligine condit | 465 |
+| 465 | 465 | Accipit, et nigra corpus caligine condit. | 465 |
 | 466 | 466 | Non tulit OEnides animo, nebulasque per ipsas |  |
 | 467 | 467 | Fertur, et in Venerem flagrantibus irruit armis, |  |
 | 468 | 468 | Et neque, quem demens ferro petat, inspicit ante, |  |

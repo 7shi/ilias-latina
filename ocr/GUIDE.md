@@ -125,6 +125,23 @@ uv run scripts/findline.py 2-lemaire flags.tsv -o found.tsv
 
 Every **misread** fixed in `ocr/<edition>/NNN.txt` must also be applied to the
 corresponding file in `../texts/<edition>/` so the two stay in sync.
+`scripts/txtsync.py` does this for the uncommitted changes of the page files:
+each changed line is replaced where it occurs once as a whole line in the
+texts (translations, commentaries and indexes excluded), and the changed words
+are looked up in the remaining files of `../texts/` for a decision by hand:
+
+```sh
+uv run scripts/txtsync.py 2-lemaire -n   # report only
+uv run scripts/txtsync.py 2-lemaire      # write
+```
+
+When the work runs over many pages without committing, stage each batch with
+`git add` after syncing and compare with the index instead, so that earlier
+batches are not reported again:
+
+```sh
+uv run scripts/txtsync.py 2-lemaire -r :
+```
 
 ### 5. Close
 

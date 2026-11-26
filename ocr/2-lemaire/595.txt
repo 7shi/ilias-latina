@@ -1,6 +1,6 @@
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 813 | 816 | Praeliaque horrendi sub imagine versat Achillis.' |  |
+| 813 | 816 | Praeliaque horrendi sub imagine versat Achillis. |  |
 | 814 | 817 | Quem postquam socias miscentem caede catervas, |  |
 | 815 | 818 | Turbantemque acies conspexit fervidus Hector, |  |
 | 816 | 819 | Tollit atrox animos, vastisque immanis in armis |  |

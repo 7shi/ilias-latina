@@ -1,7 +1,7 @@
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 496 | 496 | Rex Danaum, sublimis equo volat agmina circum, |  |
-| 497 | 497 | Hortaturque duces , animosque in praelia armat. |  |
+| 497 | 497 | Hortaturque duces , animosque in praelia firmat. |  |
 | 498 | 498 | Mox ipse in medios audax se proripit hostes , |  |
 | 499 | 499 | Oppositasque acies stricto diverberat ense. |  |
 | 500 | 500 | Ut Libycus quum forte leo procul agmina vidit | 500 |

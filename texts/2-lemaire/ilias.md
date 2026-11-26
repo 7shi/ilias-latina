@@ -52,7 +52,7 @@ PDF page 526.
 - **10** Ille Pelasgum praeferunt G. 1 et 2, iste Pelasgum Lipsiensis antiqua et Basil. Torini.
 - **11** Infestam regi G. 1. Infestam regis Annab. Tor. et caet. sed legendum omnino est, quod Dussenius l. c. p. 4 bene vidit, Infestus regi pestem in praecordia misit. Hoc enim volunt verba Homeri, vs. 9, ὃ γὰρ βασιλῆϊ χολωθείς, et ipse auctor infra, v. 55, confirmat: « Haec ait: Infesti placemus numina Phoebi ». Juvat etiam Guelf. 1, qui dativum regi ponit. — Pestem in praecordia misit: nempe iram, quae ipsis esset pestifera. Sic apud Ovid. Metam. VIII, 791, Ceres de fame Erisichtoni immissa: « ea se in praecordia condat Sacrilegi scelerata jube ».
 - **12** Implicuit morbo. Sane ineleganter dictum, et magis offendit quod fere statim vs. 14 recurrit implicitus. Ed.
-- **13** Solenni tempora vitta Implicitus. Vittam nominat insigne sacerdotii capiti innexum, quo solenniter utendum erat in sacrificiis et ministeriis Apollinis, sicut Cereris sacerdos apud Ovid. Met. V, 110, dicitur « albenti velatus tempora vitta ». Hinc apparet mendosum esse quod G. 1 scribit, solenni tempore.
+- **13** Solenni tempora vitta Implicitus. Vittam nominat insigne sacerdotii {{capiti}} innexum, quo solenniter utendum erat in sacrificiis et ministeriis Apollinis, sicut Cereris sacerdos apud Ovid. Met. V, 110, dicitur « albenti velatus tempora vitta ». Hinc apparet mendosum esse quod G. 1 scribit, solenni tempore.
 - **15** Invisosque dies invisaque. G. 2 habet Infestosque dies, perperam. Dies noctesque conquestum esse
 
 ## p. 517
@@ -146,7 +146,7 @@ PDF page 530.
 | 50 | 50 | Tunc Danaum proceres in coetum clarus Achilles | 50 |
 | 51 | 51 | Convocat, et caussas hortatur pestis iniquae |  |
 | 52 | 52 | Edere Thestoridem. Tunc Calchas numina Divum |  |
-| 53 | 53 | Consulit,et caussas pariter finemque malorum |  |
+| 53 | 53 | Consulit, et caussas pariter finemque malorum |  |
 | 54 | 54 | Invenit, effarique verens , ope tutus Achillis |  |
 | 55 | 55 | Haec ait : « Infesti placemus numina Phoebi , | 55 |
 | 56 | 56 | Reddamusque pio castam Chryseida patri, |  |
@@ -182,7 +182,7 @@ PDF page 531.
 
 ### Notes
 
-- **(cont.)** phrasin adhibuerit auctor, de eo non disceptabo, phrasis ipsa defendi potest. Intrare portum satis bonum et usitatum esse, nemo negaverit, et Virgilius Ovidiusque usurparunt. Et portus salutis ab eodem Ovidio est, qui Rem. amoris, v. 610: « Inque suae portu poene salutis erat ».
+- **(cont.)** phrasin adhibuerit auctor, de eo non disceptabo, phrasis ipsa defendi potest. Intrare portum satis bonum et usitatum esse, nemo negaverit, et Virgilius Ovidiusque usurparunt. Et portus salutis ab eodem Ovidio est, qui Rem. amoris, v. 610: « Inque suae portu paene salutis erat ».
 - **59** Primum compellat. G. 2 habet primo compellit.
 - **60** Magnumque incusat: sic vulgatae. G. 1 melius te magnum incusat Achillem.
 - **61** Convicia suffert. Conferantur infra v. 104 et 537.
@@ -347,10 +347,10 @@ PDF page 537.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 128 | 127 | Et petere Iliacos instructo milite campos ». |  |
-| 129 | 128 | Dixit et has repetit, per quas modo venerat, auras. |  |
+| 129 | 128 | Dixit, et has repetit, per quas modo venerat, auras. |  |
 | 130 | 129 | Interea lucem terris dedit ignea lampas ; |  |
 | 131 | 130 | Convocat attonitus jussis Pelopeius heros | 130 |
-| 132 | 131 | In coetum proceres, remque omnibus ordine pandit |  |
+| 132 | 131 | In coetum proceres, remque omnibus ordine pandit. |  |
 | 133 | 132 | Cuncti promittunt socias in praelia vires , |  |
 | 134 | 133 | Hortanturque ducem : quorum rex fortia dictis |  |
 | 135 | 134 | Pectora collaudat , grates agit omnibus aequas. |  |
@@ -424,7 +424,7 @@ PDF page 539.
 | 164 | 163 | Dicamus, quot quisque rates ad Pergama duxit, |  |
 | 165 | 164 | Et coeptum peragamus opus, sitque auctor Apollo, |  |
 | 166 | 165 | Adspiretque libens operi per singula nostro. | 165 |
-| 167 | 166 | Peneleus princeps, et bello Leitus acer. |  |
+| 167 | 166 | Peneleus princeps, et bello Leitus acer, |  |
 
 ### Notes
 
@@ -455,7 +455,7 @@ PDF page 540.
 | 176 | 175 | Quos juxta fidus solerti pectore Nestor, | 175 |
 | 177 | 176 | Consilioque potens, gemina cum prole suorum |  |
 | 178 | 177 | It ter tricenis munitus in arma carinis. |  |
-| 179 | 178 | At Schedius virtute potens et Epistrophus ingens |  |
+| 179 | 178 | At Schedius virtute potens et Epistrophus ingens, |  |
 | 180 | 179 | Gloria Myrmidonum, saevi duo robora belli, |  |
 | 181 | 180 | Longa quater denis pulsarunt aequora proris. | 180 |
 | 182 | 181 | At bis vicenas Polypoetes atque Leonteus |  |
@@ -600,7 +600,7 @@ PDF page 545.
 ### Notes
 
 - **(cont.)** tus fuit, quantus Ajacis, sed tamen superfluus erit. Nam τὸ totidem versus 214 per se respicit ad bis vicenas praecedentis: et verba Instructas puppes repetita e versu 189 interpolatorem produnt. Caeterum G. 2 hic scribit quas rexit Doricus Ajax; Lips. Eolus Ajax; et A. duxit Eolius.
-- **216 (LL 217)** At septem Paeante satus. Sic legendum docuit Bondamius, Var. Lect. p. 146, i. e. Philoctetes, quem Homerus, II, 719, septem navibus praefuisse scribit. Et in hoc nomine multum variant libri. Bas. ed. Vetonte satus. G. 2 Et septem Pheronte satus. Lips. Ac septem Blutone satus. An. Plutone satus.
+- **216 (LL 217)** At septem Poeante satus. Sic legendum docuit Bondamius, Var. Lect. p. 146, i. e. Philoctetes, quem Homerus, II, 719, septem navibus praefuisse scribit. Et in hoc nomine multum variant libri. Bas. ed. Vetonte satus. G. 2 Et septem Pheronte satus. Lips. Ac septem Blutone satus. An. Plutone satus.
 - **217 (LL 218)** Polidarius atque Mathaon G. 2. Polidonius atque Methaon A. — Medici ambo erant, ambo Esculapio nati. Et Machaon memoratur Virg. Aen. II, 263. Ed.
 - **218 (LL 219)** Altaque ter denis. Idem versus supra 193. Amat Noster de eadem re eosdem vel similes versus facere, ipsius Homeri, quem compilat, exemplo.
 - **220 (LL 221)** Quam mille ducentae, h. e. MCLXXXVI naves: numerus ipsius Homeri est. Observante Barthio l. c. Dictys numerum navium ad Trojam venientium ponit 1117, Dares 1148. Anna Daceria ex Dictye naves Graecorum numerat 1153, e Darete 1140; scholiasten Euripidis in Oreste ait numerare 1155, Cedrenum 1148, Thucydidem atque Chrysostomum 1200.
@@ -616,14 +616,14 @@ PDF page 546.
 
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 232 | 231 | Crura tegunt ocrea, quales decet Hectoris esse. |  |
+| 232 | 231 | Crura tegunt ocreae, quales decet Hectoris esse. |  |
 | 233 | 232 | Hunc sequitur forma melior, non fortis in armis, |  |
 | 234 | 233 | Belli caussa Paris, patriae funesta ruina, |  |
 | 235 | 234 | Deiphobusque , Helenusque simul, fortisque Polites, |  |
 | 236 | 235 | Et sacer Aeneas, Veneris certissima proles, | 235 |
 | 237 | 236 | Archilochusque, Acamasque ferox, Antenore nati: |  |
 | 238 | 237 | Nec non et proles generosa Lycaonis ibat |  |
-| 239 | 238 | Pandarus , et magn» virtutis Glaucus in armis , |  |
+| 239 | 238 | Pandarus , et magnae virtutis Glaucus in armis , |  |
 | 240 | 239 | Amphionque, Adrastus, et Asius, atque Pylaeus. |  |
 | 241 | 240 | Ibat et Amphimachus, Nastesque, insignis uterque, | 240 |
 | 242 | 241 | Magnanimique duces Hodius et Epistrophus ingens, |  |
@@ -672,7 +672,7 @@ PDF page 548.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 251 | 250 | Vicissetque dolos Danaum , nisi fata vetassent. | 250 |
-| 252 | 251 | III. Jamque duae stabant acies fulgentibus armis |  |
+| 252 | 251 | III. Jamque duae stabant acies fulgentibus armis, |  |
 | 253 | 252 | Quum Paris, exitium Trojae funestaque flamma, |  |
 | 254 | 253 | Armatum adverso Menelaum ex agmine vidit, |  |
 | 255 | 254 | Seque velut viso perterritus angue recepit |  |
@@ -846,14 +846,14 @@ PDF page 554.
 |---|---|---|---|
 | 317 | 317 | Ipsa dehinc Helenam muris arcessit ab altis, |  |
 | 318 | 318 | Dardanioque suos Paridi deducit amores. |  |
-| 319 | 319 | Quam tali postquam conspexit voce loquuta est |  |
+| 319 | 319 | Quam tali postquam conspexit voce loquuta est : |  |
 | 320 | 320 | « Venisti, mea flamma, Paris superatus ab armis | 320 |
 | 321 | 321 | Conjugis antiqui : vidi, puduitque videre, |  |
 | 322 | 322 | Arreptum quum te traheret violentus Atrides, |  |
 | 323 | 323 | Iliacoque tuos foedaret pulvere crines : |  |
 | 324 | 324 | Nostraque ( me miseram ! ) timui ne Doricus ensis |  |
 | 325 | 325 | Oscula discuteret : totus mihi mente relicta | 325 |
-| 326 | 326 | Fugerat ore coior, sanguisque reliquerat artus. |  |
+| 326 | 326 | Fugerat ore color, sanguisque reliquerat artus. |  |
 | 327 | 327 | Quis te cum saevo contendere jussit Atrida? |  |
 | 328 | 328 | An nondum vaga fama tuas pervenit ad aures |  |
 | 329 | 329 | De virtute viri? moneo, ne rursus iniquae |  |
@@ -920,7 +920,7 @@ PDF page 556.
 | 352 | 352 | Atque iterum in caedes horrendaque praelia mittit. |  |
 | 353 | 353 | Armavit fortes Agamemnonis ira Pelasgos, |  |
 | 354 | 354 | Et dolor in pugnam cunctos communis agebat. |  |
-| 355 | 355 | Bellum ingens oritur, multumque Utrimque cruoris | 355 |
+| 355 | 355 | Bellum ingens oritur, multumque utrimque cruoris | 355 |
 | 356 | 356 | Funditur, et totis sternuntur corpora campis, |  |
 | 357 | 357 | Inque vicem Troumque cadunt Danaumque catervae : |  |
 | 358 | 358 | Nec requies datur ulla viris, sonat undique Mavors, |  |
@@ -1028,7 +1028,7 @@ PDF page 560.
 | 392 | 392 | Irruit, et versas prosternit caede phalanges, |  |
 | 393 | 393 | Huc illuc ensemque ferox hastamque coruscat. |  |
 | 394 | 394 | Bellica Pallas adest, flagrantiaque ignibus arma |  |
-| 395 | 395 | Adjuvat, atque animos juveni viresque ministrat | 395 |
+| 395 | 395 | Adjuvat, atque animos juveni viresque ministrat. | 395 |
 | 396 | 396 | Ille, boum veluti viso grege saeva leaena, |  |
 
 ### Notes
@@ -1075,7 +1075,7 @@ PDF page 561.
 - **406** Occupat ille: sic scripsi auctoritate codicis H. Vulgatae cum A. Occupat ante.
 - **407** Vibratumque solo. Helmst. legit Vitatumque, quod nescio an praeferendum sit. — Stetit e Virgil. Aen. II, 52, de hasta Laocoontis, « stetit illa tremens ». Ed.
 - **408** Ingentem torquet, etc. sunt ipsa verba Virgilii, Aeneidos loco citato.
-- **409** Transfoditque A. et T. Transadiitque H. unde Transadigit dedimus. Virg. Aen. IX, 544: « pectora duro Transfossi ligno ».
+- **409** Transfoditque A. et T. Transadiitque H. unde Transadigit dedimus. Virg. Aen. IX, 544: « pectora duro {{Transfossi}} ligno ».
 
 ## p. 552
 
@@ -1095,7 +1095,7 @@ PDF page 562.
 | 419 | 419 | Auxilium nec ferre suo valet anxia nato, |  |
 | 420 | 420 | Quodque potest , levibus plangit sua pectora pennis ; | 420 |
 | 421 | 421 | Sic hostem Idaeus germani caede superbum |  |
-| 422 | 422 | Spectat atrox, miseroque nequit succurrere fratri. |  |
+| 422 | 422 | Spectat atrox, miseroque nequit succurrere fratri, |  |
 
 ### Notes
 
@@ -1118,7 +1118,7 @@ PDF page 563.
 | 423 | 423 | Et nisi cessisset, dextra cecidisset eadem. |  |
 | 424 | 424 | Nec minus in Teucros armis furit acer Atrides , |  |
 | 425 | 425 | Insequiturque acies, et ferro vulnera miscet. | 425 |
-| 426 | 426 | Obvius huic Fatis occurrit ductus iniquis |  |
+| 426 | 426 | Obvius huic fatis occurrit ductus iniquis |  |
 | 427 | 427 | Infelix Hodius, quem vasto cuspidis ictu |  |
 | 428 | 428 | Sternit, et ingenti scapulas transverberat hasta. |  |
 | 429 | 429 | Hinc petit Idomeneus adversa parte ruentem |  |
@@ -1208,13 +1208,13 @@ PDF page 566.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 458 | 458 | Postquam utrique diu steterant, nec vulnera magnus |  |
-| 459 | 459 | Qua daret infesto Tydides ense Videbat, |  |
+| 459 | 459 | Qua daret infesto Tydides ense videbat, |  |
 | 460 | 460 | Saxum ingens, medio quod forte jacebat in agro, | 460 |
 | 461 | 461 | Bisseni quod vix juvenes tellure levarent, |  |
 | 462 | 462 | Sustulit, et magno conamine misit in hostem. |  |
 | 463 | 463 | Ille ruit prostratus humi cum fortibus armis, |  |
 | 464 | 464 | Quem Venus aethereas genitrix delapsa per auras |  |
-| 465 | 465 | Accipit, et nigra corpus caligine condit | 465 |
+| 465 | 465 | Accipit, et nigra corpus caligine condit. | 465 |
 | 466 | 466 | Non tulit OEnides animo, nebulasque per ipsas |  |
 | 467 | 467 | Fertur, et in Venerem flagrantibus irruit armis, |  |
 | 468 | 468 | Et neque, quem demens ferro petat, inspicit ante, |  |
@@ -1252,7 +1252,7 @@ PDF page 567.
 | 479 | 479 | Quadrupedis tergo pronus ruit : illius ense |  |
 | 480 | 480 | Dejectum longe caput a cervice cucurrit; | 480 |
 | 481 | 481 | Hic jacet exanimis fuso super arma cerebro. |  |
-| 482 | 482 | Sanguine manat humus, campi sudore madescunt, |  |
+| 482 | 482 | Sanguine manat humus, campi sudore madescunt. |  |
 | 483 | 483 | Emicat interea Veneris pulcherrima proles, |  |
 | 484 | 484 | Densaque Graiorum premit agmina, nudaque late |  |
 | 485 | 485 | Terga metit gladio, funestaque praelia miscet. | 485 |
@@ -1302,7 +1302,7 @@ PDF page 569.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 496 | 496 | Rex Danaum, sublimis equo volat agmina circum, |  |
-| 497 | 497 | Hortaturque duces , animosque in praelia armat. |  |
+| 497 | 497 | Hortaturque duces , animosque in praelia firmat. |  |
 | 498 | 498 | Mox ipse in medios audax se proripit hostes , |  |
 | 499 | 499 | Oppositasque acies stricto diverberat ense. |  |
 | 500 | 500 | Ut Libycus quum forte leo procul agmina vidit | 500 |
@@ -1458,7 +1458,7 @@ PDF page 574.
 | 561 | 561 | Pone truces animos, infestaque tela coerce». |  |
 | 562 | 562 | Post haec inter se posito certamine pugnae |  |
 | 563 | 563 | Commutant clypeos, inimicaque praelia linquunt. |  |
-| 564 | 564 | Colloquium petit interea fidissima conjux. |  |
+| 564 | 564 | Colloquium petit interea fidissima conjux |  |
 | 565 | 565 | Hectoris Andromache, parvumque ad pectora natum | 565 |
 | 566 | 566 | Astyanacta tenet, cujus dum maximus heros |  |
 | 567 | 567 | Oscula parva petit, subito perterritus infans |  |
@@ -1466,7 +1466,7 @@ PDF page 574.
 | 569 | 569 | Terribilemque fugit galeam , cristamque micantem. |  |
 | 570 | 570 | Utque caput juvenis posito detexerat aere , | 570 |
 | 571 | 571 | Protinus infantem geminis amplectitur ulnis, |  |
-| 572 | 572 | Attollensque manus : «Precor, o pater optime, dixit. |  |
+| 572 | 572 | Attollensque manus : «Precor, o pater optime, dixit, |  |
 
 ### Notes
 
@@ -1501,7 +1501,7 @@ PDF page 575.
 ### Notes
 
 - **573** Tua munera natus G. 2.
-- **574** Pro imitetur Anton. de Rooy, Spicil. crit. p. 97 conjicit miretur, ex imitatione Virgilii, Aen. VIII, 517: « tua cernere facta Adsuescat, primis et te miretur ab annis ». Ego vero magis aptum personae Hectoris patris, de filio loquentis, verbum puto imitetur, quam si dixisset miretur. Jactantius id verbum, ubi pater de semetipso loquitur. Ut vero imitetur se filius, id dignum patre monitum. Praeterea necessarium est verbum imitetur, quod addit patrias virtutes. Has imitari decet, mirari magis personam propter virtutes. Magis respicere scriptor illud dictum Virgilianum potuit, quo Aeneas filium hortatur, Aen. XII, 435: « Disce, puer, virtutem ex me, verumque laborem, Fortunam ex aliis ». — Caeterum, Schraderus, Emendat. c. 7, p. 141 observat, Virgilium aliosque mirari pro imitari frequentare, atque adeo librarios saepe mirari in imitari mutare, ut apud Propert. II, 23, 117: « Quod si tu Graias, sive es imitata Latinas », ubi quatuor codices habere dicit tuque es mirata Latinas. Ed.
+- **574** Pro imitetur Anton. de Rooy, Spicil. crit. p. 97 conjicit miretur, ex imitatione Virgilii, Aen. VIII, 517: « tua cernere facta Adsuescat, primis et te miretur ab annis ». Ego vero magis aptum personae Hectoris patris, de filio loquentis, verbum puto imitetur, quam si dixisset miretur. Jactantius id verbum, ubi pater de semetipso loquitur. Ut vero imitetur se filius, id dignum patre monitum. Praeterea necessarium est verbum imitetur, quod addit patrias virtutes. Has imitari decet, mirari magis personam propter virtutes. Magis respicere scriptor illud dictum Virgilianum potuit, quo Aeneas filium hortatur, Aen. XII, 435: « Disce, puer, virtutem ex me, verumque laborem, Fortunam ex aliis ». — Caeterum, Schraderus, Emendat. c. 7, p. 141 observat, Virgilium aliosque mirari pro imitari frequentare, atque adeo librarios saepe mirari in {{imitari}} mutare, ut apud Propert. II, 23, 117: « Quod si tu Graias, sive es imitata Latinas », ubi quatuor codices habere dicit tuque es mirata Latinas. Ed.
 - **576** Ad certamina dedi ex H. in certamina edd. habent.
 - **579** Fraudis commentor. Homerico more ex versu 527 repetiit.
 - **582** Claris speciosus G. 2 et A. deleto commate.
@@ -1669,7 +1669,7 @@ PDF page 581.
 | 646 | 648 | Interea Danai confusi caede suorum |  |
 | 647 | 649 | Ingentes struxere pyras, collectaque passim |  |
 | 648 | 650 | Fortia tradiderunt sociorum corpora flammis. | 650 |
-| 649 | 651 | Tunc renovant fossas, et vallum robore cingunt. |  |
+| 649 | 651 | Tum renovant fossas, et vallum robore cingunt. |  |
 | 650 | 652 | VIII. Ut nitidum Titan radiis patefecerat orbem , |  |
 | 651 | 653 | Convocat in coetum Superos Jovis, et monet omnes, |  |
 | 652 | 654 | Ne contra sua dicta velint contendere Divi. |  |
@@ -1679,11 +1679,11 @@ PDF page 581.
 ### Notes
 
 - **647 (LL 645)** Contemptum duro se narrat ab hoste, sic habent A. et editi L. T. Sp. Sed H. G. 1 et 2 melius duro se reddit ab hoste. Neque enim oratio ipsa Idaei ab Homero refertur, qua se contemptum narret. Neque offendere debet se reddit, quod jam adfuit iterum reversus. Talis enim pleonasmus frequens est bonis scriptoribus. Suetonius in Jul. cap. 2: « intra paucos rursus dies repetita Bithynia ». Plautus in Poenuli Prol. 79: « Revertor rursus denuo Carthaginem ».
-- **648 (LL 646)** Confusi a sede H. perperam. Confundi dicunt sequioris latinitatis scriptores pro perturbari animo. Sic Juvenal. Sat. III, vs. 1: « Quamvis digressu veteris confusus amici ». Plinius, Epist. V, 5, 1: « qui nuntius gravi me dolore confudit ». Idem, Paneg. c. 86: « Quam ego audio confusionem tuam fuisse, quum digredientem prosequereris ». Infra, v. 681, dicit Noster: « Danai turbati caede suorum ».
+- **648 (LL 646)** Confusi a sede H. perperam. Confundi dicunt sequioris latinitatis scriptores pro perturbari animo. Sic Juvenal. Sat. III, vs. {{1}}: « Quamvis digressu veteris confusus amici ». Plinius, Epist. V, 5, 1: « qui nuntius gravi me dolore confudit ». Idem, Paneg. c. 86: « Quam ego audio confusionem tuam fuisse, quum digredientem prosequereris ». Infra, v. 681, dicit Noster: « Danai turbati caede suorum ».
 - **650 (LL 648)** Pro tradiderant, quod in vulgatis est, Dussenius, pag. 34, restituendum arbitratur tradiderunt, et recte. Nam talia a librariis metri legum imperitis et consuetudinis poetarum ignaris saepius commutata esse constat. A. mendose Fortia tenderunt.
 - **651 (LL 649)** Tunc removent fossas vulgatae edd. tenent, quod Barthius dudum, pag. 2807, mutandum in renovant censuit, i. e. reficiunt et instaurant. Sed quod ille conjectura adsequutus est, ultro offerunt libri veteres. Tunc renovant legunt H. G. 2, et L. Tum renovant vires G. 1. Pro robore cingunt G. 1 habet robore firmant. Robur, notante Barthio, designat ligneam sepem, roboreum cinctum. Talis autem roborei valli saepe Noster meminit, ut v. 683 et 764.
 - **652 (LL 650)** Jam nitidum H. Hunc versum Bondamius l. c. monet ex hoc Ovidii effictum esse, Met. IX, 796: « Postera lux radiis totum patefecerat orbem ». Sic et Virg. Aen. IV, 118: « ubi ortus Extulerit Titan radiisque retexerit orbem ».
-- **653 (LL 651)** Superos Jovis H. A. et L. Superos pater T. sed Jovis satis videtur auctoritate munitum. — Et monet armis H. et monet orbem G. 1.
+- **653 (LL 651)** Superos Jovis H. A. et L. Superos pater T. sed Jovis satis videtur auctoritate munitum. — Et monet armis H: et monet orbem G. 1.
 - **654 (LL 652)** Sua dicta H. G. 1 et 2. Sua fata vulgatae.
 - **655 (LL 653)** Dilabitur G. 2, A. et L. horas G. 2.
 - **656 (LL 654)** Consedit montibus G. 1 et 2, A. L. concedit ed. Tor. et Sp. — Pro
@@ -1707,7 +1707,7 @@ PDF page 582.
 | 665 | 667 | Princeps Tydides ardentibus emicat armis, |  |
 | 666 | 668 | Per mediosque hostes immani turbine fertur. |  |
 | 667 | 669 | Hic illi occurrit fatis Agelaus iniquis |  |
-| 668 | 670 | Telum immane manu quatiens, quem maximus heros, | 670 |
+| 668 | 670 | Telum immane manu quatiens, quem maximus heros | 670 |
 | 669 | 671 | Occupat , et duro medium transverberat ense. |  |
 | 670 | 672 | Hinc Phrygas Ajacis vastis protectus in armis |  |
 
@@ -1774,10 +1774,10 @@ PDF page 584.
 | 690 | 692 | Ut ferat auxilium miseris. Thetideius heros |  |
 | 691 | 693 | Nec Danaum capit aure preces, nec munera regis |  |
 | 692 | 694 | Ulla referre cupit : neque enim illum redditus ignis |  |
-| 693 | 695 | Aut infacta suo Briseis corpore movit. | 695 |
+| 693 | 695 | Aut intacta suo Briseis corpore movit. | 695 |
 | 694 | 696 | Irrita legati referunt responsa Pelasgis : |  |
 | 695 | 697 | Hinc dapibus curant animos lenique sopore. |  |
-| 696 | 698 | X. Altera transierat tarde labentibus astris. |  |
+| 696 | 698 | X. Altera transierat tarde labentibus astris, |  |
 
 ### Notes
 
@@ -1810,7 +1810,7 @@ PDF page 585.
 ### Notes
 
 - **(cont.)** ratio incipit, et sequente versu pars tertia noctis additur, non potest alterius noctis, quod vulgatae videntur cum praecedente lenique sopore conjungere, hic locum habere, sed auctor alteram partem ejus noctis, qua superius dicta evenerant, et cui mox tertiam subjicit, significare voluit. Igitur legendum censeo: Altera transibat, scil. pars noctis, vel, si hoc mavis, Altera transierat. Quae lectio e vestigiis scripturae codicum Alterius tenebrae haud difficulter eruitur.
-- **699 (LL 697)** Editi quidem legunt pars altera noctis, sed manifesta haec interpolatio. Scripti mei omnes pars tertia noctis, idque confirmant Homeri versus, e quibus ista translata sunt, Iliad. X, 252: Ἄστρα δὲ δὴ προβέβηκε· παρῴχηκεν δὲ πλέων νὺξ Τῶν δύο μοιράων, τριτάτη δ᾽ ἔτι μοῖρα λέλειπται.
+- **699 (LL 697)** Editi quidem legunt pars altera noctis, sed manifesta haec interpolatio. Scripti mei omnes pars tertia noctis, idque confirmant Homeri versus, e quibus ista translata sunt, Iliad. X, 252: Ἄστρα δὲ δὴ προβέβηκε· παρῴχηκέν τε πλέων νὺξ Τῶν δύο μοιράων, τριτάτη δ᾽ ἔτι μοῖρα λέλειπται.
 - **700 (LL 698)** Editi habent Tunc Danaum, et G. 2 Tum Danaum; sed ego ex Helmst. et G. 1 Quum Danaum reponendum judicavi, quoniam hoc ad praecedentem temporis notationem referendum est, et Homeri versus, e quibus eam expressam esse dixi, ab Ulysse hoc ipsum iter, de quo hic sermo est, cum Diomede ingressuro, proferuntur. Pro Aetolius, A. habet Idomeneius heros.
 - **702 (LL 700)** Secum tacite G. 1, 2, A. et L. sed tacito pertinet ad sequens studio. Virg. Aen. IX, 373: « sublustri noctis in umbra ».
 - **704 (LL 702)** Quid vel agunt, quantasve parent G. 2, mendose.
@@ -1825,12 +1825,12 @@ PDF page 586.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 708 | 710 | Abdiderunt occultantes sua corpora furtim | 710 |
-| 709 | 711 | Post densos frutices, durn spe percussus inani |  |
+| 709 | 711 | Post densos frutices, dum spe percussus inani |  |
 | 710 | 712 | Tros Eumedides cursu praecederet illos, |  |
-| 711 | 713 | Ne facile, oppressus, gressum in sua castra referret |  |
+| 711 | 713 | Ne facile, oppressus, gressum in sua castra referret. |  |
 | 712 | 714 | Post ubi transierat fidens animoque manuque, |  |
 | 713 | 715 | Prosiluere viri, juvenemque evadere cursu | 715 |
-| 714 | 716 | Conantem capiunt, ferroque manuque minantur |  |
+| 714 | 716 | Conantem capiunt, ferroque manuque minantur. |  |
 | 715 | 717 | Ille timore pavens, «Vitam concedite, dixit, |  |
 | 716 | 718 | Hoc unum satis est : quod si perstatis in ira, |  |
 | 717 | 719 | Quanta ex morte mea capietis praemia laudis? |  |
@@ -1875,7 +1875,7 @@ PDF page 587.
 - **728 (LL 726)** Concilium Priami plerique legunt; Consilium Lipsiensis, quod praeferendum videtur. Priami pandam. H.
 - **729 (LL 727)** Quid Troja pararet. Barthius Adv. LVIII, 14, p. 2752, putat Trojam pro Trojanis proceribus non satis pulchre dictam esse. Atqui verba haec sunt ab Ovidio mutuata, Met. XIII, 244, ubi Ulysses eamdem rem enarrat: « Ausum eadem, quae nos, Phrygia de gente Dolona Interimo; non ante tamen, quam cuncta coegi Prodere, et edidici, quid perfida Troja pararet. Omnia cognoram ».
 - **730 (LL 728)** Fauces mucrone recluso. Sic Basil. Torini, sed A. et L. mucrone refulso pro revulso. Dubitat Ant. de Rooy, l. c. p. 98, utrum τὸ recluso retineat, an vero mutet in reclusas, quod utriusque phraseos exempla proferri possunt. Ego vero reclusas ponere non dubitem, aut potius revulsas e corrupto refulso, quoniam reclusas Guelf. 1 diserte praefert, et sententia auctoris postulare videtur. Nam existimo phrasin fauces mucrone reclusas vel revulsas Detrudunt significare caput Dolonis, rescissis faucibus, dejectum corpore esse, quo modo eum obtruncatum esse memorat Homerus, Iliad. X, 455 seq. — Sic jugulos aperire dixit Juvenalis, Sat. IV. Et Horat. Epod. XVII, 71: « Modo ense pectus Norico recludere ». Ed. — Itaque retineri potest verbum detrudunt, i. e. dejiciunt, pro quo, alias minus obvio, cl. de Rooy detruncant, et Dussenius, p. 37, pertrudunt reponere volunt.
-- **731 (LL 729)** Pro Detrudunt, quod in A. L. et T. est, Helmst. Recludunt. Unde forte legendum erat fauces mucrone retruso (abdito, condito) Recludunt. — Et verbum Detrudunt repetitum videtur e Virg. Aen. IX, 496: « tuo-
+- **731 (LL 729)** Pro Detrudunt, quod in A. L. et T. est, Helmst. Recludunt. Unde forte legendum erat fauces mucrone retruso (abdito, condito) Recludunt — Et verbum Detrudunt repetitum videtur e Virg. Aen. IX, 496: « tuo-
 
 ## p. 578
 
@@ -1985,7 +1985,7 @@ PDF page 591.
 | 770 | 773 | Et scandunt puppes; urget Trojana juventus , |  |
 | 771 | 774 | Telaque crebra jacit: resonat clamoribus aether. |  |
 | 772 | 775 | XIII. Neptunus vires Danais animumque ministrat : | 775 |
-| 773 | 776 | Pugna ingens oritur; furit istinc hostis et illinc, |  |
+| 773 | 776 | Pugna ingens oritur; furit istinc hostis et illinc. |  |
 | 774 | 777 | Idomenei dextra cadit Asius; Hector atrocem |  |
 
 ### Notes
@@ -2073,7 +2073,7 @@ PDF page 594.
 | 800 | 803 | Stans prima in puppi , clypeoque incendia saeva |  |
 | 801 | 804 | Sustinet, et solus defendit mille carinas. |  |
 | 802 | 805 | Hinc jaciunt Danai robustae cuspidis hastas, | 805 |
-| 803 | 806 | Illinc ardentes taedas Phryges undique jactant, |  |
+| 803 | 806 | Illinc ardentes taedas Phryges undique jactant. |  |
 | 804 | 807 | Per vastos sudor pugnantum defluit artus. |  |
 | 805 | 808 | XVI. Non valet ulterius cladem spectare suorum |  |
 | 806 | 809 | Patroclus, subitoque armis munitus Achillis |  |
@@ -2082,16 +2082,16 @@ PDF page 594.
 | 809 | 812 | Nunc trepidi fugiunt : fugientibus imminet ille, |  |
 | 810 | 813 | Perturbatque ferox aciem , vastumque per agmen |  |
 | 811 | 814 | Fertur, et ingenti Sarpedona vulnere fundit; |  |
-| 812 | 815 | Et nunc hos cursu nunc illos praeterit ardens, | 815 |
+| 812 | 815 | Et nunc hos cursu, nunc illos praeterit ardens, | 815 |
 
 ### Notes
 
 - **802 (LL 799)** Obsistere viribus G. 1.
-- **803 (LL 800)** Stans celsa in puppi, habent edd. sumptum e Virgilio, Aeneid. III, 527, sed Stans prima in puppi G. 1 et 2, quod huic loco aptius videtur. — Incendia saeva Sustinet. Sic Ovidius, Ajacem loquentem inducens, Met. XIII, 7: « non Hectoreis dubitavit cedere flammis Quas ego sustinui ». Ed.
+- **803 (LL 800)** Stans celsa in puppi, habent edd. sumptum e Virgilio, Aeneid. III, 527, sed Stans prima in puppi G. 1 et 2, quod huic loco aptius videtur. — Incendia saeva Sustinet. Sic Ovidius, Ajacem loquentem inducens, Met. XIII, 7; « non Hectoreis dubitavit cedere flammis Quas ego sustinui ». Ed.
 - **804 (LL 801)** Defendit mille carinas. Apud Ovid. loco cit. « Nempe ego mille meo protexi pectore puppes ».
 - **809 (LL 806)** Armis protectus G. 2.
 - **810 (LL 807)** Advolat vulgatae cum G. 1. Provolat H. utrumque profert G. 2: et falsa conterret H. et G. 1, pro vulgato convertit. Una terrentur et conterret G. 2.
-- **812 (LL 809)** Trepidi et timidi G. 2. Fugientibus eminet L.
+- **812 (LL 809)** Trepidi et timidi G. 2. Fugientibus eminet L
 - **813 (LL 810)** Perturbat velox acies hic legunt vulgatae. Cel. Bondam. p. 161, antefert Proturbat, id est, procul turbat et dejicit acies sive hostes a navibus. Mihi tamen hoc loco stare posse videtur Perturbat, quod etiam scripti firmant. Perturbatque ferox aciem H. G. 2 et A. quae vera est lectio et constructioni apta, e qua vulgata corrupta est. In G. 1 hic tres versus desunt.
 - **814 (LL 811)** Pergit et ingenti H.
 - **815 (LL 812)** Vulgatae sic: Et nunc hos gladio, nunc illos proterit arcu. Ubi verbi Proterit plane insolens usus esse videtur de occisis per sagittas, traductusque huc e versu 677, ubi tamen proterit referendum est ad saxum, quod jaciebat Hector. Melior igitur hoc loco scriptio est codicis H. et G. 2: « Et nunc hos cursu, nunc illos praeterit ardens ». Quo versu respexisse Maronem videtur Aen. IV, 157: « jamque hos cursu, jam praeterit illos ».
@@ -2102,7 +2102,7 @@ PDF page 595.
 
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 813 | 816 | Praeliaque horrendi sub imagine versat Achillis.' |  |
+| 813 | 816 | Praeliaque horrendi sub imagine versat Achillis. |  |
 | 814 | 817 | Quem postquam socias miscentem caede catervas, |  |
 | 815 | 818 | Turbantemque acies conspexit fervidus Hector, |  |
 | 816 | 819 | Tollit atrox animos, vastisque immanis in armis |  |
@@ -2141,7 +2141,7 @@ PDF page 596.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | — | 831 | Objicit et saxum multo cum pondere missum, |  |
-| 828 | 832 | Quod clypeo excussum viridi tellure resedit |  |
+| 828 | 832 | Quod clypeo excussum viridi tellure resedit. |  |
 | 829 | 833 | Tunc rigidos stringunt enses, et cominus arma |  |
 | 830 | 834 | Inter se miscent, donec Trojanus Apollo |  |
 | 831 | 835 | Mentitos vultus simulati pandit Achillis, | 835 |
@@ -2154,7 +2154,7 @@ PDF page 596.
 | 838 | 842 | Laetitia exsultat; Danai sua funera moerent. |  |
 | 839 | 843 | Interea juvenis tristi cum pube suorum |  |
 | 840 | 844 | Nestorides in castra refert miserabile corpus. |  |
-| 841 | 845 | XVIII. Tunc ut Pelidae rumor deverberataures, | 845 |
+| 841 | 845 | XVIII. Tunc ut Pelidae rumor deverberat aures, | 845 |
 
 ### Notes
 
@@ -2203,12 +2203,12 @@ PDF page 598.
 | 851 | 856 | Hector , ait, magnasque meo, violente, dolori |  |
 | 852 | 857 | Persolves poenas, atque istis victor in armis, |  |
 | 853 | 858 | In quibus exsultas, fuso moriere cruore ». |  |
-| 854 | 859 | Post haec accensus furiis decurrit ad aequor. |  |
+| 854 | 859 | Post haec accensus furiis decurrit ad aequor, |  |
 
 ### Notes
 
 - **(cont.)** dendi vestes in luctu Barthius multis locis commentariorum suorum, maximeque ad hunc locum Statii probavit, Theb. IX, 353: « Exsiliit furibunda comis, ac verbere crebro Oraque, pectoraque, et viridem scidit horrida vestem ». Conferantur ejusdem adnotata ad Stat. Silv. II, 1, 171. Addere est Sil. Ital. XIII, 389: « Pulsato lacerat violenter pectore amictus ».
-- **853 (LL 849)** Ubi deponit questum H. ubi depulsi questus G. 1; ubi depositi gemitus G. 2. Praeferendum videtur gemitus, quia questus modo adfuit.
+- **853 (LL 849)** Ubi deponit questum H. ubi depulsi questus G. 1; ubi depositi gemitus G. 2. Praeferendum videtur gemitus, quia questus modo adfuit:
 - **854 (LL —)** Tristis ait. Versus hic sine dubio insititius et spurius est. Nam a cod. Helmst. et G. 1 abest, et in G. 2 post versum 858 ponitur aeque inepte, manifesto signo interpolationis. Et verbum ait versu 856 repetitum demonstrat, idem hoc loco falso insertum esse. Itaque offendi non debebat Barthius, Adv. pag. 2753, verbo cruciabere, quod hoc versu occurrit, tamquam pro dolebis posito, et barbarismum incurrente; neque necesse est, ut cum cl. Anton. de Rooy, Spic. crit. p. 99, corrigere tentemus in obtruncabere: namque totus potius versus ejiciendus est, et verbum cruciabere hoc sensu redolere mihi nescio quid plebeii et barbari sermonis videtur.
 - **856 (LL 851)** Magnasque meo, violente, dolori Persolves poenas. Sic optime Helmst. cui adludunt G. 1 et 2, magnoque ..... dolore. Quanto deterius vulgatae! magnoque meo, violento, labore Persolves poenas. Caeterum Barthius, Adv. p. 2753, putat auctorem violentum convicii et criminis loco voluisse accipi, eoque videri eo saeculo scripsisse, quo talia secius atque par erat usurpari consueverunt. Ego vero frustra hic quaeri convicium et crimen existimo; sed tamquam violentus increpatur, qui audax et temerarius est, et viribus suis male utitur. Certe non aliter Ovidius, quem et hic sequutus scriptor videtur, Met. IX, 121: « Quo te fiducia, clamat, Vana pedum, violente, rapit ». — Nec aliter de ipso Marte Tibullus, IV, 2, 3: « at tu, violente, caveto Ne tibi miranti turpiter arma cadant ». Et Ovidius, in Ibin, v. 20: « At tibi, calcasti qui me, violente, jacentem ». Ed.
 - **857 (LL 852)** Persolvas poenas L. Pro victor nescio an melius fuerit victus: sed MSS conspirant.
@@ -2221,7 +2221,7 @@ PDF page 599.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 855 | 860 | Fortiaque arma Thetin supplex rogat : illa relictis | 860 |
-| 856 | 861 | Fluctibus, auxilium Vulcani protinus orat, |  |
+| 856 | 861 | Fluctibus, auxilium Vulcani protinus orat. |  |
 | 857 | 862 | Excitat Aetnaeos calidis fornacibus ignes |  |
 | 858 | 863 | Mulciber, et validis fulvum domat ignibus aurum. |  |
 | 859 | 864 | Mox effecta refert divinis artibus arma, |  |
@@ -2230,7 +2230,7 @@ PDF page 599.
 | 862 | 867 | Illic Ignipotens mundi caelaverat axem, |  |
 | 863 | 868 | Sideraque, et [liquidas redimitas undique Nymphas. |  |
 | 874 | 869 | Fecerat et mira liquidas Nereidas arte, |  |
-| 864 | 870 | Oceanum ] terras , et euntem Nerea circum , | 870 |
+| 864 | 870 | Oceanum] terras , et euntem Nerea circum , | 870 |
 
 ### Notes
 
@@ -2280,7 +2280,7 @@ PDF page 601.
 
 - **(cont.)** Luna. Vulgata lectio quantum vel in orbe mearet valere in tantum potest, ut vel positum sit pro et, ex more sequioris latinitatis (videatur Pervig. Ven. v. 53), et corrigatur quanto vel in orbe mearet Luna, h. e. quantum orbem Luna cursu conficiat; quomodo Lucilius in Aetna, vs. 228: « Solis scire modum et quanto minor orbita Lunae est, Haec brevior cur bissenos cita pervolet orbes, Annuus ille meet ». Sed altius adhuc vulnus in versu latet. Nam Lucifero et Hespero, deinde Luna, nominatis, cur Solem tacet, qui praecipue nominandus erat, et cum Luna, ut in Lucilii adductis versibus, in ipsoque Homero, Il. XVIII, 484, quem hoc loco exprimit auctor, factum est, conjungendus? Valde igitur suspicor, illud vel, quod in vulgatis exstat, ortum esse ex voce Sol, adeoque juvantibus scriptis, qui quantus habent, legendum esse: quantus Sol orbe mearet, Quantum et Luna cava lustraret lampade terras; ut orbi Solis, qui semper plenus est, opponatur cava lampas Lunae. Nam sequente versu vulgati habent Luna cava et nitida lustraret; et G. 1 Quantum et cornuta lustraret. Praeterea G. 2 caelum pro terras.
 - **877 (LL 871)** Addideratque fretis H. fortis G. 2, vitiosissime.
-- **878 (LL 872)** Vertentem Protea semper perperam legunt excusi. Barthius quidem, p. 2808, ἀρχαϊσμὸν elegantem esse dicit pro verso vel vertibili, sed melius omnino Mspti omnes, quibus utor, nec eumdem Protea semper. Hoc etiam ed. Basil. Torini in margine notat.
+- **878 (LL 872)** Vertentem Protea semper perperam legunt excusi. Barthius quidem, p. 2808, ἀρχαϊσμὸν elegantem esse dicit pro verso vel vertibili, sed melius omnino Mspti omnes; quibus utor, nec eumdem Protea semper. Hoc etiam ed. Basil. Torini in margine notat.
 - **879 (LL 873)** Tritonesque feros. Feri nominantur, quia ex parte belluam referunt, et pisces pro pedibus habent. Sic ferum et semiferum Tritona appellat Claud. de Nupt. Hon. 138 et 145. Post hunc versum G. 1 et 2 repetunt, ut in Excursu dixi, versum 869, « Fecerat et liquidas mira Nereidas arte ». Omittitur vero hic in H. cod. et Lips. ed.
 - **880 (LL 875)** Terra gerit silvas. Hoc et sequente versu respexisse et paene expressisse hos Ovidii videtur, Met. II, 15: « Terra viros, urbesque gerit, silvasque, ferasque, Fluminaque, et Nymphas, et caetera numina ruris ».
 - **881 (LL 876)** Cumque altis oppida muris. G. 2 his verbis superscribit aliam lectionem vocibus tantum diversam cumque altis moenibus urbes.
@@ -2340,7 +2340,7 @@ PDF page 603.
 
 ### Notes
 
-- **(cont.)** videtur hemistichium Virgilii, Aen. III, 64: « Caeruleis maestae vittis ». — Et de Parcis Catullus, in Epithal. Pel. p. 186 Voss. « At roseae niveo residebant vertice vittae ». Ed.
+- **(cont.)** videtur hemistichium Virgilii, Aen. III, 64: « Caeruleis moestae vittis ». — Et de Parcis Catullus, in Epithal. Pel. p. 186 Voss. « At roseae niveo residebant vertice vittae ». Ed.
 - **898 (LL 893)** Immani turbine. Helmst. cum magno turbine. Hic versus in G. 2 perperam subjicitur versui 901.
 - **899 (LL 894)** Cum casta Pallade G. 1 et 2. Praebent G. 2.
 - **900 (LL 895)** Dant animos G. 1. Hunc contra Cythereius H.
@@ -2355,7 +2355,7 @@ PDF page 604.
 
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 901 | 906 | Augustumque genus caeli submitteret astris , ' |  |
+| 901 | 906 | Augustumque genus caeli submitteret astris , |  |
 | 902 | 907 | Non clarae gentis nobis mansisset origo. |  |
 | 903 | 908 | Inde agit Aeacides infesta cuspide Teucros, |  |
 | 904 | 909 | Ingentemque manum prosternit caede virorum, |  |
@@ -2368,7 +2368,7 @@ PDF page 604.
 ### Notes
 
 - **906 (LL 901)** Claris committeret astris H. quod deterius est. Submitteret astris explicari potest hinc mitteret in astra, vel inferret astris fama et gloria; sed tamen malim sic interpretari, ut significet, genus Augustum faceret venire in vitam et sub caelum, quemadmodum Virgilius de genere Augusto loquitur Aeneid. VI, 790: « Hic Caesar et omnis Iuli Progenies, magnum caeli ventura sub axem ». Ad cujus exemplar loci, nostro in versu legendum putavi caeli submitteret astris. Nempe submittere interdum est efferre et sursum emittere. Hinc submissae manus vel palmae, i. e. elatae saepe occurrunt apud poetas, e. g. Sil. Ital. XII, 640. Et Propertius, I, 2, 9, de floribus: « Adspice quot submittat humus formosa colores ». Caeterum Barthius l. c. ex hoc versu non temere colligit, poema istud ab Romano homine, et Roma adhuc sub Augustis imperantibus florente, scriptum esse. — Hanc opinionem Barthii in prooemio de Epitome Iliados, init. Wernsd. retulit. Ed.
-- **907 (LL 902)** Nec clarae G. 2, perperam: et ibi subjicitur hic versus ineptus: « Ni se proriperet curru quoque invisus abiret »: quod glossema contra Homerum est. Barthius l. c. illud clarae non probat, et aliud quidpiam in eo latere putat, Non Latiae, vel Non Iulae gentis. Sed non opus erat gentem Juliam alio, quam appellativo nomine clarae designare, quum ea jam satis intelligi ex praecedente Augustumque genus possit. Clara autem κατ᾽ ἐξοχὴν dicebatur gens Julia, quod apparente Julio sidere, vel Dionaeo astro, quod Horatius et Virgilius dicunt, praecipue declarata putabatur. — Originem Iulae gentis Noster Aeneam dicit ad modum Virgilii, qui Aeneid. XII, vs. 166: « Hinc pater Aeneas Romanae stirpis origo »; et Aen. I, 286: « Nascetur pulchra Trojanus origine Caesar Julius, a magno demissum nomen Iulo ».
+- **907 (LL 902)** Nec clarae G. 2, perperam: et ibi subjicitur hic versus ineptus: « Ni se proriperet curru quoque invisus abiret »: quod glossema contra Homerum est. Barthius l. c. illud clarae non probat, et aliud quidpiam in eo latere putat, Non Latiae, vel Non Iulae gentis. Sed non opus erat gentem Juliam alio, quam appellativo nomine clarae designare, quum ea jam satis intelligi ex praecedente Augustumque genus possit. Clara autem κατ᾽ ἐξοχὴν dicebatur gens Julia, quod apparente Julio sidere, vel Dionaeo astro, quod Horatius et Virgilius dicunt, praecipue declarata putabatur. — Originem Iulae gentis Noster Aeneam dicit ad modum Virgilii, qui Aeneid. XII, vs. 166: « Hinc pater Aeneas Romanae stirpis origo »; et Aen. I, 286: « Nascetur pulchra Trojanus origine Caesar Julius; a magno demissum nomen Iulo ».
 - **909 (LL 904)** Ingentemque modum legunt omnes mei scripti, quod non spernendum puto, et modus subinde dicitur pro quavis magnitudine vel mensura, ut ab Horatio, Sat. II, 2, 36: « Scilicet illis Majorem natura modum dedit »; et II, 6, 1: « modus agri non ita magnus ».
 - **913 (LL 908)** In mediis bellatur H.
 - **914 (LL 909)** Stringuntur sanguine H. et sic in duobus biblioth. Leid. codicibus legi testatur Burmannus sec. ad Anthol. t. I, p. 73. Tinguntur alii habent, quod deserui.
@@ -2379,7 +2379,7 @@ PDF page 605.
 
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
-| 910 | 915 | Sparsaque per totos volvuntur corpora fiuctus. | 915 |
+| 910 | 915 | Sparsaque per totos volvuntur corpora fluctus. | 915 |
 | 911 | 916 | At Venus et Phrygiae gentis tutator Apollo |  |
 | 912 | 917 | Cogunt in Danaos Xanthi consurgere fluctus , |  |
 | 913 | 918 | Ut fera terribili miscentem praelia dextra |  |
@@ -2416,7 +2416,7 @@ PDF page 606.
 | Verse | Wernsdorf | Text | Printed |
 |---|---|---|---|
 | 927 | 932 | Pectora pugnando; vires successus adauget. |  |
-| 928 | 933 | Perculsi dubitant trepida. formidine Troes, |  |
+| 928 | 933 | Perculsi dubitant trepida formidine Troes, |  |
 | 929 | 934 | Atque intra muros exhausta paene salute |  |
 | 930 | 935 | Confugiunt, portasque objecto robore firmant. | 935 |
 | 931 | 936 | XXII. Unus, tota salus in quo Trojana manebat, |  |
@@ -2492,7 +2492,7 @@ PDF page 608.
 - **958 (LL 953)** Nequidquam umbone repellit, ut Virg. Aeneid. II, 545: « rauco quod protinus aere repulsum, Et summo clypei nequidquam umbone pependit ».
 - **959 (LL 954)** Mutat congressibus ictus, i. e. congrediens ictus aliter atque aliter infert. Alterni congressus sunt, quos significat Naso, Metam. IX, 42: « Digredimur paullum, rursumque ad bella coimus ». In margine codicis Helmst. hic versus adponitur: « Indignatur eum sibi posse resistere Achilles ».
 - **960 (LL 955)** Sudor agit rivos. Virgil. Aen. V, 200, « sudor fluit undique rivis », et vid. vs. 807.
-- **961 (LL 956)** Collatusque haeret. Virg. Aen. X, 361: « Concurrunt, haeret pede pes, densusque viro vir ». Magis tamen respexit Ovidium, Metam. IX, 44: « eratque Cum pede pes junctus: totoque ego pectore pronus Et digitos digitis, et frontem fronte premebam ». In edit. Lips. hic versus subjungitur, qui jam adfuit: « Alternis poterant insistere coepta periclis ».
+- **961 (LL 956)** Collatusque haeret. Virg. Aen. X, 361: « Concurrunt, haeret pede pes, densusque viro vir ». Magis tamen respexit Ovidium, Metam. IX, 44: « eratque Cum pede pes junctus: totoque ego pectore pronus Et digitos digitis, et frontem fronte premebam ». In edit. Lips. hic versus subjungitur, qui jam adfuit; « Alternis poterant insistere coepta periclis ».
 - **962 (LL —)** Interea validam. Hic versus in H. et G. 1 omittitur, qui tamen abesse non potest.
 
 ## p. 599
@@ -2630,7 +2630,7 @@ PDF page 613.
 - **(cont.)** Achille, n. H. idemque fecisse addit Ausonium in Periocha libri XXII Iliad. Hom. propterea reprehensum a Mariangelo. Hic consensus Ausonii et Homeristae nostri in re singulari talis est, ut auctorem Epitomes si non ipsum Ausonium, certe eumdem ac Periocharum esse, opinari possimus, quum non ita certo Periochae Ausonio tribuantur.
 - **1005 (LL 1000)** Fert domini successus equos. Hoc egregie et Homerice dictum putat Barthius, Adv. p. 2809. Nam equos heroum quosdam augures futurorum faciunt poetae. Paria idem notavit ad Stat. Theb. I, 275, et ad vers. ult. lib. I de Raptu Proserp. Similis dictio in hoc Claudiani de Cons. Olybr. v. 4: « Blandius elato surgant temone jugales ». Lips. ed. praecedente versu scribit altior ipsos: et hoc vs. G. 1 dum maximus.
 - **1007 (LL 1002)** Deflent sua funera H. quod e versu 983 huc relatum videtur; deflent simul et plangunt, funera et corpora pro varia lectione exhibet Guelf. 2.
-- **1008 (LL 1003)** Deflent cum corpore victo H. Cum funere maesti G. 1. Captum deflent cum funere corpus G. 2. Haec omnia nihilo meliora sunt vulgatis.
+- **1008 (LL 1003)** Deflent cum corpore victo H. Cum funere moesti G. 1. Captum deflent cum funere corpus G. 2. Haec omnia nihilo meliora sunt vulgatis.
 - **1009 (LL 1004)** Defletum habent edd. sed rectius defleti corpus G. 1 et 2.
 - **1010 (LL 1005)** Pompasque ad funera ducit. Virg. G. III, 22: « solennes ducere pompas Ad delubra juvat ».
 - **1011 (LL 1006)** Hic quidem vulgata lectio ter circa tumulum Patrocli artus Hectoris raptos esse dicit, quomodo Homerus ipse, Iliad. XXIV, 16; Mspti vero praestantissimi apud me illud ter non agnoscunt, sed Helmst. legit Tunc circa tumulum, etc. et Guelf. 1 Tum circa tumulos. Quos ego quidem sequendos arbitror, quia probabile est, poetas recentiores, Virgilium sequutos, e terna raptatione Hectoris circa tumulum Patrocli, quam Homerus tradit, fecisse totidem circa muros Trojae. Quas quum Noster supra jam significaverit, hoc loco eas indicasse non videtur.
@@ -2687,7 +2687,7 @@ PDF page 615.
 | 1034 | 1039 | Accipias : sin nec precibus, nec flecteris auro, |  |
 | 1035 | 1040 | In senis extremos tua dextera saeviat annos : | 1040 |
 | 1036 | 1041 | Saltem saeva pater comitabor funera nati. |  |
-| 1037 | 1042 | Non vitam mihi, nec magnos concedere honores. |  |
+| 1037 | 1042 | Non vitam mihi, nec magnos concedere honores, |  |
 
 ### Notes
 
@@ -2733,7 +2733,7 @@ PDF page 617.
 | 1046 | 1051 | In patriam Priamus , tristesque ex more suorum |  |
 | 1047 | 1052 | Comparat exsequias , supremaque funera ducit. |  |
 | 1048 | 1053 | Tunc pyra construitur, quo bis sex corpora Graium |  |
-| 1049 | 1054 | Quadrupedesque adduntur equi, currusque, tubaeque. |  |
+| 1049 | 1054 | Quadrupedesque adduntur equi, currusque, tubaeque, |  |
 
 ### Notes
 

@@ -10,7 +10,7 @@
 | 770 | 773 | Et scandunt puppes; urget Trojana juventus , |  |
 | 771 | 774 | Telaque crebra jacit: resonat clamoribus aether. |  |
 | 772 | 775 | XIII. Neptunus vires Danais animumque ministrat : | 775 |
-| 773 | 776 | Pugna ingens oritur; furit istinc hostis et illinc, |  |
+| 773 | 776 | Pugna ingens oritur; furit istinc hostis et illinc. |  |
 | 774 | 777 | Idomenei dextra cadit Asius; Hector atrocem |  |
 
 ### Notes

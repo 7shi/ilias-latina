@@ -7,7 +7,7 @@
 | 50 | 50 | Tunc Danaum proceres in coetum clarus Achilles | 50 |
 | 51 | 51 | Convocat, et caussas hortatur pestis iniquae |  |
 | 52 | 52 | Edere Thestoridem. Tunc Calchas numina Divum |  |
-| 53 | 53 | Consulit,et caussas pariter finemque malorum |  |
+| 53 | 53 | Consulit, et caussas pariter finemque malorum |  |
 | 54 | 54 | Invenit, effarique verens , ope tutus Achillis |  |
 | 55 | 55 | Haec ait : « Infesti placemus numina Phoebi , | 55 |
 | 56 | 56 | Reddamusque pio castam Chryseida patri, |  |
