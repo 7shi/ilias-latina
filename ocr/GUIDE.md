@@ -25,8 +25,9 @@ transcription are already complete:
   `_hocr.html` for `2-lemaire`) into [../texts/](../texts/README.md), proofread
   through five passes against the 150 dpi `NNN.jpg` scans and high-resolution
   crops (with suspected printed misprints marked `{{...}}`), and split per PDF
-  page into `ocr/<edition>/NNN.txt` without the `## p. X` / `PDF page N.`
-  headers.
+  page into `ocr/<edition>/NNN.txt` without the page headers.  The page files
+  are now the source: `../texts/<edition>/NNN-*.md` are rebuilt from them by
+  `make join` in `../texts/` and never corrected by hand.
 - **Scope**: Restricted to the 440 *Ilias Latina* pages documented in
   [README.md](README.md) and [../src/INDEX.md](../src/INDEX.md).
 - **Page images (`<edition>/NNN.jpg`)**: 150 dpi scans rendered from the source
@@ -78,8 +79,8 @@ Each differing span is classified:
 
 - **Class A** *(highest priority)*: Tesseract agrees with GLM-OCR against the base.
   Most real residual errors in `*.txt` appear here.
-- **Class B**: GLM-OCR alone differs from the base. Because `*.txt` is Markdown
-  split from `../texts/` (with normalized `ae`/`oe` instead of `æ`/`œ`, table pipes
+- **Class B**: GLM-OCR alone differs from the base. Because `*.txt` is the Markdown
+  of `../texts/` (with normalized `ae`/`oe` instead of `æ`/`œ`, table pipes
   `|`, headings `###`, and bold/list markers), most class B rows are expected
   formatting or ligature differences.
 - **Class C**: Base and GLM-OCR differ in token length by `--run` (default 6) or
@@ -96,15 +97,15 @@ uv run scripts/wordcrop.py 2-lemaire check.png 470:59 473:vertebat 475:priorem
 
 Inspect `check.png` and decide each place as one of three outcomes:
 
-- **misread**: The scan shows the OCR/base reading is wrong — fix it in `*.txt` and
-  in `../texts/`.
+- **misread**: The scan shows the OCR/base reading is wrong — fix it in `*.txt`
+  (`../texts/` is rebuilt from it, step 4).
 - **misprint**: The scan itself has a typographical error — keep the printed reading
   and mark it with `{{...}}` if appropriate.
 - **printed**: The base reading matches the scan (false positive from GLM-OCR /
   Tesseract or intentional normalization such as `ae`/`oe` for `æ`/`œ`) — keep as-is.
 
 If a 150 dpi crop is ambiguous on small punctuation, superscripts, or apparatus
-symbols, verify against a higher-resolution render of the source PDF in `../src/tmp/`.
+symbols, verify against a higher-resolution render of the source PDF in `../tmp/`.
 
 ### 4. Apply fixes (`txtfix.py`, `findline.py`)
 
@@ -123,20 +124,18 @@ the corresponding `PAGE:LINE` in `ocr/<edition>/` first with `scripts/findline.p
 uv run scripts/findline.py 2-lemaire flags.tsv -o found.tsv
 ```
 
-Every **misread** fixed in `ocr/<edition>/NNN.txt` must also be applied to the
-corresponding file in `../texts/<edition>/` so the two stay in sync.
-`scripts/txtsync.py` does this for the uncommitted changes of the page files:
-each changed line is replaced where it occurs once as a whole line in the
-texts (translations, commentaries and indexes excluded), and the changed words
-are looked up in the remaining files of `../texts/` for a decision by hand:
+The texts are rebuilt from the corrected page files with `make join` in
+`../texts/` (then `make notes iliad` there for the files derived from them).
+The commentaries, translations and overviews are not rebuilt and may quote the
+old reading; `scripts/txtsync.py` looks the changed words of the uncommitted
+changes of the page files up in them, for a decision by hand:
 
 ```sh
-uv run scripts/txtsync.py 2-lemaire -n   # report only
-uv run scripts/txtsync.py 2-lemaire      # write
+uv run scripts/txtsync.py 2-lemaire
 ```
 
 When the work runs over many pages without committing, stage each batch with
-`git add` after syncing and compare with the index instead, so that earlier
+`git add` after checking and compare with the index instead, so that earlier
 batches are not reported again:
 
 ```sh
@@ -146,5 +145,5 @@ uv run scripts/txtsync.py 2-lemaire -r :
 ### 5. Close
 
 - Remove temporary TSV/PNG check files (do not leave scratch outputs in `ocr/`).
-- Confirm `ocr/<edition>/NNN.txt` and `../texts/<edition>/*.md` match on all
-  corrected passages, and commit the changes.
+- Run `make join` in `../texts/`, and commit the page files with the rebuilt
+  texts.
