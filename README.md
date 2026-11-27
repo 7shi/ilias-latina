@@ -206,8 +206,10 @@ with its long vowels marked and consonantal u written v (*Dīva* for
 text itself stays as The Latin Library gives it.  The vowels were
 marked by Johan Winge's [Latin Macronizer](https://alatius.com/macronizer/),
 and its output is checked against the metre and the grammar, with every
-correction recorded in [macron/REVIEW.tsv](macron/REVIEW.tsv); the
-review is under way.
+correction recorded in [macron/REVIEW.tsv](macron/REVIEW.tsv) and
+the names not found in the poem in [macron/LEMMAS.tsv](macron/LEMMAS.tsv).
+The Latin of the translations and the readings, and of the tables of
+proper names, is in this spelling.
 
 [ocr/](ocr/README.md) holds the transcriptions of the four editions
 page by page, restricted to the 440 pages of the *Ilias Latina*, with
