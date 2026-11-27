@@ -108,7 +108,7 @@ UI = {
         "permalink": "この詩行へのリンク",
         "poem": "本文と訳注",
         "poem_heads": ["巻", "行", "あらすじ"],
-        "poem_intro": '<a href="https://www.thelatinlibrary.com/ilias.html">The Latin Library</a> のラテン語本文を 24 巻に分けて掲げ、英語の訳と注釈、およびその日本語訳を付す。注釈は4つの校訂版の注を参考に取りまとめたものである。',
+        "poem_intro": '<a href="https://www.thelatinlibrary.com/ilias.html">The Latin Library</a> のラテン語本文を 24 巻に分けて掲げ、英語の訳と注釈、およびその日本語訳を付しています。注釈は4つの校訂版の注を参考に取りまとめたものです。',
         "book": "第{n}巻",
         "summary": "あらすじ",
         "ll_source": '<a href="https://www.thelatinlibrary.com/ilias.html">The Latin Library</a> のラテン語本文。行番号も同サイトに従う。',
