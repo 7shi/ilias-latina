@@ -10,7 +10,7 @@
     <p class="sidebar-group">{{ ui.editions }}</p>
     {% for ed in editions %}
     <section class="sidebar-edition{% if current_edition is defined and current_edition == ed.key %} current{% endif %}">
-        <h2><a href="{{ base }}{{ ed.out }}"{% if current_edition is defined and current_edition == ed.key and current_file is not defined %} class="active" aria-current="page"{% endif %}>{{ ed.names[lang] }}</a></h2>
+        <h2><a href="{{ base }}{{ ed.outs(lang) }}"{% if current_edition is defined and current_edition == ed.key and current_file is not defined %} class="active" aria-current="page"{% endif %}>{{ ed.names[lang] }}</a></h2>
         <ul class="sidebar-files">
             {% for tf in ed.files %}
             {% set active = current_file is defined and current_edition == ed.key and current_file == tf.name %}

@@ -50,6 +50,9 @@ UI = {
         "editions": "Editions",
         "footer": "Transcriptions of public-domain scans on the Internet Archive, checked against the page images.",
         "source": "Source on GitHub",
+        "edition": "Edition",
+        "contents": "Contents of the volume",
+        "contents_note": "{total} pages in the scan; the parts published here are linked.",
     },
     "ja": {
         "site_title": "イリアス・ラティナ",
@@ -57,6 +60,9 @@ UI = {
         "editions": "校訂版",
         "footer": "Internet Archive で公開されているパブリックドメインのスキャンの翻刻（ページ画像と照合済み）。",
         "source": "GitHub のソース",
+        "edition": "校訂版",
+        "contents": "巻の目次",
+        "contents_note": "スキャンは{total}ページ。ここに収録した部分にはリンクを付した。",
     },
 }
 
@@ -110,6 +116,13 @@ class Edition:
     def out(self) -> str:
         return f"texts/{slug(self.key)}/index.html"
 
+    @property
+    def out_ja(self) -> str:
+        return f"texts/{slug(self.key)}/index-ja.html"
+
+    def outs(self, lang: str) -> str:
+        return self.out_ja if lang == "ja" else self.out
+
 
 def slug(key: str) -> str:
     """The name of an edition on the site, without the number of the
@@ -124,11 +137,12 @@ def page_id(label: str) -> str:
 # --- links --------------------------------------------------------------
 
 
-def site_target(repo_path: str) -> str | None:
-    """The page on the site that publishes a repository file, if any."""
+def site_target(repo_path: str, ja: bool = False) -> str | None:
+    """The page on the site that publishes a repository file, if any; from
+    a Japanese page (`ja`), the Japanese page of an edition."""
     m = re.fullmatch(r"texts/([^/]+)/(?:README\.md)?", repo_path)
     if m and m.group(1) in EDITIONS:
-        return f"texts/{slug(m.group(1))}/index.html"
+        return f"texts/{slug(m.group(1))}/index{'-ja' if ja else ''}.html"
     m = re.fullmatch(r"texts/([^/]+)/(\d{3}-[^/]+)\.md", repo_path)
     if m and m.group(1) in EDITIONS:
         return f"texts/{slug(m.group(1))}/{m.group(2)}.html"
@@ -145,7 +159,7 @@ def rewrite_href(href: str, src: Path, out: str, github: bool) -> str | None:
     repo_path = os.path.relpath(os.path.normpath(src.parent / path), ROOT)
     if path.endswith("/"):
         repo_path += "/"
-    target = site_target(repo_path)
+    target = site_target(repo_path, out.endswith("-ja.html"))
     if target is None:
         if not github:
             return None
@@ -367,6 +381,16 @@ def load_edition(key: str) -> Edition:
     return Edition(key, name, files, {"en": name, "ja": ja_name})
 
 
+def edition_intro_ja(key: str) -> str:
+    """The Japanese of edition_intro, from translations/ja/EDITION/README.md:
+    its bibliographic section without its heading, then the overview with
+    its heading, as in the English README."""
+    text = (TRANSLATIONS_DIR / "ja" / key / "README.md").read_text()
+    sections = text.split("\n## ")[1:]
+    bib = sections[0].split("\n", 1)[1].strip()
+    return "\n\n".join([bib] + ["## " + s.strip() for s in sections[1:]])
+
+
 def landing_ja() -> list[tuple[str, str]]:
     """The sections of translations/ja/README.md, the text of the Japanese
     landing page, as (heading, Markdown)."""
@@ -549,12 +573,30 @@ def main() -> None:
 
     for ed in editions:
         src = TEXTS_DIR / ed.key / "README.md"
+        src_ja = TRANSLATIONS_DIR / "ja" / ed.key / "README.md"
+        ed_alternates = [
+            {"lang": "en", "href": ed.out, "label": "English"},
+            {"lang": "ja", "href": ed.out_ja, "label": "日本語"},
+        ]
         write(
             ed.out,
             "edition.html",
+            alternates=ed_alternates,
             edition=ed,
             intro=render(edition_intro(ed.key), src, ed.out),
             contents=edition_contents(ed.key, ed.out),
+            current_edition=ed.key,
+        )
+        # The Japanese page: the overview from its Japanese text, and the
+        # same contents (titles in Latin and English) under Japanese words.
+        write(
+            ed.out_ja,
+            "edition.html",
+            lang="ja",
+            alternates=ed_alternates,
+            edition=ed,
+            intro=render(edition_intro_ja(ed.key), src_ja, ed.out_ja),
+            contents=edition_contents(ed.key, ed.out_ja),
             current_edition=ed.key,
         )
         for i, tf in enumerate(ed.files):

@@ -12,6 +12,7 @@ has the same path under `LANG/` as its original under `texts/`:
 | `LANG/overview.md` | `texts/overview.md`, the essay on the editors' views |
 | `LANG/notes.md` | `texts/notes.md`, built by `make notes` in `../texts/` from the translations of `COMMENTARY.md` and `INDEX.tsv`; not corrected by hand |
 | `ja/README.md` | "About the poem" in `../README.md` and the list of editions in `texts/README.md`: the text of the Japanese landing page of the website (`index-ja.html`) |
+| `ja/EDITION/README.md` | `texts/EDITION/README.md` up to its Files section (the bibliographic paragraph and the overview): the text of the Japanese page of the edition on the website (`texts/NAME/index-ja.html`) |
 
 The sections follow the originals one for one: the page markers
 (`<!-- p. N (NNN) -->`, the printed page and the PDF page), headings,
