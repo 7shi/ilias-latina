@@ -64,14 +64,23 @@ static HTML, so that they can be found by search engines.
    edition (`NNN-*.md` in translations/{en,ja}/EDITION/), each a page of
    its own beside the Latin (`NNN-*-en.html`, `NNN-*-ja.html`), linked
    by tabs above the text, with a line saying that the translation is a
-   draft.  COMMENTARY.md, INDEX.tsv, notes.md and overview.md, which
-   are not printed in the books, are left for later.
+   draft.  overview.md is published on a page of its own.
+   COMMENTARY.md, INDEX.tsv and notes.md, which are not printed in the
+   books, are the working material from which the commentary was made,
+   and are not published; nor are links between the pages of the
+   editions and those of the poem, since the concordance of the verses
+   was made only to relate the notes.  They are in the repository.
 5. Done: the poem book by book (`ilias/NN.html`), the Latin of The
    Latin Library with the English and Japanese translations and
    commentary (`NN-en.html`, `NN-ja.html`) and the readings
    (`NN-en-reading.html`, `NN-ja-reading.html`), linked by tabs and
    section by section, with the contents in `ilias/index{,-ja}.html`.
-6. Deploy only when the design has settled: `make deploy` and the
+6. Next: the proper names (`commentary/{en,ja}/proper_noun.md`) on
+   `ilias/names.html` and `ilias/names-ja.html`, "Proper names"
+   (固有名詞) in the sidebar after "Commentary and reading", each
+   location linked to the verse, the section or the summary on the
+   page of the commentary.
+7. Deploy only when the design has settled: `make deploy` and the
    setting of GitHub Pages wait for the user's instruction.
 
 ## Completed workflows
