@@ -45,7 +45,9 @@ file|description
   same variant: the Latin from an English page of the site, the
   translation from a translation or from a Japanese page.  A
   translation is processed like its original (the verse tables, which
-  the translations keep in Latin, page marks, misprints, and the notes
+  the translations keep in Latin with a column Translation after the
+  Text, shown after the verse, and under it on a narrow screen; page
+  marks, misprints, and the notes
   of the transcriber and "(続き)" in Japanese); its opening note, which
   names its original in the repository ("English translation of …;
   see …", "… の日本語訳。… を参照。"), is dropped, and a line says that
@@ -101,8 +103,11 @@ file|description
     "(cont.)", the title before Lemaire's text ("Title: …", set as a
     title) and the two notes of the transcriber (Plessis p. 2, Vollmer
     p. X) are set apart from the text of the book.
-  - `{{...}}`, a misprint in the original (see the READMEs of the
-    editions), is highlighted.
+  - `{{printed|fixed}}` (`{{printed\|fixed}}` in a table row), a
+    misprint in the original (see the READMEs of the editions), shows the
+    corrected form highlighted, with the printed form in its title (the
+    tooltip on hover), or "Missing in the original edition" when the
+    printed side is empty, i.e. the book omits it.
   - `\<` is a literal `<` (Python-Markdown does not take it as an
     escape).
   - A block of short lines (quoted verse) keeps its line breaks; a block

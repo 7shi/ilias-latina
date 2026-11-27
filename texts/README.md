@@ -117,7 +117,9 @@ The files of the editions have translations into English and Japanese
 in [../translations/](../translations/), under the same names in
 `LANG/EDITION/`, e.g. [../translations/en/4-plessis/002-introduction.md](../translations/en/4-plessis/002-introduction.md)
 and [../translations/ja/4-plessis/002-introduction.md](../translations/ja/4-plessis/002-introduction.md); for `NNN-ilias.md`, the
-verse tables are kept verbatim and the apparatus and notes are translated, and
+Latin of the verse tables is kept verbatim, with a translation of each verse
+added (see [../translations/README.md](../translations/README.md#translations-of-the-verses)),
+and the apparatus and notes are translated, and
 the translations of `COMMENTARY.md` quote the same notes from those of `NNN-ilias.md`,
 cut at the same places.  Each
 directory's README links them from its table of files.  The page

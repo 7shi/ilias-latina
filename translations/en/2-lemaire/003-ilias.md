@@ -6,14 +6,14 @@ English translation of the notes in [../../../texts/2-lemaire/003-ilias.md](../.
 
 Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMERI.
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 1 | 1 | Iram pande mihi Pelidae, Diva, superbi, |  |
-| 2 | 2 | Tristia quae miseris injecit funera Graiis , |  |
-| 3 | 3 | Atque animas fortes heroum tradidit Orco, |  |
-| 4 | 4 | Latrantumque dedit rostris volucrumque trahendos |  |
-| 5 | 5 | Illorum exsangues inhumatis ossibus artus. | 5 |
-| 6 | 6 | Confiebat enim summi sententia regis, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 1 | 1 | Iram pande mihi Pelidae, Diva, superbi, | Goddess, tell me of the wrath of proud Pelides, |  |
+| 2 | 2 | Tristia quae miseris injecit funera Graiis , | which inflicted grievous deaths on the wretched Greeks |  |
+| 3 | 3 | Atque animas fortes heroum tradidit Orco, | and handed over the valiant souls of heroes to Orcus, |  |
+| 4 | 4 | Latrantumque dedit rostris volucrumque trahendos | and gave to the jaws of barking dogs and the beaks of birds, to be torn, |  |
+| 5 | 5 | Illorum exsangues inhumatis ossibus artus. | their lifeless limbs, their bones unburied. | 5 |
+| 6 | 6 | Confiebat enim summi sententia regis, | For the will of the highest king was being fulfilled, |  |
 
 ### Notes
 
@@ -24,18 +24,18 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 516 (526) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 7 | 7 | Ex quo contulerant discordi pectore pugnas |  |
-| 8 | 8 | Sceptriger Atrides, et bello clarus Achilles. |  |
-| 9 | 9 | Quis Deus hos ira tristi contendere jussit? |  |
-| 10 | 10 | Latonae et magni proles Jovis. Ille Pelasgum | 10 |
-| 11 | 11 | Infestus regi pestem in praecordia misit, |  |
-| 12 | 12 | Implicuitque gravi Danaorum corpora morbo. |  |
-| 13 | 13 | Nam quondam Chryses solenni tempora vitta |  |
-| 14 | 14 | Implicitus, raptae flevit solatia natae, |  |
-| 15 | 15 | Invisosque dies invisaque tempora noctis | 15 |
-| 16 | 16 | Egit, et assiduis implevit questibus auras. |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 7 | 7 | Ex quo contulerant discordi pectore pugnas | ever since with hostile hearts they had joined in strife |  |
+| 8 | 8 | Sceptriger Atrides, et bello clarus Achilles. | scepter-bearing Atrides and Achilles, famed in war. |  |
+| 9 | 9 | Quis Deus hos ira tristi contendere jussit? | What god made these men clash in bitter anger? |  |
+| 10 | 10 | Latonae et magni proles Jovis. Ille Pelasgum | The son of Latona and mighty Jupiter. He, of the Pelasgians, | 10 |
+| 11 | 11 | Infestus regi pestem in praecordia misit, | in anger, sent a destructive passion into the king’s heart |  |
+| 12 | 12 | Implicuitque gravi Danaorum corpora morbo. | and entangled the bodies of the Danaans in grievous sickness. |  |
+| 13 | 13 | Nam quondam Chryses solenni tempora vitta | For once Chryses, his temples with a sacred fillet |  |
+| 14 | 14 | Implicitus, raptae flevit solatia natae, | bound, wept for the comfort his stolen daughter had given him, |  |
+| 15 | 15 | Invisosque dies invisaque tempora noctis | and hateful days and hateful hours of night | 15 |
+| 16 | 16 | Egit, et assiduis implevit questibus auras. | he passed, and filled the air with ceaseless lamentation. |  |
 
 ### Notes
 
@@ -50,20 +50,20 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 517 (527) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 17 | 17 | Postquam nulla dies animum moerore levabat, |  |
-| 18 | 18 | Nullaque lenibant patrios solatia fletus, |  |
-| 19 | 19 | Castra petit Danaum, genibusque adfusus Atridae, |  |
-| 20 | 20 | Per Superos regnique decus miserabilis orat, | 20 |
-| 21 | 21 | Ut sibi caussa suae reddatur nata salutis: |  |
-| 22 | 22 | Dona simul profert : vincuntur fletibus ejus |  |
-| 23 | 23 | Myrmidones , reddique patri Chryseida censent. |  |
-| 24 | 24 | Sed negat Atrides, Chrysenque excedere castris |  |
-| 25 | 25 | Despecta pietate jubet : ferus ossibus imis | 25 |
-| 26 | 26 | Haeret amor, spernitque preces damnosa libido. |  |
-| 27 | 27 | Contemptus repetit Phoebeia templa sacerdos,- |  |
-| 28 | 28 | Squalidaque infestis moerens secat unguibus ora, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 17 | 17 | Postquam nulla dies animum moerore levabat, | When no day relieved his heart of sorrow, |  |
+| 18 | 18 | Nullaque lenibant patrios solatia fletus, | and no comfort soothed his fatherly tears, |  |
+| 19 | 19 | Castra petit Danaum, genibusque adfusus Atridae, | he sought the camp of the Danaans and, falling at Atrides’ knees, |  |
+| 20 | 20 | Per Superos regnique decus miserabilis orat, | piteously begged him, by the gods above and the honor of his kingship, | 20 |
+| 21 | 21 | Ut sibi caussa suae reddatur nata salutis: | to restore his daughter to him, on whom his own life depended. |  |
+| 22 | 22 | Dona simul profert : vincuntur fletibus ejus | At the same time he brings out gifts: won over by his tears, |  |
+| 23 | 23 | Myrmidones , reddique patri Chryseida censent. | the Myrmidons urge that Chryseis be returned to her father. |  |
+| 24 | 24 | Sed negat Atrides, Chrysenque excedere castris | But Atrides refuses, and Chryses to leave the camp |  |
+| 25 | 25 | Despecta pietate jubet : ferus ossibus imis | he orders, scorning sacred duty: fierce, deep within his bones, | 25 |
+| 26 | 26 | Haeret amor, spernitque preces damnosa libido. | love clings, and ruinous lust spurns the prayers. |  |
+| 27 | 27 | Contemptus repetit Phoebeia templa sacerdos,- | Rejected, the priest returns to the temples of Phoebus |  |
+| 28 | 28 | Squalidaque infestis moerens secat unguibus ora, | and in grief tears his unkempt face with savage nails, |  |
 
 ### Notes
 
@@ -78,16 +78,16 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 518 (528) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 29 | 29 | Dilaceratque comas, annosaque pectora plangit. |  |
-| 30 | 30 | Mox ubi depositi gemitus, lacrymaeque quierunt, | 30 |
-| 31 | 31 | Fatidici sacras compellat vocibus aras : |  |
-| 32 | 32 | « Quid coluisse mihi tua numina, Delphice , prodest , |  |
-| 33 | 33 | Aut castam vitam multos duxisse per annos? |  |
-| 34 | 34 | Quidve juvat sacros posuisse altaribus ignes, |  |
-| 35 | 35 | Si tuus externo jam spernor ab hoste sacerdos? | 35 |
-| 36 | 36 | En haec desertae redduntur dona senectae. |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 29 | 29 | Dilaceratque comas, annosaque pectora plangit. | rips his hair and beats his aged breast. |  |
+| 30 | 30 | Mox ubi depositi gemitus, lacrymaeque quierunt, | Then, when his groans have subsided and his tears have ceased, | 30 |
+| 31 | 31 | Fatidici sacras compellat vocibus aras : | he addresses with his words the sacred altars of the god of prophecy: |  |
+| 32 | 32 | « Quid coluisse mihi tua numina, Delphice , prodest , | “What good has it done me to worship your divinity, Delphic god, |  |
+| 33 | 33 | Aut castam vitam multos duxisse per annos? | or to have led a pure life for so many years? |  |
+| 34 | 34 | Quidve juvat sacros posuisse altaribus ignes, | What good is it to have kindled sacred fires on your altars, |  |
+| 35 | 35 | Si tuus externo jam spernor ab hoste sacerdos? | if I, your priest, am now scorned by a foreign enemy? | 35 |
+| 36 | 36 | En haec desertae redduntur dona senectae. | Look, are these the gifts bestowed on my forsaken old age? |  |
 
 ### Notes
 
@@ -98,17 +98,17 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 519 (529) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 37 | 37 | Si gratus tibi sum, sim te sub judice tutus, |  |
-| 38 | 38 | Aut si quam ut luerem sub acerbo crimine poenam |  |
-| 39 | 39 | Inscius admisi, cur o tua dextera cessat? |  |
-| 40 | 40 | Posce sacros arcus ; in me tua dirige tela : | 40 |
-| 41 | 41 | Auctor mortis eris certe Deus : ecce merentem |  |
-| 42 | 42 | Fige patrem : cur nata luit peccata parentis, |  |
-| 43 | 43 | Atque hostis duri patitur miseranda cubile?» |  |
-| 44 | 44 | Dixerat. Ille sui vatis prece motus, acerbis |  |
-| 45 | 45 | Luctibus infestat Danaos , pestemque per omnes | 45 |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 37 | 37 | Si gratus tibi sum, sim te sub judice tutus, | If I am dear to you, let me be safe under your judgment, |  |
+| 38 | 38 | Aut si quam ut luerem sub acerbo crimine poenam | Or if, so that I must pay the penalty on a bitter charge, |  |
+| 39 | 39 | Inscius admisi, cur o tua dextera cessat? | I have unwittingly done wrong, why does your right hand stay idle? |  |
+| 40 | 40 | Posce sacros arcus ; in me tua dirige tela : | Call for your sacred bow; aim your arrows at me: | 40 |
+| 41 | 41 | Auctor mortis eris certe Deus : ecce merentem | you will surely be the cause of my death, O god: look, the deserving |  |
+| 42 | 42 | Fige patrem : cur nata luit peccata parentis, | father strike; why does the daughter pay for her parent’s sins |  |
+| 43 | 43 | Atque hostis duri patitur miseranda cubile?» | and, poor girl, endure the bed of a cruel enemy?” |  |
+| 44 | 44 | Dixerat. Ille sui vatis prece motus, acerbis | He had spoken. The god, moved by his priest’s prayer, with bitter |  |
+| 45 | 45 | Luctibus infestat Danaos , pestemque per omnes | griefs harries the Danaans, and a plague among all | 45 |
 
 ### Notes
 
@@ -122,21 +122,21 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 520 (530) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 46 | 46 | Immittit populos : vulgus ruit undique Graium, |  |
-| 47 | 47 | Vixque rogis superest tellus, vix ignibus arbor: |  |
-| 48 | 48 | Deerat ager tumulis : jam noctis sidera nonae |  |
-| 49 | 49 | Transierant, decimusque dies patefecerat orbem; |  |
-| 50 | 50 | Tunc Danaum proceres in coetum clarus Achilles | 50 |
-| 51 | 51 | Convocat, et caussas hortatur pestis iniquae |  |
-| 52 | 52 | Edere Thestoridem. Tunc Calchas numina Divum |  |
-| 53 | 53 | Consulit, et caussas pariter finemque malorum |  |
-| 54 | 54 | Invenit, effarique verens , ope tutus Achillis |  |
-| 55 | 55 | Haec ait : « Infesti placemus numina Phoebi , | 55 |
-| 56 | 56 | Reddamusque pio castam Chryseida patri, |  |
-| 57 | 57 | Si volumus Danai portus intrare salutis ». |  |
-| 58 | 58 | Dixerat, exarsit subito violentia regis. |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 46 | 46 | Immittit populos : vulgus ruit undique Graium, | the peoples he sends: the throng of the Greeks falls on every side. |  |
+| 47 | 47 | Vixque rogis superest tellus, vix ignibus arbor: | Scarcely is there earth enough for the pyres, scarcely wood for the flames, |  |
+| 48 | 48 | Deerat ager tumulis : jam noctis sidera nonae | there was no land left for burial mounds. Already the ninth night’s stars |  |
+| 49 | 49 | Transierant, decimusque dies patefecerat orbem; | had passed, and the tenth day had revealed the world, |  |
+| 50 | 50 | Tunc Danaum proceres in coetum clarus Achilles | Then the leaders of the Danaans to an assembly renowned Achilles | 50 |
+| 51 | 51 | Convocat, et caussas hortatur pestis iniquae | calls together, and the causes of the cruel plague he urges |  |
+| 52 | 52 | Edere Thestoridem. Tunc Calchas numina Divum | Thestorides to reveal. Then Calchas the will of the gods |  |
+| 53 | 53 | Consulit, et caussas pariter finemque malorum | consults, and both the cause and the remedy for their troubles |  |
+| 54 | 54 | Invenit, effarique verens , ope tutus Achillis | discovers; and, afraid to speak out, but safe under Achilles’ protection, |  |
+| 55 | 55 | Haec ait : « Infesti placemus numina Phoebi , | he says: “Let us appease the divine power of angry Phoebus | 55 |
+| 56 | 56 | Reddamusque pio castam Chryseida patri, | and return chaste Chryseis to her devout father, |  |
+| 57 | 57 | Si volumus Danai portus intrare salutis ». | if we wish, Danaans, to enter the harbors of safety.” |  |
+| 58 | 58 | Dixerat, exarsit subito violentia regis. | He had spoken. Suddenly the king’s fury flared up: |  |
 
 ### Notes
 
@@ -150,18 +150,18 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 521 (531) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 59 | 59 | Thestoridem dictis primum compellat amaris, |  |
-| 60 | 60 | Mendacemque vocat, magnumque incusat Achillem, | 60 |
-| 61 | 61 | Inque vicem ducis invicti convicia suffert. |  |
-| 62 | 62 | Confremuere omnes : tandem clamore represso |  |
-| 63 | 63 | Cogitur invitos aeger dimittere amores, |  |
-| 64 | 64 | Intactamque pio reddit Chryseida patri , |  |
-| 65 | 65 | Multaque dona super : quam cunctis notus Ulysses | 65 |
-| 66 | 66 | Impositam puppi patrias devexit ad arces, |  |
-| 67 | 67 | Atque iterum ad classes Danaum sua vela retorsit. |  |
-| 68 | 68 | Protinus infesti placantur numina Phoebi, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 59 | 59 | Thestoridem dictis primum compellat amaris, | first he addresses Thestorides with bitter words |  |
+| 60 | 60 | Mendacemque vocat, magnumque incusat Achillem, | and calls him a liar, and accuses great Achilles, | 60 |
+| 61 | 61 | Inque vicem ducis invicti convicia suffert. | and in turn endures the undefeated leader’s insults. |  |
+| 62 | 62 | Confremuere omnes : tandem clamore represso | Everyone raised an uproar. At last, when the shouting was quieted, |  |
+| 63 | 63 | Cogitur invitos aeger dimittere amores, | he is forced, in anguish, to release his unwilling beloved |  |
+| 64 | 64 | Intactamque pio reddit Chryseida patri , | and returns Chryseis untouched to her devout father, |  |
+| 65 | 65 | Multaque dona super : quam cunctis notus Ulysses | and many gifts besides. Her Ulysses, known to all, | 65 |
+| 66 | 66 | Impositam puppi patrias devexit ad arces, | put aboard a ship, carried to her native city, |  |
+| 67 | 67 | Atque iterum ad classes Danaum sua vela retorsit. | and turned his sails back toward the fleets of the Danaans. |  |
+| 68 | 68 | Protinus infesti placantur numina Phoebi, | At once the angry god Phoebus is appeased, |  |
 
 ### Notes
 
@@ -177,20 +177,20 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 522 (532) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 69 | 69 | Et prope consumptae vires redduntur Achivis. |  |
-| 70 | 70 | Non tamen Atridae Chryseidis excidit ardor : | 70 |
-| 71 | 71 | Moeret , et amissos deceptus luget amores. |  |
-| 72 | 72 | Mox rapta magnum Briseide privat Achillem , |  |
-| 73 | 73 | Solaturque suos alienis ignibus ignes. |  |
-| 74 | 74 | At ferus Aeacides nudato protinus ense |  |
-| 75 | 75 | Tendit in Atriden , cui , ni sibi reddat honestae | 75 |
-| 76 | 76 | Munera militiae , letum crudele minatur. |  |
-| 77 | 77 | Nec minus ille parat contra defendere sese, |  |
-| 78 | 78 | Et nisi casta manu Pallas tenuisset Achillem, |  |
-| 79 | 79 | Turpem caecus amor famam liquisset in aevum |  |
-| 80 | 80 | Gentibus Argolicis : contentus voce minisque , | 80 |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 69 | 69 | Et prope consumptae vires redduntur Achivis. | and their almost exhausted strength is restored to the Achaeans. |  |
+| 70 | 70 | Non tamen Atridae Chryseidis excidit ardor : | Yet Atrides has not lost his passion for Chryseis: | 70 |
+| 71 | 71 | Moeret , et amissos deceptus luget amores. | he grieves and, feeling cheated, mourns his lost love. |  |
+| 72 | 72 | Mox rapta magnum Briseide privat Achillem , | Soon he seizes Briseis, depriving great Achilles of her, |  |
+| 73 | 73 | Solaturque suos alienis ignibus ignes. | and soothes his own flames with another’s flames. |  |
+| 74 | 74 | At ferus Aeacides nudato protinus ense | But fierce Aeacides, his sword at once drawn, |  |
+| 75 | 75 | Tendit in Atriden , cui , ni sibi reddat honestae | advances on Atrides, to whom, unless he restores to him the honorable | 75 |
+| 76 | 76 | Munera militiae , letum crudele minatur. | rewards of service, he threatens him with a cruel death, |  |
+| 77 | 77 | Nec minus ille parat contra defendere sese, | and the other likewise prepares to defend himself in turn. |  |
+| 78 | 78 | Et nisi casta manu Pallas tenuisset Achillem, | And had chaste Pallas not held Achilles back with her hand, |  |
+| 79 | 79 | Turpem caecus amor famam liquisset in aevum | blind love would have brought lasting disgrace |  |
+| 80 | 80 | Gentibus Argolicis : contentus voce minisque , | upon the Argive peoples. Content with words and threats, | 80 |
 
 ### Notes
 
@@ -205,20 +205,20 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 523 (533) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 81 | 81 | Invocat aequoreae Pelides numina matris , |  |
-| 82 | 82 | Ne se plus contra Atridem patiatur inultum. |  |
-| 83 | 83 | At Thetis, audita nati prece, deserit undas, |  |
-| 84 | 84 | Castraque Myrmidonum praetervolat, inde per auras |  |
-| 86 | 85 | Emicat aethereas, et in aurea sidera fertur; | 85 |
-| 87 | 86 | Tunc genibus regis sparsis affusa capillis: |  |
-| 88 | 87 | « Pro nato veni genitrix en ad tua supplex |  |
-| 89 | 88 | Numina , summe parens : ulciscere meque meumque |  |
-| 90 | 89 | Corpus ab Atride : quod si permittitur illi , |  |
-| 91 | 90 | Ut flammas impune mei violarit Achillis, | 90 |
-| 92 | 91 | Turpiter occiderit superata libidine virtus». |  |
-| 93 | 92 | Jupiter huic contra : « Tristes depone querelas , |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 81 | 81 | Invocat aequoreae Pelides numina matris , | Pelides invokes the divine power of his sea-dwelling mother, |  |
+| 82 | 82 | Ne se plus contra Atridem patiatur inultum. | asking her not to let him be left unavenged any longer against Atrides. |  |
+| 83 | 83 | At Thetis, audita nati prece, deserit undas, | But Thetis, hearing her son’s prayer, leaves the waves, |  |
+| 84 | 84 | Castraque Myrmidonum praetervolat, inde per auras | and flies past the camp of the Myrmidons; then through the air |  |
+| 86 | 85 | Emicat aethereas, et in aurea sidera fertur; | of heaven she darts, and is borne to the golden stars. | 85 |
+| 87 | 86 | Tunc genibus regis sparsis affusa capillis: | Then, with her hair disheveled, she throws herself at the king’s knees: |  |
+| 88 | 87 | « Pro nato veni genitrix en ad tua supplex | “For my son I have come, his mother, here as a suppliant before your |  |
+| 89 | 88 | Numina , summe parens : ulciscere meque meumque | divine power, supreme father; avenge me and my own |  |
+| 90 | 89 | Corpus ab Atride : quod si permittitur illi , | flesh upon Atrides. For if he is allowed |  |
+| 91 | 90 | Ut flammas impune mei violarit Achillis, | to violate my Achilles’ love with impunity, | 90 |
+| 92 | 91 | Turpiter occiderit superata libidine virtus». | valor will have fallen shamefully, overcome by lust.” |  |
+| 93 | 92 | Jupiter huic contra : « Tristes depone querelas , | Jupiter replied to her: “Set aside your sorrowful complaints, |  |
 
 ### Notes
 
@@ -232,17 +232,17 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 524 (534) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 94 | 93 | Magni Diva maris , mecum labor iste manebit : |  |
-| 95 | 94 | Tu solare tui moerentia pectora nati». |  |
-| 96 | 95 | Dixit ; at illa leves caeli delapsa per auras | 95 |
-| 97 | 96 | Litus adit patrium gratasque sororibus undas. |  |
-| 98 | 97 | Offensa est Juno, «Tantumque, ait, optime conjux, |  |
-| 99 | 98 | Doride nata valet, tantum debetur Achilli, |  |
-| 100 | 99 | Ut mihi, quae conjux dicor tua , quaeque sororis |  |
-| 101 | 100 | Dulce fero nomen, dilectos fundere Achivos, | 100 |
-| 102 | 101 | Et Troum renovare velis in praelia vires? |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 94 | 93 | Magni Diva maris , mecum labor iste manebit : | goddess of the mighty sea; I shall take care of this matter. |  |
+| 95 | 94 | Tu solare tui moerentia pectora nati». | Comfort the grieving heart of your son.” |  |
+| 96 | 95 | Dixit ; at illa leves caeli delapsa per auras | He spoke. And she, gliding down through the light air of heaven, | 95 |
+| 97 | 96 | Litus adit patrium gratasque sororibus undas. | reaches her native shore and the waters dear to her sisters. |  |
+| 98 | 97 | Offensa est Juno, «Tantumque, ait, optime conjux, | Juno took offense and said, “So much, my excellent husband, |  |
+| 99 | 98 | Doride nata valet, tantum debetur Achilli, | does Doris’ daughter prevail, is so much owed to Achilles, |  |
+| 100 | 99 | Ut mihi, quae conjux dicor tua , quaeque sororis | that—though I am called your wife and a sister’s |  |
+| 101 | 100 | Dulce fero nomen, dilectos fundere Achivos, | sweet name bear—the Achaeans I love to slaughter | 100 |
+| 102 | 101 | Et Troum renovare velis in praelia vires? | and to renew the Trojans’ strength for battle you should wish? |  |
 
 ### Notes
 
@@ -256,18 +256,18 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 525 (535) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 103 | 102 | Haec ita dona refers nobis? sic diligor a te? » |  |
-| 104 | 103 | Talibus incusat dictis irata Tonantem , |  |
-| 105 | 104 | Inque vicem summi patitur convicia regis. |  |
-| 106 | 105 | Tandem interposito lis Ignipotente resedit, | 105 |
-| 107 | 106 | Conciliumque simul genitor dimittit ab aula. |  |
-| 108 | 107 | Interea sol immenso decedit Olympo, |  |
-| 109 | 108 | Et dapibus largis curant sua corpora Divi , |  |
-| 110 | 109 | Inde petunt thalamos jucundaque dona quietis. |  |
-| 111 | 110 | II. Nox erat et toto fulgebant sidera caelo, | 110 |
-| 112 | 111 | Humanumque genus requies Divumque tenebat; |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 103 | 102 | Haec ita dona refers nobis? sic diligor a te? » | Is this how you repay me with gifts? Is this how you love me?” |  |
+| 104 | 103 | Talibus incusat dictis irata Tonantem , | With such words she angrily reproaches the Thunderer |  |
+| 105 | 104 | Inque vicem summi patitur convicia regis. | and in turn endures the abuse of the supreme king. |  |
+| 106 | 105 | Tandem interposito lis Ignipotente resedit, | At last, with Ignipotens’ intervention, the quarrel subsided, | 105 |
+| 107 | 106 | Conciliumque simul genitor dimittit ab aula. | and at once the father dismisses the assembly from his hall; |  |
+| 108 | 107 | Interea sol immenso decedit Olympo, | Meanwhile the sun sets from vast Olympus, |  |
+| 109 | 108 | Et dapibus largis curant sua corpora Divi , | and the gods refresh their bodies with a lavish feast; |  |
+| 110 | 109 | Inde petunt thalamos jucundaque dona quietis. | then they seek their chambers and the pleasant gifts of rest. |  |
+| 111 | 110 | II. Nox erat et toto fulgebant sidera caelo, | II. It was night, and stars shone across the whole sky, | 110 |
+| 112 | 111 | Humanumque genus requies Divumque tenebat; | and rest held humankind and the gods, |  |
 
 ### Notes
 
@@ -282,23 +282,23 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 526 (536) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 113 | 112 | Tunc pater omnipotens Somnum vocat, atque ita fatur : |  |
-| 114 | 113 | « Vade, age, per tenues auras, lenissime Divum , |  |
-| 115 | 114 | Argolicique ducis celeri pete castra volatu, |  |
-| 116 | 115 | Dumque tuo premitur sopitus pondere dulci, | 115 |
-| 117 | 116 | Haec illi mandata refer : quum crastina primum |  |
-| 118 | 117 | Extulerit Titana dies, noctemque fugarit, |  |
-| 119 | 118 | Cogat in arma viros , incautumque occupet hostem ». |  |
-| 120 | 119 | Nec mora, Somnus abit, levibusque per aera pennis |  |
-| 121 | 120 | Devolat in thalamos Agamemnonis : ille sopore | 120 |
-| 122 | 121 | Corpus inundatum leni prostratus habebat. |  |
-| 123 | 122 | Ad quem sic loquitur curarum operumque levator: |  |
-| 124 | 123 | «Rex Danaum, Atrida, vigila, et mandata Tonantis, |  |
-| 125 | 124 | Quae tibi missa simul delapsus ab aethere porto , |  |
-| 126 | 125 | Accipe : quum primum Titan emerserit undis, | 125 |
-| 127 | 126 | Fortibus arma jube socios aptare lacertis, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 113 | 112 | Tunc pater omnipotens Somnum vocat, atque ita fatur : | Then the almighty father calls Somnus and speaks thus: |  |
+| 114 | 113 | « Vade, age, per tenues auras, lenissime Divum , | “Go now through the thin air, gentlest of the gods, |  |
+| 115 | 114 | Argolicique ducis celeri pete castra volatu, | and seek the Argive leader’s camp in swift flight, |  |
+| 116 | 115 | Dumque tuo premitur sopitus pondere dulci, | and while he lies asleep, pressed down by your sweet weight, | 115 |
+| 117 | 116 | Haec illi mandata refer : quum crastina primum | give him these orders: as soon as tomorrow’s day |  |
+| 118 | 117 | Extulerit Titana dies, noctemque fugarit, | has raised Titan and driven night away, |  |
+| 119 | 118 | Cogat in arma viros , incautumque occupet hostem ». | let him call his men to arms and take the unwary enemy by surprise.” |  |
+| 120 | 119 | Nec mora, Somnus abit, levibusque per aera pennis | Without delay Somnus departs, and on light wings through the air |  |
+| 121 | 120 | Devolat in thalamos Agamemnonis : ille sopore | flies down into Agamemnon’s chamber: he, in slumber | 120 |
+| 122 | 121 | Corpus inundatum leni prostratus habebat. | gentle, had his body steeped, lying stretched out. |  |
+| 123 | 122 | Ad quem sic loquitur curarum operumque levator: | The reliever of cares and labors speaks to him thus: |  |
+| 124 | 123 | «Rex Danaum, Atrida, vigila, et mandata Tonantis, | “King of the Danaans, Atrides, awake, and the Thunderer’s orders, |  |
+| 125 | 124 | Quae tibi missa simul delapsus ab aethere porto , | which, sent to you, I bring, having glided down from heaven, |  |
+| 126 | 125 | Accipe : quum primum Titan emerserit undis, | receive: as soon as Titan has risen from the waves, | 125 |
+| 127 | 126 | Fortibus arma jube socios aptare lacertis, | order your comrades to fit their armor to their strong arms |  |
 
 ### Notes
 
@@ -315,25 +315,25 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 527 (537) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 128 | 127 | Et petere Iliacos instructo milite campos ». |  |
-| 129 | 128 | Dixit, et has repetit, per quas modo venerat, auras. |  |
-| 130 | 129 | Interea lucem terris dedit ignea lampas ; |  |
-| 131 | 130 | Convocat attonitus jussis Pelopeius heros | 130 |
-| 132 | 131 | In coetum proceres, remque omnibus ordine pandit. |  |
-| 133 | 132 | Cuncti promittunt socias in praelia vires , |  |
-| 134 | 133 | Hortanturque ducem : quorum rex fortia dictis |  |
-| 135 | 134 | Pectora collaudat , grates agit omnibus aequas. |  |
-| 136 | 135 | Hic tum Thersites, quo non deformior alter | 135 |
-| 137 | 136 | Venerat ad Trojam , linguaque protervior alter, |  |
-| 138 | 137 | Bella gerenda negat, patriasque hortatur ad oras |  |
-| 139 | 138 | Vertere iter : quem consiliis illustris Ulysses |  |
-| 140 | 139 | Correptum dictis sceptro percussit eburno. |  |
-| 141 | 140 | Tunc vero ardescit conceptis litibus ira; | 140 |
-| 142 | 141 | Vix telis caruere manus, ad sidera clamor |  |
-| 143 | 142 | Tollitur, et cunctos pugnandi corripit ardor. |  |
-| 144 | 143 | Tandem solertis prudentia Nestoris aevo |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 128 | 127 | Et petere Iliacos instructo milite campos ». | and make for the Ilian plains with troops drawn up for battle.” |  |
+| 129 | 128 | Dixit, et has repetit, per quas modo venerat, auras. | He spoke, and returns through the same air by which he had just come. |  |
+| 130 | 129 | Interea lucem terris dedit ignea lampas ; | Meanwhile the fiery lamp gave light to the earth. |  |
+| 131 | 130 | Convocat attonitus jussis Pelopeius heros | Awestruck by the commands, the Pelopeian hero calls together | 130 |
+| 132 | 131 | In coetum proceres, remque omnibus ordine pandit. | the chiefs into council and sets out the matter to them all in order: |  |
+| 133 | 132 | Cuncti promittunt socias in praelia vires , | all promise their united strength for battle |  |
+| 134 | 133 | Hortanturque ducem : quorum rex fortia dictis | and encourage their leader. The king, with words their brave |  |
+| 135 | 134 | Pectora collaudat , grates agit omnibus aequas. | hearts he praises, and gives equal thanks to all. |  |
+| 136 | 135 | Hic tum Thersites, quo non deformior alter | Then Thersites—no uglier man | 135 |
+| 137 | 136 | Venerat ad Trojam , linguaque protervior alter, | had come to Troy, and another more insolent of tongue, |  |
+| 138 | 137 | Bella gerenda negat, patriasque hortatur ad oras | says the war must not be waged and urges them toward their native shores |  |
+| 139 | 138 | Vertere iter : quem consiliis illustris Ulysses | to turn their course; but Ulysses, renowned for his counsel, |  |
+| 140 | 139 | Correptum dictis sceptro percussit eburno. | rebuked him with words and struck him with an ivory scepter. |  |
+| 141 | 140 | Tunc vero ardescit conceptis litibus ira; | Then indeed anger blazes up as quarrels arise: | 140 |
+| 142 | 141 | Vix telis caruere manus, ad sidera clamor | hands were scarcely kept from weapons; to the stars a shout |  |
+| 143 | 142 | Tollitur, et cunctos pugnandi corripit ardor. | rises, and eagerness to fight seizes them all. |  |
+| 144 | 143 | Tandem solertis prudentia Nestoris aevo | At last the wisdom of resourceful Nestor, gained through age, |  |
 
 ### Notes
 
@@ -352,17 +352,17 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 528 (538) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 145 | 144 | Compressam miti sedavit pectore turbam , |  |
-| 146 | 145 | Admonuitque, duces dictis, responsa recordans | 145 |
-| 147 | 146 | Temporis illius, quo visus in Aulide serpens |  |
-| 148 | 147 | Consumpsit volucrum bis quatuor arbore fetus, |  |
-| 149 | 148 | Atque ipsam invalido pugnantem pectore contra |  |
-| 150 | 149 | Addidit extremo natorum funere matrem. |  |
-| 151 | 150 | Infit deinde senex : « Maneo, remaneteque, Achivi, | 150 |
-| 152 | 151 | In decimo labor est, quem Calchas dixerat, anno, |  |
-| 153 | 152 | Quo caderet Danaum victricibus Ilion armis». |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 145 | 144 | Compressam miti sedavit pectore turbam , | with a gentle spirit subdued and calmed the crowd, |  |
+| 146 | 145 | Admonuitque, duces dictis, responsa recordans | and admonished the leaders with his words, recalling the prophecies | 145 |
+| 147 | 146 | Temporis illius, quo visus in Aulide serpens | of that time when a serpent appeared at Aulis |  |
+| 148 | 147 | Consumpsit volucrum bis quatuor arbore fetus, | and devoured twice four young birds in a tree, |  |
+| 149 | 148 | Atque ipsam invalido pugnantem pectore contra | and, as she herself fought back with her feeble breast, |  |
+| 150 | 149 | Addidit extremo natorum funere matrem. | added the mother last to her young in death. |  |
+| 151 | 150 | Infit deinde senex : « Maneo, remaneteque, Achivi, | Then the old man begins: “I stay; and you stay too, Achaeans, | 150 |
+| 152 | 151 | In decimo labor est, quem Calchas dixerat, anno, | Our appointed toil comes in the tenth year, as Calchas foretold, |  |
+| 153 | 152 | Quo caderet Danaum victricibus Ilion armis». | when Ilion would fall to the victorious arms of the Danaans.” |  |
 
 ### Notes
 
@@ -376,22 +376,22 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 529 (539) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 154 | 153 | Adsensere omnes, laudatur Nestoris aetas: |  |
-| 155 | 154 | Conciliumque simul dimittitur; arma parari |  |
-| 156 | 155 | Dux jubet, atque animos aptari et pectora pugnae. | 155 |
-| 157 | 156 | Postera lux tacitas ut primum depulit umbras , |  |
-| 158 | 157 | Et nitidum Titan radiis caput extulit undis, |  |
-| 159 | 158 | Protinus armari socios jubet acer Atrides, |  |
-| 160 | 159 | Et petere Iliacos instructo milite campos. |  |
-| 161 | 160 | Vos mihi nunc, Musae, quid enim non ordine nostis? | 160 |
-| 162 | 161 | Nomina clara ducum clarosque referte parentes, |  |
-| 163 | 162 | Et dulces patrias : nam sunt haec munera vestra. |  |
-| 164 | 163 | Dicamus, quot quisque rates ad Pergama duxit, |  |
-| 165 | 164 | Et coeptum peragamus opus, sitque auctor Apollo, |  |
-| 166 | 165 | Adspiretque libens operi per singula nostro. | 165 |
-| 167 | 166 | Peneleus princeps, et bello Leitus acer, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 154 | 153 | Adsensere omnes, laudatur Nestoris aetas: | All agreed, Nestor’s wisdom in old age is praised, |  |
+| 155 | 154 | Conciliumque simul dimittitur; arma parari | and at once the assembly is dismissed. Weapons to be prepared |  |
+| 156 | 155 | Dux jubet, atque animos aptari et pectora pugnae. | the leader orders, and minds and hearts to be fitted for battle. | 155 |
+| 157 | 156 | Postera lux tacitas ut primum depulit umbras , | As soon as the next day’s light drove away the silent shadows |  |
+| 158 | 157 | Et nitidum Titan radiis caput extulit undis, | and Titan raised his shining head from the waves, |  |
+| 159 | 158 | Protinus armari socios jubet acer Atrides, | at once fierce Atrides orders his comrades to arm |  |
+| 160 | 159 | Et petere Iliacos instructo milite campos. | and advance in battle order onto the Ilian plains. |  |
+| 161 | 160 | Vos mihi nunc, Musae, quid enim non ordine nostis? | Now, Muses—for what do you not know in its proper order?— | 160 |
+| 162 | 161 | Nomina clara ducum clarosque referte parentes, | recount for me the famous names of the leaders, their renowned parents, |  |
+| 163 | 162 | Et dulces patrias : nam sunt haec munera vestra. | and their dear homelands: for these tasks are yours. |  |
+| 164 | 163 | Dicamus, quot quisque rates ad Pergama duxit, | Let us tell how many ships each brought to Pergama |  |
+| 165 | 164 | Et coeptum peragamus opus, sitque auctor Apollo, | and complete the work begun; may Apollo inspire it |  |
+| 166 | 165 | Adspiretque libens operi per singula nostro. | and willingly favor our work in every detail. | 165 |
+| 167 | 166 | Peneleus princeps, et bello Leitus acer, | Peneleus the leader and Leitus fierce in war, |  |
 
 ### Notes
 
@@ -407,23 +407,23 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 530 (540) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 168 | 167 | Arcesilaus atrox, Prothoenorque, Cloniusque |  |
-| 169 | 168 | Boeotas decies quinas duxere carinas, |  |
-| 170 | 169 | Et tumidos valido pulsarunt remige fluctus. |  |
-| 171 | 170 | Inde Mycenaeis Agamemnon finibus ortus, | 170 |
-| 172 | 171 | Quem sibi delegit bellatrix Graecia regem, |  |
-| 173 | 172 | Centum egit plenas armato milite puppes : |  |
-| 174 | 173 | Et bis tricenis Menelai navibus ardor |  |
-| 175 | 174 | Insequitur, totidemque ferox Agapenoris ira. |  |
-| 176 | 175 | Quos juxta fidus solerti pectore Nestor, | 175 |
-| 177 | 176 | Consilioque potens, gemina cum prole suorum |  |
-| 178 | 177 | It ter tricenis munitus in arma carinis. |  |
-| 179 | 178 | At Schedius virtute potens et Epistrophus ingens, |  |
-| 180 | 179 | Gloria Myrmidonum, saevi duo robora belli, |  |
-| 181 | 180 | Longa quater denis pulsarunt aequora proris. | 180 |
-| 182 | 181 | At bis vicenas Polypoetes atque Leonteus |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 168 | 167 | Arcesilaus atrox, Prothoenorque, Cloniusque | fierce Arcesilaus, Prothoenor, and Clonius, |  |
+| 169 | 168 | Boeotas decies quinas duxere carinas, | brought fifty Boeotian ships, |  |
+| 170 | 169 | Et tumidos valido pulsarunt remige fluctus. | and with strong rowers beat the swelling waves. |  |
+| 171 | 170 | Inde Mycenaeis Agamemnon finibus ortus, | Next Agamemnon, born in the lands of Mycenae, | 170 |
+| 172 | 171 | Quem sibi delegit bellatrix Graecia regem, | whom warlike Greece chose as its king, |  |
+| 173 | 172 | Centum egit plenas armato milite puppes : | brought a hundred ships full of armed soldiers; |  |
+| 174 | 173 | Et bis tricenis Menelai navibus ardor | and with sixty ships fiery Menelaus |  |
+| 175 | 174 | Insequitur, totidemque ferox Agapenoris ira. | follows, and with as many Agapenor’s fierce fury; |  |
+| 176 | 175 | Quos juxta fidus solerti pectore Nestor, | beside them trusty Nestor, keen of mind | 175 |
+| 177 | 176 | Consilioque potens, gemina cum prole suorum | and powerful in counsel, with his two sons, |  |
+| 178 | 177 | It ter tricenis munitus in arma carinis. | goes to war, backed by three times thirty ships. |  |
+| 179 | 178 | At Schedius virtute potens et Epistrophus ingens, | But Schedius, strong in valor, and mighty Epistrophus, |  |
+| 180 | 179 | Gloria Myrmidonum, saevi duo robora belli, | the glory of the Myrmidons, two bulwarks of savage war, |  |
+| 181 | 180 | Longa quater denis pulsarunt aequora proris. | beat the vast stretches of sea with forty prows; | 180 |
+| 182 | 181 | At bis vicenas Polypoetes atque Leonteus | and forty Polypoetes and Leonteus |  |
 
 ### Notes
 
@@ -439,17 +439,17 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 531 (541) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 183 | 182 | Instruxere rates ornatas milite forti. |  |
-| 184 | 183 | Euryalus, Sthenelusque ferox, et fortis in armis |  |
-| 185 | 184 | Tydides, valido pulsarunt remige pontum, |  |
-| 186 | 185 | Bisque quadragenas onerarunt milite puppes: | 185 |
-| 187 | 186 | Ascalaphusque potens, et Ialmenus acer, uterque |  |
-| 188 | 187 | Ter denas valido complerunt milite naves. |  |
-| 189 | 188 | At bis vicenas equitum fortissimus Ajax |  |
-| 190 | 189 | Instruxit puppes , totidemque Evaemone natus ; |  |
-| 191 | 190 | Quos juxta Graium ductor comitatur Achilles , | 190 |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 183 | 182 | Instruxere rates ornatas milite forti. | fitted out as ships, manned by brave warriors. |  |
+| 184 | 183 | Euryalus, Sthenelusque ferox, et fortis in armis | Euryalus, and fierce Sthenelus, and, brave in battle, |  |
+| 185 | 184 | Tydides, valido pulsarunt remige pontum, | Tydides beat the sea with powerful strokes of the oar: |  |
+| 186 | 185 | Bisque quadragenas onerarunt milite puppes: | and they loaded eighty ships with soldiers. | 185 |
+| 187 | 186 | Ascalaphusque potens, et Ialmenus acer, uterque | and mighty Ascalaphus and Ialmenus, both valiant, |  |
+| 188 | 187 | Ter denas valido complerunt milite naves. | filled thirty ships with strong soldiers; |  |
+| 189 | 188 | At bis vicenas equitum fortissimus Ajax | But forty did Ajax, bravest of the horsemen, |  |
+| 190 | 189 | Instruxit puppes , totidemque Evaemone natus ; | fit out as ships, and as many the son of Euhaemon. |  |
+| 191 | 190 | Quos juxta Graium ductor comitatur Achilles , | Beside them comes Achilles, leader of the Greeks, | 190 |
 
 ### Notes
 
@@ -466,14 +466,14 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 532 (542) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 192 | 191 | Cum quinquaginta materna per aequora vectus. |  |
-| 193 | 192 | Thessalici juvenes Phidippus et Antiphus ibant, |  |
-| 194 | 193 | Altaque ter denis sulcarunt aequora proris: |  |
-| 195 | 194 | Et tribus adsumptis ratibus secat aequora Nireus, |  |
-| 196 | 195 | Tlepolemusque novem Rhodius, quos viribus acer | 195 |
-| 197 | 196 | Eumelus sequitur, minus una nave profectus. |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 192 | 191 | Cum quinquaginta materna per aequora vectus. | having sailed with fifty ships across his mother’s seas. |  |
+| 193 | 192 | Thessalici juvenes Phidippus et Antiphus ibant, | The Thessalian youths Phidippus and Antiphus went forth |  |
+| 194 | 193 | Altaque ter denis sulcarunt aequora proris: | and furrowed the deep seas with thirty prows; |  |
+| 195 | 194 | Et tribus adsumptis ratibus secat aequora Nireus, | and, having † taken three ships, Nireus cuts through the seas, |  |
+| 196 | 195 | Tlepolemusque novem Rhodius, quos viribus acer | and Tlepolemus of Rhodes nine; whom, keen in strength, | 195 |
+| 197 | 196 | Eumelus sequitur, minus una nave profectus. | Eumelus follows, having set out with one ship fewer |  |
 
 ### Notes
 
@@ -486,15 +486,15 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 533 (543) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 198 | 197 | [Quam duxit Telamone satus Salaminius Ajax.] |  |
-| 199 | 198 | At Prothous Magnes , Tenthredone natus , et una |  |
-| 200 | 199 | Euboeae magnis Elephenor finibus ortus, |  |
-| 201 | 200 | Dulichiusque Meges, animisque insignis et armis | 200 |
-| 202 | 201 | Aetola de gente Thoas Andraemone natus, |  |
-| 203 | 202 | Hi quadragenas omnes duxere carinas : |  |
-| 204 | 203 | Et bis sex Ithaci naves solertia duxit, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 198 | 197 | [Quam duxit Telamone satus Salaminius Ajax.] | than Ajax of Salamis, son of Telamon, led. |  |
+| 199 | 198 | At Prothous Magnes , Tenthredone natus , et una | But Prothous, a Magnesian, son of Tenthredon, and with him |  |
+| 200 | 199 | Euboeae magnis Elephenor finibus ortus, | Elephenor, born in the broad lands of Euboea |  |
+| 201 | 200 | Dulichiusque Meges, animisque insignis et armis | and Meges of Dulichium, distinguished in courage and arms, | 200 |
+| 202 | 201 | Aetola de gente Thoas Andraemone natus, | Thoas of the Aetolian people, son of Andraemon, |  |
+| 203 | 202 | Hi quadragenas omnes duxere carinas : | all these led forty ships each; |  |
+| 204 | 203 | Et bis sex Ithaci naves solertia duxit, | and the Ithacan’s resourcefulness led twelve ships, |  |
 
 ### Notes
 
@@ -506,20 +506,20 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 534 (544) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 205 | 204 | Quam sequitur totidem ratibus Telamonius Ajax , |  |
-| 206 | 205 | Egregia virtute potens : simul ordine Guneus | 205 |
-| 207 | 206 | Ire bis undenis tentabat in arma carinis. |  |
-| 208 | 207 | Idomeneus et Meriones, Cretaeus uterque |  |
-| 209 | 208 | Bis quadragenis muniti navibus ibant; |  |
-| 210 | 209 | Et totidem puppes clara de gente Menestheus |  |
-| 211 | 210 | Duxit Athenaeus, quot viribus ambit Achilles: | 210 |
-| 212 | 211 | Amphimachusque ferox et Thalpius, Elide nati, |  |
-| 213 | 212 | Et clari virtute Polyxenus atque Diores, |  |
-| 214 | 213 | Hi bis vicenas onerarunt milite naves : |  |
-| 215 | 214 | Protesilaus agit totidem, fortisque Podarces |  |
-| 216 | 215 | [Instructas puppes, quas duxit Oileus Ajax]. | 215 |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 205 | 204 | Quam sequitur totidem ratibus Telamonius Ajax , | which Telamonian Ajax follows with as many ships, |  |
+| 206 | 205 | Egregia virtute potens : simul ordine Guneus | mighty in outstanding courage; next in order Guneus | 205 |
+| 207 | 206 | Ire bis undenis tentabat in arma carinis. | sought to go with twenty-two ships. |  |
+| 208 | 207 | Idomeneus et Meriones, Cretaeus uterque | Idomeneus and Meriones, both Cretans, |  |
+| 209 | 208 | Bis quadragenis muniti navibus ibant; | went forth with a force of eighty ships; |  |
+| 210 | 209 | Et totidem puppes clara de gente Menestheus | and as many ships from a renowned people Menestheus |  |
+| 211 | 210 | Duxit Athenaeus, quot viribus ambit Achilles: | the Athenian led, as many as Achilles commands in his force; | 210 |
+| 212 | 211 | Amphimachusque ferox et Thalpius, Elide nati, | and fierce Amphimachus and Thalpius, born in Elis, |  |
+| 213 | 212 | Et clari virtute Polyxenus atque Diores, | and Polyxenus and Diores, renowned for their valor, |  |
+| 214 | 213 | Hi bis vicenas onerarunt milite naves : | these men loaded forty ships with soldiers. |  |
+| 215 | 214 | Protesilaus agit totidem, fortisque Podarces | Protesilaus leads as many, and brave Podarces, |  |
+| 216 | 215 | [Instructas puppes, quas duxit Oileus Ajax]. | [fully equipped ships, which Ajax son of Oileus led]. | 215 |
 
 ### Notes
 
@@ -534,23 +534,23 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 535 (545) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 217 | 216 | At septem Poeante satus tulit arma carinis, |  |
-| 218 | 217 | Quem sequitur juxta Podalirius atque Machaon, |  |
-| 219 | 218 | Altaque ter denis sulcarunt aequora proris. |  |
-| 220 | 219 | His ducibus Graiae Trojana ad litora puppes |  |
-| 221 | 220 | Bis septem venere minus, quam mille ducentae. | 220 |
-| 222 | 221 | Jamque citae adpulerant classes, camposque tenebant, |  |
-| 223 | 222 | Tunc pater ad Priamum misit Saturnius Irim, |  |
-| 224 | 223 | Quae doceat, fortes venisse ad bella Pelasgos. |  |
-| 225 | 224 | Nec mora, continuo jussu capit arma parentis |  |
-| 226 | 225 | Priamides Hector, totamque in praelia pubem | 225 |
-| 227 | 226 | Festinare jubet, portisque agit agmen apertis. |  |
-| 228 | 227 | Cui fulgens auro cassis juvenile tegebat |  |
-| 229 | 228 | Omni parte caput, munibat pectora thorax, |  |
-| 230 | 229 | Et laevam clypeus, dextram decoraverat hasta, |  |
-| 231 | 230 | Ornabatque latus mucro, simul alta nitentes | 230 |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 217 | 216 | At septem Poeante satus tulit arma carinis, | and the son of Poeas brought arms in seven ships, |  |
+| 218 | 217 | Quem sequitur juxta Podalirius atque Machaon, | whom Podalirius and Machaon follow close behind, |  |
+| 219 | 218 | Altaque ter denis sulcarunt aequora proris. | and they plowed the deep seas with thirty ships. |  |
+| 220 | 219 | His ducibus Graiae Trojana ad litora puppes | Under these leaders to the shores of Troy the Greek ships |  |
+| 221 | 220 | Bis septem venere minus, quam mille ducentae. | came, fourteen fewer than twelve hundred. | 220 |
+| 222 | 221 | Jamque citae adpulerant classes, camposque tenebant, | And now the swift fleets had come ashore and held the plains, |  |
+| 223 | 222 | Tunc pater ad Priamum misit Saturnius Irim, | Then the father, Saturn’s son, sent Iris to Priam, |  |
+| 224 | 223 | Quae doceat, fortes venisse ad bella Pelasgos. | to tell him that the brave Pelasgians have come to battle. |  |
+| 225 | 224 | Nec mora, continuo jussu capit arma parentis | Without delay, he at once takes up arms at his father’s command |  |
+| 226 | 225 | Priamides Hector, totamque in praelia pubem | Priamides Hector, and all the young men into battle | 225 |
+| 227 | 226 | Festinare jubet, portisque agit agmen apertis. | he orders to hurry, and drives the column through the open gates. |  |
+| 228 | 227 | Cui fulgens auro cassis juvenile tegebat | A helmet gleaming with gold covered his youthful |  |
+| 229 | 228 | Omni parte caput, munibat pectora thorax, | head on every side; a breastplate guarded his chest, |  |
+| 230 | 229 | Et laevam clypeus, dextram decoraverat hasta, | and a shield his left hand; a spear graced his right, |  |
+| 231 | 230 | Ornabatque latus mucro, simul alta nitentes | and a sword adorned his side; at the same time gleaming | 230 |
 
 ### Notes
 
@@ -567,20 +567,20 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 536 (546) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 232 | 231 | Crura tegunt ocreae, quales decet Hectoris esse. |  |
-| 233 | 232 | Hunc sequitur forma melior, non fortis in armis, |  |
-| 234 | 233 | Belli caussa Paris, patriae funesta ruina, |  |
-| 235 | 234 | Deiphobusque , Helenusque simul, fortisque Polites, |  |
-| 236 | 235 | Et sacer Aeneas, Veneris certissima proles, | 235 |
-| 237 | 236 | Archilochusque, Acamasque ferox, Antenore nati: |  |
-| 238 | 237 | Nec non et proles generosa Lycaonis ibat |  |
-| 239 | 238 | Pandarus , et magnae virtutis Glaucus in armis , |  |
-| 240 | 239 | Amphionque, Adrastus, et Asius, atque Pylaeus. |  |
-| 241 | 240 | Ibat et Amphimachus, Nastesque, insignis uterque, | 240 |
-| 242 | 241 | Magnanimique duces Hodius et Epistrophus ingens, |  |
-| 243 | 242 | Euphemusque ferox, clarusque aetate Pyraechmes, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 232 | 231 | Crura tegunt ocreae, quales decet Hectoris esse. | greaves cover his long legs, such as befit Hector. |  |
+| 233 | 232 | Hunc sequitur forma melior, non fortis in armis, | After him comes one fairer in looks, not brave in arms, |  |
+| 234 | 233 | Belli caussa Paris, patriae funesta ruina, | Paris, the cause of the war, his country’s deadly ruin, |  |
+| 235 | 234 | Deiphobusque , Helenusque simul, fortisque Polites, | and with him Deiphobus and Helenus and brave Polites |  |
+| 236 | 235 | Et sacer Aeneas, Veneris certissima proles, | and sacred Aeneas, Venus’s undoubted son, | 235 |
+| 237 | 236 | Archilochusque, Acamasque ferox, Antenore nati: | and Archilochus, and fierce Acamas, sons of Antenor: |  |
+| 238 | 237 | Nec non et proles generosa Lycaonis ibat | and the noble son of Lycaon was also marching; |  |
+| 239 | 238 | Pandarus , et magnae virtutis Glaucus in armis , | Pandarus, and Glaucus, a man of great valor in battle, |  |
+| 240 | 239 | Amphionque, Adrastus, et Asius, atque Pylaeus. | and Amphion, Adrastus, and Asius, and Pylaeus. |  |
+| 241 | 240 | Ibat et Amphimachus, Nastesque, insignis uterque, | Amphimachus and Nastes too marched on, both distinguished, | 240 |
+| 242 | 241 | Magnanimique duces Hodius et Epistrophus ingens, | and the great-hearted leaders, Hodius and mighty Epistrophus, |  |
+| 243 | 242 | Euphemusque ferox, clarusque aetate Pyraechmes, | and fierce Euphemus and Pyraechmes, famed for his years, |  |
 
 ### Notes
 
@@ -596,15 +596,15 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 537 (547) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 244 | 243 | Cum quibus et Mesthles atque Antiphus, et bonus armis |  |
-| 245 | 244 | Hippothus atque Acamas venere, et Pirous una, |  |
-| 246 | 245 | Alcinoque sati, Chromiusque ac Ennomus, ambo | 245 |
-| 247 | 246 | Florentes aetate viri , quos Phorcis et ingens |  |
-| 248 | 247 | Ascanius sequitur, simul et Jovis inclyta proles |  |
-| 249 | 248 | Sarpedon, claraque satus tellure Coroebus. |  |
-| 250 | 249 | His se defendit ducibus Neptunia Troja, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 244 | 243 | Cum quibus et Mesthles atque Antiphus, et bonus armis | with them too Mesthles and Antiphus, and, skilled in arms, |  |
+| 245 | 244 | Hippothus atque Acamas venere, et Pirous una, | Hippothus and Acamas came, and Pirous together, |  |
+| 246 | 245 | Alcinoque sati, Chromiusque ac Ennomus, ambo | and the sons of Alcinous, Chromius and Ennomus, both | 245 |
+| 247 | 246 | Florentes aetate viri , quos Phorcis et ingens | men in the prime of life, followed by Phorcys and mighty |  |
+| 248 | 247 | Ascanius sequitur, simul et Jovis inclyta proles | Ascanius, together with the illustrious son of Jupiter |  |
+| 249 | 248 | Sarpedon, claraque satus tellure Coroebus. | Sarpedon and Coroebus, born in a renowned land. |  |
+| 250 | 249 | His se defendit ducibus Neptunia Troja, | With these leaders Neptune’s Troy defends itself |  |
 
 ### Notes
 
@@ -618,18 +618,18 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 538 (548) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 251 | 250 | Vicissetque dolos Danaum , nisi fata vetassent. | 250 |
-| 252 | 251 | III. Jamque duae stabant acies fulgentibus armis, |  |
-| 253 | 252 | Quum Paris, exitium Trojae funestaque flamma, |  |
-| 254 | 253 | Armatum adverso Menelaum ex agmine vidit, |  |
-| 255 | 254 | Seque velut viso perterritus angue recepit |  |
-| 256 | 255 | Ad socios amens : quem postquam turpiter Hector | 255 |
-| 257 | 256 | Confusum terrore videt, «Proh! dedecus, inquit, |  |
-| 258 | 257 | Aeternum patriae, generisque infamia nostri, |  |
-| 259 | 258 | Terga refers? at non dubitabas hospitis olim |  |
-| 260 | 259 | Expugnare toros, cujus nunc defugis arma, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 251 | 250 | Vicissetque dolos Danaum , nisi fata vetassent. | and would have overcome the deceit of the Danaans, had the fates not forbidden. | 250 |
+| 252 | 251 | III. Jamque duae stabant acies fulgentibus armis, | III. And now the two battle lines stood with gleaming arms, |  |
+| 253 | 252 | Quum Paris, exitium Trojae funestaque flamma, | when Paris, the ruin of Troy and its deadly flame, |  |
+| 254 | 253 | Armatum adverso Menelaum ex agmine vidit, | saw Menelaus in arms among the opposing ranks, |  |
+| 255 | 254 | Seque velut viso perterritus angue recepit | and, like a man terrified at the sight of a snake, drew back |  |
+| 256 | 255 | Ad socios amens : quem postquam turpiter Hector | to his companions, frantic. When shamefully Hector | 255 |
+| 257 | 256 | Confusum terrore videt, «Proh! dedecus, inquit, | sees him overcome with fear, he says: “Oh, disgrace, |  |
+| 258 | 257 | Aeternum patriae, generisque infamia nostri, | everlasting to your homeland, shame of our family, |  |
+| 259 | 258 | Terga refers? at non dubitabas hospitis olim | do you turn your back? Yet once you did not hesitate your host’s |  |
+| 260 | 259 | Expugnare toros, cujus nunc defugis arma, | marriage bed to storm, whose weapons you now flee |  |
 
 ### Notes
 
@@ -643,21 +643,21 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 539 (549) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 261 | 260 | Vimque times : ubi nunc vires, ubi cognita nobis | 260 |
-| 262 | 261 | Ludorum quondam vario certamine vis est? |  |
-| 263 | 262 | Hic animos ostende tuos, nil adjuvat arma |  |
-| 264 | 263 | Nobilitas formae, duro Mars milite gaudet. |  |
-| 265 | 264 | Dum jaceas in amore tuo, nos bella geremus |  |
-| 266 | 265 | Scilicet, et nostrum fundemus in hoste cruorem. | 265 |
-| 267 | 266 | Æquius adversis tecum concurrat in armis |  |
-| 268 | 267 | Impiger Atrides : spectet Danaumque Phrygumque |  |
-| 269 | 268 | Depositis telis populus, vos foedere juncto |  |
-| 270 | 269 | Adversas conferte manus, decernite ferro |  |
-| — | 270 | Vestrum nunc Helenam sumat quis rectius ipsam ». | 270 |
-| 271 | 271 | Dixit, quae contra paucis Priameius heros, |  |
-| 272 | 272 | «Quid nimis indignis, inquit, me vocibus urges, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 261 | 260 | Vimque times : ubi nunc vires, ubi cognita nobis | and whose strength you fear: where now is your strength, where, known to us | 260 |
+| 262 | 261 | Ludorum quondam vario certamine vis est? | once in the varied contest of the games, your prowess? |  |
+| 263 | 262 | Hic animos ostende tuos, nil adjuvat arma | Show your courage here: arms gain no help |  |
+| 264 | 263 | Nobilitas formae, duro Mars milite gaudet. | from fine looks: Mars delights in a hardy soldier. |  |
+| 265 | 264 | Dum jaceas in amore tuo, nos bella geremus | While you lie idle in your love, we shall wage war, |  |
+| 266 | 265 | Scilicet, et nostrum fundemus in hoste cruorem. | of course, and shed our blood against the enemy.” | 265 |
+| 267 | 266 | Æquius adversis tecum concurrat in armis | It would be fairer that against you in battle should fight |  |
+| 268 | 267 | Impiger Atrides : spectet Danaumque Phrygumque | the tireless Atrides; let the Danaans’ and the Phrygians’ |  |
+| 269 | 268 | Depositis telis populus, vos foedere juncto | army watch, with weapons laid down. You two, with a pact agreed, |  |
+| 270 | 269 | Adversas conferte manus, decernite ferro | engage in combat and settle the matter with the sword.” |  |
+| — | 270 | Vestrum nunc Helenam sumat quis rectius ipsam ». | let whichever of you has the better right now take Helen herself.” | 270 |
+| 271 | 271 | Dixit, quae contra paucis Priameius heros, | He spoke. The hero, Priam’s son, answered him briefly: |  |
+| 272 | 272 | «Quid nimis indignis, inquit, me vocibus urges, | “Why,” he said, “do you assail me with words so undeserved, |  |
 
 ### Notes
 
@@ -674,24 +674,24 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 540 (550) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 273 | 273 | O patriae, germane, decus? nam nec mihi conjux |  |
-| 274 | 274 | Pronaque luxuria est potior virtutis honore, |  |
-| 275 | 275 | Nec vires dextramque viri tentare recuso, | 275 |
-| 276 | 276 | Dummodo victorem conjux cum pace sequatur ». |  |
-| 277 | 277 | Dicta refert Hector: placuit sententia Graiis. |  |
-| 278 | 278 | Protinus accitur Priamus, sacrisque peractis |  |
-| 279 | 279 | Foedera junguntur : post haec discedit uterque |  |
-| 280 | 280 | Depositis telis populus, campusque patescit. | 280 |
-| 281 | 281 | Interea toto procedit ab agmine Troum |  |
-| 282 | 282 | Pulcher Alexander, clypeoque insignis et hasta, |  |
-| 283 | 283 | Quem contra paribus fulgens Menelaus in armis |  |
-| 284 | 284 | Constitit, et, «Tecum mihi sunt certamina, dixit, |  |
-| 285 | 285 | Nec longum nostra laetabere conjuge, quae te | 285 |
-| 286 | 286 | Mox rapuit regem , tantummodo Jupiter adsit ». |  |
-| 287 | 287 | Dixit, et adversum se concitat acer in hostem. |  |
-| 288 | 288 | Ille virum forti venientem reppulit ictu , |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 273 | 273 | O patriae, germane, decus? nam nec mihi conjux | brother, glory of our homeland? For neither my wife |  |
+| 274 | 274 | Pronaque luxuria est potior virtutis honore, | nor is headlong luxury dearer to me than the honor of valor, |  |
+| 275 | 275 | Nec vires dextramque viri tentare recuso, | nor do I refuse to test the man’s strength and right hand, | 275 |
+| 276 | 276 | Dummodo victorem conjux cum pace sequatur ». | provided my wife follows the victor in peace.” |  |
+| 277 | 277 | Dicta refert Hector: placuit sententia Graiis. | Hector relays the words: the proposal pleased the Greeks. |  |
+| 278 | 278 | Protinus accitur Priamus, sacrisque peractis | At once Priam is summoned, and when the sacrifices are completed, |  |
+| 279 | 279 | Foedera junguntur : post haec discedit uterque | a treaty is made. After this, each draws back, |  |
+| 280 | 280 | Depositis telis populus, campusque patescit. | army, with weapons laid down, and the field lies open. | 280 |
+| 281 | 281 | Interea toto procedit ab agmine Troum | Meanwhile, from the whole host of the Trojans comes forward |  |
+| 282 | 282 | Pulcher Alexander, clypeoque insignis et hasta, | handsome Alexander, conspicuous with his shield and spear. |  |
+| 283 | 283 | Quem contra paribus fulgens Menelaus in armis | Opposite him Menelaus, gleaming in matching armor, |  |
+| 284 | 284 | Constitit, et, «Tecum mihi sunt certamina, dixit, | took his stand and said: “The contest is between you and me. |  |
+| 285 | 285 | Nec longum nostra laetabere conjuge, quae te | You will not long rejoice in my wife, who you, | 285 |
+| 286 | 286 | Mox rapuit regem , tantummodo Jupiter adsit ». | a king, soon carried off—if only Jupiter stands by me.” |  |
+| 287 | 287 | Dixit, et adversum se concitat acer in hostem. | He spoke and fiercely hurled himself against the enemy facing him. |  |
+| 288 | 288 | Ille virum forti venientem reppulit ictu , | The other drove the advancing man back with a powerful blow |  |
 
 ### Notes
 
@@ -706,15 +706,15 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 541 (551) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 289 | 289 | Seque gradu celeri recipit, longeque frementem |  |
-| 290 | 290 | Hastam deinde jacit, quam devitavit Atrides, | 290 |
-| 291 | 291 | Inque vicem misso fixisset pectora telo |  |
-| 292 | 292 | Praedonis Phrygii, nisi vastum ferrea corpus |  |
-| 293 | 293 | Texisset lorica viri septemplice tergo. |  |
-| 294 | 294 | Insequitur juxta clamor, {{tuni\|tum}} adversus uterque |  |
-| 295 | 295 | Constitit, et galea galeam terit, et pede plantam | 295 |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 289 | 289 | Seque gradu celeri recipit, longeque frementem | and draws back with a swift step, and from afar his whistling |  |
+| 290 | 290 | Hastam deinde jacit, quam devitavit Atrides, | spear he then hurls, which Atrides avoided, | 290 |
+| 291 | 291 | Inque vicem misso fixisset pectora telo | and with a spear thrown in return he would have pierced the breast |  |
+| 292 | 292 | Praedonis Phrygii, nisi vastum ferrea corpus | of the Phrygian robber, had not the huge body an iron |  |
+| 293 | 293 | Texisset lorica viri septemplice tergo. | corslet protected, the man’s, with seven layers of hide. |  |
+| 294 | 294 | Insequitur juxta clamor, {{tuni\|tum}} adversus uterque | A shout follows close by; then each, facing the other, |  |
+| 295 | 295 | Constitit, et galea galeam terit, et pede plantam | takes his stand, rubs helmet against helmet, and sole to foot | 295 |
 
 ### Notes
 
@@ -729,20 +729,20 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 542 (552) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 296 | 296 | Conjungit, stridet mucro mucrone corusco, |  |
-| 297 | 297 | Corpus collectum tegitur fulgentibus armis. |  |
-| 298 | 298 | Non aliter fortes nitida pro conjuge tauri |  |
-| 299 | 299 | Bella gerunt, vastisque replent mugitibus auras. |  |
-| 300 | 300 | Jamque diu rigido captabant corpora ferro ; | 300 |
-| 301 | 301 | Tunc memor Atrides raptae sibi conjugis instat, |  |
-| 302 | 302 | Dardaniumque premit juvenem mox ense rigenti , |  |
-| 303 | 303 | Cedentemque retro dum desuper adpetit hostem , |  |
-| 304 | 304 | Splendidus extremas galeae percussus ad oras |  |
-| 305 | 305 | Dissiluit mucro : gemuerunt agmina Graium. | 305 |
-| 306 | 306 | Tunc vero ardescit, quamvis manus ense careret, |  |
-| 307 | 307 | Et juvenem arrepta prosternit casside victor, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 296 | 296 | Conjungit, stridet mucro mucrone corusco, | joins, and blade clashes shrilly against flashing blade; |  |
+| 297 | 297 | Corpus collectum tegitur fulgentibus armis. | each draws his body together behind the shelter of his gleaming shield. |  |
+| 298 | 298 | Non aliter fortes nitida pro conjuge tauri | Just so do mighty bulls, fighting over a sleek mate, |  |
+| 299 | 299 | Bella gerunt, vastisque replent mugitibus auras. | wage war and fill the air with mighty bellows. |  |
+| 300 | 300 | Jamque diu rigido captabant corpora ferro ; | And now for long they sought an opening to wound each other with unyielding steel; | 300 |
+| 301 | 301 | Tunc memor Atrides raptae sibi conjugis instat, | Then Atrides, remembering the wife stolen from him, presses on, |  |
+| 302 | 302 | Dardaniumque premit juvenem mox ense rigenti , | and presses hard upon the Dardanian youth. Soon, with his unyielding sword, |  |
+| 303 | 303 | Cedentemque retro dum desuper adpetit hostem , | as he strikes from above at his retreating enemy, |  |
+| 304 | 304 | Splendidus extremas galeae percussus ad oras | gleaming, struck against the helmet’s outer rim, |  |
+| 305 | 305 | Dissiluit mucro : gemuerunt agmina Graium. | the blade shattered; the ranks of the Greeks groaned. | 305 |
+| 306 | 306 | Tunc vero ardescit, quamvis manus ense careret, | Then his anger truly blazes, though his hand held no sword, |  |
+| 307 | 307 | Et juvenem arrepta prosternit casside victor, | and, seizing his helmet, he throws the youth down in triumph, |  |
 
 ### Notes
 
@@ -757,17 +757,17 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 543 (553) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 308 | 308 | Ad socios traheretque , nisi caligine caeca |  |
-| 309 | 309 | Texisset Cytherea virum , subjectaque mento |  |
-| 310 | 310 | Fortia rupisset laxatis vincula nodis, | 310 |
-| 311 | 311 | Ultimus ille dies Paridi foret : abstrahit auro |  |
-| 312 | 312 | Fulgentem galeam secum Menelaus, et ardens |  |
-| 313 | 313 | In medios mittit proceres, rursumque recurrit, |  |
-| 314 | 314 | Et magnam validis contorsit viribus hastam |  |
-| 315 | 315 | In cladem Phrygii; sua quem Venus eripit hosti, | 315 |
-| 316 | 316 | Et secum in thalamos defert testudine cultos : |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 308 | 308 | Ad socios traheretque , nisi caligine caeca | and † would have dragged him to his comrades, had not, in blinding mist, |  |
+| 309 | 309 | Texisset Cytherea virum , subjectaque mento | Cytherea shrouded the man, and, fastened beneath his chin, |  |
+| 310 | 310 | Fortia rupisset laxatis vincula nodis, | broken the strong bonds by loosening their knots, | 310 |
+| 311 | 311 | Ultimus ille dies Paridi foret : abstrahit auro | that would have been Paris’s last day. Drags away, with gold |  |
+| 312 | 312 | Fulgentem galeam secum Menelaus, et ardens | gleaming, the helmet Menelaus, taking it with him, and, burning with anger, |  |
+| 313 | 313 | In medios mittit proceres, rursumque recurrit, | throws it among the chiefs and rushes back again, |  |
+| 314 | 314 | Et magnam validis contorsit viribus hastam | and hurled his great spear with all his might |  |
+| 315 | 315 | In cladem Phrygii; sua quem Venus eripit hosti, | to destroy the Phrygian, whom his own Venus snatches from his foe | 315 |
+| 316 | 316 | Et secum in thalamos defert testudine cultos : | and carries with her to chambers adorned with tortoiseshell. |  |
 
 ### Notes
 
@@ -779,24 +779,24 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 544 (554) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 317 | 317 | Ipsa dehinc Helenam muris arcessit ab altis, |  |
-| 318 | 318 | Dardanioque suos Paridi deducit amores. |  |
-| 319 | 319 | Quam tali postquam conspexit voce loquuta est : |  |
-| 320 | 320 | « Venisti, mea flamma, Paris superatus ab armis | 320 |
-| 321 | 321 | Conjugis antiqui : vidi, puduitque videre, |  |
-| 322 | 322 | Arreptum quum te traheret violentus Atrides, |  |
-| 323 | 323 | Iliacoque tuos foedaret pulvere crines : |  |
-| 324 | 324 | Nostraque ( me miseram ! ) timui ne Doricus ensis |  |
-| 325 | 325 | Oscula discuteret : totus mihi mente relicta | 325 |
-| 326 | 326 | Fugerat ore color, sanguisque reliquerat artus. |  |
-| 327 | 327 | Quis te cum saevo contendere jussit Atrida? |  |
-| 328 | 328 | An nondum vaga fama tuas pervenit ad aures |  |
-| 329 | 329 | De virtute viri? moneo, ne rursus iniquae |  |
-| 330 | 330 | Illius tua fata velis committere dextrae ». | 330 |
-| 331 | 331 | Dixerat, et largis perfudit fletibus ora. |  |
-| 332 | 332 | Tristis Alexander, «Non me superavit Atrides, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 317 | 317 | Ipsa dehinc Helenam muris arcessit ab altis, | Then she herself summons Helen from the high walls |  |
+| 318 | 318 | Dardanioque suos Paridi deducit amores. | and leads his beloved to Dardanian Paris. |  |
+| 319 | 319 | Quam tali postquam conspexit voce loquuta est : | After she had seen him, she spoke these words: |  |
+| 320 | 320 | « Venisti, mea flamma, Paris superatus ab armis | “Have you returned, Paris, my flame, defeated by the weapons | 320 |
+| 321 | 321 | Conjugis antiqui : vidi, puduitque videre, | of my former husband? I saw, and was ashamed to see, |  |
+| 322 | 322 | Arreptum quum te traheret violentus Atrides, | when violent Atrides seized and dragged you |  |
+| 323 | 323 | Iliacoque tuos foedaret pulvere crines : | and fouled your hair with Ilian dust. |  |
+| 324 | 324 | Nostraque ( me miseram ! ) timui ne Doricus ensis | And our—poor me!—I feared that a Doric sword |  |
+| 325 | 325 | Oscula discuteret : totus mihi mente relicta | kisses might end; with my mind † forsaken, all | 325 |
+| 326 | 326 | Fugerat ore color, sanguisque reliquerat artus. | face color had fled, and blood had left my limbs. |  |
+| 327 | 327 | Quis te cum saevo contendere jussit Atrida? | Who ordered you to contend with fierce Atrides? |  |
+| 328 | 328 | An nondum vaga fama tuas pervenit ad aures | Or has wandering rumor not yet reached your ears |  |
+| 329 | 329 | De virtute viri? moneo, ne rursus iniquae | about the man’s courage? I warn you not again |  |
+| 330 | 330 | Illius tua fata velis committere dextrae ». | to choose to entrust your fate to his right hand.” | 330 |
+| 331 | 331 | Dixerat, et largis perfudit fletibus ora. | She had spoken, and drenched her face with copious tears. |  |
+| 332 | 332 | Tristis Alexander, «Non me superavit Atrides, | Downcast Alexander: “It was not Atrides who defeated me, |  |
 
 ### Notes
 
@@ -811,20 +811,20 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 545 (555) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 333 | 333 | O meus ardor, ait, sed castae Palladis ira. |  |
-| 334 | 334 | Mox illum nostris succumbere turpiter armis |  |
-| 335 | 335 | Adspicies, aderitque meo Cytherea labori.» | 335 |
-| 336 | 336 | Post haec amplexu per mutua corpora juncto |  |
-| 337 | 337 | Incubuit membris Cygneidos; illa soluto |  |
-| 338 | 338 | Accepit flammas gremio Trojaeque, suasque. |  |
-| 339 | 339 | Interea toto Menelaus in agmine Troum |  |
-| 340 | 340 | Quaerit Alexandrum, victorque huc fertur et illuc. | 340 |
-| 341 | 341 | Quem frater socias acuens in bella catervas |  |
-| 342 | 342 | Adjuvat, et forti pulsos Phrygas increpat ore, |  |
-| 343 | 343 | Servarique jubet leges, Helenamque reposcit. |  |
-| 344 | 344 | IV. Quumque inter sese proceres certamen haberent , |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 333 | 333 | O meus ardor, ait, sed castae Palladis ira. | my flame,” he says, “but the anger of chaste Pallas. |  |
+| 334 | 334 | Mox illum nostris succumbere turpiter armis | Soon him, yielding shamefully to my weapons, |  |
+| 335 | 335 | Adspicies, aderitque meo Cytherea labori.» | you will see, and Cytherea will aid me in my struggle.” | 335 |
+| 336 | 336 | Post haec amplexu per mutua corpora juncto | After this, joined in an embrace body to body, upon the |  |
+| 337 | 337 | Incubuit membris Cygneidos; illa soluto | limbs of Cygneis he lay; she, with loosened |  |
+| 338 | 338 | Accepit flammas gremio Trojaeque, suasque. | lap, received both Troy’s flames and her own. |  |
+| 339 | 339 | Interea toto Menelaus in agmine Troum | Meanwhile Menelaus, throughout the Trojan ranks, |  |
+| 340 | 340 | Quaerit Alexandrum, victorque huc fertur et illuc. | searches for Alexander and, victorious, ranges here and there. | 340 |
+| 341 | 341 | Quem frater socias acuens in bella catervas | Him his brother, spurring his comrades’ bands to battle, |  |
+| 342 | 342 | Adjuvat, et forti pulsos Phrygas increpat ore, | aids, and with a forceful voice rebukes the defeated Phrygians, |  |
+| 343 | 343 | Servarique jubet leges, Helenamque reposcit. | orders that the terms be kept and demands Helen back. |  |
+| 344 | 344 | IV. Quumque inter sese proceres certamen haberent , | IV. And when the chiefs contended with one another, |  |
 
 ### Notes
 
@@ -841,22 +841,22 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 546 (556) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 345 | 345 | Concilium omnipotens habuit regnator Olympi; | 345 |
-| 346 | 346 | Foederaque intento turbavit Pandarus arcu, |  |
-| 347 | 347 | Te, Menelae, petens, laterique volatile telum |  |
-| 348 | 348 | Incidit, et tunicam ferro squamisque rigentem |  |
-| 349 | 349 | Dissecat : excedit bello gemebundus Atrides, |  |
-| 350 | 350 | Castraque tuta petit; quem doctus ab arte paterna | 350 |
-| 351 | 351 | Paeoniis curat juvenis Podalirius herbis, |  |
-| 352 | 352 | Atque iterum in caedes horrendaque praelia mittit. |  |
-| 353 | 353 | Armavit fortes Agamemnonis ira Pelasgos, |  |
-| 354 | 354 | Et dolor in pugnam cunctos communis agebat. |  |
-| 355 | 355 | Bellum ingens oritur, multumque utrimque cruoris | 355 |
-| 356 | 356 | Funditur, et totis sternuntur corpora campis, |  |
-| 357 | 357 | Inque vicem Troumque cadunt Danaumque catervae : |  |
-| 358 | 358 | Nec requies datur ulla viris, sonat undique Mavors, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 345 | 345 | Concilium omnipotens habuit regnator Olympi; | the almighty ruler of Olympus held a council, | 345 |
+| 346 | 346 | Foederaque intento turbavit Pandarus arcu, | and Pandarus broke the treaty with his drawn bow, |  |
+| 347 | 347 | Te, Menelae, petens, laterique volatile telum | aiming at you, Menelaus; and on the side the winged missile |  |
+| 348 | 348 | Incidit, et tunicam ferro squamisque rigentem | fell, and the tunic stiff with iron and scales |  |
+| 349 | 349 | Dissecat : excedit bello gemebundus Atrides, | cuts through it. Groaning, Atrides withdraws from the war, |  |
+| 350 | 350 | Castraque tuta petit; quem doctus ab arte paterna | and seeks the safe camp; him, taught by his father’s art, | 350 |
+| 351 | 351 | Paeoniis curat juvenis Podalirius herbis, | the young Podalirius treats with Paeonian herbs, |  |
+| 352 | 352 | Atque iterum in caedes horrendaque praelia mittit. | and sends him again into slaughter and dreadful battles. |  |
+| 353 | 353 | Armavit fortes Agamemnonis ira Pelasgos, | Agamemnon’s anger armed the brave Pelasgians, |  |
+| 354 | 354 | Et dolor in pugnam cunctos communis agebat. | and shared grief drove them all into battle. |  |
+| 355 | 355 | Bellum ingens oritur, multumque utrimque cruoris | A great battle breaks out, and much blood on both sides | 355 |
+| 356 | 356 | Funditur, et totis sternuntur corpora campis, | is shed, and bodies are strewn across all the fields, |  |
+| 357 | 357 | Inque vicem Troumque cadunt Danaumque catervae : | and in turn companies of Trojans and Danaans fall, |  |
+| 358 | 358 | Nec requies datur ulla viris, sonat undique Mavors, | and the men are given no rest: Mavors resounds everywhere, |  |
 
 ### Notes
 
@@ -873,18 +873,18 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 547 (557) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 359 | 359 | Telorumque volat cunctis de partibus imber. |  |
-| 360 | 360 | Occidit Antilochi rigido demissus ad umbras | 360 |
-| 361 | 361 | Ense Thalysiades, optataque lumina linquit. |  |
-| 362 | 362 | Inde manu forti Graiorum terga prementem |  |
-| 363 | 363 | Occupat Anthemione satum Telamonius Ajax , |  |
-| 364 | 364 | Et praedurato transfigit pectora telo. |  |
-| 365 | 365 | Purpuream vomit ille animam cum sanguine mixtam, | 365 |
-| 366 | 366 | Ora rigat moriens : tunc maximus Antiphus hastam |  |
-| 367 | 367 | Viribus adversum, conatus corpore toto, |  |
-| 368 | 368 | Torquet in Ajacem, telumque erravit ab hoste, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 359 | 359 | Telorumque volat cunctis de partibus imber. | and showers of missiles fly from every side. |  |
+| 360 | 360 | Occidit Antilochi rigido demissus ad umbras | Falls, plunged into the shades by Antilochus’ hard | 360 |
+| 361 | 361 | Ense Thalysiades, optataque lumina linquit. | sword, Thalysiades, and leaves the longed-for light. |  |
+| 362 | 362 | Inde manu forti Graiorum terga prementem | Then with a strong hand, him pressing hard on the backs of the Greeks, |  |
+| 363 | 363 | Occupat Anthemione satum Telamonius Ajax , | Anthemion’s son, Telamonian Ajax overtakes |  |
+| 364 | 364 | Et praedurato transfigit pectora telo. | and pierces his breast with a hardened weapon: |  |
+| 365 | 365 | Purpuream vomit ille animam cum sanguine mixtam, | he spews out his purple life, mingled with blood, | 365 |
+| 366 | 366 | Ora rigat moriens : tunc maximus Antiphus hastam | dying, he drenches his face. Then mighty Antiphus his spear |  |
+| 367 | 367 | Viribus adversum, conatus corpore toto, | strength, straining against him with his whole body, |  |
+| 368 | 368 | Torquet in Ajacem, telumque erravit ab hoste, | hurls at Ajax; and the weapon strayed from its foe |  |
 
 ### Notes
 
@@ -900,13 +900,13 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 548 (558) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 369 | 369 | Inque hostem cecidit; nam fixit in inguine Leucon. |  |
-| 370 | 370 | Concidit infelix prostratus vulnere forti, | 370 |
-| 371 | 371 | Et carpit virides moribundus dentibus herbas. |  |
-| 372 | 372 | Impiger Atrides casu commotus amici |  |
-| 373 | 373 | Democoonta petit , teloque adversa trabali |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 369 | 369 | Inque hostem cecidit; nam fixit in inguine Leucon. | and fell on a foe; for it pierced Leucus in the groin. |  |
+| 370 | 370 | Concidit infelix prostratus vulnere forti, | the unhappy man fell, laid low by a mighty wound, | 370 |
+| 371 | 371 | Et carpit virides moribundus dentibus herbas. | and, dying, plucks the green grass with his teeth. |  |
+| 372 | 372 | Impiger Atrides casu commotus amici | Tireless Atrides, stirred by his friend’s fall, |  |
+| 373 | 373 | Democoonta petit , teloque adversa trabali | attacks Democoon, and with a spear thick as a beam the facing |  |
 
 ### Notes
 
@@ -917,16 +917,16 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 549 (559) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 374 | 374 | Tempora transadigit, vaginaque horridus ensem |  |
-| 375 | 375 | Eripit : ille suis moriens resupinus in armis | 375 |
-| 376 | 376 | Occidit, et terram moribundus vertice pulsat. |  |
-| 377 | 377 | Jamque Amarynciden saxi dejecerat ictu |  |
-| 378 | 378 | Impiger Imbrasides, dederatque silentibus umbris; |  |
-| 379 | 379 | Dum cupidus praedae juvenem spoliare parabat, |  |
-| 380 | 380 | Desuper hasta venit dextra vibrata Thoantis, | 380 |
-| 381 | 381 | Perque viri scapulas annosaque pectora transit. |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 374 | 374 | Tempora transadigit, vaginaque horridus ensem | temples he pierces through, and, fearsome, his sword from its sheath |  |
+| 375 | 375 | Eripit : ille suis moriens resupinus in armis | he snatches; the other, dying, on his back in his own armor | 375 |
+| 376 | 376 | Occidit, et terram moribundus vertice pulsat. | falls, and dying strikes the earth with his head. |  |
+| 377 | 377 | Jamque Amarynciden saxi dejecerat ictu | And now Amaryncides with the blow of a stone had been struck down |  |
+| 378 | 378 | Impiger Imbrasides, dederatque silentibus umbris; | by tireless Imbrasides, and given to the silent shades: |  |
+| 379 | 379 | Dum cupidus praedae juvenem spoliare parabat, | While, eager for booty, he prepared to strip the young man, |  |
+| 380 | 380 | Desuper hasta venit dextra vibrata Thoantis, | From above comes a spear brandished by the right hand of Thoas | 380 |
+| 381 | 381 | Perque viri scapulas annosaque pectora transit. | and passes through the man’s shoulders and aged breast. |  |
 
 ### Notes
 
@@ -938,23 +938,23 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 550 (560) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 382 | 382 | In vultus ruit ille suos, calidumque cruorem |  |
-| 383 | 383 | Ore vomit, stratusque super sua palpitat arma. |  |
-| 384 | 384 | Sanguine Dardanii manabant undique campi , |  |
-| 385 | 385 | Manabant amnes passim , pugnabat ubique | 385 |
-| 386 | 386 | Immixtis ardens amborum exercitus armis , |  |
-| 387 | 387 | Et modo Trojanis virtus, modo crescit Achivis , |  |
-| 388 | 388 | Laetaque per varios petitur victoria casus. |  |
-| 389 | 389 | V. Sed postquam Danaum longe cedentia vidit |  |
-| 390 | 390 | Agmina Tydides, tumidumque increscere Martem, | 390 |
-| 391 | 391 | In medias acies, qua plurimus imminet hostis, |  |
-| 392 | 392 | Irruit, et versas prosternit caede phalanges, |  |
-| 393 | 393 | Huc illuc ensemque ferox hastamque coruscat. |  |
-| 394 | 394 | Bellica Pallas adest, flagrantiaque ignibus arma |  |
-| 395 | 395 | Adjuvat, atque animos juveni viresque ministrat. | 395 |
-| 396 | 396 | Ille, boum veluti viso grege saeva leaena, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 382 | 382 | In vultus ruit ille suos, calidumque cruorem | he falls on his face, and hot blood |  |
+| 383 | 383 | Ore vomit, stratusque super sua palpitat arma. | he vomits from his mouth, and, stretched upon his own arms, twitches. |  |
+| 384 | 384 | Sanguine Dardanii manabant undique campi , | The Dardanian plains ran with blood on every side, |  |
+| 385 | 385 | Manabant amnes passim , pugnabat ubique | the rivers ran on all sides. Everywhere fought, | 385 |
+| 386 | 386 | Immixtis ardens amborum exercitus armis , | blazing, the army of both sides, their arms intermingled, |  |
+| 387 | 387 | Et modo Trojanis virtus, modo crescit Achivis , | and now courage grows among the Trojans, now among the Achaeans, |  |
+| 388 | 388 | Laetaque per varios petitur victoria casus. | and glad victory is sought through changing fortunes. |  |
+| 389 | 389 | V. Sed postquam Danaum longe cedentia vidit | V. But when he saw, giving way far back, the Danaans’ |  |
+| 390 | 390 | Agmina Tydides, tumidumque increscere Martem, | ranks, Tydides, and swollen Mars growing greater, | 390 |
+| 391 | 391 | In medias acies, qua plurimus imminet hostis, | into the midst of the lines, where the enemy presses thickest, |  |
+| 392 | 392 | Irruit, et versas prosternit caede phalanges, | rushes in and with slaughter lays low the routed phalanxes; |  |
+| 393 | 393 | Huc illuc ensemque ferox hastamque coruscat. | fiercely he flashes sword and spear this way and that. |  |
+| 394 | 394 | Bellica Pallas adest, flagrantiaque ignibus arma | Warlike Pallas is at hand, and his arms, blazing with fires, |  |
+| 395 | 395 | Adjuvat, atque animos juveni viresque ministrat. | she aids, and supplies the young man with courage and strength. | 395 |
+| 396 | 396 | Ille, boum veluti viso grege saeva leaena, | He—as a fierce lioness, on sight of a herd of cattle, |  |
 
 ### Notes
 
@@ -971,21 +971,21 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 551 (561) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 397 | 397 | Quam stimulat jejuna fames, ruit agmina contra, |  |
-| 398 | 398 | Et prostrata necat vesano corpora dente; |  |
-| 399 | 399 | Sic ruit in medios hostes Calydonius heros, |  |
-| 400 | 400 | Virginis armigerae monitis et numine tutus. | 400 |
-| 401 | 401 | Conversi dant terga Phryges ; fugientibus ille |  |
-| 402 | 402 | Instat, et exstructos morientum calcat acervos. |  |
-| 403 | 403 | Dumque furit sternitque viros, videt ecce Daretis |  |
-| 404 | 404 | Adverso stantes furibundus in agmine natos, |  |
-| 405 | 405 | Phegeum Idaeumque simul, quem cuspide praeceps | 405 |
-| 406 | 406 | Occupat ille gravi, sed vulnera depulit umbo, |  |
-| 407 | 407 | Vibratumque solo ferrum stetit : haud mora , totis |  |
-| 408 | 408 | Ingentem torquet Tydides viribus hastam, |  |
-| 409 | 409 | Transadigitque viri pectus : pars cuspidis ante |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 397 | 397 | Quam stimulat jejuna fames, ruit agmina contra, | driven by ravenous hunger, charges against their ranks |  |
+| 398 | 398 | Et prostrata necat vesano corpora dente; | and kills her fallen victims with frenzied teeth, |  |
+| 399 | 399 | Sic ruit in medios hostes Calydonius heros, | so rushes into the midst of the enemy the Calydonian hero, |  |
+| 400 | 400 | Virginis armigerae monitis et numine tutus. | protected by the counsel and divine power of the armed maiden. | 400 |
+| 401 | 401 | Conversi dant terga Phryges ; fugientibus ille | The Phrygians turn their backs; he presses on them as they flee |  |
+| 402 | 402 | Instat, et exstructos morientum calcat acervos. | and tramples the heaped-up piles of dying men. |  |
+| 403 | 403 | Dumque furit sternitque viros, videt ecce Daretis | And while he rages and fells men, he sees—look—Dares’ |  |
+| 404 | 404 | Adverso stantes furibundus in agmine natos, | sons standing in the opposing ranks, in his fury, |  |
+| 405 | 405 | Phegeum Idaeumque simul, quem cuspide praeceps | Phegeus and Idaeus together; him, headlong, with his spear | 405 |
+| 406 | 406 | Occupat ille gravi, sed vulnera depulit umbo, | heavy, that one attacks first, but the shield-boss warded off the wound, |  |
+| 407 | 407 | Vibratumque solo ferrum stetit : haud mora , totis | and the iron, brandished, stood fixed in the ground. Without delay, with all |  |
+| 408 | 408 | Ingentem torquet Tydides viribus hastam, | his strength Tydides hurls his huge spear |  |
+| 409 | 409 | Transadigitque viri pectus : pars cuspidis ante | and drives it through the man’s chest: part of the point in front |  |
 
 ### Notes
 
@@ -1002,21 +1002,21 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 552 (562) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 410 | 410 | Eminet, et prodit scapulis pars altera fossis. | 410 |
-| 411 | 411 | Hunc ubi fundentem calidum de pectore flumen, |  |
-| 412 | 412 | Versantemque oculos, animamque per ora vomentem |  |
-| 413 | 413 | Conspexit frater, stricto celer advolat ense , |  |
-| 414 | 414 | Germanique cupit fatorum exsistere vindex. |  |
-| 415 | 415 | Sed neque vim saevi , nec fortia sustinet arma | 415 |
-| 416 | 416 | Tydidae , contraque tamen defendere tentat. |  |
-| 417 | 417 | Ut volucris , derepta sui quum corpora nati |  |
-| 418 | 418 | Accipitrem laniare videt, nec tendere contra, |  |
-| 419 | 419 | Auxilium nec ferre suo valet anxia nato, |  |
-| 420 | 420 | Quodque potest , levibus plangit sua pectora pennis ; | 420 |
-| 421 | 421 | Sic hostem Idaeus germani caede superbum |  |
-| 422 | 422 | Spectat atrox, miseroque nequit succurrere fratri, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 410 | 410 | Eminet, et prodit scapulis pars altera fossis. | stands out, and the other part emerges from the pierced shoulder blades. | 410 |
+| 411 | 411 | Hunc ubi fundentem calidum de pectore flumen, | When him, pouring a hot stream from his chest, |  |
+| 412 | 412 | Versantemque oculos, animamque per ora vomentem | and rolling his eyes and vomiting his life through his mouth, |  |
+| 413 | 413 | Conspexit frater, stricto celer advolat ense , | his brother saw, swiftly he flies up with drawn sword, |  |
+| 414 | 414 | Germanique cupit fatorum exsistere vindex. | and longs to stand forth as the avenger of his brother’s fate. |  |
+| 415 | 415 | Sed neque vim saevi , nec fortia sustinet arma | But neither the might of the savage one nor the strong arms | 415 |
+| 416 | 416 | Tydidae , contraque tamen defendere tentat. | of Tydides does he withstand, and yet he tries to hold him off. |  |
+| 417 | 417 | Ut volucris , derepta sui quum corpora nati | As a bird, when the snatched body of her young |  |
+| 418 | 418 | Accipitrem laniare videt, nec tendere contra, | she sees a hawk mangling, and can neither strive against it |  |
+| 419 | 419 | Auxilium nec ferre suo valet anxia nato, | nor, in her anguish, bring help to her young, |  |
+| 420 | 420 | Quodque potest , levibus plangit sua pectora pennis ; | and, what she can, beats her breast with light wings, | 420 |
+| 421 | 421 | Sic hostem Idaeus germani caede superbum | so Idaeus the enemy, proud of his brother’s slaughter, |  |
+| 422 | 422 | Spectat atrox, miseroque nequit succurrere fratri, | watches, fierce, and cannot come to his wretched brother’s aid; |  |
 
 ### Notes
 
@@ -1032,19 +1032,19 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 553 (563) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 423 | 423 | Et nisi cessisset, dextra cecidisset eadem. |  |
-| 424 | 424 | Nec minus in Teucros armis furit acer Atrides , |  |
-| 425 | 425 | Insequiturque acies, et ferro vulnera miscet. | 425 |
-| 426 | 426 | Obvius huic fatis occurrit ductus iniquis |  |
-| 427 | 427 | Infelix Hodius, quem vasto cuspidis ictu |  |
-| 428 | 428 | Sternit, et ingenti scapulas transverberat hasta. |  |
-| 429 | 429 | Hinc petit Idomeneus adversa parte ruentem |  |
-| 430 | 430 | Maeoniden Phaestum, cujus post funera Atrides | 430 |
-| 431 | 431 | Et Strophio genitum Stygias demittit ad umbras. |  |
-| 432 | 432 | Meriones Phereclum vibrata percutit hasta, |  |
-| 433 | 433 | Pedaeumque Meges , vastisque horrendus in armis |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 423 | 423 | Et nisi cessisset, dextra cecidisset eadem. | and, had he not withdrawn, he would have fallen by the same right hand. |  |
+| 424 | 424 | Nec minus in Teucros armis furit acer Atrides , | No less fiercely does keen Atrides rage in arms against the Teucrians, |  |
+| 425 | 425 | Insequiturque acies, et ferro vulnera miscet. | pursuing their ranks and dealing wounds with his sword. | 425 |
+| 426 | 426 | Obvius huic fatis occurrit ductus iniquis | Driven by cruel fate, there comes into his path |  |
+| 427 | 427 | Infelix Hodius, quem vasto cuspidis ictu | unhappy Hodius, whom, with a massive blow of his spearhead, |  |
+| 428 | 428 | Sternit, et ingenti scapulas transverberat hasta. | he lays low, driving his huge spear through his shoulders. |  |
+| 429 | 429 | Hinc petit Idomeneus adversa parte ruentem | Next Idomeneus attacks, rushing from the opposing side, |  |
+| 430 | 430 | Maeoniden Phaestum, cujus post funera Atrides | Maeonides Phaestus; after whose death Atrides | 430 |
+| 431 | 431 | Et Strophio genitum Stygias demittit ad umbras. | and sends the son of Strophius down to the Stygian shades. |  |
+| 432 | 432 | Meriones Phereclum vibrata percutit hasta, | Meriones strikes Phereclus with a brandished spear, |  |
+| 433 | 433 | Pedaeumque Meges , vastisque horrendus in armis | and Meges Pedaeus; and, fearsome in massive armor, |  |
 
 ### Notes
 
@@ -1061,23 +1061,23 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 554 (564) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 434 | 434 | Eurypylus gladio venientem Hypsenora fundit, |  |
-| 435 | 435 | Et pariter juvenem vita spoliavit et armis. | 435 |
-| 436 | 436 | Parte alia volitat sinuoso Pandarus arcu, |  |
-| 437 | 437 | Tydidemque oculis immensa per agmina quaerit : |  |
-| 438 | 438 | Quem postquam vidit sternentem corpora Troum , |  |
-| 439 | 439 | Horrida direxit contento spicula cornu , |  |
-| 440 | 440 | Et summas humeri distrinxit acumine partes. | 440 |
-| 441 | 441 | Tunc vero ardescit juvenis Calydonius ira, |  |
-| 442 | 442 | In medias acies animosi more leonis |  |
-| 443 | 443 | Fertur, et Astynoum magnumque Hypenora fundit, |  |
-| 444 | 444 | Cominus hunc gladio, jaculo ferit eminus illum. |  |
-| 445 | 445 | Inde premit Polyidon Abantaque cuspide forti , | 445 |
-| 446 | 446 | Et notum bello Xanthum , vastumque Thoonem. |  |
-| 447 | 447 | Post hos infestus Chromiumque et Echemona telo |  |
-| 448 | 448 | Proturbat celeri, pariterque ad Tartara mittit. |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 434 | 434 | Eurypylus gladio venientem Hypsenora fundit, | Eurypylus strikes down the approaching Hypsenor with his sword |  |
+| 435 | 435 | Et pariter juvenem vita spoliavit et armis. | and strips the young man of life and armor alike. | 435 |
+| 436 | 436 | Parte alia volitat sinuoso Pandarus arcu, | Elsewhere Pandarus darts about with his curved bow |  |
+| 437 | 437 | Tydidemque oculis immensa per agmina quaerit : | and searches with his eyes for Tydides through the vast ranks; |  |
+| 438 | 438 | Quem postquam vidit sternentem corpora Troum , | when he saw him laying Trojan warriors low, |  |
+| 439 | 439 | Horrida direxit contento spicula cornu , | he aimed his fearsome shafts from his drawn horn bow |  |
+| 440 | 440 | Et summas humeri distrinxit acumine partes. | and grazed the surface of his shoulder with the arrow’s point. | 440 |
+| 441 | 441 | Tunc vero ardescit juvenis Calydonius ira, | Then indeed the Calydonian youth blazes with anger |  |
+| 442 | 442 | In medias acies animosi more leonis | and into the midst of the ranks, like a spirited lion, |  |
+| 443 | 443 | Fertur, et Astynoum magnumque Hypenora fundit, | is borne on, and lays low Astynous and mighty Hypenor, |  |
+| 444 | 444 | Cominus hunc gladio, jaculo ferit eminus illum. | this one at close quarters with his sword, that one from afar he strikes with his javelin; |  |
+| 445 | 445 | Inde premit Polyidon Abantaque cuspide forti , | then he presses hard on Polyidus and Abas with his mighty spear | 445 |
+| 446 | 446 | Et notum bello Xanthum , vastumque Thoonem. | and Xanthus, renowned in war, and huge Thoon. |  |
+| 447 | 447 | Post hos infestus Chromiumque et Echemona telo | After these, hostile, both Chromius and Echemon with his swift |  |
+| 448 | 448 | Proturbat celeri, pariterque ad Tartara mittit. | weapon he drives back and together sends to Tartarus. |  |
 
 ### Notes
 
@@ -1095,17 +1095,17 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 555 (565) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 449 | 449 | Tu quoque Tydidae prostratus, Pandare, dextra |  |
-| 450 | 450 | Occidis infelix, accepto vulnere tristi, | 450 |
-| 451 | 451 | Dextera qua naris fronti conjungitur imae , |  |
-| 452 | 452 | Dissipat et cerebrum galeae cum parte revulsum , |  |
-| 453 | 453 | Ossaque confossi spargit Tydideus ensis. |  |
-| 454 | 454 | Jamque manum Aeneas simul et Calydonius heros |  |
-| 455 | 455 | Contulerant jactis inter se cominus hastis , | 455 |
-| 456 | 456 | Undique rimabant inimico pectora ferro, |  |
-| 457 | 457 | Et modo cedebant retro, modo deinde coibant. |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 449 | 449 | Tu quoque Tydidae prostratus, Pandare, dextra | You too, Pandarus, laid low by Tydides’ right hand, |  |
+| 450 | 450 | Occidis infelix, accepto vulnere tristi, | fall dead, unfortunate man, having received a grievous wound | 450 |
+| 451 | 451 | Dextera qua naris fronti conjungitur imae , | where the right nostril joins the lowest part of the forehead; |  |
+| 452 | 452 | Dissipat et cerebrum galeae cum parte revulsum , | and scatters the brain, torn out with part of the helmet, |  |
+| 453 | 453 | Ossaque confossi spargit Tydideus ensis. | and strews the bones of the pierced man, the sword of Tydides. |  |
+| 454 | 454 | Jamque manum Aeneas simul et Calydonius heros | And now hand to hand Aeneas and the Calydonian hero |  |
+| 455 | 455 | Contulerant jactis inter se cominus hastis , | had joined, having hurled their spears at each other at close quarters; | 455 |
+| 456 | 456 | Undique rimabant inimico pectora ferro, | on every side they sought each other’s breasts with hostile steel, |  |
+| 457 | 457 | Et modo cedebant retro, modo deinde coibant. | and now they fell back, now closed in again. |  |
 
 ### Notes
 
@@ -1118,22 +1118,22 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 556 (566) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 458 | 458 | Postquam utrique diu steterant, nec vulnera magnus |  |
-| 459 | 459 | Qua daret infesto Tydides ense videbat, |  |
-| 460 | 460 | Saxum ingens, medio quod forte jacebat in agro, | 460 |
-| 461 | 461 | Bisseni quod vix juvenes tellure levarent, |  |
-| 462 | 462 | Sustulit, et magno conamine misit in hostem. |  |
-| 463 | 463 | Ille ruit prostratus humi cum fortibus armis, |  |
-| 464 | 464 | Quem Venus aethereas genitrix delapsa per auras |  |
-| 465 | 465 | Accipit, et nigra corpus caligine condit. | 465 |
-| 466 | 466 | Non tulit OEnides animo, nebulasque per ipsas |  |
-| 467 | 467 | Fertur, et in Venerem flagrantibus irruit armis, |  |
-| 468 | 468 | Et neque, quem demens ferro petat, inspicit ante, |  |
-| 469 | 469 | Caelestemque manum mortali vulnerat hasta. |  |
-| 470 | 470 | Icta petit caelum terris Cytherea relictis, | 470 |
-| 471 | 471 | Atque ibi sidereae queritur sua vulnera matri. |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 458 | 458 | Postquam utrique diu steterant, nec vulnera magnus | After both had long stood their ground, and mighty |  |
+| 459 | 459 | Qua daret infesto Tydides ense videbat, | Tydides could see no place to inflict wounds with his hostile sword, |  |
+| 460 | 460 | Saxum ingens, medio quod forte jacebat in agro, | a huge rock that happened to lie in the middle of the field, | 460 |
+| 461 | 461 | Bisseni quod vix juvenes tellure levarent, | which twelve young men could scarcely lift from the ground, |  |
+| 462 | 462 | Sustulit, et magno conamine misit in hostem. | he lifted and with great effort hurled at his enemy. |  |
+| 463 | 463 | Ille ruit prostratus humi cum fortibus armis, | The other fell, laid low on the ground with his stout armor, |  |
+| 464 | 464 | Quem Venus aethereas genitrix delapsa per auras | whom his mother Venus, gliding down through the heavenly air, |  |
+| 465 | 465 | Accipit, et nigra corpus caligine condit. | gathers him up and hides his body in a dark mist. | 465 |
+| 466 | 466 | Non tulit OEnides animo, nebulasque per ipsas | Oenides could not bear it, and through the clouds themselves |  |
+| 467 | 467 | Fertur, et in Venerem flagrantibus irruit armis, | is borne on, and rushes at Venus with blazing arms, |  |
+| 468 | 468 | Et neque, quem demens ferro petat, inspicit ante, | and does not, in his madness, look first at whom he attacks with iron, |  |
+| 469 | 469 | Caelestemque manum mortali vulnerat hasta. | and wounds her heavenly hand with a mortal’s spear. |  |
+| 470 | 470 | Icta petit caelum terris Cytherea relictis, | Struck, Cytherea, leaving the earth, makes for heaven, | 470 |
+| 471 | 471 | Atque ibi sidereae queritur sua vulnera matri. | and there complains of her wounds to her heavenly mother. |  |
 
 ### Notes
 
@@ -1151,22 +1151,22 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 557 (567) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 472 | 472 | Dardanium Aenean servat Trojanus Apollo , |  |
-| 473 | 473 | Accenditque animos, iterumque ad bella reducit. |  |
-| 474 | 474 | Undique consurgunt acies, et pulvere caelum |  |
-| 475 | 475 | Conditur, horrendisque sonat clamoribus aether. | 475 |
-| 476 | 476 | Hic alius rapido dejectus in aequora curru |  |
-| 477 | 477 | Proteritur, pedibusque simul calcatur equorum; |  |
-| 478 | 478 | Atque alius volucri trajectus corpora telo, |  |
-| 479 | 479 | Quadrupedis tergo pronus ruit : illius ense |  |
-| 480 | 480 | Dejectum longe caput a cervice cucurrit; | 480 |
-| 481 | 481 | Hic jacet exanimis fuso super arma cerebro. |  |
-| 482 | 482 | Sanguine manat humus, campi sudore madescunt. |  |
-| 483 | 483 | Emicat interea Veneris pulcherrima proles, |  |
-| 484 | 484 | Densaque Graiorum premit agmina, nudaque late |  |
-| 485 | 485 | Terga metit gladio, funestaque praelia miscet. | 485 |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 472 | 472 | Dardanium Aenean servat Trojanus Apollo , | Trojan Apollo saves Dardanian Aeneas |  |
+| 473 | 473 | Accenditque animos, iterumque ad bella reducit. | and fires his spirit and leads him back to battle once more. |  |
+| 474 | 474 | Undique consurgunt acies, et pulvere caelum | On every side the battle lines rise up, and with dust the sky |  |
+| 475 | 475 | Conditur, horrendisque sonat clamoribus aether. | is hidden, and the air rings with dreadful shouts. | 475 |
+| 476 | 476 | Hic alius rapido dejectus in aequora curru | Here one man, thrown from his speeding chariot onto the plain, |  |
+| 477 | 477 | Proteritur, pedibusque simul calcatur equorum; | is crushed and trampled beneath the horses’ hooves; |  |
+| 478 | 478 | Atque alius volucri trajectus corpora telo, | another, pierced through the body by a flying missile, |  |
+| 479 | 479 | Quadrupedis tergo pronus ruit : illius ense | falls face down from his steed’s back; of that one, by a sword |  |
+| 480 | 480 | Dejectum longe caput a cervice cucurrit; | struck off, the head rolled far from the neck; | 480 |
+| 481 | 481 | Hic jacet exanimis fuso super arma cerebro. | here a man lies lifeless, his brains spilled over his armor: |  |
+| 482 | 482 | Sanguine manat humus, campi sudore madescunt. | the ground streams with blood, and the fields are drenched with sweat. |  |
+| 483 | 483 | Emicat interea Veneris pulcherrima proles, | Meanwhile Venus’ most beautiful son springs forward |  |
+| 484 | 484 | Densaque Graiorum premit agmina, nudaque late | and presses hard upon the Greeks’ close-packed ranks; far and wide |  |
+| 485 | 485 | Terga metit gladio, funestaque praelia miscet. | he reaps their unprotected backs with his sword and stirs up deadly fighting. | 485 |
 
 ### Notes
 
@@ -1181,18 +1181,18 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 558 (568) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 486 | 486 | Nec cessat spes una Phrygum , fortissimus Hector, |  |
-| 487 | 487 | Sternere caede viros atque agmina vertere Graium. |  |
-| 488 | 488 | Ut lupus in campis pecudes quum vidit apertis, |  |
-| 489 | 489 | Non ductor gregis ipse comes , non horrida terret |  |
-| 490 | 490 | Turba canum , premit esuriens et negligit omnes , | 490 |
-| 491 | 491 | In mediosque greges avidus ruit; haud secus Hector |  |
-| 492 | 492 | Invadit Danaos et territat ense cruento. |  |
-| 493 | 493 | Deficiunt Graiorum acies, Phryges acrius instant, |  |
-| 494 | 494 | Adtolluntque animos : geminat victoria vires. |  |
-| 495 | 495 | Ut vidit socios infesto cedere Marti | 495 |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 486 | 486 | Nec cessat spes una Phrygum , fortissimus Hector, | Nor does Hector, bravest of men, the sole hope of the Phrygians, cease |  |
+| 487 | 487 | Sternere caede viros atque agmina vertere Graium. | to strike men down in slaughter and rout the ranks of the Greeks. |  |
+| 488 | 488 | Ut lupus in campis pecudes quum vidit apertis, | As a wolf, when it sees sheep in open fields, |  |
+| 489 | 489 | Non ductor gregis ipse comes , non horrida terret | —neither the herd’s leader, its companion, nor the fierce |  |
+| 490 | 490 | Turba canum , premit esuriens et negligit omnes , | pack of dogs frightens it; hungry, it presses on and disregards them all, | 490 |
+| 491 | 491 | In mediosque greges avidus ruit; haud secus Hector | and rushes ravenously into the midst of the flocks, so Hector |  |
+| 492 | 492 | Invadit Danaos et territat ense cruento. | assails the Danaans and terrifies them with his bloodstained sword. |  |
+| 493 | 493 | Deficiunt Graiorum acies, Phryges acrius instant, | The Greeks’ battle lines falter; the Phrygians press harder |  |
+| 494 | 494 | Adtolluntque animos : geminat victoria vires. | and raise their spirits: victory doubles their strength. |  |
+| 495 | 495 | Ut vidit socios infesto cedere Marti | When he saw his comrades giving way before hostile Mars, | 495 |
 
 ### Notes
 
@@ -1206,26 +1206,26 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 559 (569) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 496 | 496 | Rex Danaum, sublimis equo volat agmina circum, |  |
-| 497 | 497 | Hortaturque duces , animosque in praelia firmat. |  |
-| 498 | 498 | Mox ipse in medios audax se proripit hostes , |  |
-| 499 | 499 | Oppositasque acies stricto diverberat ense. |  |
-| 500 | 500 | Ut Libycus quum forte leo procul agmina vidit | 500 |
-| 501 | 501 | Laeta boum passim virides errare per herbas, |  |
-| 502 | 502 | Adtollit cervice jubas, sitiensque cruoris |  |
-| 503 | 503 | In mediam erecto contendit pectore turbam : |  |
-| 504 | 504 | Sic ferus Atrides adversos fertur in hostes, |  |
-| 505 | 505 | Infestasque Phrygum proturbat cuspide turmas. | 505 |
-| 506 | 506 | Virtus clara ducis vires accendit Achivum, |  |
-| 507 | 507 | Et spes exacuit languentia militis arma. |  |
-| 508 | 508 | Funduntur Teucri , Danai laetantur ovantes. |  |
-| 509 | 509 | Tandem hic Aeneam immisso contendere curru |  |
-| 510 | 510 | Conspicit Atrides, strictoque occurrere ferro | 510 |
-| 511 | 511 | Apparat , et jaculum , quantum furor ipse movebat , |  |
-| 512 | 512 | Viribus intorquet, quod depulit error ab illo |  |
-| 513 | 513 | Pectus in aurigae, stomachoque infigitur alto. |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 496 | 496 | Rex Danaum, sublimis equo volat agmina circum, | the king of the Danaans, high on his horse, speeds around the ranks |  |
+| 497 | 497 | Hortaturque duces , animosque in praelia firmat. | and urges on the leaders, steeling their courage for battle. |  |
+| 498 | 498 | Mox ipse in medios audax se proripit hostes , | Soon he himself boldly rushes into the midst of the enemy |  |
+| 499 | 499 | Oppositasque acies stricto diverberat ense. | and cuts through the opposing ranks with his drawn sword. |  |
+| 500 | 500 | Ut Libycus quum forte leo procul agmina vidit | Just as a Libyan lion, when by chance it sees in the distance | 500 |
+| 501 | 501 | Laeta boum passim virides errare per herbas, | sleek herds of cattle wandering here and there through the green grass, |  |
+| 502 | 502 | Adtollit cervice jubas, sitiensque cruoris | raises the mane on its neck and, thirsting for blood, |  |
+| 503 | 503 | In mediam erecto contendit pectore turbam : | with chest held high rushes into the midst of the herd, |  |
+| 504 | 504 | Sic ferus Atrides adversos fertur in hostes, | so fierce Atrides rushes against the opposing enemy |  |
+| 505 | 505 | Infestasque Phrygum proturbat cuspide turmas. | and with his spear drives back the hostile ranks of the Phrygians. | 505 |
+| 506 | 506 | Virtus clara ducis vires accendit Achivum, | The leader’s shining courage kindles the strength of the Achaeans, |  |
+| 507 | 507 | Et spes exacuit languentia militis arma. | and hope sharpens the soldiers’ flagging weapons: |  |
+| 508 | 508 | Funduntur Teucri , Danai laetantur ovantes. | the Teucrians are routed; the Danaans rejoice in triumph. |  |
+| 509 | 509 | Tandem hic Aeneam immisso contendere curru | At last here Aeneas, his chariot given free rein, pressing on, |  |
+| 510 | 510 | Conspicit Atrides, strictoque occurrere ferro | Atrides sees, and to meet him with drawn sword | 510 |
+| 511 | 511 | Apparat , et jaculum , quantum furor ipse movebat , | he makes ready, and the javelin, as far as his very fury moved him, |  |
+| 512 | 512 | Viribus intorquet, quod depulit error ab illo | with all his strength he hurls; a miss drove it away from him |  |
+| 513 | 513 | Pectus in aurigae, stomachoque infigitur alto. | into the charioteer’s chest, and it is fixed deep in the stomach; |  |
 
 ### Notes
 
@@ -1240,21 +1240,21 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 560 (570) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 514 | 514 | Ille ruens ictu media inter lora rotasque |  |
-| 515 | 515 | Volvitur, et vitam calido cum sanguine fundit. | 515 |
-| 516 | 516 | Ingemit Aeneas, curruque animosus ab alto |  |
-| 517 | 517 | Desilit, et valido Crethonem cominus ictu |  |
-| 518 | 518 | Orsilochumque ferit : quorum post funera victus |  |
-| 519 | 519 | Paphlagonum ductor Menelai concidit armis, |  |
-| 520 | 520 | Antilochique Mydon : post hos Jovis inclyta proles | 520 |
-| 521 | 521 | Sarpedon sequitur, funestaque praelia miscet. |  |
-| 522 | 522 | Quem contra infelix non aequis dimicat armis |  |
-| 523 | 523 | Tlepolemus, magno satus Hercule; sed neque vires |  |
-| 524 | 524 | Hunc servare patris, nec tot potuere labores, |  |
-| 525 | 525 | Quin caderet, tenuemque daret de corpore vitam. | 525 |
-| 526 | 526 | Saucius egreditur medio certamine belli |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 514 | 514 | Ille ruens ictu media inter lora rotasque | he, falling at the blow, amid the reins and wheels |  |
+| 515 | 515 | Volvitur, et vitam calido cum sanguine fundit. | rolls, and pours out his life with his warm blood. | 515 |
+| 516 | 516 | Ingemit Aeneas, curruque animosus ab alto | Aeneas groans and, undaunted, from his high chariot |  |
+| 517 | 517 | Desilit, et valido Crethonem cominus ictu | leaps down, and with a mighty blow at close quarters Crethon |  |
+| 518 | 518 | Orsilochumque ferit : quorum post funera victus | and Orsilochus he strikes; after whose deaths, overcome, |  |
+| 519 | 519 | Paphlagonum ductor Menelai concidit armis, | the leader of the Paphlagonians fell beneath Menelaus’ weapons, |  |
+| 520 | 520 | Antilochique Mydon : post hos Jovis inclyta proles | and Mydon by Antilochus’. After these, Jupiter’s renowned son | 520 |
+| 521 | 521 | Sarpedon sequitur, funestaque praelia miscet. | Sarpedon follows and stirs up deadly battles. |  |
+| 522 | 522 | Quem contra infelix non aequis dimicat armis | Against him, ill-fated, with unequal arms fights |  |
+| 523 | 523 | Tlepolemus, magno satus Hercule; sed neque vires | Tlepolemus, born of great Hercules; but neither the strength |  |
+| 524 | 524 | Hunc servare patris, nec tot potuere labores, | of his father could save him nor so many labors |  |
+| 525 | 525 | Quin caderet, tenuemque daret de corpore vitam. | from falling and yielding the faint breath of life from his body. | 525 |
+| 526 | 526 | Saucius egreditur medio certamine belli | Wounded, from the midst of the contest of war there withdraws |  |
 
 ### Notes
 
@@ -1269,16 +1269,16 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 561 (571) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 527 | 527 | Sarpedon, fraudisque subit commentor Ulysses, |  |
-| 528 | 528 | Et septem juvenum pulcherrima corpora fundit. |  |
-| 529 | 529 | Hinc pugnat patriae culmen, Mavortius Hector, |  |
-| 530 | 530 | Illinc Tydides : sternuntur utrimque virorum | 530 |
-| 531 | 531 | Corpora per campos, et sanguine prata rigantur. |  |
-| 532 | 532 | Pugnat bellipotens casta cum Pallade Mavors , |  |
-| 533 | 533 | Ingentemque movet clypeum, quem sancta virago |  |
-| 534 | 534 | Aegide et extrema percussum cuspide caedit, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 527 | 527 | Sarpedon, fraudisque subit commentor Ulysses, | Sarpedon; and the contriver of deceit comes forward, Ulysses, |  |
+| 528 | 528 | Et septem juvenum pulcherrima corpora fundit. | and lays low the bodies of seven very handsome young men. |  |
+| 529 | 529 | Hinc pugnat patriae culmen, Mavortius Hector, | On this side fights the pillar of his homeland, Mavortian Hector, |  |
+| 530 | 530 | Illinc Tydides : sternuntur utrimque virorum | on that, Tydides: laid low on both sides are men’s | 530 |
+| 531 | 531 | Corpora per campos, et sanguine prata rigantur. | bodies across the fields, and the meadows are watered with blood. |  |
+| 532 | 532 | Pugnat bellipotens casta cum Pallade Mavors , | Mighty in war, Mavors fights with chaste Pallas |  |
+| 533 | 533 | Ingentemque movet clypeum, quem sancta virago | and wields his huge shield; him the holy warrior-maiden |  |
+| 534 | 534 | Aegide et extrema percussum cuspide caedit, | with the aegis, and, struck with the tip of her spear, wounds |  |
 
 ### Notes
 
@@ -1292,16 +1292,16 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 562 (572) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 535 | 535 | Attonitumque simul caelum petere ipsa coegit. | 535 |
-| 536 | 536 | Hic ille aethereo queritur sua vulnera regi |  |
-| 537 | 537 | Saucius , et magni genitoris jurgia suffert. |  |
-| 538 | 538 | VI. Interea magnis Acamantem viribus Ajax |  |
-| 539 | 539 | Interimit, vastumque capit Menelaus Adrastum, |  |
-| 540 | 540 | Et rapit ad classes manibus post terga revinctis, | 540 |
-| 541 | 541 | Ut vivo ducat laetos ex hoste triumphos. |  |
-| 542 | 542 | Incumbunt Danai, cedit Trojana juventus, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 535 | 535 | Attonitumque simul caelum petere ipsa coegit. | and, stunned, at once she herself forced him to make for heaven. | 535 |
+| 536 | 536 | Hic ille aethereo queritur sua vulnera regi | Here he complains of his wounds to the king of heaven, |  |
+| 537 | 537 | Saucius , et magni genitoris jurgia suffert. | wounded, and endures the rebukes of his mighty father. |  |
+| 538 | 538 | VI. Interea magnis Acamantem viribus Ajax | VI. Meanwhile with great strength Acamas Ajax |  |
+| 539 | 539 | Interimit, vastumque capit Menelaus Adrastum, | slays, and Menelaus captures huge Adrastus |  |
+| 540 | 540 | Et rapit ad classes manibus post terga revinctis, | and drags him to the ships, his hands bound behind his back, | 540 |
+| 541 | 541 | Ut vivo ducat laetos ex hoste triumphos. | to lead joyful triumphs over a living enemy. |  |
+| 542 | 542 | Incumbunt Danai, cedit Trojana juventus, | The Danaans press forward; the Trojan youth gives way |  |
 
 ### Notes
 
@@ -1315,25 +1315,25 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 563 (573) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 543 | 543 | Tergaque nuda tegit : sensit Mavortius Hector |  |
-| 544 | 544 | Pro Danais pugnare Deos, validasque suorum |  |
-| 545 | 545 | Virginis armigerae subduci numine vires. | 545 |
-| 546 | 546 | Continuoque petit muros , Hecubamque vocari |  |
-| 547 | 547 | Imperat , et Divae placari numina suadet. |  |
-| 548 | 548 | Protinus armatas innuptae Palladis arces |  |
-| 549 | 549 | Iliades subeunt, festisque altaria sertis |  |
-| 550 | 550 | Exornant, caeduntque sacras de more bidentes. | 550 |
-| 551 | 551 | Dumque preces Hecube supplex ad templa Minervae |  |
-| 552 | 552 | Pro charis genitrix natis et conjuge fundit, |  |
-| 553 | 553 | Interea Glaucus stricto contendere ferro |  |
-| 554 | 554 | Cum Diomede parat, nomenque genusque roganti, |  |
-| 555 | 555 | Quis sit, et unde ferat, magnis cum viribus hastam | 555 |
-| 556 | 556 | Mittere tentabat ; tentanti Aetolius heros, |  |
-| 557 | 557 | « Quo ruis! exclamat; quae te, scelerate, furentem |  |
-| 558 | 558 | Mens agit imparibus mecum concurrere telis? |  |
-| 559 | 559 | Hospitis arma vides, Veneris qui vulnere dextram |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 543 | 543 | Tergaque nuda tegit : sensit Mavortius Hector | and covers its exposed backs. Mavortian Hector perceived |  |
+| 544 | 544 | Pro Danais pugnare Deos, validasque suorum | that the gods were fighting for the Danaans and that his men’s mighty |  |
+| 545 | 545 | Virginis armigerae subduci numine vires. | strength was being drained by the power of the armed maiden, | 545 |
+| 546 | 546 | Continuoque petit muros , Hecubamque vocari | and at once heads for the walls and orders Hecuba to be summoned, |  |
+| 547 | 547 | Imperat , et Divae placari numina suadet. | he commands, and urges that the goddess’s power be appeased. |  |
+| 548 | 548 | Protinus armatas innuptae Palladis arces | At once to the fortified citadel of unwed Pallas |  |
+| 549 | 549 | Iliades subeunt, festisque altaria sertis | the Iliades go up: the altars with festive garlands |  |
+| 550 | 550 | Exornant, caeduntque sacras de more bidentes. | they adorn, and slaughter sacred sheep according to custom. | 550 |
+| 551 | 551 | Dumque preces Hecube supplex ad templa Minervae | And while Hecuba, a suppliant, prayers at Minerva’s temple |  |
+| 552 | 552 | Pro charis genitrix natis et conjuge fundit, | for her dear children and husband, a mother, pours out, |  |
+| 553 | 553 | Interea Glaucus stricto contendere ferro | meanwhile Glaucus, to fight it out with drawn steel |  |
+| 554 | 554 | Cum Diomede parat, nomenque genusque roganti, | with Diomedes, prepares, and at him, asking his name and lineage, |  |
+| 555 | 555 | Quis sit, et unde ferat, magnis cum viribus hastam | who he is and whence he bears his arms, with great strength his spear | 555 |
+| 556 | 556 | Mittere tentabat ; tentanti Aetolius heros, | he was trying to hurl; to him, as he tried, the Aetolian hero |  |
+| 557 | 557 | « Quo ruis! exclamat; quae te, scelerate, furentem | cries out: “Where are you rushing? What, villain, you in your fury |  |
+| 558 | 558 | Mens agit imparibus mecum concurrere telis? | —what mind drives you to clash with me with unequal weapons? |  |
+| 559 | 559 | Hospitis arma vides, Veneris qui vulnere dextram | You see the arms of a guest-friend, who with a wound Venus’s right hand |  |
 
 ### Notes
 
@@ -1349,21 +1349,21 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 564 (574) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 560 | 560 | Perculit, et summo repulit certamine Martem. | 560 |
-| 561 | 561 | Pone truces animos, infestaque tela coerce». |  |
-| 562 | 562 | Post haec inter se posito certamine pugnae |  |
-| 563 | 563 | Commutant clypeos, inimicaque praelia linquunt. |  |
-| 564 | 564 | Colloquium petit interea fidissima conjux |  |
-| 565 | 565 | Hectoris Andromache, parvumque ad pectora natum | 565 |
-| 566 | 566 | Astyanacta tenet, cujus dum maximus heros |  |
-| 567 | 567 | Oscula parva petit, subito perterritus infans |  |
-| 568 | 568 | Convertit timidos materna ad pectora vultus, |  |
-| 569 | 569 | Terribilemque fugit galeam , cristamque micantem. |  |
-| 570 | 570 | Utque caput juvenis posito detexerat aere , | 570 |
-| 571 | 571 | Protinus infantem geminis amplectitur ulnis, |  |
-| 572 | 572 | Attollensque manus : «Precor, o pater optime, dixit, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 560 | 560 | Perculit, et summo repulit certamine Martem. | struck, and drove back Mars at the height of the contest. | 560 |
+| 561 | 561 | Pone truces animos, infestaque tela coerce». | Put aside your savage anger and hold back your hostile weapons.” |  |
+| 562 | 562 | Post haec inter se posito certamine pugnae | After this, once they had set aside their fight with one another, |  |
+| 563 | 563 | Commutant clypeos, inimicaque praelia linquunt. | they exchange shields and abandon their hostile combat. |  |
+| 564 | 564 | Colloquium petit interea fidissima conjux | Meanwhile the most faithful wife seeks converse, |  |
+| 565 | 565 | Hectoris Andromache, parvumque ad pectora natum | Hector’s Andromache, and her little son to her breast | 565 |
+| 566 | 566 | Astyanacta tenet, cujus dum maximus heros | she holds, Astyanax; and while the mighty hero |  |
+| 567 | 567 | Oscula parva petit, subito perterritus infans | seeks his little kisses, suddenly terrified, the infant |  |
+| 568 | 568 | Convertit timidos materna ad pectora vultus, | turns his frightened face toward his mother’s breast, |  |
+| 569 | 569 | Terribilemque fugit galeam , cristamque micantem. | and recoils from the terrifying helmet and its flashing crest. |  |
+| 570 | 570 | Utque caput juvenis posito detexerat aere , | And when the young warrior, the bronze laid aside, had uncovered his head, | 570 |
+| 571 | 571 | Protinus infantem geminis amplectitur ulnis, | he at once embraces the infant in both arms, |  |
+| 572 | 572 | Attollensque manus : «Precor, o pater optime, dixit, | and raising his hands, he said: “I pray, O best of fathers, |  |
 
 ### Notes
 
@@ -1376,22 +1376,22 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 565 (575) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 573 | 573 | Ut meus hic, pro quo tua numina, natus, adoro, |  |
-| 574 | 574 | Virtutes patrias primis imitetur ab annis». |  |
-| 575 | 575 | VII. Haec ait, et portis acies petit acer apertis : | 575 |
-| 576 | 576 | Una deinde Paris: postquam ad certamina ventum est, |  |
-| 577 | 577 | Protinus in medium procedit maximus Hector, |  |
-| 578 | 578 | Graiorumque duces invictis provocat armis. |  |
-| 579 | 579 | Nec mora, continuo fraudis commentor Ulysses, |  |
-| 580 | 580 | Et ferus Idomeneus, et notus gente paterna | 580 |
-| 581 | 581 | Meriones, Graiumque simul dux acer Atrides, |  |
-| 582 | 582 | Ajacesque duo clari , speciosus in armis |  |
-| 583 | 583 | Eurypylus, magnoque Thoas Andraemone natus, |  |
-| 584 | 584 | Quique manum Veneris violavit vulnere tristi, |  |
-| 585 | 585 | Procedunt : aberat nam Troum terror Achilles, | 585 |
-| 586 | 586 | Et dulci cithara dirum lenibat amorem. |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 573 | 573 | Ut meus hic, pro quo tua numina, natus, adoro, | that this son of mine, for whom I appeal to your divine power, |  |
+| 574 | 574 | Virtutes patrias primis imitetur ab annis». | may imitate his father’s virtues from his earliest years.” |  |
+| 575 | 575 | VII. Haec ait, et portis acies petit acer apertis : | VII. So he spoke and eagerly made for the battle lines through the open gates: | 575 |
+| 576 | 576 | Una deinde Paris: postquam ad certamina ventum est, | then Paris went with him. When they reached the fighting, |  |
+| 577 | 577 | Protinus in medium procedit maximus Hector, | mighty Hector at once advanced into the midst |  |
+| 578 | 578 | Graiorumque duces invictis provocat armis. | and challenges the leaders of the Greeks with his unconquered arms. |  |
+| 579 | 579 | Nec mora, continuo fraudis commentor Ulysses, | No delay: at once Ulysses, contriver of deceit, |  |
+| 580 | 580 | Et ferus Idomeneus, et notus gente paterna | and fierce Idomeneus, and, renowned for his father’s lineage, | 580 |
+| 581 | 581 | Meriones, Graiumque simul dux acer Atrides, | Meriones, and with them the Greeks’ valiant leader Atrides, |  |
+| 582 | 582 | Ajacesque duo clari , speciosus in armis | and the two renowned Ajaxes; splendid in arms, |  |
+| 583 | 583 | Eurypylus, magnoque Thoas Andraemone natus, | Eurypylus, and Thoas, son of great Andraemon, |  |
+| 584 | 584 | Quique manum Veneris violavit vulnere tristi, | and he who injured Venus’ hand with a grievous wound, |  |
+| 585 | 585 | Procedunt : aberat nam Troum terror Achilles, | step forward; for Achilles, terror of the Trojans, was absent | 585 |
+| 586 | 586 | Et dulci cithara dirum lenibat amorem. | and with his sweet lyre was soothing his dire love. |  |
 
 ### Notes
 
@@ -1405,19 +1405,19 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 566 (576) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| — | 587 | [Sortes miserunt , quis eorum in bella valeret] |  |
-| 587 | 588 | Ergo ubi dejectis auratam regis Atridae |  |
-| 588 | 589 | Sortibus in galeam , magnus processerat Ajax , |  |
-| — | 590 | Concurrunt armis Ajax crudelis et Hector. | 590 |
-| 589 | 591 | Principio jactis committunt praelia telis, |  |
-| 590 | 592 | Mox rigidos stringunt enses , et fortibus armis |  |
-| 591 | 593 | Decernunt, partesque oculis rimantur apertas; |  |
-| 592 | 594 | Et modo terga petunt, duros modo fortibus ictus |  |
-| 593 | 595 | Depellunt clypeis : ingens ad sidera clamor | 595 |
-| 594 | 596 | Tollitur, et vastis impletur vocibus aether. |  |
-| 597 | 597 | [Alterni vibrant gladios, et vulnera miscent] |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| — | 587 | [Sortes miserunt , quis eorum in bella valeret] | [They cast lots, which of them should prevail in war] |  |
+| 587 | 588 | Ergo ubi dejectis auratam regis Atridae | So when, cast into King Atrides’ gilded |  |
+| 588 | 589 | Sortibus in galeam , magnus processerat Ajax , | helmet the lots, mighty Ajax had come forth, |  |
+| — | 590 | Concurrunt armis Ajax crudelis et Hector. | Ajax the cruel and Hector clash in arms. | 590 |
+| 589 | 591 | Principio jactis committunt praelia telis, | First they begin the battle by hurling spears: |  |
+| 590 | 592 | Mox rigidos stringunt enses , et fortibus armis | soon they draw their stout swords and with strong weapons |  |
+| 591 | 593 | Decernunt, partesque oculis rimantur apertas; | fight it out, their eyes searching for unprotected places, |  |
+| 592 | 594 | Et modo terga petunt, duros modo fortibus ictus | and now they aim at backs, now hard blows with strong |  |
+| 593 | 595 | Depellunt clypeis : ingens ad sidera clamor | shields they drive off; a huge shout to the stars | 595 |
+| 594 | 596 | Tollitur, et vastis impletur vocibus aether. | is raised, and the upper air is filled with vast voices. |  |
+| 597 | 597 | [Alterni vibrant gladios, et vulnera miscent] | [they take turns brandishing swords and exchanging wounds] |  |
 
 ### Notes
 
@@ -1430,13 +1430,13 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 567 (577) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 595 | 598 | Non sic setigeri exacuunt fervoribus iras, |  |
-| 596 | 599 | Pectoribusque premunt vastis, modo dentibus uncis |  |
-| 598 | 600 | Fortia terga petunt, spumantque per ora vicissim : | 600 |
-| 599 | 601 | Fumiferae nubes, concretaque fulgura, et ignes |  |
-| 600 | 602 | Jactantur , magnoque implentur murmure silvae : |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 595 | 598 | Non sic setigeri exacuunt fervoribus iras, | Not so fiercely do bristling boars stoke their rage in their frenzy |  |
+| 596 | 599 | Pectoribusque premunt vastis, modo dentibus uncis | and press with their massive chests; now with hooked tusks |  |
+| 598 | 600 | Fortia terga petunt, spumantque per ora vicissim : | They attack each other’s sturdy backs and foam in turn at the mouth; | 600 |
+| 599 | 601 | Fumiferae nubes, concretaque fulgura, et ignes | smoky clouds, massed lightning bolts and flames |  |
+| 600 | 602 | Jactantur , magnoque implentur murmure silvae : | are hurled forth, and the woods are filled with a mighty rumbling. |  |
 
 ### Notes
 
@@ -1449,23 +1449,23 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 568 (578) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 601 | 603 | [Talis Priamides, simul Ajax fortis in armis] |  |
-| 602 | 604 | Tandem animis armisque furens Telamonius Ajax |  |
-| 603 | 605 | Insignem bello petit Hectora, quaque patebat | 605 |
-| 604 | 606 | Nuda viri cervix , fulgentem dirigit ensem. |  |
-| 605 | 607 | Ille ictum celeri praevidit callidus astu , |  |
-| 606 | 608 | Tergaque submisit, ferrumque umbone recepit , |  |
-| 607 | 609 | Sed levis extremas clypei perlabitur oras |  |
-| 608 | 610 | Ensis, et exiguo cervicem vulnere libat. | 610 |
-| 609 | 611 | Acrius adversum rursus consurgit in hostem |  |
-| 610 | 612 | Priamides, nec jam ferro Telamone creatum, |  |
-| 611 | 613 | Sed magno saxi jactu petit : at ferus Ajax |  |
-| 612 | 614 | Ingentem clypeo septemplice depulit ictum , |  |
-| 613 | 615 | Et juvenem saxo percussum sternit eodem. | 615 |
-| 614 | 616 | Quem levat exceptum Graiis inimicus Apollo, |  |
-| 615 | 617 | Integratque animum : jam rursus ad arma coibant, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 601 | 603 | [Talis Priamides, simul Ajax fortis in armis] | [Such is Priamides, and with him Ajax, brave in arms] |  |
+| 602 | 604 | Tandem animis armisque furens Telamonius Ajax | At last Telamonian Ajax, furious at heart and in arms, |  |
+| 603 | 605 | Insignem bello petit Hectora, quaque patebat | attacks Hector, famed in war, and where lay open | 605 |
+| 604 | 606 | Nuda viri cervix , fulgentem dirigit ensem. | the bare neck of the man, directs his gleaming sword. |  |
+| 605 | 607 | Ille ictum celeri praevidit callidus astu , | With quick-witted cunning he anticipated the blow |  |
+| 606 | 608 | Tergaque submisit, ferrumque umbone recepit , | and lowered his back, and caught the steel on his boss, |  |
+| 607 | 609 | Sed levis extremas clypei perlabitur oras | But, light, along the outer rims of the shield slips |  |
+| 608 | 610 | Ensis, et exiguo cervicem vulnere libat. | the sword, and with a slight wound grazes his neck. | 610 |
+| 609 | 611 | Acrius adversum rursus consurgit in hostem | More fiercely again rises against the foe facing him |  |
+| 610 | 612 | Priamides, nec jam ferro Telamone creatum, | Priamides, and no longer with the steel Telamon’s son, |  |
+| 611 | 613 | Sed magno saxi jactu petit : at ferus Ajax | but with a mighty throw of a stone he attacks. But fierce Ajax |  |
+| 612 | 614 | Ingentem clypeo septemplice depulit ictum , | warded off the massive blow with his sevenfold shield, |  |
+| 613 | 615 | Et juvenem saxo percussum sternit eodem. | and strikes the young man with the same stone, laying him low. | 615 |
+| 614 | 616 | Quem levat exceptum Graiis inimicus Apollo, | Him Apollo, hostile to the Greeks, catches and lifts up |  |
+| 615 | 617 | Integratque animum : jam rursus ad arma coibant, | and restores his courage; already they were closing again to fight |  |
 
 ### Notes
 
@@ -1481,23 +1481,23 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 569 (579) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 616 | 618 | Stringebantque iterum gladios , quum fessus in undas |  |
-| 617 | 619 | Coeperat igniferos Titan immergere currus , |  |
-| 618 | 620 | Noxque subire polum : juxta mittuntur, utrosque | 620 |
-| 619 | 621 | Qui dirimant a caede viros, nec segnius illi |  |
-| 620 | 622 | Deponunt animos : tum bello maximus Hector : |  |
-| 621 | 623 | «Quae te terra virum, qui te genuere parentes? |  |
-| 622 | 624 | Viribus es proles generosa atque inclyta?» dixit. |  |
-| 623 | 625 | Contra haec dicta referre parat Telamonius Ajax: | 625 |
-| 624 | 626 | «Hesiona de matre vides Telamone creatum, |  |
-| 625 | 627 | Nobilis illa domus fama, et generosa propago». |  |
-| 626 | 628 | Hector ut Hesionae nomen casusque recordat, |  |
-| 627 | 629 | « Absistamus, ait, sanguis communis utrique»; |  |
-| 628 | 630 | Ajacemque prior aurato munerat ense, | 630 |
-| 629 | 631 | Inque vicem , quo se bellator cinxerat Ajax , |  |
-| 630 | 632 | Accipit insignem vario caelamine balteum. |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 616 | 618 | Stringebantque iterum gladios , quum fessus in undas | and were drawing their swords again, when, weary, into the waves |  |
+| 617 | 619 | Coeperat igniferos Titan immergere currus , | Titan had begun to plunge his fire-bearing chariot |  |
+| 618 | 620 | Noxque subire polum : juxta mittuntur, utrosque | and night to climb the sky: close by are sent, both | 620 |
+| 619 | 621 | Qui dirimant a caede viros, nec segnius illi | to part the men from slaughter, and no less promptly they |  |
+| 620 | 622 | Deponunt animos : tum bello maximus Hector : | lay aside their passion. Then Hector, greatest in war: |  |
+| 621 | 623 | «Quae te terra virum, qui te genuere parentes? | “What land produced a man like you, what parents gave you birth? |  |
+| 622 | 624 | Viribus es proles generosa atque inclyta?» dixit. | Your strength shows you to be a noble and illustrious son,” he said. |  |
+| 623 | 625 | Contra haec dicta referre parat Telamonius Ajax: | In reply to these words Telamonian Ajax prepares to answer: | 625 |
+| 624 | 626 | «Hesiona de matre vides Telamone creatum, | “From Hesione as mother you see one born of Telamon; |  |
+| 625 | 627 | Nobilis illa domus fama, et generosa propago». | that house is noble in fame, and my lineage well born.” |  |
+| 626 | 628 | Hector ut Hesionae nomen casusque recordat, | Hector, as he recalls Hesione’s name and misfortunes: |  |
+| 627 | 629 | « Absistamus, ait, sanguis communis utrique»; | “Let us desist,” he says, “the blood is common to us both,” |  |
+| 628 | 630 | Ajacemque prior aurato munerat ense, | and he is first to give Ajax a gold-adorned sword, | 630 |
+| 629 | 631 | Inque vicem , quo se bellator cinxerat Ajax , | and in return, that with which the warrior Ajax had girded himself, |  |
+| 630 | 632 | Accipit insignem vario caelamine balteum. | he receives, a belt distinguished by its varied engraving. |  |
 
 ### Notes
 
@@ -1514,22 +1514,22 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 570 (580) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 631 | 633 | Post hoc extemplo Troum Danaumque catervae |  |
-| 632 | 634 | Discedunt, caelumque tegit nox atra tenebris. |  |
-| 633 | 635 | Implentur dapibus largis Bacchique liquore, | 635 |
-| 634 | 636 | Atque avidi placido tradunt sua corpora somno. |  |
-| 635 | 637 | Postera quum primum stellas Aurora fugarat , |  |
-| 636 | 638 | In coetum venere Phryges, tum maximus Hector |  |
-| 637 | 639 | Cum sociis, memorans hesternae funera caedis , |  |
-| 638 | 640 | Suadet ut invictis Helene reddatur Achivis, | 640 |
-| 639 | 641 | Praedaque, quae duros Menelai mulceat ignes; |  |
-| 640 | 642 | Idque placet cunctis ; tum saevo missus Atridae |  |
-| 641 | 643 | Pertulit Idaeus Troum mandata, neque ille |  |
-| 642 | 644 | Aut animum praedae, aut dictis accommodat aures, |  |
-| 643 | 645 | Ultro etiam castris Idaeum excedere jussit. | 645 |
-| 644 | 646 | Paruit hic monitis, iterumque ad castra reversus |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 631 | 633 | Post hoc extemplo Troum Danaumque catervae | After this, at once the bands of Trojans and Danaans |  |
+| 632 | 634 | Discedunt, caelumque tegit nox atra tenebris. | depart, and black night covers the sky with darkness. |  |
+| 633 | 635 | Implentur dapibus largis Bacchique liquore, | They take their fill of plentiful food and Bacchus’s wine, | 635 |
+| 634 | 636 | Atque avidi placido tradunt sua corpora somno. | and eagerly surrender their bodies to peaceful sleep. |  |
+| 635 | 637 | Postera quum primum stellas Aurora fugarat , | As soon as Aurora had driven away the stars the next day, |  |
+| 636 | 638 | In coetum venere Phryges, tum maximus Hector | the Phrygians came together in assembly. Then mighty Hector, |  |
+| 637 | 639 | Cum sociis, memorans hesternae funera caedis , | recalling with his companions the deaths in yesterday’s slaughter, |  |
+| 638 | 640 | Suadet ut invictis Helene reddatur Achivis, | urges that Helen be returned to the unconquered Achaeans, | 640 |
+| 639 | 641 | Praedaque, quae duros Menelai mulceat ignes; | and plunder to soothe the harsh fires of Menelaus, |  |
+| 640 | 642 | Idque placet cunctis ; tum saevo missus Atridae | and everyone approves. Then, sent to the fierce Atrides, |  |
+| 641 | 643 | Pertulit Idaeus Troum mandata, neque ille | Idaeus delivered the message of the Trojans; but he |  |
+| 642 | 644 | Aut animum praedae, aut dictis accommodat aures, | takes no interest in the plunder and lends no ear to the words, |  |
+| 643 | 645 | Ultro etiam castris Idaeum excedere jussit. | and even ordered Idaeus to leave the camp. | 645 |
+| 644 | 646 | Paruit hic monitis, iterumque ad castra reversus | He obeyed the orders and, having turned back again to the camp |  |
 
 ### Notes
 
@@ -1546,18 +1546,18 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 571 (581) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 645 | 647 | Trojae, contemptum duro se reddit ab hoste. |  |
-| 646 | 648 | Interea Danai confusi caede suorum |  |
-| 647 | 649 | Ingentes struxere pyras, collectaque passim |  |
-| 648 | 650 | Fortia tradiderunt sociorum corpora flammis. | 650 |
-| 649 | 651 | Tum renovant fossas, et vallum robore cingunt. |  |
-| 650 | 652 | VIII. Ut nitidum Titan radiis patefecerat orbem , |  |
-| 651 | 653 | Convocat in coetum Superos Jovis, et monet omnes, |  |
-| 652 | 654 | Ne contra sua dicta velint contendere Divi. |  |
-| 653 | 655 | Ipse per aethereas caeli delabitur auras, | 655 |
-| 654 | 656 | Umbrosisque simul consedit montibus Idae : |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 645 | 647 | Trojae, contemptum duro se reddit ab hoste. | of Troy, returns, scorned by the harsh enemy. |  |
+| 646 | 648 | Interea Danai confusi caede suorum | Meanwhile the Danaans, grieving over the slaughter of their own, |  |
+| 647 | 649 | Ingentes struxere pyras, collectaque passim | built great pyres and gathered from all around |  |
+| 648 | 650 | Fortia tradiderunt sociorum corpora flammis. | the brave bodies of their comrades they consigned to the flames. | 650 |
+| 649 | 651 | Tum renovant fossas, et vallum robore cingunt. | Then they restore the trenches and surround the rampart with an oak palisade. |  |
+| 650 | 652 | VIII. Ut nitidum Titan radiis patefecerat orbem , | VIII. When Titan had revealed the bright world with his rays, |  |
+| 651 | 653 | Convocat in coetum Superos Jovis, et monet omnes, | Jupiter calls the gods above to an assembly and warns them all |  |
+| 652 | 654 | Ne contra sua dicta velint contendere Divi. | the gods should not wish to contend against his words. |  |
+| 653 | 655 | Ipse per aethereas caeli delabitur auras, | He himself glides down through the upper air of heaven | 655 |
+| 654 | 656 | Umbrosisque simul consedit montibus Idae : | and at once takes his seat on Ida’s shaded mountains. |  |
 
 ### Notes
 
@@ -1573,24 +1573,24 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 572 (582) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 655 | 657 | Inde acies videt Iliacas, dextraque potenti |  |
-| 656 | 658 | Sustinet auratas aequato pondere lances, |  |
-| 657 | 659 | Fataque dura Phrygum , casusque expendit Achivum , |  |
-| 658 | 660 | Et Graium clades gravibus praeponderat armis. | 660 |
-| 659 | 661 | Interea Danaos ingenti concitus ira |  |
-| 660 | 662 | Priamides agit, et totis gravis imminet armis, |  |
-| 661 | 663 | Unum quippe decus Phrygiae : turbantur Achivi, |  |
-| 662 | 664 | Doricaque ingenti complentur castra tumultu. |  |
-| 663 | 665 | Hortatur socios muris inclusus Atrides, | 665 |
-| 664 | 666 | Languentesque animos juvenum in certamina firmat. |  |
-| 665 | 667 | Princeps Tydides ardentibus emicat armis, |  |
-| 666 | 668 | Per mediosque hostes immani turbine fertur. |  |
-| 667 | 669 | Hic illi occurrit fatis Agelaus iniquis |  |
-| 668 | 670 | Telum immane manu quatiens, quem maximus heros | 670 |
-| 669 | 671 | Occupat , et duro medium transverberat ense. |  |
-| 670 | 672 | Hinc Phrygas Ajacis vastis protectus in armis |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 655 | 657 | Inde acies videt Iliacas, dextraque potenti | From there he sees the Ilian battle lines, and with his mighty right hand |  |
+| 656 | 658 | Sustinet auratas aequato pondere lances, | he holds up the golden scales, their pans evenly balanced, |  |
+| 657 | 659 | Fataque dura Phrygum , casusque expendit Achivum , | and weighs the harsh fate of the Phrygians and the fall of the Achaeans, |  |
+| 658 | 660 | Et Graium clades gravibus praeponderat armis. | and the ruin of the Greeks weighs down with heavy arms. | 660 |
+| 659 | 661 | Interea Danaos ingenti concitus ira | Meanwhile the Danaans, roused by immense anger, |  |
+| 660 | 662 | Priamides agit, et totis gravis imminet armis, | Priamides drives, and heavy bears down with all his forces, |  |
+| 661 | 663 | Unum quippe decus Phrygiae : turbantur Achivi, | for he alone is the glory of Phrygia. The Achaeans fall into confusion, |  |
+| 662 | 664 | Doricaque ingenti complentur castra tumultu. | and the Doric camp is filled with a mighty uproar. |  |
+| 663 | 665 | Hortatur socios muris inclusus Atrides, | Atrides, confined within the walls, urges on his comrades | 665 |
+| 664 | 666 | Languentesque animos juvenum in certamina firmat. | and steels the young men’s flagging spirits for battle. |  |
+| 665 | 667 | Princeps Tydides ardentibus emicat armis, | Foremost Tydides darts forth in blazing armor, |  |
+| 666 | 668 | Per mediosque hostes immani turbine fertur. | and is borne through the midst of the enemy in a tremendous whirlwind. |  |
+| 667 | 669 | Hic illi occurrit fatis Agelaus iniquis | Here Agelaus, with fate against him, meets him, |  |
+| 668 | 670 | Telum immane manu quatiens, quem maximus heros | brandishing a huge weapon in his hand; the mighty hero | 670 |
+| 669 | 671 | Occupat , et duro medium transverberat ense. | strikes him first and pierces him through the middle with his hard sword. |  |
+| 670 | 672 | Hinc Phrygas Ajacis vastis protectus in armis | Then the Phrygians, sheltered in the vast arms of Ajax, |  |
 
 ### Notes
 
@@ -1608,23 +1608,23 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 573 (583) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 671 | 673 | Teucer agit , spargitque leves in terga sagittas : |  |
-| 672 | 674 | Gorgythiona ferum letali vulnere fundit. |  |
-| 673 | 675 | Mox alias acies petit, aurigamque superbi | 675 |
-| 674 | 676 | Hectoris obtruncat, quem saxo Troius heros |  |
-| 675 | 677 | Occupat, excussoque incautum proterit arcu. |  |
-| 676 | 678 | Ast illum fidi rapiunt de caede sodales, |  |
-| 677 | 679 | Prostratumque levant: ruit undique turbidus Hector, |  |
-| 678 | 680 | Adversasque acies infesta cuspide terret. | 680 |
-| 679 | 681 | Sed rursus Danai turbati caede suorum |  |
-| 680 | 682 | Concurrunt , iterumque leves in castra catervae |  |
-| 681 | 683 | Confugiunt , portasque objecto robore firmant. |  |
-| 682 | 684 | At Phryges obsidunt inclusos aggere Graios, |  |
-| 683 | 685 | Excubiisque premunt muros, flammisque coronant.  | 685 |
-| 684 | 686 | Caetera per campos sternit sua corpora pubes, |  |
-| 685 | 687 | Indulgentque mero, curas animosque resolvunt. |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 671 | 673 | Teucer agit , spargitque leves in terga sagittas : | Teucer drives, and scatters light arrows into their backs. |  |
+| 672 | 674 | Gorgythiona ferum letali vulnere fundit. | fierce Gorgythion he lays low with a fatal wound; |  |
+| 673 | 675 | Mox alias acies petit, aurigamque superbi | soon he attacks other ranks, and the charioteer of proud | 675 |
+| 674 | 676 | Hectoris obtruncat, quem saxo Troius heros | Hector he cuts down; him the Trojan hero with a stone |  |
+| 675 | 677 | Occupat, excussoque incautum proterit arcu. | forestalls, and, his bow struck away, lays him low off guard. |  |
+| 676 | 678 | Ast illum fidi rapiunt de caede sodales, | But his faithful comrades snatch him from the slaughter |  |
+| 677 | 679 | Prostratumque levant: ruit undique turbidus Hector, | and lift him, laid low. Hector rushes wildly on every side |  |
+| 678 | 680 | Adversasque acies infesta cuspide terret. | and terrifies the opposing ranks with his threatening spear-point. | 680 |
+| 679 | 681 | Sed rursus Danai turbati caede suorum | But again the Danaans, shaken by the slaughter of their own, |  |
+| 680 | 682 | Concurrunt , iterumque leves in castra catervae | rush together, and again the swift bands into the camp |  |
+| 681 | 683 | Confugiunt , portasque objecto robore firmant. | flee, and secure the gates with an oak bolt thrown across. |  |
+| 682 | 684 | At Phryges obsidunt inclusos aggere Graios, | But the Phrygians besiege the Greeks, shut in by the rampart, |  |
+| 683 | 685 | Excubiisque premunt muros, flammisque coronant. | and beset the walls with sentries and encircle them with watch-fires. | 685 |
+| 684 | 686 | Caetera per campos sternit sua corpora pubes, | The rest of the warriors stretch themselves out across the fields |  |
+| 685 | 687 | Indulgentque mero, curas animosque resolvunt. | and indulge in wine, putting aside their cares and relaxing their spirits. |  |
 
 ### Notes
 
@@ -1642,19 +1642,19 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 574 (584) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 686 | 688 | IX. Attoniti Danaum proceres discrimine tanto |  |
-| 687 | 689 | Nec dapibus relevant animos, nec corpora curant, |  |
-| 688 | 690 | Sed miseri sua fata gemunt : mox hoste repulso | 690 |
-| 689 | 691 | Legatos mittunt, dextramque hortantur Achillis, |  |
-| 690 | 692 | Ut ferat auxilium miseris. Thetideius heros |  |
-| 691 | 693 | Nec Danaum capit aure preces, nec munera regis |  |
-| 692 | 694 | Ulla referre cupit : neque enim illum redditus ignis |  |
-| 693 | 695 | Aut intacta suo Briseis corpore movit. | 695 |
-| 694 | 696 | Irrita legati referunt responsa Pelasgis : |  |
-| 695 | 697 | Hinc dapibus curant animos lenique sopore. |  |
-| 696 | 698 | X. Altera transierat tarde labentibus astris, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 686 | 688 | IX. Attoniti Danaum proceres discrimine tanto | IX. Stunned by so great a crisis, the leaders of the Danaans |  |
+| 687 | 689 | Nec dapibus relevant animos, nec corpora curant, | neither refresh their spirits with food nor care for their bodies, |  |
+| 688 | 690 | Sed miseri sua fata gemunt : mox hoste repulso | but in their misery they lament their fate. Soon, † the enemy driven back, | 690 |
+| 689 | 691 | Legatos mittunt, dextramque hortantur Achillis, | they send envoys and appeal to Achilles’ right hand, |  |
+| 690 | 692 | Ut ferat auxilium miseris. Thetideius heros | that he may bring aid to them in their misery. The hero, son of Thetis, |  |
+| 691 | 693 | Nec Danaum capit aure preces, nec munera regis | neither takes in with his ear the prayers of the Danaans, nor the king’s gifts |  |
+| 692 | 694 | Ulla referre cupit : neque enim illum redditus ignis | any does he wish to take back; for neither his flame returned |  |
+| 693 | 695 | Aut intacta suo Briseis corpore movit. | nor Briseis, untouched in her body, moved him. | 695 |
+| 694 | 696 | Irrita legati referunt responsa Pelasgis : | The envoys bring back a fruitless reply to the Pelasgians, |  |
+| 695 | 697 | Hinc dapibus curant animos lenique sopore. | Hence they refresh their spirits with food and gentle sleep. |  |
+| 696 | 698 | X. Altera transierat tarde labentibus astris, | X. The second part had passed, as the stars slowly glided on, |  |
 
 ### Notes
 
@@ -1668,19 +1668,19 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 575 (585) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 697 | 699 | Restabatque super tacitae pars tertia noctis; |  |
-| 698 | 700 | Quum Danaum jussu castris Aetolius heros | 700 |
-| 699 | 701 | Egreditur, sociumque sibi delegit Ulyssem, |  |
-| 700 | 702 | Qui secum tacito sublustri noctis in umbra |  |
-| 701 | 703 | Scrutetur studio, quae sit fiducia Troum, |  |
-| 702 | 704 | Quidve agitent, quantasve parent in praelia vires. |  |
-| 703 | 705 | Dumque iter horrendum loca per secreta vagantes | 705 |
-| 704 | 706 | Carpebant, venit ecce Dolon, quem Troica pubes |  |
-| 705 | 707 | Miserat, ut Danaum solerti pectore vires |  |
-| 706 | 708 | Perspiceret, sensusque ducum plebisque referret. |  |
-| 707 | 709 | Quem procul ut vidit socius Diomedis Ulysses, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 697 | 699 | Restabatque super tacitae pars tertia noctis; | and a third of the silent night still remained, |  |
+| 698 | 700 | Quum Danaum jussu castris Aetolius heros | when, at the command of the Danaans, from the camp the Aetolian hero | 700 |
+| 699 | 701 | Egreditur, sociumque sibi delegit Ulyssem, | goes out and chooses Ulysses as his companion, |  |
+| 700 | 702 | Qui secum tacito sublustri noctis in umbra | who with him, in the dim shadow of night, in silence, |  |
+| 701 | 703 | Scrutetur studio, quae sit fiducia Troum, | might search out with zeal what the confidence of the Trojans is, |  |
+| 702 | 704 | Quidve agitent, quantasve parent in praelia vires. | or what they are planning, or how great the forces they prepare for battle. |  |
+| 703 | 705 | Dumque iter horrendum loca per secreta vagantes | And while, wandering through secret places, their dreadful way | 705 |
+| 704 | 706 | Carpebant, venit ecce Dolon, quem Troica pubes | they were making, lo, Dolon comes, whom the Trojan youth |  |
+| 705 | 707 | Miserat, ut Danaum solerti pectore vires | had sent, so that with a shrewd mind the strength of the Danaans |  |
+| 706 | 708 | Perspiceret, sensusque ducum plebisque referret. | he might examine, and report back the counsels of the leaders and of the common people. |  |
+| 707 | 709 | Quem procul ut vidit socius Diomedis Ulysses, | When Ulysses, the companion of Diomedes, saw him from afar, |  |
 
 ### Notes
 
@@ -1695,22 +1695,22 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 576 (586) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 708 | 710 | Abdiderunt occultantes sua corpora furtim | 710 |
-| 709 | 711 | Post densos frutices, dum spe percussus inani |  |
-| 710 | 712 | Tros Eumedides cursu praecederet illos, |  |
-| 711 | 713 | Ne facile, oppressus, gressum in sua castra referret. |  |
-| 712 | 714 | Post ubi transierat fidens animoque manuque, |  |
-| 713 | 715 | Prosiluere viri, juvenemque evadere cursu | 715 |
-| 714 | 716 | Conantem capiunt, ferroque manuque minantur. |  |
-| 715 | 717 | Ille timore pavens, «Vitam concedite, dixit, |  |
-| 716 | 718 | Hoc unum satis est : quod si perstatis in ira, |  |
-| 717 | 719 | Quanta ex morte mea capietis praemia laudis? |  |
-| 718 | 720 | At si, cur veniam tacitis, exquiritis, umbris, | 720 |
-| 719 | 721 | Maxima Troja mihi currum promisit Achillis, |  |
-| 720 | 722 | Si vestras cepisset opes : haec dona sequutus |  |
-| 721 | 723 | In dubios casus, coram quos cernitis ipsi, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 708 | 710 | Abdiderunt occultantes sua corpora furtim | the two had stealthily concealed themselves | 710 |
+| 709 | 711 | Post densos frutices, dum spe percussus inani | behind thick bushes, until, struck by vain hope, |  |
+| 710 | 712 | Tros Eumedides cursu praecederet illos, | the Trojan Eumediades ran past them, |  |
+| 711 | 713 | Ne facile, oppressus, gressum in sua castra referret. | so that, overpowered, he might not easily carry his steps back to his own camp. |  |
+| 712 | 714 | Post ubi transierat fidens animoque manuque, | Then, when he had passed them, trusting in his courage and strength, |  |
+| 713 | 715 | Prosiluere viri, juvenemque evadere cursu | the men sprang out, and the young man, to escape at a run | 715 |
+| 714 | 716 | Conantem capiunt, ferroque manuque minantur. | trying, they seized, and threatened him with steel and hand. |  |
+| 715 | 717 | Ille timore pavens, «Vitam concedite, dixit, | Trembling with fear, he said, “Spare my life; |  |
+| 716 | 718 | Hoc unum satis est : quod si perstatis in ira, | that alone is enough; but if you persist in anger, |  |
+| 717 | 719 | Quanta ex morte mea capietis praemia laudis? | what rewards of glory will you gain from my death? |  |
+| 718 | 720 | At si, cur veniam tacitis, exquiritis, umbris, | But if you ask why I come through the silent shadows: | 720 |
+| 719 | 721 | Maxima Troja mihi currum promisit Achillis, | Mighty Troy promised me the chariot of Achilles |  |
+| 720 | 722 | Si vestras cepisset opes : haec dona sequutus | if it captured your wealth. Pursuing these gifts, |  |
+| 721 | 723 | In dubios casus, coram quos cernitis ipsi, | into uncertain hazards, as you yourselves see before you, |  |
 
 ### Notes
 
@@ -1726,17 +1726,17 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 577 (587) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 722 | 724 | Infelix cecidi : nunc vos per numina Divum, |  |
-| 723 | 725 | Per mare, per Ditis fluctus obtestor opaci, | 725 |
-| 724 | 726 | Ne rapere hanc animam crudeli caede velitis. |  |
-| 725 | 727 | Haec pro concessa referetis dona salute, |  |
-| 726 | 728 | Consilium Priami regis, remque ordine gentis |  |
-| 727 | 729 | Expediam Phrygiae ». Postquam quid Troja pararet |  |
-| 728 | 730 | Cognovere viri, fauces mucrone reclusas | 730 |
-| 729 | 731 | Detrudunt juvenis. Post haec tentoria Rhesi |  |
-| 730 | 732 | Intrant , atque ipsum somno vinoque sepultum |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 722 | 724 | Infelix cecidi : nunc vos per numina Divum, | I have fallen, unhappy man. Now, by the powers of the gods, |  |
+| 723 | 725 | Per mare, per Ditis fluctus obtestor opaci, | by the sea, by the waves of dark Dis, I implore you | 725 |
+| 724 | 726 | Ne rapere hanc animam crudeli caede velitis. | not to snatch away my life in cruel slaughter. |  |
+| 725 | 727 | Haec pro concessa referetis dona salute, | These are the gifts you will receive in return for sparing my life: |  |
+| 726 | 728 | Consilium Priami regis, remque ordine gentis | the plan of King Priam and, in order, the affairs of the |  |
+| 727 | 729 | Expediam Phrygiae ». Postquam quid Troja pararet | Phrygian people I shall set out.” When what Troy was preparing |  |
+| 728 | 730 | Cognovere viri, fauces mucrone reclusas | the men had learned, with the blade drawn, the throat | 730 |
+| 729 | 731 | Detrudunt juvenis. Post haec tentoria Rhesi | of the young man they sever. After this, the tents of Rhesus |  |
+| 730 | 732 | Intrant , atque ipsum somno vinoque sepultum | they enter, and him, buried in sleep and wine, |  |
 
 ### Notes
 
@@ -1750,16 +1750,16 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 578 (588) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 731 | 733 | Obtruncant, spoliantque viros, fusosque per herbam |  |
-| 732 | 734 | Exanimant socios : tam tristi caede peracta |  |
-| 733 | 735 | Praeda humeros onerant, multo candore nitentes | 735 |
-| — | 736 | [Rhesi ventigenas secum adduxere jugales] |  |
-| 734 | 737 | Thracis equos rapiunt, quos nec praecederet Eurus, |  |
-| 735 | 738 | Nec posset volucri cursu superare sagitta. |  |
-| 736 | 739 | Inde iterum Argolicas primae sub tempore lucis |  |
-| 737 | 740 | Ad classes redeunt, quos Nestoris accipit aetas, | 740 |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 731 | 733 | Obtruncant, spoliantque viros, fusosque per herbam | they cut down and strip the men, and, stretched out on the grass, |  |
+| 732 | 734 | Exanimant socios : tam tristi caede peracta | his companions they kill. When such grim slaughter is done, |  |
+| 733 | 735 | Praeda humeros onerant, multo candore nitentes | they load their shoulders with plunder; gleaming with much whiteness, | 735 |
+| — | 736 | [Rhesi ventigenas secum adduxere jugales] | [the wind-born horses of Rhesus they brought away with them] |  |
+| 734 | 737 | Thracis equos rapiunt, quos nec praecederet Eurus, | the Thracian horses they seize, which neither Eurus could outrun |  |
+| 735 | 738 | Nec posset volucri cursu superare sagitta. | nor could an arrow surpass in its flying course. |  |
+| 736 | 739 | Inde iterum Argolicas primae sub tempore lucis | Then back to the Argive, at the time of first light, |  |
+| 737 | 740 | Ad classes redeunt, quos Nestoris accipit aetas, | fleet they return; aged Nestor hears them | 740 |
 
 ### Notes
 
@@ -1775,22 +1775,22 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 579 (589) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 738 | 741 | Ac recipit portis : postquam sua castra tenebant, |  |
-| 739 | 742 | Facta duci referunt; laudat Pelopeius heros, |  |
-| 740 | 743 | Fessaque jucundae tradunt sua membra quieti. |  |
-| 741 | 744 | XI. Lux exorta viros in pristina bella remisit, |  |
-| 742 | 745 | Instaurantque animos recreato milite pugnae | 745 |
-| 743 | 746 | Dardanidum Danaumque duces : volat undique nubes |  |
-| 744 | 747 | Telorum , et ferro ferrum sonat : undique mixtis |  |
-| 745 | 748 | Inter se strident mucronibus, instat utrimque |  |
-| 746 | 749 | Densa acies, mixtusque fluit cum sanguine sudor. |  |
-| 747 | 750 | Tandem ferventi Danaum rex concitus ira | 750 |
-| 748 | 751 | Antiphonem ingenti prostratum vulnere fundit, |  |
-| 749 | 752 | Pisandrumque simul , fratremque ad bella ruentem |  |
-| 750 | 753 | Hippolochum , post hos gladio petit Iphidamanta : |  |
-| 751 | 754 | Hinc frater regis dextram ferit , ille dolore |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 738 | 741 | Ac recipit portis : postquam sua castra tenebant, | and welcomes them through the gates. Once they were in their own camp, |  |
+| 739 | 742 | Facta duci referunt; laudat Pelopeius heros, | they report their deeds to the leader; the Pelopeian hero praises, |  |
+| 740 | 743 | Fessaque jucundae tradunt sua membra quieti. | and they surrender their weary limbs to welcome rest. |  |
+| 741 | 744 | XI. Lux exorta viros in pristina bella remisit, | XI. Daybreak sent the men back to their former wars, |  |
+| 742 | 745 | Instaurantque animos recreato milite pugnae | and, the soldiers refreshed, they renew their spirits for the fight, | 745 |
+| 743 | 746 | Dardanidum Danaumque duces : volat undique nubes | the leaders of the Dardanians and the Danaans. From every side flies a cloud |  |
+| 744 | 747 | Telorum , et ferro ferrum sonat : undique mixtis | of missiles, and iron rings against iron; on every side, with mingled |  |
+| 745 | 748 | Inter se strident mucronibus, instat utrimque | blades, they grate against one another: on both sides presses forward |  |
+| 746 | 749 | Densa acies, mixtusque fluit cum sanguine sudor. | the dense battle line, and sweat flows mingled with blood. |  |
+| 747 | 750 | Tandem ferventi Danaum rex concitus ira | At last the king of the Danaans, roused by seething anger, | 750 |
+| 748 | 751 | Antiphonem ingenti prostratum vulnere fundit, | lays Antiphus low, struck down with a huge wound, |  |
+| 749 | 752 | Pisandrumque simul , fratremque ad bella ruentem | and Pisander at the same time, and his brother rushing into war, |  |
+| 750 | 753 | Hippolochum , post hos gladio petit Iphidamanta : | Hippolochus; after these he attacks Iphidamas with his sword. |  |
+| 751 | 754 | Hinc frater regis dextram ferit , ille dolore | Hence the king’s brother strikes his right arm; he, by the pain |  |
 
 ### Notes
 
@@ -1806,19 +1806,19 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 580 (590) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 752 | 755 | Acrior accepto fugientem Antenore natum | 755 |
-| 753 | 756 | Persequitur, traxitque ferox cum vulnere poenas. |  |
-| 754 | 757 | Hector tunc pugnae subit acri concitus ira |  |
-| 755 | 758 | Priamides, mox perculsos agit undique Graios, |  |
-| 756 | 759 | Nec Paris hostiles cessat prosternere turmas, |  |
-| 757 | 760 | Eurypylique femur contento vulnerat arcu. | 760 |
-| 758 | 761 | XII. Incumbunt Troes, fugiunt in castra Pelasgi |  |
-| 759 | 762 | Viribus exhaustis, et vastis undique firmant |  |
-| 760 | 763 | Obicibus muros ; tum saxo Martius Hector |  |
-| 761 | 764 | Perfringit portas, ferrataque robora laxat. |  |
-| 762 | 765 | Irrumpunt aditus Phryges, atque in limine primo | 765 |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 752 | 755 | Acrior accepto fugientem Antenore natum | received made fiercer, the fleeing son of Antenor | 755 |
+| 753 | 756 | Persequitur, traxitque ferox cum vulnere poenas. | pursues, and fiercely exacted vengeance, with his wound. |  |
+| 754 | 757 | Hector tunc pugnae subit acri concitus ira | Hector then enters the battle, stirred by fierce anger, |  |
+| 755 | 758 | Priamides, mox perculsos agit undique Graios, | Priamides, soon drives the stricken Greeks on every side; |  |
+| 756 | 759 | Nec Paris hostiles cessat prosternere turmas, | nor does Paris cease to lay low the enemy squadrons, |  |
+| 757 | 760 | Eurypylique femur contento vulnerat arcu. | and with his bow drawn he wounds the thigh of Eurypylus. | 760 |
+| 758 | 761 | XII. Incumbunt Troes, fugiunt in castra Pelasgi | XII. The Trojans press forward; the Pelasgians flee into their camp, |  |
+| 759 | 762 | Viribus exhaustis, et vastis undique firmant | their strength exhausted, and on every side they secure with massive |  |
+| 760 | 763 | Obicibus muros ; tum saxo Martius Hector | bars the walls. Then with a rock warlike Hector |  |
+| 761 | 764 | Perfringit portas, ferrataque robora laxat. | breaks through the gates and loosens their iron-bound timbers. |  |
+| 762 | 765 | Irrumpunt aditus Phryges, atque in limine primo | The Phrygians burst through the entrances, and at the very threshold | 765 |
 
 ### Notes
 
@@ -1836,20 +1836,20 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 581 (591) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 763 | 766 | Restantes sternunt Graios, valloque catervas |  |
-| 764 | 767 | Deturbant, alii scalas in moenia ponunt, |  |
-| 765 | 768 | Et jaciunt ignes : praebet victoria vires. |  |
-| 766 | 769 | De muris pugnant Danai, turresque per altas |  |
-| 767 | 770 | Saxa volant; subeunt acta testudine Troes, | 770 |
-| 768 | 771 | Ascenduntque aditus , et totis viribus instant. |  |
-| 769 | 772 | Turbati fugiunt linquentes castra Pelasgi, |  |
-| 770 | 773 | Et scandunt puppes; urget Trojana juventus , |  |
-| 771 | 774 | Telaque crebra jacit: resonat clamoribus aether. |  |
-| 772 | 775 | XIII. Neptunus vires Danais animumque ministrat : | 775 |
-| 773 | 776 | Pugna ingens oritur; furit istinc hostis et illinc. |  |
-| 774 | 777 | Idomenei dextra cadit Asius; Hector atrocem |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 763 | 766 | Restantes sternunt Graios, valloque catervas | lay low the Greeks who resist, and from the rampart the troops |  |
+| 764 | 767 | Deturbant, alii scalas in moenia ponunt, | they dislodge; others set ladders against the walls, |  |
+| 765 | 768 | Et jaciunt ignes : praebet victoria vires. | and hurl firebrands: victory gives them strength. |  |
+| 766 | 769 | De muris pugnant Danai, turresque per altas | The Danaans fight from the walls and through the lofty towers. |  |
+| 767 | 770 | Saxa volant; subeunt acta testudine Troes, | Stones fly; the Trojans come up, the tortoise driven forward, | 770 |
+| 768 | 771 | Ascenduntque aditus , et totis viribus instant. | and climb the approaches and press on with all their strength. |  |
+| 769 | 772 | Turbati fugiunt linquentes castra Pelasgi, | In panic the Pelasgians flee, leaving the camp; |  |
+| 770 | 773 | Et scandunt puppes; urget Trojana juventus , | and climb aboard the ships. The Trojan youth presses on |  |
+| 771 | 774 | Telaque crebra jacit: resonat clamoribus aether. | and hurls volleys of missiles; the sky resounds with shouts. |  |
+| 772 | 775 | XIII. Neptunus vires Danais animumque ministrat : | XIII. Neptune supplies the Danaans with strength and courage: | 775 |
+| 773 | 776 | Pugna ingens oritur; furit istinc hostis et illinc. | A great battle breaks out; on this side and on that the enemy rages. |  |
+| 774 | 777 | Idomenei dextra cadit Asius; Hector atrocem | Asius falls by the right hand of Idomeneus; Hector the fierce |  |
 
 ### Notes
 
@@ -1866,20 +1866,20 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 582 (592) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 775 | 778 | Amphimachum obtruncat; nec non occumbit in armis |  |
-| 776 | 779 | Anchisae gener Alcathous, quem fuderat ense |  |
-| 777 | 780 | Magnanimus ductor Cretum; tunc fervidus hasta | 780 |
-| 778 | 781 | Deiphobus ferit Ascalaphum , mergitque sub umbras. |  |
-| 779 | 782 | XIV. Hector ubique ferox violento pectore saevit, |  |
-| 780 | 783 | Quem saxo ingenti percussum maximus Ajax |  |
-| 781 | 784 | Depulit, et toto prostratum corpore fudit. |  |
-| 782 | 785 | Concurrit Trojana manus , juvenemque vomentem | 785 |
-| 783 | 786 | Sanguineos fluctus Xanthi lavere fluento. |  |
-| 784 | 787 | Inde iterum ad pugnam redeunt, fit maxima caedes |  |
-| 785 | 788 | Amborum , et manat tellus infecta cruore. |  |
-| 786 | 789 | Polydamas valido Prothoenora percutit ictu, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 775 | 778 | Amphimachum obtruncat; nec non occumbit in armis | Amphimachus slays; and there falls too in arms |  |
+| 776 | 779 | Anchisae gener Alcathous, quem fuderat ense | the son-in-law of Anchises, Alcathous, whom with his sword |  |
+| 777 | 780 | Magnanimus ductor Cretum; tunc fervidus hasta | the great-hearted leader of the Cretans had laid low; then, fiery with his spear, | 780 |
+| 778 | 781 | Deiphobus ferit Ascalaphum , mergitque sub umbras. | Deiphobus strikes Ascalaphus and plunges him down to the shades. |  |
+| 779 | 782 | XIV. Hector ubique ferox violento pectore saevit, | XIV. Hector, fierce, rages everywhere with violent heart, |  |
+| 780 | 783 | Quem saxo ingenti percussum maximus Ajax | him, struck with a huge stone, mighty Ajax |  |
+| 781 | 784 | Depulit, et toto prostratum corpore fudit. | drove back and laid him low, prostrate at full length. |  |
+| 782 | 785 | Concurrit Trojana manus , juvenemque vomentem | The Trojan band runs together, and the young man, vomiting | 785 |
+| 783 | 786 | Sanguineos fluctus Xanthi lavere fluento. | streams of blood, they washed in the flowing waters of Xanthus. |  |
+| 784 | 787 | Inde iterum ad pugnam redeunt, fit maxima caedes | Then again they return to the fight; there is very great slaughter |  |
+| 785 | 788 | Amborum , et manat tellus infecta cruore. | on both sides, and the earth runs, stained with gore. |  |
+| 786 | 789 | Polydamas valido Prothoenora percutit ictu, | Polydamas strikes Prothoenor with a powerful blow, |  |
 
 ### Notes
 
@@ -1896,18 +1896,18 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 583 (593) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 787 | 790 | Archelochumque Antenoriden Telamonius Ajax, | 790 |
-| 788 | 791 | Boeotumque Acamas Promachum, quem sternit atrocem |  |
-| 789 | 792 | Penelei dextra , inde cadit Priameia pubes. |  |
-| 790 | 793 | XV. Acrius insurgunt Troes ad Achaica bella, |  |
-| 791 | 794 | Instaurantque manus ; cedit Pelopeia virtus |  |
-| 792 | 795 | Pulsa metu, vallumque et muros aggere septos | 795 |
-| 793 | 796 | Transiliunt; alii fossas volvuntur in ipsas. |  |
-| 794 | 797 | Advolat interea Danaum metus, impiger Hector : |  |
-| 795 | 798 | Confugiunt iterum ad classes Agamemnonis alae, |  |
-| 796 | 799 | Atque inde adversis propellunt viribus hostem. |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 787 | 790 | Archelochumque Antenoriden Telamonius Ajax, | and Archelochus Antenorides, Telamonian Ajax, | 790 |
+| 788 | 791 | Boeotumque Acamas Promachum, quem sternit atrocem | and Acamas Promachus the Boeotian; him, fierce as he was, lays low |  |
+| 789 | 792 | Penelei dextra , inde cadit Priameia pubes. | Peneleus’ right hand; then falls the youth of Priam. |  |
+| 790 | 793 | XV. Acrius insurgunt Troes ad Achaica bella, | XV. More fiercely the Trojans rise up to the war with the Achaeans |  |
+| 791 | 794 | Instaurantque manus ; cedit Pelopeia virtus | and renew the fight; the Pelopean valor gives way, |  |
+| 792 | 795 | Pulsa metu, vallumque et muros aggere septos | Driven by fear, over both the rampart and the walls fenced with an embankment | 795 |
+| 793 | 796 | Transiliunt; alii fossas volvuntur in ipsas. | they leap, others roll into the very ditches. |  |
+| 794 | 797 | Advolat interea Danaum metus, impiger Hector : | Meanwhile tireless Hector, the terror of the Danaans, flies up: |  |
+| 795 | 798 | Confugiunt iterum ad classes Agamemnonis alae, | once more Agamemnon’s squadrons flee for refuge to the fleet |  |
+| 796 | 799 | Atque inde adversis propellunt viribus hostem. | and from there drive back the enemy with opposing strength. |  |
 
 ### Notes
 
@@ -1922,24 +1922,24 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 584 (594) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 797 | 800 | Fit pugna ante rates : saevit Mavortius Hector, | 800 |
-| 798 | 801 | Et poscit flammas, totamque incendere classem |  |
-| 799 | 802 | Adparat : huic validis obsistit viribus Ajax |  |
-| 800 | 803 | Stans prima in puppi , clypeoque incendia saeva |  |
-| 801 | 804 | Sustinet, et solus defendit mille carinas. |  |
-| 802 | 805 | Hinc jaciunt Danai robustae cuspidis hastas, | 805 |
-| 803 | 806 | Illinc ardentes taedas Phryges undique jactant. |  |
-| 804 | 807 | Per vastos sudor pugnantum defluit artus. |  |
-| 805 | 808 | XVI. Non valet ulterius cladem spectare suorum |  |
-| 806 | 809 | Patroclus, subitoque armis munitus Achillis |  |
-| 807 | 810 | Advolat, et falsa conterret imagine Troas. | 810 |
-| 808 | 811 | Qui modo turbabant Danaos, animoque fremebant, |  |
-| 809 | 812 | Nunc trepidi fugiunt : fugientibus imminet ille, |  |
-| 810 | 813 | Perturbatque ferox aciem , vastumque per agmen |  |
-| 811 | 814 | Fertur, et ingenti Sarpedona vulnere fundit; |  |
-| 812 | 815 | Et nunc hos cursu, nunc illos praeterit ardens, | 815 |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 797 | 800 | Fit pugna ante rates : saevit Mavortius Hector, | Battle is joined before the ships; Mavortian Hector rages | 800 |
+| 798 | 801 | Et poscit flammas, totamque incendere classem | and calls for fire, and to burn the whole fleet |  |
+| 799 | 802 | Adparat : huic validis obsistit viribus Ajax | he makes ready. Ajax opposes him with mighty strength, |  |
+| 800 | 803 | Stans prima in puppi , clypeoque incendia saeva | standing at the very stern, and with his shield holds off the savage flames |  |
+| 801 | 804 | Sustinet, et solus defendit mille carinas. | and alone defends a thousand ships. |  |
+| 802 | 805 | Hinc jaciunt Danai robustae cuspidis hastas, | From here the Danaans hurl spears with sturdy points, | 805 |
+| 803 | 806 | Illinc ardentes taedas Phryges undique jactant. | from the other side the Phrygians hurl blazing torches from every direction; |  |
+| 804 | 807 | Per vastos sudor pugnantum defluit artus. | sweat streams down the mighty limbs of the fighters. |  |
+| 805 | 808 | XVI. Non valet ulterius cladem spectare suorum | XVI. No longer can he bear to watch the slaughter of his own men, |  |
+| 806 | 809 | Patroclus, subitoque armis munitus Achillis | Patroclus, and, suddenly fortified with the armor of Achilles, |  |
+| 807 | 810 | Advolat, et falsa conterret imagine Troas. | flies up and terrifies the Trojans with a false semblance. | 810 |
+| 808 | 811 | Qui modo turbabant Danaos, animoque fremebant, | Those who just now were throwing the Danaans into confusion and roaring in their spirit, |  |
+| 809 | 812 | Nunc trepidi fugiunt : fugientibus imminet ille, | now flee in terror; he presses close upon the fugitives |  |
+| 810 | 813 | Perturbatque ferox aciem , vastumque per agmen | and fiercely throws their line into confusion, and through the vast host |  |
+| 811 | 814 | Fertur, et ingenti Sarpedona vulnere fundit; | is borne on, and with a huge wound fells Sarpedon; |  |
+| 812 | 815 | Et nunc hos cursu, nunc illos praeterit ardens, | and now these, now those he passes in his course, burning, | 815 |
 
 ### Notes
 
@@ -1955,23 +1955,23 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 585 (595) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 813 | 816 | Praeliaque horrendi sub imagine versat Achillis. |  |
-| 814 | 817 | Quem postquam socias miscentem caede catervas, |  |
-| 815 | 818 | Turbantemque acies conspexit fervidus Hector, |  |
-| 816 | 819 | Tollit atrox animos, vastisque immanis in armis |  |
-| 817 | 820 | Occurrit contra, magnoque hunc increpat ore : | 820 |
-| 818 | 821 | «Huc, age, nunc converte gradum, fortissime Achilles, |  |
-| 819 | 822 | Jam nosces, ultrix quid Troica dextera possit, |  |
-| 820 | 823 | Et quantum bello valeat fortissimus Hector. |  |
-| 821 | 824 | Nam licet ipse suis Mavors te protegat armis, |  |
-| 822 | 825 | Invito tamen haec perimet te dextera Marte ». | 825 |
-| 823 | 826 | Ille silet , spernitque minas animosaque dicta , |  |
-| 824 | 827 | Ut , quem mentitur, verus credatur Achilles. |  |
-| 825 | 828 | Tunc prior intorquet collectis viribus hastam |  |
-| 826 | 829 | Dardanides, quam prolapsam celeri excipit ictu |  |
-| 827 | 830 | Patroclus, redditque vices et mutua dona. | 830 |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 813 | 816 | Praeliaque horrendi sub imagine versat Achillis. | and wages battle under the semblance of dread Achilles. |  |
+| 814 | 817 | Quem postquam socias miscentem caede catervas, | And when him, confounding the allied companies with slaughter |  |
+| 815 | 818 | Turbantemque acies conspexit fervidus Hector, | and throwing the lines into disorder, fiery Hector caught sight of him, |  |
+| 816 | 819 | Tollit atrox animos, vastisque immanis in armis | fierce, he rouses his courage and, huge in his vast armor, |  |
+| 817 | 820 | Occurrit contra, magnoque hunc increpat ore : | comes out to meet him and loudly challenges him: | 820 |
+| 818 | 821 | «Huc, age, nunc converte gradum, fortissime Achilles, | “Here, come now, turn your steps, bravest Achilles: |  |
+| 819 | 822 | Jam nosces, ultrix quid Troica dextera possit, | now you will learn what an avenging Trojan right hand can do |  |
+| 820 | 823 | Et quantum bello valeat fortissimus Hector. | and how strong in war is the bravest Hector. |  |
+| 821 | 824 | Nam licet ipse suis Mavors te protegat armis, | For even if Mavors himself protects you with his arms, |  |
+| 822 | 825 | Invito tamen haec perimet te dextera Marte ». | yet this right hand will destroy you against the will of Mars.” | 825 |
+| 823 | 826 | Ille silet , spernitque minas animosaque dicta , | The other remains silent and scorns his threats and spirited words, |  |
+| 824 | 827 | Ut , quem mentitur, verus credatur Achilles. | so as to be taken for the true Achilles, whom he impersonates. |  |
+| 825 | 828 | Tunc prior intorquet collectis viribus hastam | Then first, gathering his strength, hurls his spear |  |
+| 826 | 829 | Dardanides, quam prolapsam celeri excipit ictu | Dardanides; as it glides forward, it is caught with a swift stroke by |  |
+| 827 | 830 | Patroclus, redditque vices et mutua dona. | Patroclus, who pays back in turn and, as a gift in exchange, | 830 |
 
 ### Notes
 
@@ -1991,23 +1991,23 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 586 (596) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| — | 831 | Objicit et saxum multo cum pondere missum, |  |
-| 828 | 832 | Quod clypeo excussum viridi tellure resedit. |  |
-| 829 | 833 | Tunc rigidos stringunt enses, et cominus arma |  |
-| 830 | 834 | Inter se miscent, donec Trojanus Apollo |  |
-| 831 | 835 | Mentitos vultus simulati pandit Achillis, | 835 |
-| 832 | 836 | Denudatque virum : quem bello maximus Hector |  |
-| 833 | 837 | Pugnantem falsis postquam deprendit in armis, |  |
-| 834 | 838 | Irruit, et juvenem , nudato pectore , ferro |  |
-| 835 | 839 | Trajicit, et victo Vulcania detrahit arma. |  |
-| 836 | 840 | XVII. Vendicat exstincti corpus Telamonius Ajax, | 840 |
-| 837 | 841 | Oppositoque tegit clypeo. Priameia pubes |  |
-| 838 | 842 | Laetitia exsultat; Danai sua funera moerent. |  |
-| 839 | 843 | Interea juvenis tristi cum pube suorum |  |
-| 840 | 844 | Nestorides in castra refert miserabile corpus. |  |
-| 841 | 845 | XVIII. Tunc ut Pelidae rumor deverberat aures, | 845 |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| — | 831 | Objicit et saxum multo cum pondere missum, | and throws at him a stone hurled with great weight, |  |
+| 828 | 832 | Quod clypeo excussum viridi tellure resedit. | what, struck off by the shield, came to rest on the green earth. |  |
+| 829 | 833 | Tunc rigidos stringunt enses, et cominus arma | Then they draw their stiff swords, and at close quarters their arms |  |
+| 830 | 834 | Inter se miscent, donec Trojanus Apollo | they engage one another, until Trojan Apollo |  |
+| 831 | 835 | Mentitos vultus simulati pandit Achillis, | lays open the lying features of the counterfeit Achilles | 835 |
+| 832 | 836 | Denudatque virum : quem bello maximus Hector | and strips the man bare; him Hector, greatest in war, |  |
+| 833 | 837 | Pugnantem falsis postquam deprendit in armis, | after he caught fighting in false armor, |  |
+| 834 | 838 | Irruit, et juvenem , nudato pectore , ferro | rushes upon, and the youth, his breast laid bare, with the sword |  |
+| 835 | 839 | Trajicit, et victo Vulcania detrahit arma. | runs through, and strips the armor of Vulcan from the vanquished. |  |
+| 836 | 840 | XVII. Vendicat exstincti corpus Telamonius Ajax, | XVII. Telamonian Ajax claims the dead man’s body | 840 |
+| 837 | 841 | Oppositoque tegit clypeo. Priameia pubes | and covers it with his shield held before it. The youth of Priam |  |
+| 838 | 842 | Laetitia exsultat; Danai sua funera moerent. | exult with joy; the Danaans mourn their dead. |  |
+| 839 | 843 | Interea juvenis tristi cum pube suorum | Meanwhile the young man, with the grieving youth of his people, |  |
+| 840 | 844 | Nestorides in castra refert miserabile corpus. | Nestorides, carries the pitiful body back into the camp. |  |
+| 841 | 845 | XVIII. Tunc ut Pelidae rumor deverberat aures, | XVIII. Then, as the news strikes the ears of Pelides, | 845 |
 
 ### Notes
 
@@ -2024,13 +2024,13 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 587 (597) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 842 | 846 | Palluit infelix juvenis, calor ossa reliquit; |  |
-| 843 | 847 | Membra simul lacrymans materno tersit amictu |  |
-| 844 | 848 | Deflens Aeacides tristi de caede sodalis, |  |
-| 845 | 849 | Unguibus ora secat, comptos in pulvere crines |  |
-| 846 | 850 | Deformat, scindit firmas de pectore vestes, | 850 |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 842 | 846 | Palluit infelix juvenis, calor ossa reliquit; | the unhappy young man grew pale; warmth left his bones; |  |
+| 843 | 847 | Membra simul lacrymans materno tersit amictu | at the same time, weeping, he wiped the limbs with a robe from his mother, |  |
+| 844 | 848 | Deflens Aeacides tristi de caede sodalis, | Aeacides, weeping bitterly over the sad slaughter of his companion; |  |
+| 845 | 849 | Unguibus ora secat, comptos in pulvere crines | He tears his face with his nails; his well-groomed hair in the dust |  |
+| 846 | 850 | Deformat, scindit firmas de pectore vestes, | he disfigures; he rends the † strong clothes from his chest | 850 |
 
 ### Notes
 
@@ -2042,17 +2042,17 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 588 (598) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 847 | 851 | Et super exstincti prostratus membra sodalis, |  |
-| 848 | 852 | Crudeles fundit questus, atque oscula figit. |  |
-| 849 | 853 | Mox ubi depulsi gemitus, lacrymaeque quierunt, |  |
-| — | 854 | [Tristis ait, jam jamque meo cruciabere ferro] |  |
-| 850 | 855 | «Non impune mei laetabere caede sodalis, | 855 |
-| 851 | 856 | Hector , ait, magnasque meo, violente, dolori |  |
-| 852 | 857 | Persolves poenas, atque istis victor in armis, |  |
-| 853 | 858 | In quibus exsultas, fuso moriere cruore ». |  |
-| 854 | 859 | Post haec accensus furiis decurrit ad aequor, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 847 | 851 | Et super exstincti prostratus membra sodalis, | and stretched over the body of his dead companion, |  |
+| 848 | 852 | Crudeles fundit questus, atque oscula figit. | he pours out cruel laments and presses kisses upon him. |  |
+| 849 | 853 | Mox ubi depulsi gemitus, lacrymaeque quierunt, | Soon, when the groans were driven off and the tears had ceased, |  |
+| — | 854 | [Tristis ait, jam jamque meo cruciabere ferro] | [Sadly he says: “Now, now you will be tortured by my sword”] |  |
+| 850 | 855 | «Non impune mei laetabere caede sodalis, | “Not unpunished will you rejoice in the slaughter of my companion, | 855 |
+| 851 | 856 | Hector , ait, magnasque meo, violente, dolori | Hector,” he says, “and for my grief, reckless one, great |  |
+| 852 | 857 | Persolves poenas, atque istis victor in armis, | you will pay the penalty; and in that armor, a victor, |  |
+| 853 | 858 | In quibus exsultas, fuso moriere cruore ». | in which you exult, you will die with your blood poured out.” |  |
+| 854 | 859 | Post haec accensus furiis decurrit ad aequor, | After this, ablaze with fury, he runs down to the sea |  |
 
 ### Notes
 
@@ -2065,19 +2065,19 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 589 (599) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 855 | 860 | Fortiaque arma Thetin supplex rogat : illa relictis | 860 |
-| 856 | 861 | Fluctibus, auxilium Vulcani protinus orat. |  |
-| 857 | 862 | Excitat Aetnaeos calidis fornacibus ignes |  |
-| 858 | 863 | Mulciber, et validis fulvum domat ignibus aurum. |  |
-| 859 | 864 | Mox effecta refert divinis artibus arma, |  |
-| 860 | 865 | Et donat Thetidi : quae postquam magnus Achilles | 865 |
-| 861 | 866 | Induit, in clypeum vultus convertit atroces. |  |
-| 862 | 867 | Illic Ignipotens mundi caelaverat axem, |  |
-| 863 | 868 | Sideraque, et [liquidas redimitas undique Nymphas. |  |
-| 874 | 869 | Fecerat et mira liquidas Nereidas arte, |  |
-| 864 | 870 | Oceanum] terras , et euntem Nerea circum , | 870 |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 855 | 860 | Fortiaque arma Thetin supplex rogat : illa relictis | and, a suppliant, begs Thetis for strong armor: she, having left | 860 |
+| 856 | 861 | Fluctibus, auxilium Vulcani protinus orat. | the waves, at once begs for the help of Vulcan. |  |
+| 857 | 862 | Excitat Aetnaeos calidis fornacibus ignes | Stirs up Aetnaean fires in the hot furnaces |  |
+| 858 | 863 | Mulciber, et validis fulvum domat ignibus aurum. | Mulciber, and with mighty fires tames the yellow gold. |  |
+| 859 | 864 | Mox effecta refert divinis artibus arma, | Soon he brings back the armor, finished with divine arts. |  |
+| 860 | 865 | Et donat Thetidi : quae postquam magnus Achilles | and gives it to Thetis. After great Achilles | 865 |
+| 861 | 866 | Induit, in clypeum vultus convertit atroces. | has put it on, he turns his fierce gaze to the shield. |  |
+| 862 | 867 | Illic Ignipotens mundi caelaverat axem, | There Ignipotens had engraved the axis of the world, |  |
+| 863 | 868 | Sideraque, et [liquidas redimitas undique Nymphas. | and the stars, and the watery nymphs, wreathed all around, |  |
+| 874 | 869 | Fecerat et mira liquidas Nereidas arte, | and with marvelous skill he had fashioned the watery Nereids. |  |
+| 864 | 870 | Oceanum] terras , et euntem Nerea circum , | Oceanus], the lands, and Nereus going around, | 870 |
 
 ### Notes
 
@@ -2090,13 +2090,13 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 590 (600) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 865 | 871 | Annorumque vices, dimensaque tempora noctis, |  |
-| 866 | 872 | Quattuor et mundi partes, quantum Arctos ab Austro, |  |
-| 867 | 873 | Et quantum Occasus roseo distaret ab Ortu: |  |
-| 868 | 874 | Lucifer unde suis, unde Hesperus, unus uterque, |  |
-| 869 | 875 | Exoreretur equis ; quantus Sol orbe mearet , | 875 |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 865 | 871 | Annorumque vices, dimensaque tempora noctis, | and the cycles of the years and the measured hours of night, |  |
+| 866 | 872 | Quattuor et mundi partes, quantum Arctos ab Austro, | and the four quarters of the world: how far Arctos lay from Auster, |  |
+| 867 | 873 | Et quantum Occasus roseo distaret ab Ortu: | and how far sunset lay from rosy sunrise; |  |
+| 868 | 874 | Lucifer unde suis, unde Hesperus, unus uterque, | whence Lucifer with his own, whence Hesperus, both one, |  |
+| 869 | 875 | Exoreretur equis ; quantus Sol orbe mearet , | rose with his horses; how large the Sun moved in his orb, | 875 |
 
 ### Notes
 
@@ -2108,16 +2108,16 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 591 (601) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 870 | 876 | Quantum et Luna cava lustraret lampade terras. |  |
-| 871 | 877 | Addideratque freto sua numina, Nerea magnum, |  |
-| 872 | 878 | Oceanumque senem , nec eumdem Protea semper, |  |
-| 873 | 879 | Tritonesque feros, et amantem Dorida fluctus. |  |
-| 875 | 880 | Terra gerit silvas, horrendaque monstra ferarum, | 880 |
-| 876 | 881 | Fluminaque et montes, cumque altis oppida muris, |  |
-| 877 | 882 | In quibus exercent leges animosaque jura |  |
-| 878 | 883 | Certantes populi : sedet illic aequus utrique |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 870 | 876 | Quantum et Luna cava lustraret lampade terras. | and how far Luna lit the lands with her hollow lamp. |  |
+| 871 | 877 | Addideratque freto sua numina, Nerea magnum, | and he had added to the sea its own deities: mighty Nereus, |  |
+| 872 | 878 | Oceanumque senem , nec eumdem Protea semper, | and aged Oceanus, and Proteus, never the same, |  |
+| 873 | 879 | Tritonesque feros, et amantem Dorida fluctus. | and wild Tritons, and Doris, who loves the waves; |  |
+| 875 | 880 | Terra gerit silvas, horrendaque monstra ferarum, | The earth bears forests and the dreadful monsters of wild beasts | 880 |
+| 876 | 881 | Fluminaque et montes, cumque altis oppida muris, | and rivers and mountains, and towns with lofty walls, |  |
+| 877 | 882 | In quibus exercent leges animosaque jura | in which they practice the laws and spirited rights, |  |
+| 878 | 883 | Certantes populi : sedet illic aequus utrique | the contending peoples; there sits, impartial to both, |  |
 
 ### Notes
 
@@ -2132,21 +2132,21 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 592 (602) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 879 | 884 | Judex, et litem discernit fronte severa. |  |
-| 880 | 885 | Parte alia castae resonant Paeana puellae , | 885 |
-| 881 | 886 | Dantque choros molles: haec dextra tympana pulsat, |  |
-| 882 | 887 | Illa lyrae graciles extenso pollice chordas |  |
-| 883 | 888 | Percurrit , septemque modos modulatur avenis. |  |
-| 884 | 889 | Carmina componunt mundi resonantia motum : |  |
-| 885 | 890 | Rura colunt alii, sulcant gravia arva juvenci, | 890 |
-| 886 | 891 | Maturasque metit robustus messor aristas, |  |
-| 887 | 892 | Et gaudet pressis immundus vinitor uvis. |  |
-| 888 | 893 | Tondent prata greges , pendent in rupe capellae. |  |
-| 889 | 894 | Hic intermedius stabat Mars aureus armis, |  |
-| 890 | 895 | Diva potens Atropos circa, reliquaeque sedebant | 895 |
-| 891 | 896 | Sanguineis moestae Clotho Lachesisque capillis. |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 879 | 884 | Judex, et litem discernit fronte severa. | a judge, and settles the dispute with a stern brow. |  |
+| 880 | 885 | Parte alia castae resonant Paeana puellae , | Elsewhere chaste maidens make the Paean resound | 885 |
+| 881 | 886 | Dantque choros molles: haec dextra tympana pulsat, | and lead soft dances; this one beats the tambourines with her right hand, |  |
+| 882 | 887 | Illa lyrae graciles extenso pollice chordas | that one runs over the lyre’s slender strings with outstretched thumb |  |
+| 883 | 888 | Percurrit , septemque modos modulatur avenis. | and plays seven measures on the reeds: |  |
+| 884 | 889 | Carmina componunt mundi resonantia motum : | they compose songs that echo the movement of the universe. |  |
+| 885 | 890 | Rura colunt alii, sulcant gravia arva juvenci, | Others till the countryside, young oxen furrow the heavy fields, | 890 |
+| 886 | 891 | Maturasque metit robustus messor aristas, | and a sturdy reaper cuts the ripe ears of grain, |  |
+| 887 | 892 | Et gaudet pressis immundus vinitor uvis. | and the grimy vine-grower rejoices over the pressed grapes; |  |
+| 888 | 893 | Tondent prata greges , pendent in rupe capellae. | flocks crop the meadows; little goats cling to the cliff. |  |
+| 889 | 894 | Hic intermedius stabat Mars aureus armis, | Here in the middle stood Mars, golden in arms, |  |
+| 890 | 895 | Diva potens Atropos circa, reliquaeque sedebant | around him the mighty goddess Atropos, and the others were seated, | 895 |
+| 891 | 896 | Sanguineis moestae Clotho Lachesisque capillis. | Clotho and Lachesis, mournful, with blood-stained hair. |  |
 
 ### Notes
 
@@ -2165,17 +2165,17 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 593 (603) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 892 | 897 | XIX et XX. Talibus ornatus donis Thetideius heros |  |
-| 893 | 898 | In medias acies immani turbine fertur. |  |
-| 894 | 899 | Cui vires praebet casta cum Pallade Juno, |  |
-| 895 | 900 | Dantque animos juveni : videt hunc Cythereius heros | 900 |
-| 896 | 901 | Occurritque viro, sed non cum viribus aequis, |  |
-| 897 | 902 | Aeacidae nec compar erat; tamen ira coegit |  |
-| 898 | 903 | Conferre invictis juvenem cum viribus arma. |  |
-| 899 | 904 | Quem nisi servasset magnarum rector aquarum, |  |
-| 900 | 905 | Ut profugus Latiis Trojam repararet in arvis, | 905 |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 892 | 897 | XIX et XX. Talibus ornatus donis Thetideius heros | XIX and XX. Equipped with such gifts, the hero, son of Thetis, |  |
+| 893 | 898 | In medias acies immani turbine fertur. | is borne into the midst of the battle lines in a huge whirlwind, |  |
+| 894 | 899 | Cui vires praebet casta cum Pallade Juno, | to whom Juno, together with chaste Pallas, gives strength |  |
+| 895 | 900 | Dantque animos juveni : videt hunc Cythereius heros | and they give the young man courage. The Cytherean hero sees him | 900 |
+| 896 | 901 | Occurritque viro, sed non cum viribus aequis, | and went to meet the man, but not with equal strength, |  |
+| 897 | 902 | Aeacidae nec compar erat; tamen ira coegit | nor was he a match for Aeacides; yet anger drove |  |
+| 898 | 903 | Conferre invictis juvenem cum viribus arma. | the young man to pit his weapons against invincible strength. |  |
+| 899 | 904 | Quem nisi servasset magnarum rector aquarum, | Had not the ruler of the mighty waters saved him, |  |
+| 900 | 905 | Ut profugus Latiis Trojam repararet in arvis, | so that, an exile, he might restore Troy in Latin fields | 905 |
 
 ### Notes
 
@@ -2190,17 +2190,17 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 594 (604) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 901 | 906 | Augustumque genus caeli submitteret astris , |  |
-| 902 | 907 | Non clarae gentis nobis mansisset origo. |  |
-| 903 | 908 | Inde agit Aeacides infesta cuspide Teucros, |  |
-| 904 | 909 | Ingentemque manum prosternit caede virorum, |  |
-| 905 | 910 | Sanguinis Hectorei sitiens : at Dardana pubes | 910 |
-| 906 | 911 | XXI. Confugit ad Xanthi rapidos perterrita fluctus , |  |
-| 907 | 912 | Auxiliumque petit divini fluminis : ille |  |
-| 908 | 913 | Instat, et in mediis pugnatur gurgitis undis; |  |
-| 909 | 914 | Ira dabat vires, stringuntur sanguine ripae, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 901 | 906 | Augustumque genus caeli submitteret astris , | and bring forth the Augustan line to the stars of heaven, |  |
+| 902 | 907 | Non clarae gentis nobis mansisset origo. | the founder of an illustrious race would not have survived for us. |  |
+| 903 | 908 | Inde agit Aeacides infesta cuspide Teucros, | Then Aeacides drives the Teucrians before his threatening spear, |  |
+| 904 | 909 | Ingentemque manum prosternit caede virorum, | and lays low a vast band of men in slaughter, |  |
+| 905 | 910 | Sanguinis Hectorei sitiens : at Dardana pubes | thirsting for Hector’s blood. But the Dardanian youth | 910 |
+| 906 | 911 | XXI. Confugit ad Xanthi rapidos perterrita fluctus , | XXI. in terror flees for refuge to the rushing waters of Xanthus |  |
+| 907 | 912 | Auxiliumque petit divini fluminis : ille | and seeks the divine river’s aid; he |  |
+| 908 | 913 | Instat, et in mediis pugnatur gurgitis undis; | presses on, and battle is joined amid the waters of the eddy. |  |
+| 909 | 914 | Ira dabat vires, stringuntur sanguine ripae, | Anger gave him strength; the banks are streaked with blood |  |
 
 ### Notes
 
@@ -2212,25 +2212,25 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 595 (605) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 910 | 915 | Sparsaque per totos volvuntur corpora fluctus. | 915 |
-| 911 | 916 | At Venus et Phrygiae gentis tutator Apollo |  |
-| 912 | 917 | Cogunt in Danaos Xanthi consurgere fluctus , |  |
-| 913 | 918 | Ut fera terribili miscentem praelia dextra |  |
-| 914 | 919 | Obruat Aeacidem, qui protinus undique totis |  |
-| 915 | 920 | Impediatur aquis : sed vasto gurgite praeceps | 920 |
-| 916 | 921 | Volvitur, atque virum torrentibus impedit undis, |  |
-| 917 | 922 | Praetardatque gradus : ille omni corpore saevas |  |
-| 918 | 923 | Contra pugnat aquas , adversaque flumina rumpit , |  |
-| 919 | 924 | Et modo disjectos humeris, modo pectore vasto |  |
-| 920 | 925 | Propellit fluctus, quem longe provida Juno | 925 |
-| 921 | 926 | Adseruit, rapidae ne cederet ictibus undae: |  |
-| 922 | 927 | Sanctaque pugnarunt inter se numina Divum. |  |
-| 923 | 928 | Rursus agit Phrygias ingenti caede catervas |  |
-| 924 | 929 | Horridus Aeacides, bellique ardore resumpto |  |
-| 925 | 930 | Funereas acies horrendaque praelia miscet. | 930 |
-| 926 | 931 | Non illum vis ulla tenet , non saeva fatigant |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 910 | 915 | Sparsaque per totos volvuntur corpora fluctus. | and scattered bodies tumble through the waves everywhere. | 915 |
+| 911 | 916 | At Venus et Phrygiae gentis tutator Apollo | But Venus and Apollo, protector of the Phrygian people, |  |
+| 912 | 917 | Cogunt in Danaos Xanthi consurgere fluctus , | force the waves of Xanthus to rise against the Danaans, |  |
+| 913 | 918 | Ut fera terribili miscentem praelia dextra | so that the man stirring up savage battles with his fearsome right hand, |  |
+| 914 | 919 | Obruat Aeacidem, qui protinus undique totis | it may overwhelm Aeacides, so that he at once, on every side, by all |  |
+| 915 | 920 | Impediatur aquis : sed vasto gurgite praeceps | its waters may be hampered; but, headlong in a vast whirl, | 920 |
+| 916 | 921 | Volvitur, atque virum torrentibus impedit undis, | rolls on and hampers the man with torrential waves |  |
+| 917 | 922 | Praetardatque gradus : ille omni corpore saevas | and slows his steps. He with his whole body the savage |  |
+| 918 | 923 | Contra pugnat aquas , adversaque flumina rumpit , | waters fights against and breaks through the opposing currents, |  |
+| 919 | 924 | Et modo disjectos humeris, modo pectore vasto | and, scattered now by his shoulders, now by his broad chest, |  |
+| 920 | 925 | Propellit fluctus, quem longe provida Juno | drives back the waves. Him, from afar, provident Juno | 925 |
+| 921 | 926 | Adseruit, rapidae ne cederet ictibus undae: | sustained, so that he should not yield to the blows of the rushing wave: |  |
+| 922 | 927 | Sanctaque pugnarunt inter se numina Divum. | and the holy powers of the gods fought among themselves. |  |
+| 923 | 928 | Rursus agit Phrygias ingenti caede catervas | Again drives the Phrygian companies with huge slaughter |  |
+| 924 | 929 | Horridus Aeacides, bellique ardore resumpto | the bristling Aeacides, and, his ardor for war renewed, |  |
+| 925 | 930 | Funereas acies horrendaque praelia miscet. | throws the deadly lines into turmoil and stirs up dreadful battles. | 930 |
+| 926 | 931 | Non illum vis ulla tenet , non saeva fatigant | No force holds him back, nor do they weary his savage |  |
 
 ### Notes
 
@@ -2246,19 +2246,19 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 596 (606) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 927 | 932 | Pectora pugnando; vires successus adauget. |  |
-| 928 | 933 | Perculsi dubitant trepida formidine Troes, |  |
-| 929 | 934 | Atque intra muros exhausta paene salute |  |
-| 930 | 935 | Confugiunt, portasque objecto robore firmant. | 935 |
-| 931 | 936 | XXII. Unus, tota salus in quo Trojana manebat, |  |
-| 932 | 937 | Hector adest, quem non durae timor undique mortis, |  |
-| 933 | 938 | Nec patriae tenuere preces, quin obvius iret, |  |
-| 934 | 939 | Et contra magnum contendere vellet Achillem. |  |
-| 936 | 940 | [Ante oculos subito visa est Tritonia Pallas] | 940 |
-| 935 | 941 | Quem procul ut vidit tectum caelestibus armis, |  |
-| 937 | 942 | Pertimuit, clausisque fugit sua moenia circum |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 927 | 932 | Pectora pugnando; vires successus adauget. | heart with fighting; success increases his strength. |  |
+| 928 | 933 | Perculsi dubitant trepida formidine Troes, | Stricken with trembling fear, the Trojans waver |  |
+| 929 | 934 | Atque intra muros exhausta paene salute | and within the walls, their safety almost spent, |  |
+| 930 | 935 | Confugiunt, portasque objecto robore firmant. | flee for refuge, and make the gates fast with timber set against them. | 935 |
+| 931 | 936 | XXII. Unus, tota salus in quo Trojana manebat, | XXII. The one man in whom all Trojan safety remained, |  |
+| 932 | 937 | Hector adest, quem non durae timor undique mortis, | Hector is at hand, whom not the fear of harsh death on every side, |  |
+| 933 | 938 | Nec patriae tenuere preces, quin obvius iret, | nor his father’s prayers held back, from going to meet him |  |
+| 934 | 939 | Et contra magnum contendere vellet Achillem. | and wishing to fight against mighty Achilles. |  |
+| 936 | 940 | [Ante oculos subito visa est Tritonia Pallas] | [Tritonia Pallas suddenly appeared before his eyes] | 940 |
+| 935 | 941 | Quem procul ut vidit tectum caelestibus armis, | When he saw him from afar, covered in heavenly armor, |  |
+| 937 | 942 | Pertimuit, clausisque fugit sua moenia circum | He was terrified and, with them shut, flees around his own walls, |  |
 
 ### Notes
 
@@ -2272,14 +2272,14 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 597 (607) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 938 | 943 | Infelix portis : sequitur Nereius heros. |  |
-| 939 | 944 | In somnis veluti , quum pectora terruit ira , |  |
-| 940 | 945 | Hic cursu super insequitur, fugere ille videtur, | 945 |
-| 941 | 946 | Festinantque ambo; gressum labor ipse moratur. |  |
-| 942 | 947 | Alternis poterant insistere coepta periclis, |  |
-| 943 | 948 | Nec requies aderat, timor undique concitat iras. |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 938 | 943 | Infelix portis : sequitur Nereius heros. | ill-fated, the gates; the Nereian hero follows: |  |
+| 939 | 944 | In somnis veluti , quum pectora terruit ira , | As in dreams, when anger has terrified the heart, |  |
+| 940 | 945 | Hic cursu super insequitur, fugere ille videtur, | one races in pursuit, the other seems to flee, | 945 |
+| 941 | 946 | Festinantque ambo; gressum labor ipse moratur. | and both hurry, but their very effort slows their steps, |  |
+| 942 | 947 | Alternis poterant insistere coepta periclis, | they could press on in the race, each in turn in mortal danger, |  |
+| 943 | 948 | Nec requies aderat, timor undique concitat iras. | and there was no rest: fear on every side rouses their anger. |  |
 
 ### Notes
 
@@ -2293,22 +2293,22 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 598 (608) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 944 | 949 | Spectant de muris miseri sua fata parentes , |  |
-| 945 | 950 | Pallentemque vident supremo tempore natum, | 950 |
-| 946 | 951 | Quem jam summa dies extrema luce premebat. |  |
-| 947 | 952 | Hinc subito ante oculos similis Tritonia fratri |  |
-| 948 | 953 | Occurrens juvenem simulato decipit ore. |  |
-| 949 | 954 | Nam dum Deiphobi tutum se credidit armis, |  |
-| 950 | 955 | Transtulit ad Danaos iterum sua numina Pallas. | 955 |
-| 951 | 956 | Concurrunt jactis inter se cominus hastis |  |
-| 952 | 957 | Invicti juvenes : hic vastis intonat armis; |  |
-| 953 | 958 | Ille hostem validum nequidquam umbone repellit, |  |
-| 954 | 959 | Alternisque ferox mutat congressibus ictus. |  |
-| 955 | 960 | Sudor agit rivos, ensem terit horridus ensis, | 960 |
-| 956 | 961 | Collatusque haeret pede pes, et dextera dextrae. |  |
-| — | 962 | Interea validam Thetideius extulit hastam , |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 944 | 949 | Spectant de muris miseri sua fata parentes , | From the walls his wretched parents watch their own fate |  |
+| 945 | 950 | Pallentemque vident supremo tempore natum, | and see their son pale in his final hour, | 950 |
+| 946 | 951 | Quem jam summa dies extrema luce premebat. | upon whom his last day already bore down with its final light. |  |
+| 947 | 952 | Hinc subito ante oculos similis Tritonia fratri | Hence suddenly before his eyes, Tritonia, in his brother’s likeness, |  |
+| 948 | 953 | Occurrens juvenem simulato decipit ore. | appears and deceives the young man with a disguised face; |  |
+| 949 | 954 | Nam dum Deiphobi tutum se credidit armis, | for while he believed himself safe under the protection of Deiphobus’ arms, |  |
+| 950 | 955 | Transtulit ad Danaos iterum sua numina Pallas. | Pallas turned her divine favor back to the Danaans. | 955 |
+| 951 | 956 | Concurrunt jactis inter se cominus hastis | They rush together at close quarters, having hurled their spears at each other, |  |
+| 952 | 957 | Invicti juvenes : hic vastis intonat armis; | the unconquered young men: one thunders in his mighty armor, |  |
+| 953 | 958 | Ille hostem validum nequidquam umbone repellit, | the other vainly thrusts back his powerful enemy with his shield-boss |  |
+| 954 | 959 | Alternisque ferox mutat congressibus ictus. | and fiercely varies his blows as they clash again and again. |  |
+| 955 | 960 | Sudor agit rivos, ensem terit horridus ensis, | Sweat runs in streams; savage sword grinds against sword, | 960 |
+| 956 | 961 | Collatusque haeret pede pes, et dextera dextrae. | and, pressed close together, foot holds against foot and right hand against right hand. |  |
+| — | 962 | Interea validam Thetideius extulit hastam , | Meanwhile the son of Thetis raised his mighty spear, |  |
 
 ### Notes
 
@@ -2326,17 +2326,17 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 599 (609) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 958 | 963 | Inque virum magnis emissam viribus egit; |  |
-| 959 | 964 | Quam praeterlapsam vitavit callidus Hector : |  |
-| 960 | 965 | Exclamant Danai. Contra Priameius heros | 965 |
-| 961 | 966 | Vibratum jaculum Vulcania torquet in arma , |  |
-| 962 | 967 | Nec successus adest, nam duro inflectitur auro : |  |
-| 963 | 968 | Dissiluit mucro : gemuerunt agmina Troum. |  |
-| 964 | 969 | Concurrunt iterum collatis fortiter armis, |  |
-| 965 | 970 | Inque vicem duros evitant cominus enses. | 970 |
-| 966 | 971 | Nec sufferre valet ultra , sortemque supremam |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 958 | 963 | Inque virum magnis emissam viribus egit; | and hurled it at his opponent with great force, |  |
+| 959 | 964 | Quam praeterlapsam vitavit callidus Hector : | which clever Hector dodged as it flew past. |  |
+| 960 | 965 | Exclamant Danai. Contra Priameius heros | The Danaans shout. In reply, the hero, Priam’s son, | 965 |
+| 961 | 966 | Vibratum jaculum Vulcania torquet in arma , | hurls his brandished javelin against the armor of Vulcan. |  |
+| 962 | 967 | Nec successus adest, nam duro inflectitur auro : | Nor is success at hand: for against the hard gold is bent |  |
+| 963 | 968 | Dissiluit mucro : gemuerunt agmina Troum. | The point shatters: the ranks of the Trojans groaned. |  |
+| 964 | 969 | Concurrunt iterum collatis fortiter armis, | Again they charge bravely together, clashing their weapons, |  |
+| 965 | 970 | Inque vicem duros evitant cominus enses. | and at close quarters each dodges the other’s hard sword. | 970 |
+| 966 | 971 | Nec sufferre valet ultra , sortemque supremam | Nor can he any longer bear both his final lot |  |
 
 ### Notes
 
@@ -2349,16 +2349,16 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 600 (610) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 967 | 972 | Horruit instantem defectis viribus Hector. |  |
-| 968 | 973 | Dumque retro cedit, fraternaque rebus in arctis |  |
-| 969 | 974 | Respicit auxilia, et nullam videt esse salutem, |  |
-| 970 | 975 | Sensit adesse dolos : quid agat? quae numina supplex | 975 |
-| 971 | 976 | Invocet? et toto languescunt corpore vires |  |
-| 972 | 977 | Auxiliumque negant; retinet vix dextera ferrum, |  |
-| 973 | 978 | Nox oculos inimica tegit, nec subvenit ullum |  |
-| 974 | 979 | Defesso auxilium : pugnat moriturus et altos |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 967 | 972 | Horruit instantem defectis viribus Hector. | Hector shuddered at him pressing on, his strength failing. |  |
+| 968 | 973 | Dumque retro cedit, fraternaque rebus in arctis | And while he gives ground and, in his straits, for his brother’s |  |
+| 969 | 974 | Respicit auxilia, et nullam videt esse salutem, | help looks back, and sees there is no safety, |  |
+| 970 | 975 | Sensit adesse dolos : quid agat? quae numina supplex | he perceives that deceit is at hand. What is he to do? What gods, as a suppliant, | 975 |
+| 971 | 976 | Invocet? et toto languescunt corpore vires | is he to invoke? And throughout his body his strength grows faint |  |
+| 972 | 977 | Auxiliumque negant; retinet vix dextera ferrum, | and denies him help; his right hand scarcely holds his blade, |  |
+| 973 | 978 | Nox oculos inimica tegit, nec subvenit ullum | hostile night covers his eyes, and there comes to his aid no |  |
+| 974 | 979 | Defesso auxilium : pugnat moriturus et altos | help in his exhaustion; doomed to die, he fights, and deep groans |  |
 
 ### Notes
 
@@ -2371,24 +2371,24 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 601 (611) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 975 | 980 | Corde premit gemitus : instat Nereius heros, | 980 |
-| 976 | 981 | Turbatumque procul premit undique; tunc jacit hastam, |  |
-| 977 | 982 | Et medias rigida transfixit cuspide fauces. |  |
-| 978 | 983 | Exsultant Danai, Troes sua funera deflent. |  |
-| 979 | 984 | Tum sic amissis infelix viribus Hector : |  |
-| 980 | 985 | « En concede meos miseris genitoribus artus , | 985 |
-| 981 | 986 | Quos pater infelix multo mercabitur auro : |  |
-| 982 | 987 | Dona feres victor. Priami nunc filius orat, |  |
-| 983 | 988 | Te Priamus, dux ille ducum, quem Graecia solum |  |
-| 984 | 989 | Pertimuit : si nec precibus, nec munere victus, |  |
-| 985 | 990 | Nec lacrymis miseri, nec clara gente moveris, | 990 |
-| 986 | 991 | Adflicti miserere patris : moveat tua Peleus |  |
-| 987 | 992 | Pectora pro Priamo , pro nostro corpore Pyrrhus ». |  |
-| 988 | 993 | Talia Priamides , contra quem durus Achilles : |  |
-| 989 | 994 | « Quid mea supplicibus tentas inflectere dictis |  |
-| 990 | 995 | Pectora? quem possem discerptum more ferarum, | 995 |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 975 | 980 | Corde premit gemitus : instat Nereius heros, | in his heart stifles his groans. The Nereian hero bears down | 980 |
+| 976 | 981 | Turbatumque procul premit undique; tunc jacit hastam, | and presses him, driven far in confusion, on every side; then he hurls his spear |  |
+| 977 | 982 | Et medias rigida transfixit cuspide fauces. | and pierced him through the middle of the throat with the hard spear-point. |  |
+| 978 | 983 | Exsultant Danai, Troes sua funera deflent. | The Danaans exult; the Trojans lament their dead. |  |
+| 979 | 984 | Tum sic amissis infelix viribus Hector : | Then, his strength gone, ill-fated Hector spoke as follows: |  |
+| 980 | 985 | « En concede meos miseris genitoribus artus , | “Come, yield my limbs to my wretched parents, | 985 |
+| 981 | 986 | Quos pater infelix multo mercabitur auro : | which my unhappy father will ransom with much gold: |  |
+| 982 | 987 | Dona feres victor. Priami nunc filius orat, | you will carry off gifts as victor. Now the son of Priam begs, |  |
+| 983 | 988 | Te Priamus, dux ille ducum, quem Graecia solum | you Priam begs, that leader of leaders, whom alone Greece |  |
+| 984 | 989 | Pertimuit : si nec precibus, nec munere victus, | greatly feared. If, won over neither by prayers nor by gifts, |  |
+| 985 | 990 | Nec lacrymis miseri, nec clara gente moveris, | you are moved neither by a wretched man’s tears nor by noble lineage, | 990 |
+| 986 | 991 | Adflicti miserere patris : moveat tua Peleus | have pity on a stricken father: let Peleus move your |  |
+| 987 | 992 | Pectora pro Priamo , pro nostro corpore Pyrrhus ». | heart for Priam, and Pyrrhus for my body.” |  |
+| 988 | 993 | Talia Priamides , contra quem durus Achilles : | So spoke Priamides. Unyielding Achilles answered him: |  |
+| 989 | 994 | « Quid mea supplicibus tentas inflectere dictis | “Why do you try with pleading words to soften my |  |
+| 990 | 995 | Pectora? quem possem discerptum more ferarum, | heart—you whom, torn to pieces in the manner of wild beasts, I could | 995 |
 
 ### Notes
 
@@ -2405,17 +2405,17 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 602 (612) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 991 | 996 | Si sineret natura, meis absumere malis. |  |
-| 992 | 997 | Te vero tristesque ferae cunctaeque volucres |  |
-| 993 | 998 | Diripient , avidique canes tua viscera pascent. |  |
-| 994 | 999 | Haec ex te capient Patrocli gaudia Manes, |  |
-| 995 | 1000 | Si capiunt umbrae». Dum talia magnus Achilles | 1000 |
-| 996 | 1001 | Ore truci jactat, vitam miserabilis Hector |  |
-| 997 | 1002 | Reddidit : hunc animo nondum satiatus Achilles |  |
-| 998 | 1003 | Deligat ad currum , pedibusque exsanguia membra |  |
-| 999 | 1004 | Ter circum muros victor trahit : altius ipsos |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 991 | 996 | Si sineret natura, meis absumere malis. | if nature allowed it, devour with my own jaws? |  |
+| 992 | 997 | Te vero tristesque ferae cunctaeque volucres | But you both grim beasts and all the birds |  |
+| 993 | 998 | Diripient , avidique canes tua viscera pascent. | will tear apart, and ravenous dogs will feed on your entrails. |  |
+| 994 | 999 | Haec ex te capient Patrocli gaudia Manes, | This is the joy that Patroclus’ spirit will gain from you, |  |
+| 995 | 1000 | Si capiunt umbrae». Dum talia magnus Achilles | if shades can take it in.” While such things great Achilles | 1000 |
+| 996 | 1001 | Ore truci jactat, vitam miserabilis Hector | hurls from his savage mouth, pitiable Hector |  |
+| 997 | 1002 | Reddidit : hunc animo nondum satiatus Achilles | gave up his life. Him Achilles, still unsatisfied at heart, |  |
+| 998 | 1003 | Deligat ad currum , pedibusque exsanguia membra | binds to his chariot, and by the feet the lifeless limbs |  |
+| 999 | 1004 | Ter circum muros victor trahit : altius ipsos | three times around the walls as victor drags; higher the very |  |
 
 ### Notes
 
@@ -2430,19 +2430,19 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 603 (613) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 1000 | 1005 | Fert domini successus equos : tunc maximus heros | 1005 |
-| 1001 | 1006 | Detulit ad Danaos foedatum pulvere corpus. |  |
-| 1002 | 1007 | Laetantur Danai; plangunt sua funera Troes, |  |
-| 1003 | 1008 | Et pariter captos deflent cum funere muros. |  |
-| 1004 | 1009 | XXIII. Interea victor defleti corpus amici |  |
-| 1005 | 1010 | Funerat Aeacides, pompasque ad funera ducit. | 1010 |
-| 1006 | 1011 | Ter circa tumulum miseros rapit Hectoris artus, |  |
-| 1007 | 1012 | Et varios cineri ludorum indicit honores. |  |
-| 1008 | 1013 | Tydides circi cursu, pedibusque ferorum |  |
-| 1009 | 1014 | Merionem superat: luctando vincitur Ajax, |  |
-| 1010 | 1015 | Cujus decepit vires Laertius astu : | 1015 |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 1000 | 1005 | Fert domini successus equos : tunc maximus heros | horses their master’s success carries. Then the greatest hero | 1005 |
+| 1001 | 1006 | Detulit ad Danaos foedatum pulvere corpus. | brought the body, befouled with dust, back to the Danaans. |  |
+| 1002 | 1007 | Laetantur Danai; plangunt sua funera Troes, | The Danaans rejoice; the Trojans lament their dead |  |
+| 1003 | 1008 | Et pariter captos deflent cum funere muros. | and, with his death, mourn their walls as captured too. |  |
+| 1004 | 1009 | XXIII. Interea victor defleti corpus amici | XXIII. Meanwhile the victor, of his mourned friend, the body |  |
+| 1005 | 1010 | Funerat Aeacides, pompasque ad funera ducit. | buries, Aeacides, and leads solemn processions to the funeral rites. | 1010 |
+| 1006 | 1011 | Ter circa tumulum miseros rapit Hectoris artus, | Three times around the burial mound he drags Hector’s pitiable limbs, |  |
+| 1007 | 1012 | Et varios cineri ludorum indicit honores. | and for the ashes he proclaims varied honors of games. |  |
+| 1008 | 1013 | Tydides circi cursu, pedibusque ferorum | Tydides, in the circus race and on foot, among the fierce, |  |
+| 1009 | 1014 | Merionem superat: luctando vincitur Ajax, | Meriones defeats; at wrestling is beaten Ajax, |  |
+| 1010 | 1015 | Cujus decepit vires Laertius astu : | whose strength Laertes’ son foiled by cunning; | 1015 |
 
 ### Notes
 
@@ -2458,20 +2458,20 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 604 (614) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 1011 | 1016 | Caestibus adversis cunctos superavit Epeus , |  |
-| 1012 | 1017 | Et disco fortis Polypoetes depulit omnes , |  |
-| 1013 | 1018 | Merionesque arcu : tandem certamine misso |  |
-| 1014 | 1019 | In sua castra redit turbis comitatus Achilles. |  |
-| 1015 | 1020 | XXIV. Flent miseri amissum Phryges Hectora, totaque moesto | 1020 |
-| 1016 | 1021 | Troja sonat planctu; fundit miseranda querelas  |  |
-| 1017 | 1022 | Infelix Hecube, saevisque arat unguibus ora, |  |
-| 1018 | 1023 | Andromacheque suas scindit de pectore vestes, |  |
-| 1019 | 1024 | Heu! tanto spoliata viro: ruit omnis in uno |  |
-| 1020 | 1025 | Hectore caussa Phrygum, cecidit defessa senectus | 1025 |
-| 1021 | 1026 | Adflicti miseranda patris, quem nec sua conjux |  |
-| 1022 | 1027 | Turbaque natorum , nec magni gloria regni |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 1011 | 1016 | Caestibus adversis cunctos superavit Epeus , | with gauntlets against him, Epeus overcame them all, |  |
+| 1012 | 1017 | Et disco fortis Polypoetes depulit omnes , | and Polypoetes, strong with the discus, outdid them all, |  |
+| 1013 | 1018 | Merionesque arcu : tandem certamine misso | and Meriones with the bow. At last, with the contest ended, |  |
+| 1014 | 1019 | In sua castra redit turbis comitatus Achilles. | Achilles returns to his camp, accompanied by crowds. |  |
+| 1015 | 1020 | XXIV. Flent miseri amissum Phryges Hectora, totaque moesto | XXIV. The wretched Phrygians weep for lost Hector, and the whole, with mournful | 1020 |
+| 1016 | 1021 | Troja sonat planctu; fundit miseranda querelas | Troy resounds with lamentation; pitiably pours out her laments |  |
+| 1017 | 1022 | Infelix Hecube, saevisque arat unguibus ora, | unhappy Hecuba, and furrows her face with savage nails. |  |
+| 1018 | 1023 | Andromacheque suas scindit de pectore vestes, | And Andromache tears the clothes from her breast, |  |
+| 1019 | 1024 | Heu! tanto spoliata viro: ruit omnis in uno | alas, robbed of so great a husband. Falls all, in one man, |  |
+| 1020 | 1025 | Hectore caussa Phrygum, cecidit defessa senectus | Hector, the cause of the Phrygians; fallen too is the weary old age | 1025 |
+| 1021 | 1026 | Adflicti miseranda patris, quem nec sua conjux | of his stricken father, pitiably; whom neither his own wife |  |
+| 1022 | 1027 | Turbaque natorum , nec magni gloria regni | and throng of children, nor the glory of his great kingdom, |  |
 
 ### Notes
 
@@ -2486,23 +2486,23 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 605 (615) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 1023 | 1028 | Oblitum tenuit vitae, quin iret inermis, |  |
-| 1024 | 1029 | Et solum invicti castris se redderet hostis. |  |
-| 1025 | 1030 | Mirantur Danaum proceres, miratur et ipse | 1030 |
-| 1026 | 1031 | Aeacides animum miseri senis : ille trementes |  |
-| 1027 | 1032 | Adfusus genibus tendens ad sidera palmas, |  |
-| 1028 | 1033 | Haec ait : «O Graiae gentis fortissime Achilles, |  |
-| 1029 | 1034 | O regnis inimice meis, te Dardana solum |  |
-| 1030 | 1035 | Victa tremit pubes, te sensit nostra senectus | 1035 |
-| 1031 | 1036 | Crudelem nimium : nunc sis mitissimus oro, |  |
-| 1032 | 1037 | Et patris adflicti genibus miserere precantis, |  |
-| 1033 | 1038 | Donaque, quae porto miseri pro corpore nati, |  |
-| 1034 | 1039 | Accipias : sin nec precibus, nec flecteris auro, |  |
-| 1035 | 1040 | In senis extremos tua dextera saeviat annos : | 1040 |
-| 1036 | 1041 | Saltem saeva pater comitabor funera nati. |  |
-| 1037 | 1042 | Non vitam mihi, nec magnos concedere honores, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 1023 | 1028 | Oblitum tenuit vitae, quin iret inermis, | held back, forgetful of his life, from going unarmed |  |
+| 1024 | 1029 | Et solum invicti castris se redderet hostis. | and giving himself up alone to the camp of the undefeated enemy. |  |
+| 1025 | 1030 | Mirantur Danaum proceres, miratur et ipse | The chieftains of the Danaans marvel, and marvels too, himself, | 1030 |
+| 1026 | 1031 | Aeacides animum miseri senis : ille trementes | Aeacides, at the courage of the wretched old man; he, his trembling |  |
+| 1027 | 1032 | Adfusus genibus tendens ad sidera palmas, | palms, prostrate at his knees, stretching toward the stars, |  |
+| 1028 | 1033 | Haec ait : «O Graiae gentis fortissime Achilles, | speaks thus: “O Achilles, bravest of the Greek race, |  |
+| 1029 | 1034 | O regnis inimice meis, te Dardana solum | O enemy of my realms, you alone the Dardanian |  |
+| 1030 | 1035 | Victa tremit pubes, te sensit nostra senectus | youth, conquered, trembles at; you our old age has felt | 1035 |
+| 1031 | 1036 | Crudelem nimium : nunc sis mitissimus oro, | all too cruel. Now be most gentle, I pray, |  |
+| 1032 | 1037 | Et patris adflicti genibus miserere precantis, | and pity a father cast down at your knees in supplication, |  |
+| 1033 | 1038 | Donaque, quae porto miseri pro corpore nati, | and the gifts I bring for the body of my unhappy son |  |
+| 1034 | 1039 | Accipias : sin nec precibus, nec flecteris auro, | accept; if neither prayers nor gold can move you, |  |
+| 1035 | 1040 | In senis extremos tua dextera saeviat annos : | let your right hand rage against an old man’s last years: | 1040 |
+| 1036 | 1041 | Saltem saeva pater comitabor funera nati. | at least I, his father, shall join my son in his cruel death! |  |
+| 1037 | 1042 | Non vitam mihi, nec magnos concedere honores, | I ask you to grant me neither life nor great honors, |  |
 
 ### Notes
 
@@ -2518,14 +2518,14 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 606 (616) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 1038 | 1043 | Sed funus crudele peto : miserere parentis , |  |
-| 1039 | 1044 | Et pater esse meo mitis de funere disce. |  |
-| 1040 | 1045 | Hectoris interitu vicisti Dardana regna, | 1045 |
-| 1041 | 1046 | Vicisti Priamum : sortis reminiscere victor |  |
-| 1042 | 1047 | Humanae, variosque ducum tu respice casus». |  |
-| 1043 | 1048 | His tandem precibus grandaevum motus Achilles |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 1038 | 1043 | Sed funus crudele peto : miserere parentis , | but a cruel death I ask: pity a father, |  |
+| 1039 | 1044 | Et pater esse meo mitis de funere disce. | and learn from my death to be a gentle father. |  |
+| 1040 | 1045 | Hectoris interitu vicisti Dardana regna, | With Hector’s death you have conquered the Dardanian realms, | 1045 |
+| 1041 | 1046 | Vicisti Priamum : sortis reminiscere victor | you have conquered Priam: remember, as victor, the lot |  |
+| 1042 | 1047 | Humanae, variosque ducum tu respice casus». | of humankind, and consider the changing fortunes of commanders.” |  |
+| 1043 | 1048 | His tandem precibus grandaevum motus Achilles | By these prayers at last moved, the aged man Achilles |  |
 
 ### Notes
 
@@ -2537,14 +2537,14 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 607 (617) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 1044 | 1049 | Adlevat a terra , corpusque exsangue parenti |  |
-| 1045 | 1050 | Reddidit Hectoreum : post haec sua dona reportat | 1050 |
-| 1046 | 1051 | In patriam Priamus , tristesque ex more suorum |  |
-| 1047 | 1052 | Comparat exsequias , supremaque funera ducit. |  |
-| 1048 | 1053 | Tunc pyra construitur, quo bis sex corpora Graium |  |
-| 1049 | 1054 | Quadrupedesque adduntur equi, currusque, tubaeque, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 1044 | 1049 | Adlevat a terra , corpusque exsangue parenti | raises from the ground, and the lifeless body to the father |  |
+| 1045 | 1050 | Reddidit Hectoreum : post haec sua dona reportat | gave back, Hector’s. After this his gifts he carries back | 1050 |
+| 1046 | 1051 | In patriam Priamus , tristesque ex more suorum | to his homeland, Priam, and mournful, after the custom of his people, |  |
+| 1047 | 1052 | Comparat exsequias , supremaque funera ducit. | prepares the obsequies and conducts the last funeral rites. |  |
+| 1048 | 1053 | Tunc pyra construitur, quo bis sex corpora Graium | Then a pyre is built, on which twelve bodies of Greeks |  |
+| 1049 | 1054 | Quadrupedesque adduntur equi, currusque, tubaeque, | and four-footed horses are added, and chariots and trumpets, |  |
 
 ### Notes
 
@@ -2555,22 +2555,22 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 608 (618) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 1050 | 1055 | Et clypei, galeaeque graves, Argivaque tela. | 1055 |
-| 1051 | 1056 | Haec super ingenti gemitu componitur Hector. |  |
-| 1052 | 1057 | Stant circum Iliades matres, manibusque decoros |  |
-| 1053 | 1058 | Abrumpunt crines, laniataque pectora tundunt : |  |
-| 1054 | 1059 | Illo namque rogo natorum funera cernunt. |  |
-| 1055 | 1060 | Tollitur et juvenum magno cum murmure clamor | 1060 |
-| 1056 | 1061 | Flebilis , ardebat flamma namque Ilion illa. |  |
-| 1057 | 1062 | Inter quos gemitus laniato corpore conjux |  |
-| 1058 | 1063 | Advolat Andromache , mediosque immittere in ignes |  |
-| 1059 | 1064 | Se cupit, Astyanacta tenens, quam jussa suorum |  |
-| 1060 | 1065 | Tristis turba rapit : contra tamen usque resistit, | 1065 |
-| 1061 | 1066 | Donec collapsae ceciderunt robora flammae, |  |
-| 1062 | 1067 | Inque leves abiit tantus dux ille favillas. |  |
-| 1063 | 1068 | Sed jam siste gradum, finemque impone labori, |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 1050 | 1055 | Et clypei, galeaeque graves, Argivaque tela. | and shields, and heavy helmets, and Argive weapons. | 1055 |
+| 1051 | 1056 | Haec super ingenti gemitu componitur Hector. | Upon these things Hector is laid amid great groaning: |  |
+| 1052 | 1057 | Stant circum Iliades matres, manibusque decoros | the Ilian mothers stand around, and with their hands their lovely |  |
+| 1053 | 1058 | Abrumpunt crines, laniataque pectora tundunt : | hair loosen, and beat their torn breasts: |  |
+| 1054 | 1059 | Illo namque rogo natorum funera cernunt. | for in that pyre they see the funerals of their sons. |  |
+| 1055 | 1060 | Tollitur et juvenum magno cum murmure clamor | And amid a great murmuring the young men raise a cry | 1060 |
+| 1056 | 1061 | Flebilis , ardebat flamma namque Ilion illa. | of grief: for Ilion was burning in that flame. |  |
+| 1057 | 1062 | Inter quos gemitus laniato corpore conjux | Amid these groans his wife, her body torn, |  |
+| 1058 | 1063 | Advolat Andromache , mediosque immittere in ignes | Andromache flies up, and into the midst of the flames to throw |  |
+| 1059 | 1064 | Se cupit, Astyanacta tenens, quam jussa suorum | herself she longs, holding Astyanax; her, as ordered, of her own people |  |
+| 1060 | 1065 | Tristis turba rapit : contra tamen usque resistit, | the sad throng snatches away; yet she keeps resisting, | 1065 |
+| 1061 | 1066 | Donec collapsae ceciderunt robora flammae, | until the strength of the collapsing flame fell |  |
+| 1062 | 1067 | Inque leves abiit tantus dux ille favillas. | and into weightless ashes that great leader passed. |  |
+| 1063 | 1068 | Sed jam siste gradum, finemque impone labori, | But now halt your steps and bring this labor to an end, |  |
 
 ### Notes
 
@@ -2588,13 +2588,13 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 609 (619) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 1064 | 1069 | Calliope, vatisque tui moderare carinam, |  |
-| 1065 | 1070 | Quem cernis paucis stringentem litora remis. | 1070 |
-| 1066 | 1071 | Jamque tenens portum metamque patentis Homeri , |  |
-| 1067 | 1072 | Pieridum comitata cohors , submitte rudentes; |  |
-| 1068 | 1073 | Sanctaque virgineos lauro redimita capillos |  |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 1064 | 1069 | Calliope, vatisque tui moderare carinam, | Calliope, and steer your poet’s vessel, |  |
+| 1065 | 1070 | Quem cernis paucis stringentem litora remis. | whom you see skirting the shores with just a few oars; | 1070 |
+| 1066 | 1071 | Jamque tenens portum metamque patentis Homeri , | and now holding the harbor and the goal of wide Homer, |  |
+| 1067 | 1072 | Pieridum comitata cohors , submitte rudentes; | Accompanying band of the Pierides, lower the sails, |  |
+| 1068 | 1073 | Sanctaque virgineos lauro redimita capillos | and, holy, your maiden hair crowned with laurel, |  |
 
 ### Notes
 
@@ -2606,10 +2606,10 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 <!-- p. 610 (620) -->
 
-| Verse | Wernsdorf | Text | Printed |
-|---|---|---|---|
-| 1069 | 1074 | Ipsa tuas depone lyras : ades, inclyta Pallas, |  |
-| 1070 | 1075 | Tuque fave, cursu vatis jam, Phoebe, peracto. | 1075 |
+| Verse | Wernsdorf | Text | Translation | Printed |
+|---|---|---|---|---|
+| 1069 | 1074 | Ipsa tuas depone lyras : ades, inclyta Pallas, | yourself lay down your lyres. Be present, glorious Pallas, |  |
+| 1070 | 1075 | Tuque fave, cursu vatis jam, Phoebe, peracto. | and grant your favor, Phoebus, now that the poet’s course is finished. | 1075 |
 
 ### Notes
 

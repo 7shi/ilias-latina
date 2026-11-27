@@ -273,7 +273,7 @@ h1 { margin: 0; font-size: 2.25rem; line-height: 1.2; font-weight: 700; }
 table.verses td { border-bottom: none; padding-top: 0.1rem; padding-bottom: 0.1rem; }
 table.verses tr:target td { background: var(--accent-soft); }
 table.verses td.col-text { font-size: 1.0625rem; width: 100%; }
-table.verses td:not(.col-text) {
+table.verses td:not(.col-text):not(.col-translation) {
     white-space: nowrap;
     font-family: var(--font-ui);
     font-size: 0.75rem;
@@ -282,6 +282,9 @@ table.verses td:not(.col-text) {
     padding-top: 0.3rem;
 }
 table.verses td.col-verse { text-align: right; min-width: 2.5rem; }
+/* The translation of each verse beside it, on the pages of the translations. */
+table.verses.translated td.col-text { width: 50%; }
+table.verses.translated td.col-translation { width: 50%; padding-left: 1rem; font-size: 0.9375rem; color: var(--ink-soft); }
 /* A verse number printed in the book (every fifth verse). */
 table.verses td.col-verse strong { color: var(--ink-soft); font-weight: 600; }
 table.verses th.col-verse { text-align: right; }
@@ -350,6 +353,13 @@ table.verses td.col-verse a:hover strong, table.verses tr:target td.col-verse a 
     .content { padding: 1.5rem 16px 2rem; }
     h1 { font-size: 1.75rem; }
     table.verses td.col-homer, table.verses th.col-homer { display: none; }
+    /* The translation goes under its verse. */
+    table.verses.translated thead { display: none; }
+    table.verses.translated tr { display: grid; grid-template-columns: auto 1fr; }
+    table.verses.translated td.col-book { grid-column: 1 / -1; }
+    table.verses.translated td.col-book:empty { display: none; }
+    table.verses.translated td.col-text, table.verses.translated td.col-translation { width: auto; }
+    table.verses.translated td.col-translation { grid-column: 2; padding: 0 0.5rem 0.4rem; }
 }
 
 /* --- variants of a text: the transcription and its translations --------- */

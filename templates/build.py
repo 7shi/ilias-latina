@@ -25,6 +25,7 @@ README.md.
 
 from __future__ import annotations
 
+import html
 import os
 import re
 import shutil
@@ -60,8 +61,9 @@ UI = {
         "contents_note": "{total} pages in the scan; the parts published here are linked.",
         "variants": {"": "Latin", "en": "English", "ja": "Japanese"},
         "draft_note": "Draft translation; only the names and the items listed in the proofreading logs have been checked.",
-        "sic_title": "A misprint in the original edition",
-        "sic_footer": '<span class="sic">Highlighted</span> words mark a misprint in the original edition.',
+        "sic_title": "Printed: {printed}",
+        "sic_added": "Missing in the original edition",
+        "sic_footer": '<span class="sic">Highlighted</span> words correct a misprint in the original edition; the printed form is shown on hover.',
         "permalink": "Permalink to this verse",
         "license_heading": "License",
         "license": 'The editions are in the public domain.  The transcriptions and translations on this site, like the rest of the repository, are dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: they may be copied, changed and used for any purpose without asking permission.',
@@ -77,8 +79,9 @@ UI = {
         "contents_note": "スキャンは{total}ページ。ここに収録した部分にはリンクを付した。",
         "variants": {"": "原文", "en": "英訳", "ja": "日本語訳"},
         "draft_note": "下訳です。人名と校正記録に挙げた項目のほかは未確認です。",
-        "sic_title": "原著の誤植",
-        "sic_footer": '<span class="sic">網掛け</span>の語は原著の誤植を示す。',
+        "sic_title": "原著の表記: {printed}",
+        "sic_added": "原著で欠落",
+        "sic_footer": '<span class="sic">網掛け</span>の語は原著の誤植を正したもの。カーソルを載せると原著の表記を示す。',
         "permalink": "この詩行へのリンク",
         "license_heading": "ライセンス",
         "license": '底本の校訂版はパブリックドメインです。このサイトの翻刻と翻訳は、リポジトリのほかの内容と同じく <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.ja">CC0 1.0</a>（パブリックドメイン提供）のもとで公開しており、許可を求めることなく、複製・改変を含めどのような目的にも利用できます。',
@@ -92,7 +95,8 @@ ITEM_NOTE_RE = re.compile(r"\s*\(item \d+ of the \[Internet Archive\]\([^)]*\) l
 EDITION_LINK_RE = re.compile(r"\[(\d-([a-z]+))/\]\(")
 
 PAGE_RE = re.compile(r"<!-- p\. (\[?[0-9IVXLC]+\]?) \((\d+)\) -->")
-SIC_RE = re.compile(r"\{\{(.+?)\}\}")
+# A misprint, {{printed|fixed}} ({{printed\|fixed}} in a table row).
+SIC_RE = re.compile(r"\{\{([^{}|]*?)\\?\|([^{}|]*)\}\}")
 GENERATED_RE = re.compile(
     r"\s*Generated\s+by\s+`texts/scripts/join\.py`\s+from\s+\[[^\]]*\]\([^)]*\);"
     r"\s+see\s+\[README\.md\]\(README\.md\)\."
@@ -243,7 +247,7 @@ class SiteTreeprocessor(Treeprocessor):
             if "Verse" not in heads:
                 continue
             col = heads.index("Verse")
-            table.set("class", "verses")
+            table.set("class", "verses translated" if "Translation" in heads else "verses")
             tbody = table.find("tbody")
             for row in tbody if tbody is not None else []:
                 verse = "".join(row[col].itertext()) if len(row) > col else ""
@@ -321,14 +325,15 @@ def verse_tables(body: str, edition: str) -> str:
     counted Wernsdorf or Baehrens column, and for Plessis and Vollmer, who
     number as The Latin Library, the printed number or else the source's
     Verse.  The margins come before it: Book (Baehrens) and Homer
-    (Vollmer's Margin, the lines of the *Iliad*)."""
+    (Vollmer's Margin, the lines of the *Iliad*).  The Translation column
+    of a translated text follows the Text."""
     out: list[str] = []
     heads: list[str] | None = None
     for line in body.split("\n"):
         if line.startswith("| Verse |"):
             heads = split_row(line)
             cols = (["Book"] if "Book" in heads else []) + (["Homer"] if "Margin" in heads else [])
-            cols += ["Verse", "Text"]
+            cols += ["Verse", "Text"] + (["Translation"] if "Translation" in heads else [])
             out.append("| " + " | ".join(cols) + " |")
             continue
         if heads is None or not line.startswith("|"):
@@ -351,6 +356,7 @@ def verse_tables(body: str, edition: str) -> str:
         cells = [book] if "Book" in heads else []
         cells += [c["Margin"]] if "Margin" in heads else []
         cells += [f"**{own}**" if printed and own else own, c["Text"]]
+        cells += [c["Translation"]] if "Translation" in heads else []
         out.append("| " + " | ".join(cells) + " |")
     return "\n".join(out)
 
@@ -363,6 +369,14 @@ TRANSCRIBER_RE = re.compile(
 )
 LL_LABEL_RE = re.compile(r" \(LL (?:\d+|—)\)")
 CONT_RE = re.compile(r"^- (\*\*)?(\((?:cont\.|続き)\))\1", re.M)
+
+
+def sic(printed: str, fixed: str, lang: str) -> str:
+    """The corrected form shaded, with the printed form in its title, or
+    a fixed message when the book omits it."""
+    ui = UI[lang]
+    title = ui["sic_title"].format(printed=printed) if printed else ui["sic_added"]
+    return f'<span class="sic" title="{html.escape(title)}">{fixed}</span>'
 
 
 def preprocess(body: str, pages: list[dict], edition: str, lang: str = "en") -> str:
@@ -380,7 +394,7 @@ def preprocess(body: str, pages: list[dict], edition: str, lang: str = "en") -> 
         body,
     )
     body = body.replace("\\<", "&lt;")
-    body = SIC_RE.sub(rf'<span class="sic" title="{UI[lang]["sic_title"]}">\1</span>', body)
+    body = SIC_RE.sub(lambda m: sic(m.group(1), m.group(2), lang), body)
 
     def page_mark(m: re.Match) -> str:
         label, pdf = m.group(1), m.group(2)

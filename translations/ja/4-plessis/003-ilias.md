@@ -29,16 +29,16 @@
 
 巻見出し: I.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 1 | Iram pande mihi Pelidae, Diva, superbi, |  |
-| 2 | Tristia quae miseris injecit funera Grais |  |
-| 3 | Atque animas fortes heroum tradidit orco, |  |
-| 4 | Latrantumque dedit rostris volucrumque trahendos |  |
-| 5 | Ipsorum exsangues inhumatis ossibus artus. |  |
-| 6 | Confiebat enim summi sententia regis, |  |
-| 7 | Volverunt ex quo discordi pectore turbas |  |
-| 8 | Sceptriger Atrides et bello clarus Achilles. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 1 | Iram pande mihi Pelidae, Diva, superbi, | 女神よ、傲慢なペリデスの怒りを我に語りたまえ、 |  |
+| 2 | Tristia quae miseris injecit funera Grais | その怒りは悲惨な死を憐れなギリシア人にもたらし、 |  |
+| 3 | Atque animas fortes heroum tradidit orco, | 英雄たちの雄々しい魂をオルクスへと引き渡し、 |  |
+| 4 | Latrantumque dedit rostris volucrumque trahendos | 吠える犬どもの顎と鳥どもの嘴に、引き裂かれるよう与えた、 |  |
+| 5 | Ipsorum exsangues inhumatis ossibus artus. | 彼ら自身の生気のない四肢を、骨も葬られぬままに。 |  |
+| 6 | Confiebat enim summi sententia regis, | というのも、至高の王の意志は果たされつつあったからである、 |  |
+| 7 | Volverunt ex quo discordi pectore turbas | 敵意ある心で彼らが騒乱を引き起こして以来 |  |
+| 8 | Sceptriger Atrides et bello clarus Achilles. | 笏を執るアトリデスと、戦で名高いアキレウスが。 |  |
 
 ### 写本異読
 
@@ -60,28 +60,28 @@
 
 <!-- p. 4 (070) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 9 | Quis deus hos jussit ira contendere tristi ? |  |
-| 10 | Latonae et magni proles Jovis. Ille Pelasgum | 10 |
-| 11 | Infestus regi pestem in praecordia misit |  |
-| 12 | Implicuitque gravi Danaorum corpora morbo. |  |
-| 13 | Nam Chryses quondam, sollemni tempora vitta |  |
-| 14 | Implicitus, raptae flevit solacia natae |  |
-| 15 | Invisosque dies invisaque tempora noctis | 15 |
-| 16 | Egit et assiduis implevit questibus auras. |  |
-| 17 | Postquam nulla dies animum maerore levabat |  |
-| 18 | Nullaque lenibant patrios solacia fletus, |  |
-| 19 | Castra petit Danaum genibusque affusus Atridae |  |
-| 20 | Per superos regnique decus miserabilis orat, | 20 |
-| 21 | Ut sibi causa suae reddatur nata salutis. |  |
-| 22 | Dona simul praefert. Vincuntur fletibus ejus |  |
-| 23 | Myrmidones reddique patri Chryseida censent. |  |
-| 24 | Sed negat Atrides Chrysenque excedere castris |  |
-| 25 | Despecta pietate jubet ; ferus ossibus imis | 25 |
-| 26 | Haeret amor, spernitque preces damnosa libido. |  |
-| 27 | Contemptus repetit Phoebeia templa sacerdos |  |
-| 28 | Squalidaque infestis maerens secat unguibus ora |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 9 | Quis deus hos jussit ira contendere tristi ? | いかなる神が、彼らを苦々しい怒りの中で衝突させたのか？ |  |
+| 10 | Latonae et magni proles Jovis. Ille Pelasgum | ラトナと偉大なるユピテルの子である。彼が、ペラスゴイの、 | 10 |
+| 11 | Infestus regi pestem in praecordia misit | 怒って、破滅的な情熱を王の胸に送り込み、 |  |
+| 12 | Implicuitque gravi Danaorum corpora morbo. | ダナオイの体を重い病へと絡め取った。 |  |
+| 13 | Nam Chryses quondam, sollemni tempora vitta | というのも、かつてクリュセスが、そのこめかみを聖なる鉢巻きで |  |
+| 14 | Implicitus, raptae flevit solacia natae | 結び、奪われた娘が自らに与えてくれた慰めを求めて涙を流し、 |  |
+| 15 | Invisosque dies invisaque tempora noctis | 忌まわしい日々を、そして忌まわしい夜の時間を | 15 |
+| 16 | Egit et assiduis implevit questibus auras. | 過ごし、絶え間なき嘆きで大気を満たしたからである。 |  |
+| 17 | Postquam nulla dies animum maerore levabat | いかなる日も彼の心を悲しみから救わず、 |  |
+| 18 | Nullaque lenibant patrios solacia fletus, | いかなる慰めもその父の涙を和らげなかったとき、 |  |
+| 19 | Castra petit Danaum genibusque affusus Atridae | 彼はダナオイの陣営を訪れ、アトリデスの膝に取りすがって、 |  |
+| 20 | Per superos regnique decus miserabilis orat, | 天上の神々とその王権の名誉にかけて、哀れにも彼に懇願した、 | 20 |
+| 21 | Ut sibi causa suae reddatur nata salutis. | 己自身の命の支えである娘を、自らに返してくれるようにと。 |  |
+| 22 | Dona simul praefert. Vincuntur fletibus ejus | 同時に彼は贈り物をも差し出す。彼の涙に心動かされ、 |  |
+| 23 | Myrmidones reddique patri Chryseida censent. | ミュルミドンはクリュセイスをその父に返すよう促す。 |  |
+| 24 | Sed negat Atrides Chrysenque excedere castris | だがアトリデスは拒み、クリュセスに陣営を立ち去るよう |  |
+| 25 | Despecta pietate jubet ; ferus ossibus imis | 命じ、神聖な義務を蔑ろにする。骨の髄まで激しく、 | 25 |
+| 26 | Haeret amor, spernitque preces damnosa libido. | 愛が執着し、破滅的な情欲が祈りを退ける。 |  |
+| 27 | Contemptus repetit Phoebeia templa sacerdos | 拒絶され、神官はポエブスの神殿へと戻り、 |  |
+| 28 | Squalidaque infestis maerens secat unguibus ora | 悲しみの中で、荒れた顔を荒々しい爪で掻き裂き、 |  |
 
 ### 写本異読
 
@@ -106,26 +106,26 @@
 
 <!-- p. 5 (071) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 29 | Dilaceratque comas annosaque pectora plangit. |  |
-| 30 | Mox ubi depositi gemitus lacrimaeque quierunt, | 30 |
-| 31 | Fatidici sacras compellat vocibus aures : |  |
-| 32 | « Quid coluisse mihi tua numina, Delphice, prodest |  |
-| 33 | Aut castam multos vitam duxisse per annos ? |  |
-| 34 | Quidve juvat sacros posuisse altaribus ignes, |  |
-| 35 | Si tuus externo jam spernor ab hoste sacerdos ? | 35 |
-| 36 | En, haec desertae redduntur dona senectae? |  |
-| 37 | Si gratus tibi sum, sim te sub vindice tutus. |  |
-| 38 | Aut si qua, ut luerem sub acerbo crimine poenam, |  |
-| 39 | Inscius admisi, cur o tua dextera cessat? |  |
-| 40 | Posce sacros arcus, in me tua derige tela : | 40 |
-| 41 | Auctor mortis erit certe deus. Ecce merentem |  |
-| 42 | Fige patrem : cur nata luit peccata parentis |  |
-| 43 | Atque hostis duri patitur miseranda cubile ? » |  |
-| 44 | Dixit; at ille sui vatis prece motus acerbis |  |
-| 45 | Luctibus infestat Danaos pestemque per omnes | 45 |
-| 46 | Immittit populos : vulgus ruit undique Grajum, |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 29 | Dilaceratque comas annosaque pectora plangit. | 髪を引きむしり、老いた胸を打ち叩く。 |  |
+| 30 | Mox ubi depositi gemitus lacrimaeque quierunt, | やがて、その呻きがおさまり、涙が静まったとき、 | 30 |
+| 31 | Fatidici sacras compellat vocibus aures : | 彼は予言の神の聖なる耳に言葉を向ける。 |  |
+| 32 | « Quid coluisse mihi tua numina, Delphice, prodest | 「デルポイの神よ、あなたの神威を崇めてきたことが、私にいかなる益となったのか、 |  |
+| 33 | Aut castam multos vitam duxisse per annos ? | あるいは長年にわたって清らかな生を送ってきたことが何になろうか？ |  |
+| 34 | Quidve juvat sacros posuisse altaribus ignes, | あなたの祭壇に聖なる火を焚いてきたことが何の役に立とう、 |  |
+| 35 | Si tuus externo jam spernor ab hoste sacerdos ? | もしあなたの神官である私が、今や外敵に蔑まれるというのなら？ | 35 |
+| 36 | En, haec desertae redduntur dona senectae? | 見よ、見捨てられた私の老境に返される贈り物はこれなのか？ |  |
+| 37 | Si gratus tibi sum, sim te sub vindice tutus. | もし私があなたに愛されているなら、守護者たるあなたのもとで無事であらせたまえ。 |  |
+| 38 | Aut si qua, ut luerem sub acerbo crimine poenam, | あるいは、もし私が苦々しい咎によって罪を償わねばならぬようなことを、 |  |
+| 39 | Inscius admisi, cur o tua dextera cessat? | 知らずに犯したというのなら、なぜ、おお、あなたの右の手は止まったままなのか？ |  |
+| 40 | Posce sacros arcus, in me tua derige tela : | 聖なる弓を求め、私に向けてあなたの矢を放て。 | 40 |
+| 41 | Auctor mortis erit certe deus. Ecce merentem | 少なくとも神が我が死の因となるのだから。見よ、罰に値する |  |
+| 42 | Fige patrem : cur nata luit peccata parentis | 父を射よ。なぜ娘が親の罪を償い、 |  |
+| 43 | Atque hostis duri patitur miseranda cubile ? » | 憐れにも残酷な敵の褥に耐えねばならぬのか？」 |  |
+| 44 | Dixit; at ille sui vatis prece motus acerbis | 彼は語った。すると神は自らの神官の祈りに心を動かされ、苦々しい |  |
+| 45 | Luctibus infestat Danaos pestemque per omnes | 悲哀をもってダナオイを苦しめ、疫病をすべての | 45 |
+| 46 | Immittit populos : vulgus ruit undique Grajum, | 民に送り込む。ギリシア人の群れは至るところで斃れ、 |  |
 
 ### 写本異読
 
@@ -149,28 +149,28 @@
 
 <!-- p. 6 (072) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 47 | Vixque rogis superest tellus, vix ignibus arbor, |  |
-| 48 | Deerat ager tumulis. Jam noctis sidera nonae |  |
-| 49 | Transierant decimusque dies {{patefacerat\|patefecerat}} orbem, |  |
-| 50 | Cum Danaum proceres in coetum clarus Achilles | 50 |
-| 51 | Convocat et causas hortatur pestis iniquae |  |
-| 52 | Edere Thestoriden. Tunc Calchas numina divum |  |
-| 53 | Consulit et causam pariter finemque malorum |  |
-| 54 | Invenit, effarique verens ope tutus Achillis |  |
-| 55 | Haec ait : « Infesti placemus numina Phoebi | 55 |
-| 56 | Reddamusque pio castam Chryseida patri, |  |
-| 57 | Si volumus Danai portus intrare salutis ». |  |
-| 58 | Dixerat; exarsit subito violentia regis; |  |
-| 59 | Thestoriden dictis primum compellat amaris |  |
-| 60 | Mendacemque vocat; tum magnum incusat Achillem | 60 |
-| 61 | Inque vicem ducis invicti convicia suffert. |  |
-| 62 | Confremuere omnes. Tandem clamore represso |  |
-| 63 | Cogitur invictos aeger dimittere amores |  |
-| 64 | Intactamque pio reddit Chryseida patri, |  |
-| 65 | Multaque dona super; quam cunctis notus Ulixes | 65 |
-| 66 | Impositam puppi patrias devexit ad arces |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 47 | Vixque rogis superest tellus, vix ignibus arbor, | 火葬の薪を積むには大地もほとんど足りず、炎には木もほとんど足りない、 |  |
+| 48 | Deerat ager tumulis. Jam noctis sidera nonae | 塚のための土地は残されていなかった。すでに第九の夜の星々は |  |
+| 49 | Transierant decimusque dies {{patefacerat\|patefecerat}} orbem, | 過ぎ去り、第十の日が世界を照らし出していた、 |  |
+| 50 | Cum Danaum proceres in coetum clarus Achilles | そのとき、名高いアキレウスがダナオイの長たちを集会へと | 50 |
+| 51 | Convocat et causas hortatur pestis iniquae | 召集し、この過酷な疫病の原因について促す、 |  |
+| 52 | Edere Thestoriden. Tunc Calchas numina divum | テストリデスに明かすようにと。そのときカルカスは神々の神慮に |  |
+| 53 | Consulit et causam pariter finemque malorum | 伺いを立て、災厄の原因とその終息の策の双方を |  |
+| 54 | Invenit, effarique verens ope tutus Achillis | 見出す。そして口を開くことを恐れながらも、アキレウスの加護に守られて、 |  |
+| 55 | Haec ait : « Infesti placemus numina Phoebi | こう告げる。「怒れるポエブスの神威を鎮め、 | 55 |
+| 56 | Reddamusque pio castam Chryseida patri, | 貞淑なクリュセイスをその信心深き父のもとへと返そう、 |  |
+| 57 | Si volumus Danai portus intrare salutis ». | ダナオイよ、もし我らが救いの港へと入ることを望むのならば。」 |  |
+| 58 | Dixerat; exarsit subito violentia regis; | 彼はこう語った。突如として王の激怒が燃え上がった。 |  |
+| 59 | Thestoriden dictis primum compellat amaris | まず彼はテストリデスに苦々しい言葉を投げかけ、 |  |
+| 60 | Mendacemque vocat; tum magnum incusat Achillem | 彼を嘘つきと呼ぶ。次いで彼は偉大なるアキレウスを非難し、 | 60 |
+| 61 | Inque vicem ducis invicti convicia suffert. | その返報として、不敗の指導者の罵倒を耐え忍ぶ。 |  |
+| 62 | Confremuere omnes. Tandem clamore represso | 皆が騒然となった。やがて、その叫び声が静まったとき、 |  |
+| 63 | Cogitur invictos aeger dimittere amores | 彼は苦悶のうちに、打ち勝ちがたい愛を手放すことを余儀なくされ、 |  |
+| 64 | Intactamque pio reddit Chryseida patri, | 手つかずのクリュセイスをその信心深き父のもとへと返す、 |  |
+| 65 | Multaque dona super; quam cunctis notus Ulixes | その上多くの贈り物をも添えて。彼女を、万人に知られたウリクセスが | 65 |
+| 66 | Impositam puppi patrias devexit ad arces | 船に乗せ、その故郷の町へと送り届けた、 |  |
 
 ### 写本異読
 
@@ -190,29 +190,29 @@
 
 <!-- p. 7 (073) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 67 | Atque iterum ad Danaum classes sua vela retorsit. |  |
-| 68 | Protinus infesti placantur numina Phoebi. |  |
-| 70 | Non tamen Atridae Chryseidis excidit ardor | 70 |
-| 71 | Maeret, et amissos deceptus luget amores. |  |
-| 72 | Mox rapta magnum Briseide privat Achillem |  |
-| 73 | Solaturque suos alienis ignibus ignes. |  |
-| 74 | At ferus Aeacides nudato protinus ense |  |
-| 75 | Tendit in Atriden et, ni sibi reddat honestae | 75 |
-| 76 | Munera militiae, letum crudele minatur; |  |
-| 77 | Nec minus ille parat contra defendere sese. |  |
-| 78 | Quod nisi casta manu Pallas tenuisset Achillem. |  |
-| 79 | Turpem caecus amor famam liquisset in aevum |  |
-| 80 | Gentibus Argolicis. Contenta voce minisque | 80 |
-| 81 | Invocat aequoreae Pelides numina matris, |  |
-| 82 | Ne se plus, populis coram, patiatur inultum. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 67 | Atque iterum ad Danaum classes sua vela retorsit. | そして再びその帆をダナオイの艦隊へと向け直した。 |  |
+| 68 | Protinus infesti placantur numina Phoebi. | ただちに怒れる神ポエブスは鎮められ、 |  |
+| 70 | Non tamen Atridae Chryseidis excidit ardor | だがアトリデスはクリュセイスへの情熱を失ってはいない。 | 70 |
+| 71 | Maeret, et amissos deceptus luget amores. | 彼は嘆き、欺かれたと感じつつ失われた愛を悲しむ。 |  |
+| 72 | Mox rapta magnum Briseide privat Achillem | やがて彼はブリセイスを奪い、偉大なるアキレウスから彼女を取り上げ、 |  |
+| 73 | Solaturque suos alienis ignibus ignes. | 他人の炎で自らの炎を慰める。 |  |
+| 74 | At ferus Aeacides nudato protinus ense | だが猛々しいアエアキデスは、ただちに剣を抜き、 |  |
+| 75 | Tendit in Atriden et, ni sibi reddat honestae | アトリデスへと進み寄り、彼が自分に返さぬ限り、名誉ある | 75 |
+| 76 | Munera militiae, letum crudele minatur; | 軍務の褒賞を、残酷な死をもって彼を脅し、 |  |
+| 77 | Nec minus ille parat contra defendere sese. | 相手もまた同様に、応じて己を防衛する構えをとる。 |  |
+| 78 | Quod nisi casta manu Pallas tenuisset Achillem. | だが、もし貞淑なパラスがその手でアキレウスを引き留めていなかったなら、 |  |
+| 79 | Turpem caecus amor famam liquisset in aevum | 盲目の愛は永劫にわたる恥ずべき悪名をもたらしていたことであろう、 |  |
+| 80 | Gentibus Argolicis. Contenta voce minisque | アルゴスの民に。声を張り上げ脅しつつ、 | 80 |
+| 81 | Invocat aequoreae Pelides numina matris, | ペリデスは海に住まう母の神威に祈りを捧げ、 |  |
+| 82 | Ne se plus, populis coram, patiatur inultum. | 民の面前で、これ以上自らを復讐なきまま放置せぬよう求める。 |  |
 
 ### 本文下欄
 
-| Verse | Text | Printed |
-|---|---|---|
-| 69 | Et prope consumptae vires redduntur Achivis | 69 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 69 | Et prope consumptae vires redduntur Achivis | 尽きかけていた力がアカイア人に取り戻される。 | 69 |
 
 D、および欄外に後筆で加筆されて G に見られる。他の諸本には欠けている。ベーレンスが正当にも削除した。
 
@@ -236,25 +236,25 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 8 (074) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 83 | At Thetis audita nati prece deserit undas |  |
-| 84 | Castraque Myrmidonum juxta petit et monet, armis |  |
-| 85 | Abstineat dextra, gressuque exinde per auras | 85 |
-| 86 | Emicat aethereas et in aurea sidera fertur. |  |
-| 87 | Tunc genibus regis sparsis affusa capillis : |  |
-| 88 | « Pro nato venio genetrix, en, ad tua supplex |  |
-| 89 | Numina, summe parens! ulciscere meque meumque |  |
-| 90 | Pignus ab Atrida; quodsi permittitur illi, | 90 |
-| 91 | Ut flammas impune mei violarit Achillis, |  |
-| 92 | Turpiter occiderit superata libidine virtus. » |  |
-| 93 | Juppiter huic contra : « Tristes depone querellas, |  |
-| 94 | Magni diva maris, mecum labor iste manebit. |  |
-| 95 | Tu solare tui maerentia pectora nati » | 95 |
-| 96 | Dixit; at illa leves caeli delapsa per auras |  |
-| 97 | Litus adit patrium gratasque sororibus undas. |  |
-| 98 | Offensa est Juno : « Tantumque » ait « optime conjunx, |  |
-| 99 | Doride nata valet, tantum debetur Achilli, |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 83 | At Thetis audita nati prece deserit undas | だがテティスは、我が子の祈りを聞き届けて波を離れ、 |  |
+| 84 | Castraque Myrmidonum juxta petit et monet, armis | 近くのミュルミドンの陣営へと向かい、武器から身を引くよう彼に忠告する、 |  |
+| 85 | Abstineat dextra, gressuque exinde per auras | その手を控えるよう。それから歩みを進めて大気の中を | 85 |
+| 86 | Emicat aethereas et in aurea sidera fertur. | 天へと駆け昇り、黄金の星々へと運ばれる。 |  |
+| 87 | Tunc genibus regis sparsis affusa capillis : | そのとき、髪を振り乱して王の膝元へと身を投げ出し、 |  |
+| 88 | « Pro nato venio genetrix, en, ad tua supplex | 「我が子のために、その母である私がここに参ります、嘆願者としてあなたの |  |
+| 89 | Numina, summe parens! ulciscere meque meumque | 神威の御前に、至高の父よ。仇を討ってください、私と私自身の |  |
+| 90 | Pignus ab Atrida; quodsi permittitur illi, | 子の、アトリデスに対して。もし彼に許されるなら、 | 90 |
+| 91 | Ut flammas impune mei violarit Achillis, | 我がアキレウスの愛を罰せられることなく侵すことが、 |  |
+| 92 | Turpiter occiderit superata libidine virtus. » | 武勇は情欲に圧倒され、恥ずべき形で倒れることになるからです。」 |  |
+| 93 | Juppiter huic contra : « Tristes depone querellas, | ユピテルは彼女に答えた。「悲しい不満を捨て去るがよい、 |  |
+| 94 | Magni diva maris, mecum labor iste manebit. | 大いなる海の女神よ。この件は私が引き受けよう。 |  |
+| 95 | Tu solare tui maerentia pectora nati » | そなたの子の悲嘆に暮れる心を慰めるがよい。」 | 95 |
+| 96 | Dixit; at illa leves caeli delapsa per auras | 彼は語り終えた。そして彼女は、天の軽やかな大気の中を滑るように降り、 |  |
+| 97 | Litus adit patrium gratasque sororibus undas. | 故郷の岸辺と、姉妹たちに愛された波へと辿り着く。 |  |
+| 98 | Offensa est Juno : « Tantumque » ait « optime conjunx, | ユノーは立腹して言った。「それほどまでに、我が秀でた夫よ、 |  |
+| 99 | Doride nata valet, tantum debetur Achilli, | ドリスの娘は力を持ち、アキレウスにはそれほど多くが与えられるべきなのですか、 |  |
 
 ### 写本異読
 
@@ -280,19 +280,19 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 9 (075) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 100 | Ut mihi, quae conjunx dicor tua quaeque sororis | 100 |
-| 101 | Dulce fero nomen, dilectos fundere Achivos |  |
-| 102 | Et Troum renovare velis in proelia vires ? |  |
-| 103 | Haec tu dona refers nobis? sic diligor a te? » |  |
-| 104 | Talibus incusat dictis irata Tonantem |  |
-| 105 | Inque vicem summi patitur convicia regis. | 105 |
-| 106 | Tandem interposito lis Ignipotente resedit, |  |
-| 107 | Conciliumque simul genitor dimittit [Olympo]; |  |
-| 109 | Et dapibus divi curant sua corpora largis. | [109] |
-| 110 | Inde petunt thalamos jocundaque dona quietis. | [110] |
-| 108 | Interea sol emenso decedit Olympo. | [108] |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 100 | Ut mihi, quae conjunx dicor tua quaeque sororis | 私があなたの妻と呼ばれ、姉妹という | 100 |
+| 101 | Dulce fero nomen, dilectos fundere Achivos | 甘やかな名を帯びているにもかかわらず――私が愛するアカイア人を討ち滅ぼし、 |  |
+| 102 | Et Troum renovare velis in proelia vires ? | 戦いのためにトロイア人の力を奮い立たせようとあなたが望むほどに？ |  |
+| 103 | Haec tu dona refers nobis? sic diligor a te? » | これがあなたの私への贈り物の返し方ですか？　これが私へのあなたの愛なのですか？」 |  |
+| 104 | Talibus incusat dictis irata Tonantem | このような言葉で、彼女は怒りのうちに雷神を非難し、 |  |
+| 105 | Inque vicem summi patitur convicia regis. | その返報として、至高の王の罵倒を耐え忍ぶ。 | 105 |
+| 106 | Tandem interposito lis Ignipotente resedit, | ついにイグニポテンスの仲裁によって諍いはおさまり、 |  |
+| 107 | Conciliumque simul genitor dimittit [Olympo]; | 同時に父は［オリュンポスから］集会を解散させる。 |  |
+| 109 | Et dapibus divi curant sua corpora largis. | そして神々は豪勢な宴で体を養い、 | [109] |
+| 110 | Inde petunt thalamos jocundaque dona quietis. | それから自らの寝所と、休息の快い贈り物を求める。 | [110] |
+| 108 | Interea sol emenso decedit Olympo. | その間に太陽は、オリュンポスを渡り終えて沈み、 | [108] |
 
 ### 本文下欄
 
@@ -318,21 +318,21 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: II.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 111 | Nox erat et toto fulgebant sidera mundo |  |
-| 112 | Humanumque genus requies divumque tenebat, |  |
-| 113 | Cum pater omnipotens somnum vocat atque ita fatur : |  |
-| 114 | « Vade age per tenues auras, lenissime divum, |  |
-| 115 | Argolicique ducis celeri pete castra volatu; | 115 |
-| 116 | Dumque tuo premitur sopitus pondere dulci, |  |
-| 117 | Haec illi mandata refer : cum crastina primum |  |
-| 118 | Extulerit Titana dies noctemque fugarit, |  |
-| 119 | Cogat in arma viros incautumque occupet hostem. » |  |
-| 120 | Nec mora : somnus abit levibusque per aera pennis | 120 |
-| 121 | Devolat in thalamos Agamemnonis : ille sopore |  |
-| 122 | Corpus inundatum leni prostratus habebat. |  |
-| 123 | Ad quem sic loquitur curarum operumque levator : |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 111 | Nox erat et toto fulgebant sidera mundo | 夜であった。星々は全天にわたって輝き、 |  |
+| 112 | Humanumque genus requies divumque tenebat, | 休息が人類と神々を捉えていた、 |  |
+| 113 | Cum pater omnipotens somnum vocat atque ita fatur : | そのとき、全能の父がソムヌスを呼び寄せ、こう語る。 |  |
+| 114 | « Vade age per tenues auras, lenissime divum, | 「さあ行け、薄き大気を抜けて、神々のうち最も優しき者よ、 |  |
+| 115 | Argolicique ducis celeri pete castra volatu; | 素早い飛翔をもってアルゴスの指導者の陣営を訪ねよ、 | 115 |
+| 116 | Dumque tuo premitur sopitus pondere dulci, | そして彼がお前の甘き重みによって圧せられ、眠りについている間に、 |  |
+| 117 | Haec illi mandata refer : cum crastina primum | 彼にこれらの命令を伝えよ。明日の日がひとたび |  |
+| 118 | Extulerit Titana dies noctemque fugarit, | ティタンを昇らせ、夜を追い払ったならば、 |  |
+| 119 | Cogat in arma viros incautumque occupet hostem. » | 男たちを武器へと駆り集め、油断せる敵の不意を突くようにと。」 |  |
+| 120 | Nec mora : somnus abit levibusque per aera pennis | 遅滞なくソムヌスは立ち去り、軽やかな翼で大気の中を | 120 |
+| 121 | Devolat in thalamos Agamemnonis : ille sopore | アガメムノンの寝所へと舞い降りる。王は、まどろみに |  |
+| 122 | Corpus inundatum leni prostratus habebat. | 全身を穏やかに浸され、横たわっていた。 |  |
+| 123 | Ad quem sic loquitur curarum operumque levator : | 憂いと労苦を和らげる神は、彼にこう語りかける。 |  |
 
 ### 写本異読
 
@@ -349,26 +349,26 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 11 (077) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 124 | « Rex Danaum Atride, vigila et mandata Tonantis, |  |
-| 125 | Quae tibi missa simul delatus ab aethere porto. | 125 |
-| 126 | Accipe : cum primum Titan se emerserit undis, |  |
-| 127 | Fortibus arma jube socios aptare lacertis |  |
-| 128 | Et petere Iliacos instructo milite campos. » |  |
-| 129 | Dixit et has repetit per quas modo venerat auras. |  |
-| 130 | Interea lucem terris dedit ignea lampas. | 130 |
-| 131 | Convocat attonitus visis Pelopeius heros |  |
-| 132 | In coetum proceres remque omnibus ordine pandit. |  |
-| 133 | Cuncti promittunt socias in proelia vires |  |
-| 134 | Hortanturque ducem ; quorum rex fortia dictis |  |
-| 135 | Pectora collaudat, grates agit omnibus aequas. | 135 |
-| 136 | Hic tum Thersites, quo non deformior alter |  |
-| 137 | Venerat ad Trojam linguave protervior, ultra |  |
-| 138 | Bella gerenda negat patriasque hortatur ad oras |  |
-| 139 | Vertere iter; quem consiliis illustris Ulixes |  |
-| 140 | Correptum dictis sceptro percussit eburno. | 140 |
-| 141 | Tunc vero ardescit conceptis litibus ira : |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 124 | « Rex Danaum Atride, vigila et mandata Tonantis, | 「ダナオイの王アトリデスよ、目を覚ませ、そして雷神の命令を、 |  |
+| 125 | Quae tibi missa simul delatus ab aethere porto. | 汝に遣わされたものを、天から降りてきて私はもたらす。 | 125 |
+| 126 | Accipe : cum primum Titan se emerserit undis, | 受け取れ。ティタンが波間から姿を現すや否や、 |  |
+| 127 | Fortibus arma jube socios aptare lacertis | 力強い腕に武具を着けるよう戦友たちに命じ、 |  |
+| 128 | Et petere Iliacos instructo milite campos. » | そして戦列を整えた軍勢をもってイリオンの平野へと進撃するようにと。」 |  |
+| 129 | Dixit et has repetit per quas modo venerat auras. | 彼はこう語り、先ほどやって来たのと同じ大気を通って戻っていった。 |  |
+| 130 | Interea lucem terris dedit ignea lampas. | その間に、燃える炬火が大地に光を与えた。 | 130 |
+| 131 | Convocat attonitus visis Pelopeius heros | 目にしたものに畏怖したペロプス家の英雄は、召集する、 |  |
+| 132 | In coetum proceres remque omnibus ordine pandit. | 長たちを評議会へと、そして一同に事の次第を順序正しく説き明かす。 |  |
+| 133 | Cuncti promittunt socias in proelia vires | 全員が戦いのために結束した力を約束し、 |  |
+| 134 | Hortanturque ducem ; quorum rex fortia dictis | 指導者を鼓舞する。王は言葉をもって彼らの勇敢な |  |
+| 135 | Pectora collaudat, grates agit omnibus aequas. | 心を称賛し、全員に等しく感謝を捧げる。 | 135 |
+| 136 | Hic tum Thersites, quo non deformior alter | そのときテルシテス――これほど醜い男は他に |  |
+| 137 | Venerat ad Trojam linguave protervior, ultra | トロイアに来たことはなく、また舌においてこれほど無礼な者も―― |  |
+| 138 | Bella gerenda negat patriasque hortatur ad oras | 戦いは行われるべきではないと語り、故郷の岸辺へと促す、 |  |
+| 139 | Vertere iter; quem consiliis illustris Ulixes | 進路を向けるように。だがその彼を、献策で名高いウリクセスが、 |  |
+| 140 | Correptum dictis sceptro percussit eburno. | 言葉をもって叱責し、象牙の笏で彼を打ち据えた。 | 140 |
+| 141 | Tunc vero ardescit conceptis litibus ira : | そのとき誠に、生じた諍いに怒りが燃え上がる。 |  |
 
 ### 写本異読
 
@@ -391,22 +391,22 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 12 (078) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 142 | Vix telis caruere manus, ad sidera clamor |  |
-| 143 | Tollitur, et cunctos pugnandi corripit ardor. |  |
-| 144 | Tandem sollerti prudentia Nestoris aevo |  |
-| 145 | Compressam miti sedavit pectore turbam | 145 |
-| 146 | Admonuitque duces dictis, responsa recordans |  |
-| 147 | Temporis illius, quo visus in Aulide serpens |  |
-| 148 | Consumpsit volucrum bis quattuor arbore fetus |  |
-| 149 | Atque ipsam invalido pugnantem corpore contra |  |
-| 150 | Addidit extremo natorum funere matrem. | 150 |
-| 151 | Tum sic deinde senex : « Moneo, remanete, Pelasgi; |  |
-| 152 | In decimo labor est, Calchas quem dixerat, anno, |  |
-| 153 | Quo caderet Danaum victricibus Ilion armis. » |  |
-| 154 | Assensere omnes, laudatur Nestoris aetas, |  |
-| 155 | Conciliumque simul dimittitur; arma parari | 155 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 142 | Vix telis caruere manus, ad sidera clamor | 手は辛うじて武器を手に取らず、星々へと叫び声が |  |
+| 143 | Tollitur, et cunctos pugnandi corripit ardor. | 上がり、戦おうとする熱意が全員を捉える。 |  |
+| 144 | Tandem sollerti prudentia Nestoris aevo | ついに、ネストルの思慮が、その機知に富む年齢によって、 |  |
+| 145 | Compressam miti sedavit pectore turbam | 穏やかな心をもって群集を鎮め、宥めた。 | 145 |
+| 146 | Admonuitque duces dictis, responsa recordans | そして予言を思い起こしながら、言葉をもって指導者たちを戒めた、 |  |
+| 147 | Temporis illius, quo visus in Aulide serpens | あの時の、アウリスで姿を見せた蛇が |  |
+| 148 | Consumpsit volucrum bis quattuor arbore fetus | 木の上で、四羽の二倍の雛鳥を貪り食い、 |  |
+| 149 | Atque ipsam invalido pugnantem corpore contra | そして弱々しい体で抵抗して戦う、それ自身を、 |  |
+| 150 | Addidit extremo natorum funere matrem. | 最後に母鳥を、雛鳥らと同じ死へと加えた。 | 150 |
+| 151 | Tum sic deinde senex : « Moneo, remanete, Pelasgi; | そのとき老人はこう語った。「私は汝らに勧める、留まれ、ペラスゴイよ。 |  |
+| 152 | In decimo labor est, Calchas quem dixerat, anno, | カルカスが語った苦難の成就は第十年にあり、 |  |
+| 153 | Quo caderet Danaum victricibus Ilion armis. » | その年にイリオンはダナオイの勝利の武具の前に倒れるのだと。」 |  |
+| 154 | Assensere omnes, laudatur Nestoris aetas, | 皆が同意し、ネストルの老年の知慮が称賛される、 |  |
+| 155 | Conciliumque simul dimittitur; arma parari | そして同時に集会は解散される。武器を準備するよう | 155 |
 
 ### 写本異読
 
@@ -430,29 +430,29 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 13 (079) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 156 | Dux jubet atque animos, aptari et corpora pugnae. |  |
-| 157 | Postera lux tacitas ut primum depulit umbras |  |
-| 158 | Et nitidum Titan radiis caput extulit undis, |  |
-| 159 | Protinus armari socios jubet acer Atrides |  |
-| 160 | Et petere Iliacos instructo milite campos. | 160 |
-| 161 | Vos mihi nunc, Musae (quid enim non ordine nostis ?), |  |
-| 162 | Nomina clara ducum clarosque referte parentes |  |
-| 163 | Et dulces patrias : nam sunt haec munera vestra. |  |
-| 164 | Dicamus quot quisque rates ad Pergama duxit, |  |
-| 165 | Et coeptum peragamus opus, sitque auctor Apollo | 165 |
-| 166 | Aspiretque libens operi per singula nostro. |  |
-| 167 | Peneleus princeps et bello Leitus acer |  |
-| 168 | Arcesilaus atrox Prothoenorque Cloniusque |  |
-| 169 | Boeoti decies quinas egere carinas |  |
-| 170 | Et tumidos valido pulsarunt remige fluctus. | 170 |
-| 171 | Inde Mycenaeis Agamemnon moenibus ortus, |  |
-| 172 | Quem sibi delegit bellatrix Graecia regem, |  |
-| 173 | Centum egit plenas armato milite puppes. |  |
-| 174 | Et bis tricenis Menelai navibus ardor |  |
-| 175 | Insequitur totidemque ferox Agapenoris ira. | 175 |
-| 176 | Quos juxta fidus sollerti pectore Nestor |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 156 | Dux jubet atque animos, aptari et corpora pugnae. | 指導者は命じる、気概と身体を戦いに備えることも。 |  |
+| 157 | Postera lux tacitas ut primum depulit umbras | 翌日の光がひとたび静かな影を払い、 |  |
+| 158 | Et nitidum Titan radiis caput extulit undis, | そしてティタンが光線に輝く頭を波間から現すと、 |  |
+| 159 | Protinus armari socios jubet acer Atrides | ただちに猛々しいアトリデスは戦友たちに武装を命じ、 |  |
+| 160 | Et petere Iliacos instructo milite campos. | そして戦列を整えた軍勢をもってイリオンの平野へと進撃するようにと。 | 160 |
+| 161 | Vos mihi nunc, Musae (quid enim non ordine nostis ?), | 今や私に、ムーサたちよ――というのも、順序正しく知らぬものなど汝らにあろうか？――、 |  |
+| 162 | Nomina clara ducum clarosque referte parentes | 指導者たちの名高き名と、その名高き親たちを語りたまえ、 |  |
+| 163 | Et dulces patrias : nam sunt haec munera vestra. | そして愛しき故郷を。これらは汝らの務めなのだから。 |  |
+| 164 | Dicamus quot quisque rates ad Pergama duxit, | それぞれが何隻の船をペルガマへと率いてきたかを語り、 |  |
+| 165 | Et coeptum peragamus opus, sitque auctor Apollo | 着手された仕事を完遂させよう。アポロがそれを鼓舞し、 | 165 |
+| 166 | Aspiretque libens operi per singula nostro. | 我らの仕事の細部に至るまで喜んで恩恵を授けてくださるように。 |  |
+| 167 | Peneleus princeps et bello Leitus acer | 指導者ペネレオスと、戦いに猛々しいレイトス、 |  |
+| 168 | Arcesilaus atrox Prothoenorque Cloniusque | 獰猛なアルケシラオス、プロトエノル、そしてクロニオス、 |  |
+| 169 | Boeoti decies quinas egere carinas | ボイオティア人らは五十隻の船を率い、 |  |
+| 170 | Et tumidos valido pulsarunt remige fluctus. | 力強い漕ぎ手をもってうねる波を打った。 | 170 |
+| 171 | Inde Mycenaeis Agamemnon moenibus ortus, | 次に、ミュケナイの城壁の内に生まれたアガメムノン、 |  |
+| 172 | Quem sibi delegit bellatrix Graecia regem, | 戦好むギリシアが自らの王として選んだ彼が、 |  |
+| 173 | Centum egit plenas armato milite puppes. | 武装した兵士に満ちた百隻の船を率いてきた。 |  |
+| 174 | Et bis tricenis Menelai navibus ardor | そして六十隻の船とともに、燃えるメネラオスが |  |
+| 175 | Insequitur totidemque ferox Agapenoris ira. | 後に続き、同数の船を伴ったアガペノルの猛き憤怒が続く。 | 175 |
+| 176 | Quos juxta fidus sollerti pectore Nestor | 彼らの傍らには、機知に富む心を持つ忠実なネストルが、 |  |
 
 ### 写本異読
 
@@ -474,22 +474,22 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 14 (080) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 177 | Consilioque potens gemina cum prole suorum |  |
-| 178 | It ter tricenis munitus in arma carinis. |  |
-| 179 | At Schedius virtute potens et Epistrophus ingens |  |
-| 180 | Gloria Myrmidonum, saevi duo robora belli, | 180 |
-| 181 | Longa quaterdenis sulcarunt aequora proris. |  |
-| 182 | Et bis vicenas Polypoetes atque Leonteus |  |
-| 183 | Instruxere rates, ornatas milite forti. |  |
-| 184 | Euryalus Sthenelusque duces et fortis in armis |  |
-| 185 | Tydides valido pulsarunt remige fluctus | 185 |
-| 186 | Bisque quadragenas onerarunt milite puppes. |  |
-| 187 | Ascalaphusque potens et Ialmenus, acer uterque, |  |
-| 188 | Ter denas valido complerunt remige naves. |  |
-| 189 | Et bis vicenas Locrum fortissimus Ajax |  |
-| 190 | Instruxit puppes totidemque Euhaemone natus. | 190 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 177 | Consilioque potens gemina cum prole suorum | 献策に長け、二人の息子を伴って、 |  |
+| 178 | It ter tricenis munitus in arma carinis. | 三倍の三十隻の船に守られて戦いへと赴く。 |  |
+| 179 | At Schedius virtute potens et Epistrophus ingens | だが、武勇に優れたスケディオスと、強大なるエピストロポス、 |  |
+| 180 | Gloria Myrmidonum, saevi duo robora belli, | ミュルミドンの栄光であり、過酷な戦いの二つの砦である彼らは、 | 180 |
+| 181 | Longa quaterdenis sulcarunt aequora proris. | 四十の船首をもって広大なる海に航跡を刻んだ。 |  |
+| 182 | Et bis vicenas Polypoetes atque Leonteus | そしてポリュポイテスとレオンテウスは四十隻の |  |
+| 183 | Instruxere rates, ornatas milite forti. | 船を整え、勇敢な戦士たちで満たした。 |  |
+| 184 | Euryalus Sthenelusque duces et fortis in armis | 指導者エウリュアロスとステネロス、そして戦いに勇敢な |  |
+| 185 | Tydides valido pulsarunt remige fluctus | テュディデスが力強い漕ぎ手をもって波を打った。 | 185 |
+| 186 | Bisque quadragenas onerarunt milite puppes. | そして彼らは八十隻の船に兵士を満載した。 |  |
+| 187 | Ascalaphusque potens et Ialmenus, acer uterque, | そして強大なるアスカラポスとイアルメノス、共に勇猛な二人は、 |  |
+| 188 | Ter denas valido complerunt remige naves. | 三十隻の船を力強い漕ぎ手で満たした。 |  |
+| 189 | Et bis vicenas Locrum fortissimus Ajax | そして四十隻を、ロクリス人の最も勇敢なアイアスが |  |
+| 190 | Instruxit puppes totidemque Euhaemone natus. | 船として整えた。またエウアイモンの子も同数を。 | 190 |
 
 ### 写本異読
 
@@ -515,19 +515,19 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 15 (081) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 191 | Quos juxta Danaum murus comitatur Achilles, |  |
-| 192 | Cum quinquaginta materna per aequora vectus. |  |
-| 193 | Thessalici juvenes Phidippus et Antiphus ibant |  |
-| 194 | Altaque ter denis sulcarunt aequora proris. |  |
-| 195 | Et tribus ab Sume ratibus secat aequora Nireus, | 195 |
-| 196 | Tlepolemusque novem Rhodius, quos viribus acer |  |
-| 197 | Eumelus sequitur, minus una nave profectus |  |
-| 198 | Quam duxit Telamone satus Salaminius Ajax. |  |
-| 199 | At Prothous Magnes Tenthredone natus et una |  |
-| 200 | Euboeae longis Elephenor finibus ortus | 200 |
-| 201 | Dulichiusque Meges, animisque insignis et armis, |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 191 | Quos juxta Danaum murus comitatur Achilles, | 彼らの傍らに、ダナオイの防壁たるアキレウスが伴い、 |  |
+| 192 | Cum quinquaginta materna per aequora vectus. | 五十隻の船とともに母の海を渡ってやって来る。 |  |
+| 193 | Thessalici juvenes Phidippus et Antiphus ibant | テッサリアの若者ペイディッポスとアンティポスが進み、 |  |
+| 194 | Altaque ter denis sulcarunt aequora proris. | 三十の船首をもって深き海に航跡を刻んだ。 |  |
+| 195 | Et tribus ab Sume ratibus secat aequora Nireus, | そしてシュメから三隻の船を率いて、ニレウスが海を切り進む、 | 195 |
+| 196 | Tlepolemusque novem Rhodius, quos viribus acer | そしてロドスのトレポレモスが九隻を。彼らに、力において猛々しい |  |
+| 197 | Eumelus sequitur, minus una nave profectus | エウメロスが続き、一隻少ない船で船出した、 |  |
+| 198 | Quam duxit Telamone satus Salaminius Ajax. | サラミスのテラモンの子アイアスが率いた船よりも。 |  |
+| 199 | At Prothous Magnes Tenthredone natus et una | だがマグネシア人にしてテントレドンの子プロトオス、そして彼と共に |  |
+| 200 | Euboeae longis Elephenor finibus ortus | エウボイアの遠く延びる領地に生まれたエレペノルが | 200 |
+| 201 | Dulichiusque Meges, animisque insignis et armis, | そしてドゥリキオンのメゲス、勇気と武技において際立った彼が、 |  |
 
 ### 本文下欄
 
@@ -556,25 +556,25 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 16 (082) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 202 | Aetola de gente Thoas Andraemone natus, |  |
-| 203 | Hi quadragenas omnes duxere carinas. |  |
-| 204 | Et bis sex Ithaci naves sollertia duxit; |  |
-| 205 | Quem sequitur totidem ratibus Telamonius Ajax, | 205 |
-| 206 | Egregia virtute potens; simul horrida Gunei |  |
-| 207 | Ira bis undenis tendebat in arma carinis. |  |
-| 208 | Idomeneus et Meriones, Cretaeus uterque, |  |
-| 209 | Bis quadragenis muniti navibus ibant. |  |
-| 210 | Et totidem puppes clara de gente Menestheus | 210 |
-| 211 | Duxit Athenaeus, quot viribus addit Achilles. |  |
-| 212 | Amphimachusque ferox et Thalpius, Elide nati, |  |
-| 213 | Et clara virtute Polyxenus atque Diores. |  |
-| 214 | Hi bis vicenas onerarunt milite naves. |  |
-| 215 | Protesilaus agit totidem fortisque Podarces | 215 |
-| 216 | Instructas puppes, quot duxit Oileos Ajax. |  |
-| 217 | Et septem Poeante satus dat in arma carinas. |  |
-| 218 | Quem sequitur juxta Podalirius atque Machaon, |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 202 | Aetola de gente Thoas Andraemone natus, | アイトリアの民のアンドライモンの子トアス、 |  |
+| 203 | Hi quadragenas omnes duxere carinas. | これらの者らは皆、それぞれ四十隻の船を率いた。 |  |
+| 204 | Et bis sex Ithaci naves sollertia duxit; | そしてイタケ人の機知が十二隻の船を率いた、 |  |
+| 205 | Quem sequitur totidem ratibus Telamonius Ajax, | 彼にテラモンのアイアスが同数の船をもって続く、 | 205 |
+| 206 | Egregia virtute potens; simul horrida Gunei | 際立った武勇において強大であった。同時にグネウスの過酷な怒りが |  |
+| 207 | Ira bis undenis tendebat in arma carinis. | 二十二隻の船をもって戦いへと向かった。 |  |
+| 208 | Idomeneus et Meriones, Cretaeus uterque, | イドメネウスとメリオネス、共にクレタ人である二人は、 |  |
+| 209 | Bis quadragenis muniti navibus ibant. | 八十隻の船に守られて進み出た。 |  |
+| 210 | Et totidem puppes clara de gente Menestheus | そして名高き民から同数の船を、メネステウス、 | 210 |
+| 211 | Duxit Athenaeus, quot viribus addit Achilles. | アテナイ人である彼が率いた、アキレウスが軍勢に加えるのと同じだけの船を。 |  |
+| 212 | Amphimachusque ferox et Thalpius, Elide nati, | そしてエリスに生まれた猛々しいアムピマコスとタルピオス、 |  |
+| 213 | Et clara virtute Polyxenus atque Diores. | そして武勇で名高いポリュクセノスとディオレス、 |  |
+| 214 | Hi bis vicenas onerarunt milite naves. | これらの者らは四十隻の船に兵士を満載した。 |  |
+| 215 | Protesilaus agit totidem fortisque Podarces | プロテシラオスと勇敢なポダルケスが同数を率いる、 | 215 |
+| 216 | Instructas puppes, quot duxit Oileos Ajax. | 装備を整えた船を、オイレウスの子アイアスが率いたのと同じだけの船を。 |  |
+| 217 | Et septem Poeante satus dat in arma carinas. | そしてポイアスの子は七隻の船を戦いに差し出す。 |  |
+| 218 | Quem sequitur juxta Podalirius atque Machaon, | そのすぐ後ろにポダレイリオスとマカオンが続き、 |  |
 
 ### 写本異読
 
@@ -598,32 +598,32 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 17 (083) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 219 | Altaque ter denis sulcarunt aequora proris. |  |
-| 220 | His ducibus Grajae Trojana ad litora puppes | 220 |
-| 221 | Bis septem venere minus quam mille ducentae. |  |
-| 223 | Tum pater ad Priamum mittit Saturnius Irim |  |
-| 224 | Quae doceat fortes venisse ad bella Pelasgos. |  |
-| 225 | Nec mora : continuo jussu capit arma parentis | 225 |
-| 226 | Priamides Hector totamque in proelia pubem |  |
-| 227 | Festinare jubet portisque agit agmen apertis. |  |
-| 228 | Cui fulgens auro cassis juvenile tegebat |  |
-| 229 | Omni parte caput, munibat pectora thorax, |  |
-| 230 | Et clipeus laevam, dextram decoraverat hasta | 230 |
-| 231 | Ornabatque latus mucro; simul alta nitentes |  |
-| 232 | Crura tegunt ocreae, quales decet Hectoris esse. |  |
-| 233 | Hunc sequitur forma melior quam fortior armis, |  |
-| 234 | Belli causa Paris, patriae funesta ruina |  |
-| 235 | Deiphobusque Helenusque simul fortisque Polites, | 235 |
-| 236 | Et sacer Aeneas, Veneris certissima proles, |  |
-| 237 | Archilochusque Acamasque ferox Antenore creti. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 219 | Altaque ter denis sulcarunt aequora proris. | 三十の船首をもって深き海に畝を刻んだ。 |  |
+| 220 | His ducibus Grajae Trojana ad litora puppes | これらの指揮官たちの下で、ギリシアの船がトロイアの岸辺へと | 220 |
+| 221 | Bis septem venere minus quam mille ducentae. | やって来た、千二百隻に十四隻足らぬ船が。 |  |
+| 223 | Tum pater ad Priamum mittit Saturnius Irim | そのとき、サトゥルヌスの子たる父がプリアモスのもとへイリスを遣わす。 |  |
+| 224 | Quae doceat fortes venisse ad bella Pelasgos. | 勇敢なペラスゴイが戦いにやって来たと告げさせるために。 |  |
+| 225 | Nec mora : continuo jussu capit arma parentis | 遅滞なく、彼は父の命令により直ちに武器を取る、 | 225 |
+| 226 | Priamides Hector totamque in proelia pubem | プリアミデスのヘクトルが。そしてすべての若者たちに戦いへと |  |
+| 227 | Festinare jubet portisque agit agmen apertis. | 急ぐよう命じ、開かれた門から軍勢を進発させる。 |  |
+| 228 | Cui fulgens auro cassis juvenile tegebat | 黄金に輝く兜が覆っていた、彼の若き |  |
+| 229 | Omni parte caput, munibat pectora thorax, | 頭部を四方から。胸当てがその胸を守り、 |  |
+| 230 | Et clipeus laevam, dextram decoraverat hasta | そして盾が左手を。槍は右手を飾り、 | 230 |
+| 231 | Ornabatque latus mucro; simul alta nitentes | そして剣が脇を飾っていた。同時に、輝くものが、長い |  |
+| 232 | Crura tegunt ocreae, quales decet Hectoris esse. | 脚を覆う、脛当てが、ヘクトルにふさわしいものが。 |  |
+| 233 | Hunc sequitur forma melior quam fortior armis, | 彼に続くのは、戦いに勇敢であるよりも容姿に優れた者、 |  |
+| 234 | Belli causa Paris, patriae funesta ruina | 戦争の原因であるパリス、祖国の致命的な災厄、 |  |
+| 235 | Deiphobusque Helenusque simul fortisque Polites, | そして彼と共にデイポボス、ヘレノス、そして勇敢なポリテスが続く。 | 235 |
+| 236 | Et sacer Aeneas, Veneris certissima proles, | そして神聖なるアイネイアス、ウェヌスの紛れもなき子が、 |  |
+| 237 | Archilochusque Acamasque ferox Antenore creti. | そしてアルケロコスと猛々しいアカマス、アンテノルの子らが加わる。 |  |
 
 ### 本文下欄
 
-| Verse | Text | Printed |
-|---|---|---|
-| 222 | Jamque citam appulerant classem camposque tenebant |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 222 | Jamque citam appulerant classem camposque tenebant | そして今や彼らは速き艦隊を岸につけ、平野を占拠していた |  |
 
 ミュラーが偽作であることを見抜いた。
 
@@ -647,17 +647,17 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 18 (084) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 238 | Nec non et proles generosa Lycaonis ibat |  |
-| 239 | Pandarus et magnae Glaucus virtutis in armis; |  |
-| 240 | Amphiusque et Adrastus et Asius atque Pylaeus. | 240 |
-| 241 | Ibat et Amphimachus Nastesque, insignis uterque, |  |
-| 242 | Magnanimique duces Hodiusque et Epistrophus ingens |  |
-| 243 | Euphemusque ferox clarusque aetate Pyraechmes; |  |
-| 244 | Cum quibus et Mesthles atque Antiphus et bonus armis |  |
-| 245 | Hippothous venere Acamasque et Pirous, \< ense | 245 |
-| — | Et virtute potens, animique Pylaemenis > una, | [245 bis] |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 238 | Nec non et proles generosa Lycaonis ibat | リュカオンの高貴な子もまた進軍していた。 |  |
+| 239 | Pandarus et magnae Glaucus virtutis in armis; | パンダロス、そして戦いにおいて大いなる武勇を持つグラウコス、 |  |
+| 240 | Amphiusque et Adrastus et Asius atque Pylaeus. | そしてアムピオス、アドラストス、アシオス、そしてピュライオス。 | 240 |
+| 241 | Ibat et Amphimachus Nastesque, insignis uterque, | アムピマコスとナステスもまた進軍した、ともに名高い二人は、 |  |
+| 242 | Magnanimique duces Hodiusque et Epistrophus ingens | そして気宇壮大な指導者たち、ホディオスと力強きエピストロポス、 |  |
+| 243 | Euphemusque ferox clarusque aetate Pyraechmes; | そして猛々しきエウペモスと、その年齢ゆえに名高いピュライクメス、 |  |
+| 244 | Cum quibus et Mesthles atque Antiphus et bonus armis | 彼らとともにまたメストレスとアンティポス、そして武技に長けた |  |
+| 245 | Hippothous venere Acamasque et Pirous, \< ense | ヒッポトオスがやって来た、そしてアカマスとペイロオスが、\<剣において | 245 |
+| — | Et virtute potens, animique Pylaemenis > una, | そして武勇と気概において力強いピュライメネス>がともに、 | [245 bis] |
 
 ### 本文下欄
 
@@ -681,14 +681,14 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 19 (085) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 246 | Alcinooque sati Chromiusque atque Ennomus, ambo |  |
-| 247 | Florentes aetate viri, quos Phorcus et ingens |  |
-| 248 | Ascanius sequitur, simul et Jovis inclita proles |  |
-| 249 | Sarpedon claraque satus tellure Coroebus. |  |
-| 250 | His se defendit ducibus Neptunia Troja, | 250 |
-| 251 | Vicissetque dolos Danaum, ni fata fuissent. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 246 | Alcinooque sati Chromiusque atque Ennomus, ambo | そしてアルキノオスの子らクロミオスとエンノモス、ともに |  |
+| 247 | Florentes aetate viri, quos Phorcus et ingens | 壮年の男たち、彼らにポルキュスと力強き |  |
+| 248 | Ascanius sequitur, simul et Jovis inclita proles | アスカニオスが続き、ユピテルの輝かしい子もともに続く |  |
+| 249 | Sarpedon claraque satus tellure Coroebus. | サルペドン、そして名高い地に生まれたコロイボス。 |  |
+| 250 | His se defendit ducibus Neptunia Troja, | これら指導者たちによってネプトゥヌスのトロイアは自らを守り、 | 250 |
+| 251 | Vicissetque dolos Danaum, ni fata fuissent. | 運命の定めがなければ、ダナオイの謀略に打ち勝っていたであろう。 |  |
 
 ### 写本異読
 
@@ -706,20 +706,20 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: III.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 252 | Jamque duae stabant acies fulgentibus armis, |  |
-| 253 | Cum Paris, exitium Trojae funestaque flamma, |  |
-| 254 | Armatum adverso Menelaum ex agmine cernit |  |
-| 255 | Seque velut viso perterritus angue recepit | 255 |
-| 256 | Ad socios amens; quem postquam turpiter Hector |  |
-| 257 | Confusum terrore videt : « O dedecus » inquit |  |
-| 258 | « Aeternum patriae generisque infamia nostri, |  |
-| 259 | Terga refers? at non dubitabas hospitis olim |  |
-| 260 | Expugnare toros, cujus nunc defugis arma | 260 |
-| 261 | Vimque times! ubi sunt vires, ubi cognita nobis |  |
-| 262 | Ludorum quondam vario in certamine virtus? |  |
-| 263 | Hic animos ostende tuos : nihil adjuvat arma |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 252 | Jamque duae stabant acies fulgentibus armis, | そして今や二つの戦列が、輝く武具とともに立っていた、 |  |
+| 253 | Cum Paris, exitium Trojae funestaque flamma, | そのときパリス、トロイアの破滅にして死をもたらす炎が、 |  |
+| 254 | Armatum adverso Menelaum ex agmine cernit | 対峙する隊列の中から、武装したメネラオスを目にする、 |  |
+| 255 | Seque velut viso perterritus angue recepit | そして、蛇を見て恐れおののいた者のように身を引いた、 | 255 |
+| 256 | Ad socios amens; quem postquam turpiter Hector | 仲間たちのもとへ、取り乱して。ヘクトルは彼が不面目にも |  |
+| 257 | Confusum terrore videt : « O dedecus » inquit | 恐怖に打ちのめされているのを見て、言う。「おお、不名誉よ、 |  |
+| 258 | « Aeternum patriae generisque infamia nostri, | 祖国にとって永遠の、そして我が一族の恥辱よ、 |  |
+| 259 | Terga refers? at non dubitabas hospitis olim | 背を向けるのか。だがかつては躊躇わなかった、もてなしてくれた主人の |  |
+| 260 | Expugnare toros, cujus nunc defugis arma | 寝床を襲うことを。その者の武器を今お前は逃れ、 | 260 |
+| 261 | Vimque times! ubi sunt vires, ubi cognita nobis | その腕力を恐れるのか。お前の力はどこにある、我らに知られたものはどこにある、 |  |
+| 262 | Ludorum quondam vario in certamine virtus? | かつて競技会の様々な競争で示した勇気は。 |  |
+| 263 | Hic animos ostende tuos : nihil adjuvat arma | ここで自らの勇気を示せ。武具は何の役にも立たぬ、 |  |
 
 ### 写本異読
 
@@ -738,27 +738,27 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 21 (087) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 264 | Nobilitas formae : duro Mars milite gaudet. |  |
-| 265 | Dum jaceas in amore tuo, nos bella geremus | 265 |
-| 266 | Scilicet et nostrum fundemus in hoste cruorem ! |  |
-| 267 | Aequius adversis tecum concurrat in armis |  |
-| 268 | Impiger Atrides : spectet Danaumque Phrygumque |  |
-| 269 | Depositis populus telis, vos foedere juncto |  |
-| 270 | Adversas conferte manus, decernite ferro. » | 270 |
-| 271 | Dixit ; quem contra paucis Priameius heros |  |
-| 272 | « Quid nimis indignis » inquit « me vocibus urgues, |  |
-| 273 | O patriae, germane, decus? nam nec mihi conjunx |  |
-| 274 | Pravaque luxuria est potior virtutis honore; |  |
-| 275 | Nec vires temptare viri dextramque recuso, | 275 |
-| 276 | Dummodo victorem conjunx cum pace sequatur. » |  |
-| 277 | Dicta refert Hector; placuit sententia Grais. |  |
-| 278 | Protinus accitur Priamus, sacrisque peractis |  |
-| 279 | Foedera junguntur; post haec decedit uterque |  |
-| 280 | Depositis populus telis, campusque patescit. | 280 |
-| 281 | Interea toto procedit ab agmine Troum |  |
-| 282 | Pulcher Alexander, clipeoque insignis et hasta. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 264 | Nobilitas formae : duro Mars milite gaudet. | 容姿の美しさなど。マルスは頑強な兵士を喜ぶのだ。 |  |
+| 265 | Dum jaceas in amore tuo, nos bella geremus | お前が己の愛の中に横たわっている間に、我らは戦争を行い、 | 265 |
+| 266 | Scilicet et nostrum fundemus in hoste cruorem ! | 言うまでもなく、敵に対して我らの血を流すというわけだ！ |  |
+| 267 | Aequius adversis tecum concurrat in armis | より公平であろう、戦いにおいてお前と戦うのは、 |  |
+| 268 | Impiger Atrides : spectet Danaumque Phrygumque | 倦むことなきアトリデスが。見守るがよい、ダナオイとプリュギア人の |  |
+| 269 | Depositis populus telis, vos foedere juncto | 軍勢は、武器を置いて。お前たち二人は、盟約を結び、 |  |
+| 270 | Adversas conferte manus, decernite ferro. » | 戦いを交え、剣によって決着をつけよ。」 | 270 |
+| 271 | Dixit ; quem contra paucis Priameius heros | 彼は言った。これに対し、プリアモスの子たる英雄が短く答えた： |  |
+| 272 | « Quid nimis indignis » inquit « me vocibus urgues, | 「なぜあまりに不当な言葉でお前は私を責めるのか」と彼は言った、 |  |
+| 273 | O patriae, germane, decus? nam nec mihi conjunx | 「我が兄弟よ、祖国の誉れよ？　私にとって妻も、 |  |
+| 274 | Pravaque luxuria est potior virtutis honore; | よこしまな快楽も、武勇の名誉より尊いものではなく、 |  |
+| 275 | Nec vires temptare viri dextramque recuso, | その男の力と右手を試すことを私は拒まない、 | 275 |
+| 276 | Dummodo victorem conjunx cum pace sequatur. » | 妻が平和とともに勝者に従うのであれば。」 |  |
+| 277 | Dicta refert Hector; placuit sententia Grais. | ヘクトルはその言葉を伝える。その提案はギリシア勢を喜ばせた。 |  |
+| 278 | Protinus accitur Priamus, sacrisque peractis | 直ちにプリアモスが呼ばれ、生贄の儀礼が完了すると、 |  |
+| 279 | Foedera junguntur; post haec decedit uterque | 条約が結ばれる。この後、それぞれが退き、 |  |
+| 280 | Depositis populus telis, campusque patescit. | 軍勢は武器を置き、平原が開け放たれる。 | 280 |
+| 281 | Interea toto procedit ab agmine Troum | その間に、トロイア勢の全軍勢から前へ進み出る、 |  |
+| 282 | Pulcher Alexander, clipeoque insignis et hasta. | 美しきアレクサンドロスが、盾と槍によって際立ちながら。 |  |
 
 ### 写本異読
 
@@ -782,29 +782,29 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 22 (088) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 283 | Quem contra paribus fulgens Menelaus in armis |  |
-| 284 | Constitit et « Tecum mihi sint certamina » dixit; |  |
-| 285 | « Nec longum nostra laetabere conjuge, quam te | 285 |
-| 286 | Mox rapuisse gemes, tantummodo Juppiter adsit. » |  |
-| 287 | Dixit et adversum se concitat acer in hostem. |  |
-| 288 | Ille virum forti venientem reppulit ictu |  |
-| 289 | Seque gradu celeri recipit longeque trementem |  |
-| 290 | Hastam deinde jacit, quam devitavit Atrides. | 290 |
-| 291 | Inque vicem misso fixisset corpora telo |  |
-| 292 | Praedonis Phrygii, ni vastum ferrea pectus |  |
-| 293 | Texisset lorica viri septemplice tergo. |  |
-| 294 | Insequitur clamor; tum vero adversus uterque |  |
-| 295 | Constitit et galeam galea terit et pede plantam | 295 |
-| 296 | Conjungit, stridetque mucro mucrone corusco. |  |
-| 298 | Non aliter fortes nitida de conjuge tauri |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 283 | Quem contra paribus fulgens Menelaus in armis | 彼に向かい合って、同じような武具に輝くメネラオスが |  |
+| 284 | Constitit et « Tecum mihi sint certamina » dixit; | 立ち塞がり、言った。「戦いは私とお前の間にあるべし、 |  |
+| 285 | « Nec longum nostra laetabere conjuge, quam te | 「お前が我が妻を喜ぶのも長くは続かぬ、お前が彼女を | 285 |
+| 286 | Mox rapuisse gemes, tantummodo Juppiter adsit. » | 連れ去ったことをやがて嘆くであろう――ただユピテルが我が味方にあるならば。」 |  |
+| 287 | Dixit et adversum se concitat acer in hostem. | 彼は語ると、立ち向かう敵に向かって猛然と身を投じた。 |  |
+| 288 | Ille virum forti venientem reppulit ictu | かの男は迫り来る相手を力強い一撃で押し返し、 |  |
+| 289 | Seque gradu celeri recipit longeque trementem | 素早い足取りで身を引き、遠くから震える |  |
+| 290 | Hastam deinde jacit, quam devitavit Atrides. | 槍を彼は次に投じる、それをアトリデスは躱した、 | 290 |
+| 291 | Inque vicem misso fixisset corpora telo | そして返礼に投じられた槍によって、その体を貫いていたであろう、 |  |
+| 292 | Praedonis Phrygii, ni vastum ferrea pectus | プリュギアの略奪者の、もしその広い胸を鉄の |  |
+| 293 | Texisset lorica viri septemplice tergo. | その男の胸甲が七重の皮で守っていなかったなら。 |  |
+| 294 | Insequitur clamor; tum vero adversus uterque | 叫び声が続く。そのとき実に双方が対峙して |  |
+| 295 | Constitit et galeam galea terit et pede plantam | 立ち塞がり、兜を兜に擦り合わせ、足の裏に足を | 295 |
+| 296 | Conjungit, stridetque mucro mucrone corusco. | 合わせ、刃はきらめく刃と擦れ合って甲高い音を立てる。 |  |
+| 298 | Non aliter fortes nitida de conjuge tauri | まさにそのように、艶やかな雌をめぐって力強き牡牛たちが |  |
 
 ### 本文下欄
 
-| Verse | Text | Printed |
-|---|---|---|
-| 297 | Corpus collectum tegitur fulgentibus armis | 297 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 297 | Corpus collectum tegitur fulgentibus armis | 身を縮め、それぞれが輝く盾の背後にその体を隠す。 | 297 |
 
 ミュラーとベーレンスがすでに偽作として角括弧で囲んだ。
 
@@ -828,26 +828,26 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 23 (089) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 299 | Bella gerunt vastisque replent mugitibus auras. |  |
-| 300 | Jamque diu rigido captarant corpora ferro, | 300 |
-| 301 | Cum memor Atrides raptae sibi conjugis instat |  |
-| 302 | Dardaniumque premit juvenem mox ense rigente ; |  |
-| 303 | Cedentemque retro dum desuper appetit hostem, |  |
-| 304 | Splendidus extremas galeae percussus ad oras |  |
-| 305 | Dissiluit mucro; gemuerunt agmina Grajum. | 305 |
-| 306 | Tum vero ardescit, quamvis manus ense carebat, |  |
-| 307 | Et juvenem arrepta prosternit casside victor |  |
-| 308 | Ad sociosque trahit, et ni caligine caeca |  |
-| 309 | Texisset Cytherea virum subjectaque mento |  |
-| 310 | Fortia laxatis rupisset vincula nodis, | 310 |
-| 311 | Ultimus ille dies Paridi foret. Abstrahit auro |  |
-| 312 | Fulgentem galeam secum Menelaus et ardens |  |
-| 313 | In medios mittit proceres rursusque recurrit |  |
-| 314 | Et magnam validis contorsit viribus hastam |  |
-| 315 | In cladem Phrygii, sua quem Venus eripit hosti | 315 |
-| 316 | Ac secum in thalamos defert testudine cultos. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 299 | Bella gerunt vastisque replent mugitibus auras. | 戦いを繰り広げ、凄まじい咆哮で大気を満たす。 |  |
+| 300 | Jamque diu rigido captarant corpora ferro, | そして今や長い間、彼らは硬い鉄によって互いの体を狙い合っていた、 | 300 |
+| 301 | Cum memor Atrides raptae sibi conjugis instat | そのときアトリデスが、奪われた己の妻を思い起こして激しく迫る、 |  |
+| 302 | Dardaniumque premit juvenem mox ense rigente ; | そしてダルダニアの若者を追い詰める。やがて硬い剣をもって、 |  |
+| 303 | Cedentemque retro dum desuper appetit hostem, | 後退する敵を上から討とうとしたとき、 |  |
+| 304 | Splendidus extremas galeae percussus ad oras | 兜の外縁に打ち当たって、輝く |  |
+| 305 | Dissiluit mucro; gemuerunt agmina Grajum. | 刃は砕け散った。ギリシア勢の隊列は呻いた。 | 305 |
+| 306 | Tum vero ardescit, quamvis manus ense carebat, | そのとき彼の怒りは真に燃え上がる、その手には剣がなかったものの、 |  |
+| 307 | Et juvenem arrepta prosternit casside victor | そして勝者として兜を掴み、その若者を投げ倒し、 |  |
+| 308 | Ad sociosque trahit, et ni caligine caeca | 仲間たちのもとへと引きずっていく。そしてもし暗い霧の中に、 |  |
+| 309 | Texisset Cytherea virum subjectaque mento | キュテレアがその男を覆い隠さず、顎の下に結ばれた |  |
+| 310 | Fortia laxatis rupisset vincula nodis, | その結び目を緩めて頑丈な結び紐を断ち切っていなかったなら、 | 310 |
+| 311 | Ultimus ille dies Paridi foret. Abstrahit auro | その日はパリスの最後の日となっていたであろう。引きずり去る、黄金に |  |
+| 312 | Fulgentem galeam secum Menelaus et ardens | 輝く兜を、メネラオスが自らとともに。そして怒りに燃えて |  |
+| 313 | In medios mittit proceres rursusque recurrit | 首領たちの真ん中へとそれを投げ入れ、再び駆け戻る、 |  |
+| 314 | Et magnam validis contorsit viribus hastam | そしてその強大な力をもって大いなる槍を投げつけた、 |  |
+| 315 | In cladem Phrygii, sua quem Venus eripit hosti | プリュギア人の破滅のために。だがその男を彼自身のウェヌスが敵から奪い去り、 | 315 |
+| 316 | Ac secum in thalamos defert testudine cultos. | 鼈甲で飾られた部屋へと自らとともに運び去る。 |  |
 
 ### 写本異読
 
@@ -875,25 +875,25 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 24 (090) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 317 | Ipsa dehinc Helenam muris arcessit ab altis |  |
-| 318 | Dardanioque suos Paridi deducit amores. |  |
-| 319 | Quem tali postquam conspexit voce locuta est |  |
-| 320 | « Venisti, mea flamma, Paris, superatus ab armis | 320 |
-| 321 | Conjugis antiqui? vidi puduitque videre, |  |
-| 322 | Arreptum cum te traheret violentus Atrides |  |
-| 323 | Iliacoque tuos foedaret pulvere crines. |  |
-| 324 | Nostraque, me miseram! timui ne Doricus ensis |  |
-| 325 | Oscula disiceret; toto mihi mente relapsa | 325 |
-| 326 | Fugerat ore color, sanguisque reliquerat artus. |  |
-| 327 | Quis tibi cum saevo suasit contendere Atrida? |  |
-| 328 | An nondum vaga fama tuas pervenit ad aures |  |
-| 329 | De virtute viri? moneo, ne rursus iniquae |  |
-| 330 | Illius tua fata velis committere dextrae. » | 330 |
-| 331 | Dixerat, et largis perfundit fletibus ora. |  |
-| 332 | Tristis Alexander « Non me superavit Atrides, |  |
-| 333 | O meus ardor! » ait, « sed castae Palladis ira. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 317 | Ipsa dehinc Helenam muris arcessit ab altis | それから彼女自身が高い城壁からヘレネを呼び寄せ、 |  |
+| 318 | Dardanioque suos Paridi deducit amores. | ダルダニアのパリスのもとへと、その愛する人を連れて行く。 |  |
+| 319 | Quem tali postquam conspexit voce locuta est | 彼を目にした後、彼女はこのような言葉で語りかけた： |  |
+| 320 | « Venisti, mea flamma, Paris, superatus ab armis | 「戻られたのですか、我が炎たるパリスよ、武器によって打ち負かされて、 | 320 |
+| 321 | Conjugis antiqui? vidi puduitque videre, | かつての夫の？　私は見ました、そして見るのを恥じました、 |  |
+| 322 | Arreptum cum te traheret violentus Atrides | 乱暴なアトリデスがあなたを捕らえて引きずり、 |  |
+| 323 | Iliacoque tuos foedaret pulvere crines. | イリオンの塵であなたの髪を汚したときを。 |  |
+| 324 | Nostraque, me miseram! timui ne Doricus ensis | そして私たちの――ああ哀れな私！――私は恐れました、ドリスの剣が |  |
+| 325 | Oscula disiceret; toto mihi mente relapsa | 口づけを引き裂いてしまうのではないかと。心は崩れ落ち、私の顔の | 325 |
+| 326 | Fugerat ore color, sanguisque reliquerat artus. | すべてから血色が失せ、血は手足から去っていました。 |  |
+| 327 | Quis tibi cum saevo suasit contendere Atrida? | 誰が獰猛なアトリデスと争うようあなたを説得したのですか。 |  |
+| 328 | An nondum vaga fama tuas pervenit ad aures | それとも彷徨う噂はまだあなたの耳に届いていないのですか、 |  |
+| 329 | De virtute viri? moneo, ne rursus iniquae | その男の武勇についての？　私は警告します、再び |  |
+| 330 | Illius tua fata velis committere dextrae. » | 彼の敵意ある右手に自らの運命を委ねようとしないように。」 | 330 |
+| 331 | Dixerat, et largis perfundit fletibus ora. | 彼女はこう語り、溢れる涙で顔を濡らす。 |  |
+| 332 | Tristis Alexander « Non me superavit Atrides, | 気落ちしたアレクサンドロス。「私を打ち負かしたのはアトリデスではない、 |  |
+| 333 | O meus ardor! » ait, « sed castae Palladis ira. | 我が炎よ」と彼は言う、「貞潔なパラスの怒りなのだ。 |  |
 
 ### 写本異読
 
@@ -917,18 +917,18 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 25 (091) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 334 | Mox illum nostris succumbere turpiter armis |  |
-| 335 | Aspicies, aderitque meo Cytherea labori. » | 335 |
-| 336 | Post haec amplexu per mutua corpora juncto |  |
-| 337 | Incubuit membris Cygneidos; illa soluto |  |
-| 338 | Accepit flammas gremio Trojaeque suasque. |  |
-| 339 | Interea toto Menelaus in agmine Troum |  |
-| 340 | Quaerit Alexandrum victorque huc fertur et illuc. | 340 |
-| 341 | Quem frater socias acuens in bella catervas |  |
-| 342 | Adjuvat et forti pulsos Phrygas increpat ore |  |
-| 343 | Servarique jubet leges Helenamque reposcit. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 334 | Mox illum nostris succumbere turpiter armis | やがてあの男が我が武器に不面目にも屈するのを、 |  |
+| 335 | Aspicies, aderitque meo Cytherea labori. » | お前は目にするであろう、そしてキュテレアが我が奮闘を助けてくれるであろう。」 | 335 |
+| 336 | Post haec amplexu per mutua corpora juncto | この後、体と体を抱擁に結び合わせて、 |  |
+| 337 | Incubuit membris Cygneidos; illa soluto | キュグネイスの手足の上に彼は横たわった。彼女は解かれた |  |
+| 338 | Accepit flammas gremio Trojaeque suasque. | 懐に、トロイアの炎と自らの炎の双方を受け入れた。 |  |
+| 339 | Interea toto Menelaus in agmine Troum | その間にメネラオスは、トロイア勢の全隊列の中で、 |  |
+| 340 | Quaerit Alexandrum victorque huc fertur et illuc. | アレクサンドロスを探し求め、勝者としてあちこちへと駆け回る。 | 340 |
+| 341 | Quem frater socias acuens in bella catervas | 彼をその兄弟が、味方の軍勢を戦いへと奮い立たせながら、 |  |
+| 342 | Adjuvat et forti pulsos Phrygas increpat ore | 助け、力強い声で打ち負かされたプリュギア人を叱責し、 |  |
+| 343 | Servarique jubet leges Helenamque reposcit. | 約定が守られるよう命じ、ヘレネの返還を要求する。 |  |
 
 ### 写本異読
 
@@ -944,19 +944,19 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: IV.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 344 | Cumque inter sese proceres certamen haberent, |  |
-| 345 | Concilium omnipotens habuit regnator Olympi, | 345 |
-| 346 | Foederaque intento turbavit Pandarus arcu, |  |
-| 347 | Te, Menelae, petens; laterique volatile telum |  |
-| 348 | Incidit et tunicam ferro squamisque rigentem |  |
-| 349 | Dissecat : excedit pugna gemebundus Atrides |  |
-| 350 | Castraque tuta petit. Quem doctus ab arte paterna | 350 |
-| 351 | Paeoniis curat juvenis Podalirius herbis |  |
-| 352 | Atque iterum in caedes horrendaque proelia mittit. |  |
-| 353 | Armavit fortes Agamemnonis ira Pelasgos, |  |
-| 354 | Et dolor in pugnam cunctos communis agebat. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 344 | Cumque inter sese proceres certamen haberent, | そして首領たちが互いに争いを繰り広げている間に、 |  |
+| 345 | Concilium omnipotens habuit regnator Olympi, | オリュンポスの全能の支配者が会議を開いた、 | 345 |
+| 346 | Foederaque intento turbavit Pandarus arcu, | そしてパンダロスが引き絞られた弓をもって条約を破った、 |  |
+| 347 | Te, Menelae, petens; laterique volatile telum | お前を狙って、メネラオスよ。そして脇腹に、飛翔する矢が |  |
+| 348 | Incidit et tunicam ferro squamisque rigentem | 落ち、そして鉄と鱗片で強固なチュニックを |  |
+| 349 | Dissecat : excedit pugna gemebundus Atrides | 切り裂く。呻きながらアトリデスは戦いから身を引き、 |  |
+| 350 | Castraque tuta petit. Quem doctus ab arte paterna | 安全な陣営を目指す。彼を、父の術によって教えを受けた | 350 |
+| 351 | Paeoniis curat juvenis Podalirius herbis | 若きポダレイリオスがパイオンの薬草で手当てし、 |  |
+| 352 | Atque iterum in caedes horrendaque proelia mittit. | そして再び彼を殺戮と恐るべき戦いの中へと送り出す。 |  |
+| 353 | Armavit fortes Agamemnonis ira Pelasgos, | アガメムノンの怒りが勇敢なペラスゴイを武装させ、 |  |
+| 354 | Et dolor in pugnam cunctos communis agebat. | そして共通の悲痛が彼ら全員を戦いへと駆り立てた。 |  |
 
 ### 写本異読
 
@@ -974,22 +974,22 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 27 (093) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 355 | Bellum ingens oritur, multumque utrimque cruoris | 355 |
-| 356 | Funditur et totis sternuntur corpora campis ; |  |
-| 357 | Inque vicem Troumque cadunt Danaumque catervae. |  |
-| 358 | Nec requies datur ulla viris; sonat undique Mavors, |  |
-| 359 | Telorumque volat cunctis e partibus imber. |  |
-| 360 | Occidit Antilochi rigido demissus ad umbras | 360 |
-| 361 | Ense Thalysiades optataque lumina linquit. |  |
-| 362 | Inde manu forti Grajorum terga prementem |  |
-| 363 | Occupat Anthemione satum Telamonius Ajax |  |
-| 364 | Et praedurato transfigit pectora telo : |  |
-| 365 | Purpuream vomit ille animam, sua sanguine multo | 365 |
-| 366 | Arma rigat moriens. Tum magnis Antiphus hastam |  |
-| 367 | Viribus adversum conisus corpore toto |  |
-| 368 | Torquet in Ajacem : telumque erravit ab hoste |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 355 | Bellum ingens oritur, multumque utrimque cruoris | 大いなる戦いが起こり、両陣営から多くの血が | 355 |
+| 356 | Funditur et totis sternuntur corpora campis ; | 流され、平原のいたるところに死体が打ち倒される、 |  |
+| 357 | Inque vicem Troumque cadunt Danaumque catervae. | そして代わるがわるトロイア勢とダナオイの隊列が倒れ、 |  |
+| 358 | Nec requies datur ulla viris; sonat undique Mavors, | 男たちにいかなる休息も与えられぬ。マウォルスがいたるところで鳴り響き、 |  |
+| 359 | Telorumque volat cunctis e partibus imber. | あらゆる方角から飛び道具の雨が飛来する。 |  |
+| 360 | Occidit Antilochi rigido demissus ad umbras | 倒れる、影の中へと沈められて、アンティロコスの硬い | 360 |
+| 361 | Ense Thalysiades optataque lumina linquit. | 剣によって、タリュシアデスが。そして切望された光を去る。 |  |
+| 362 | Inde manu forti Grajorum terga prementem | 次いで力強い手をもって、ギリシア勢の背後を激しく圧迫していた、 |  |
+| 363 | Occupat Anthemione satum Telamonius Ajax | アンテミオンの子に、テラモンのアイアスが先んじて襲いかかり、 |  |
+| 364 | Et praedurato transfigit pectora telo : | そして硬化させた武器をもってその胸を貫いた。 |  |
+| 365 | Purpuream vomit ille animam, sua sanguine multo | かの男は紫の命を吐き出す。おびただしい血とともに | 365 |
+| 366 | Arma rigat moriens. Tum magnis Antiphus hastam | 死にゆきながらその武具を濡らす。そのときアンティポスは、その槍を、大いなる |  |
+| 367 | Viribus adversum conisus corpore toto | 力をもって、全身で相手に向かって力を振り絞り、 |  |
+| 368 | Torquet in Ajacem : telumque erravit ab hoste | アイアスに向かって投じた。そしてその武器は狙った敵を外れ、 |  |
 
 ### 写本異読
 
@@ -1015,21 +1015,21 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 28 (094) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 369 | Inque hostem cecidit, namque ictus in inguine Leucus. |  |
-| 370 | Concidit infelix prostratus vulnere tristi | 370 |
-| 371 | Et carpit virides moribundis dentibus herbas. |  |
-| 372 | Impiger Atrides casu commotus amici |  |
-| 373 | Democoonta petit teloque adversa trabali |  |
-| 374 | Tempora transadigit vaginaque horridus ensem |  |
-| 375 | Eripit; ille suis moriens resupinus in armis | 375 |
-| 376 | Concidit et terram moribundo vertice pulsat. |  |
-| 377 | Jamque Amarynciden saxi dejecerat ictu |  |
-| 378 | Pirous Imbrasides dederatque silentibus umbris; |  |
-| 379 | Dumque avidus praedae juvenem spoliare parabat, |  |
-| 380 | Desuper hasta venit dextra librata Thoantis, | 380 |
-| 381 | Perque viri scapulas annosaque pectora transit. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 369 | Inque hostem cecidit, namque ictus in inguine Leucus. | 別の敵の上に落ちた。レウコスが鼠径部を打たれたのである。 |  |
+| 370 | Concidit infelix prostratus vulnere tristi | 不運な男は倒れ、痛ましい傷によって打ち倒され、 | 370 |
+| 371 | Et carpit virides moribundis dentibus herbas. | 死にゆく歯で緑の草を引き抜く。 |  |
+| 372 | Impiger Atrides casu commotus amici | 倦むことなきアトリデスは、友の倒れたことに心を揺さぶられ、 |  |
+| 373 | Democoonta petit teloque adversa trabali | デモコオンに襲いかかり、梁のように太い槍をもって向かい合う |  |
+| 374 | Tempora transadigit vaginaque horridus ensem | こめかみを貫き通し、恐ろしくも鞘から剣を |  |
+| 375 | Eripit; ille suis moriens resupinus in armis | 引き抜く。かの男は死にゆきながら、自らの武具をまとって仰向けに | 375 |
+| 376 | Concidit et terram moribundo vertice pulsat. | 倒れ伏し、瀕死の頭で大地を打つ。 |  |
+| 377 | Jamque Amarynciden saxi dejecerat ictu | そして今や、石の一撃によってアマリュンキデスは打ち倒され、 |  |
+| 378 | Pirous Imbrasides dederatque silentibus umbris; | ペイロオス・インブラシデスによって、物言わぬ影たちに引き渡されていた。 |  |
+| 379 | Dumque avidus praedae juvenem spoliare parabat, | そして戦利品を渇望し、その若者の武具を剥ぎ取ろうとしていたとき、 |  |
+| 380 | Desuper hasta venit dextra librata Thoantis, | 上からトアスの右手によって投じられた槍が飛来し、 | 380 |
+| 381 | Perque viri scapulas annosaque pectora transit. | かの男の肩甲骨と老いた胸を貫き通す。 |  |
 
 ### 写本異読
 
@@ -1058,15 +1058,15 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 29 (095) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 382 | In vultus ruit ille suos calidumque cruorem |  |
-| 383 | Ore vomit stratusque super sua palpitat arma. |  |
-| 384 | Sanguine Dardanii manabant undique campi, |  |
-| 385 | Manabant amnes passim ; pugnatur ubique, | 385 |
-| 386 | Ardet et immixtis amborum exercitus armis, |  |
-| 387 | Et modo Trojanis virtus, modo crescit Achivis, |  |
-| 388 | Laetaque per varios petitur victoria casus. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 382 | In vultus ruit ille suos calidumque cruorem | かの男はうつ伏せに倒れ、そして温かい血を |  |
+| 383 | Ore vomit stratusque super sua palpitat arma. | 口から吐き出し、自らの武具の上に横たわって身悶えする。 |  |
+| 384 | Sanguine Dardanii manabant undique campi, | ダルダニアの平原はいたるところで血に浸り、 |  |
+| 385 | Manabant amnes passim ; pugnatur ubique, | 河川はあちこちで血を流した。いたるところで戦いが行われ、 | 385 |
+| 386 | Ardet et immixtis amborum exercitus armis, | そして双方の軍勢が燃え立ち、その武器を交錯させる、 |  |
+| 387 | Et modo Trojanis virtus, modo crescit Achivis, | そして今やトロイア勢に、今やアカイア人に勇気が湧き上がり、 |  |
+| 388 | Laetaque per varios petitur victoria casus. | 変転する運命を通じて、歓喜の勝利が求められる。 |  |
 
 ### 写本異読
 
@@ -1083,20 +1083,20 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: V.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 389 | Hic postquam Danaum longe cedentia vidit |  |
-| 390 | Agmina Tydides tumidumque increscere Martem. | 390 |
-| 391 | In medias acies, qua plurimus imminet hostis, |  |
-| 392 | Irruit et versas prosternit caede phalanges |  |
-| 393 | Huc illuc ensemque ferox hastamque coruscat. |  |
-| 394 | Bellica Pallas adest flagrantiaque ignibus arma |  |
-| 395 | Adjuvat atque animos juveni viresque ministrat. | 395 |
-| 396 | Ille, boum veluti viso grege saeva leaena, |  |
-| 397 | Quam stimulat jejuna fames, ruit agmina contra |  |
-| 398 | Et prostrata necat vesano corpora dente : |  |
-| 399 | Sic ruit in medios hostes Calydonius heros, |  |
-| 400 | Virginis armigerae monitis et numine tutus. | 400 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 389 | Hic postquam Danaum longe cedentia vidit | そのとき、彼が目にすると、遥か後方へと退くダナオイの |  |
+| 390 | Agmina Tydides tumidumque increscere Martem. | その隊列と、膨れ上がったマルスが猛威を増すのを、テュディデスは、 | 390 |
+| 391 | In medias acies, qua plurimus imminet hostis, | 敵が最も密集して迫る、戦列の真っ只中へと、 |  |
+| 392 | Irruit et versas prosternit caede phalanges | 突入し、敗走する密集方陣を殺戮をもって薙ぎ倒す。 |  |
+| 393 | Huc illuc ensemque ferox hastamque coruscat. | 彼は獰猛に、あちらこちらへと剣と槍を煌めかせる。 |  |
+| 394 | Bellica Pallas adest flagrantiaque ignibus arma | 戦好きのパラスが傍らに現れ、炎で燃え盛る彼の武具を |  |
+| 395 | Adjuvat atque animos juveni viresque ministrat. | 助け、若者に勇気と力を授ける。 | 395 |
+| 396 | Ille, boum veluti viso grege saeva leaena, | 彼は――獰猛な牝獅子が、牛の群れを目にして、 |  |
+| 397 | Quam stimulat jejuna fames, ruit agmina contra | 激しい飢えに駆り立てられ、その群れに向かって突進し、 |  |
+| 398 | Et prostrata necat vesano corpora dente : | 倒れた獲物を狂気じみた牙で殺すように―― |  |
+| 399 | Sic ruit in medios hostes Calydonius heros, | そのようにカリュドンの英雄は敵陣の真っ只中へと突進する、 |  |
+| 400 | Virginis armigerae monitis et numine tutus. | 武装した処女の忠告と神聖な力によって護られながら。 | 400 |
 
 ### 写本異読
 
@@ -1115,24 +1115,24 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 31 (097) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 401 | Conversi dant terga Phryges; fugientibus ille |  |
-| 402 | Instat et exstructos morientum calcat acervos. |  |
-| 403 | Dumque ferit sternitque viros, videt ecce Daretis |  |
-| 404 | Adverso stantes furibundus in agmine natos, |  |
-| 405 | Phegeaque Idaeumque simul; quem cuspide Phegeus | 405 |
-| 406 | Occupat ante gravi, sed vulnera depulit umbo, |  |
-| 407 | Vitatumque solo ferrum stetit : haut mora, totis |  |
-| 408 | Ingentem torquet Tydides viribus hastam |  |
-| 409 | Transadigitque viri pectus ; pars cuspidis ante |  |
-| 410 | Eminet, et prodit scapulis pars altera fossis. | 410 |
-| 411 | Hunc ubi fundentem calidum de pectore flumen |  |
-| 412 | Versantemque oculos animamque per ora vomentem |  |
-| 413 | Conspexit frater, stricto celer advolat ense |  |
-| 414 | Germanique cupit fatorum existere vindex. |  |
-| 415 | Sed neque vim saevi nec fortia sustinet arma | 415 |
-| 416 | Tydidae contraque tamen defendere temptat. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 401 | Conversi dant terga Phryges; fugientibus ille | プリュギア人は背を向け、逃げる彼らに彼は |  |
+| 402 | Instat et exstructos morientum calcat acervos. | 迫り、死にゆく者たちが積み重なった山を踏み躙る。 |  |
+| 403 | Dumque ferit sternitque viros, videt ecce Daretis | そして男たちを討ち、薙ぎ倒す間、見よ、彼はダレスの |  |
+| 404 | Adverso stantes furibundus in agmine natos, | 息子たちが敵陣の列に立っているのを、激しい怒りの中で目にする、 |  |
+| 405 | Phegeaque Idaeumque simul; quem cuspide Phegeus | ペゲウスとイダイオスを同時に。彼に、槍の切っ先をもってペゲウスが | 405 |
+| 406 | Occupat ante gravi, sed vulnera depulit umbo, | 重い槍で先んじて襲いかかるが、盾の突起が傷を防ぎ、 |  |
+| 407 | Vitatumque solo ferrum stetit : haut mora, totis | 逸らされた鉄の穂先は地面に突き刺さった。遅滞なく、すべての |  |
+| 408 | Ingentem torquet Tydides viribus hastam | 力を込めてテュディデスは巨大な槍を投じ、 |  |
+| 409 | Transadigitque viri pectus ; pars cuspidis ante | その男の胸を貫き通す。切っ先の一端は前方に |  |
+| 410 | Eminet, et prodit scapulis pars altera fossis. | 突き出し、もう一端は貫かれた肩甲骨から突き出る。 | 410 |
+| 411 | Hunc ubi fundentem calidum de pectore flumen | この男が胸から熱い流れを注ぎ出し、 |  |
+| 412 | Versantemque oculos animamque per ora vomentem | 目をぐるりと動かし、口から命を吐き出しているのを、 |  |
+| 413 | Conspexit frater, stricto celer advolat ense | その兄弟が見ると、彼は抜いた剣を手に素早く馳せ寄り、 |  |
+| 414 | Germanique cupit fatorum existere vindex. | 兄弟の運命の復讐者として立ち現れることを熱望する。 |  |
+| 415 | Sed neque vim saevi nec fortia sustinet arma | しかし彼は耐えられない、猛々しい者の力にも強い武具にも、 | 415 |
+| 416 | Tydidae contraque tamen defendere temptat. | テュディデスの。それでもなお防ぎ止めようと試みる。 |  |
 
 ### 写本異読
 
@@ -1157,23 +1157,23 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 32 (098) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 417 | Ut volucris, derepta sui cum corpora nati |  |
-| 418 | Accipitrem laniare videt, nec tendere contra |  |
-| 419 | Auxilium nec ferre suo valet anxia nato, |  |
-| 420 | Quodque potest, levibus plangit sua pectora pennis : | 420 |
-| 421 | Sic hostem Idaeus germani caede superbum |  |
-| 422 | Spectat atrox miseroque nequit succurrere fratri; |  |
-| 423 | Et nisi cessisset, dextra cecidisset eadem. |  |
-| 424 | Nec minus in Teucros armis furit alter Atrides |  |
-| 425 | Insequiturque acies et ferro funera miscet. | 425 |
-| 426 | Obvius huic fatis occurrit ductus iniquis |  |
-| 427 | Infelix Hodius, quem jactae cuspidis ictu |  |
-| 428 | Sternit et ingenti scapulas transverberat hasta. |  |
-| 429 | Hinc petit Idomeneus adversa ex parte ruentem |  |
-| 430 | Maeoniden Phaestum; cujus post funera laetus | 430 |
-| 431 | E Strophio genitum Stygias demittit ad umbras. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 417 | Ut volucris, derepta sui cum corpora nati | 鳥が、奪われた我が子の骸を |  |
+| 418 | Accipitrem laniare videt, nec tendere contra | 鷹が切り刻むのを目にし、それに立ち向かうことも、 |  |
+| 419 | Auxilium nec ferre suo valet anxia nato, | 苦悶しながら我が子を助けることもできず、 |  |
+| 420 | Quodque potest, levibus plangit sua pectora pennis : | 己にできることとして、軽い翼で自らの胸を打つように、 | 420 |
+| 421 | Sic hostem Idaeus germani caede superbum | そのようにイダイオスは、兄弟の殺戮に誇る敵を |  |
+| 422 | Spectat atrox miseroque nequit succurrere fratri; | 猛々しく見つめ、哀れな兄弟に救援をもたらすことができず、 |  |
+| 423 | Et nisi cessisset, dextra cecidisset eadem. | そして退却していなかったなら、同じ右手によって討ち倒されていたであろう。 |  |
+| 424 | Nec minus in Teucros armis furit alter Atrides | 武具を身に纏い、もう一人のアトリデスもテウクロイに対して劣らず激怒し、 |  |
+| 425 | Insequiturque acies et ferro funera miscet. | 彼らの戦列を追撃し、鉄の刃をもって死の惨劇を撒き散らす。 | 425 |
+| 426 | Obvius huic fatis occurrit ductus iniquis | 過酷な運命に導かれ、彼の行く手に立ちはだかるのは |  |
+| 427 | Infelix Hodius, quem jactae cuspidis ictu | 不幸なホディオスであり、彼を、投じられた槍の切っ先の一撃をもって |  |
+| 428 | Sternit et ingenti scapulas transverberat hasta. | 彼は薙ぎ倒し、その両肩を巨大な槍で貫き通す。 |  |
+| 429 | Hinc petit Idomeneus adversa ex parte ruentem | 次いでイドメネウスは襲う、反対側から突進してくる |  |
+| 430 | Maeoniden Phaestum; cujus post funera laetus | マエオニデス・パイストスを。その死ののちに歓喜しつつ、 | 430 |
+| 431 | E Strophio genitum Stygias demittit ad umbras. | ストロピオスの子をステュクスの影たちのもとへと送り届ける。 |  |
 
 ### 写本異読
 
@@ -1199,20 +1199,20 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 33 (099) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 432 | Meriones Phereclum vibrata perculit hasta, |  |
-| 433 | Pedaeumque Meges ; tum vastis horridus armis |  |
-| 434 | Eurypylus gladio venientem Hypsenora fundit |  |
-| 435 | Et pariter vita juvenem spoliavit et armis. | 435 |
-| 436 | Parte alia volitat sinuoso Pandarus arcu |  |
-| 437 | Tydidenque oculis immensa per agmina quaerit. |  |
-| 438 | Quem postquam Troum sternentem corpora vidit, |  |
-| 439 | Horrida contento derexit spicula cornu |  |
-| 440 | Et summas umeri destrinxit acumine partes. | 440 |
-| 441 | Tum vero ardescit juvenis Calydonius ira, |  |
-| 442 | In mediasque acies animosi more leonis |  |
-| 443 | Fertur et Astynoum magnumque in Hypirona tendit : |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 432 | Meriones Phereclum vibrata perculit hasta, | メリオネスは振りかざした槍をもってペレクロスを討った、 |  |
+| 433 | Pedaeumque Meges ; tum vastis horridus armis | そしてメゲスがペダイオスを。そのとき、巨大な武具を帯びて恐るべき、 |  |
+| 434 | Eurypylus gladio venientem Hypsenora fundit | エウリュピュロスは向かって来るヒュプセノルを剣で討ち倒し、 |  |
+| 435 | Et pariter vita juvenem spoliavit et armis. | 若者から命と武具の双方を等しく奪い去った。 | 435 |
+| 436 | Parte alia volitat sinuoso Pandarus arcu | 別の場所では、パンダロスが湾曲した弓を手に飛び回り、 |  |
+| 437 | Tydidenque oculis immensa per agmina quaerit. | 広大な戦列の間に目でテュディデスを捜し求める。 |  |
+| 438 | Quem postquam Troum sternentem corpora vidit, | 彼がトロイアの戦士たちを薙ぎ倒しているのを目にすると、 |  |
+| 439 | Horrida contento derexit spicula cornu | 引き絞られた角弓から恐るべき矢の狙いを定め、 |  |
+| 440 | Et summas umeri destrinxit acumine partes. | その切っ先をもって彼の肩の表皮をかすめた。 | 440 |
+| 441 | Tum vero ardescit juvenis Calydonius ira, | そのときこそ実に、カリュドンの若者は怒りに燃え上がり、 |  |
+| 442 | In mediasque acies animosi more leonis | そして戦列の真っ只中へと、勇猛な獅子の如く、 |  |
+| 443 | Fertur et Astynoum magnumque in Hypirona tendit : | 突進し、アステュノオスと力強きヒュペイロンへと向かう。 |  |
 
 ### 写本異読
 
@@ -1236,23 +1236,23 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 34 (100) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 444 | Cominus hunc gladio, jaculo ferit eminus illum. |  |
-| 445 | Inde premit Polyidon Abantaque cuspide forti | 445 |
-| 446 | Et notum bello Xanthum vastumque Thoonem. |  |
-| 447 | Post hos infestus Chromiumque et Echemona telo |  |
-| 448 | Proturbat celeri pariterque ad Tartara mittit. |  |
-| 449 | Tu quoque Tydidae prostratus, Pandare, dextra |  |
-| 450 | Occidis, infelix, accepto vulnere turpi, | 450 |
-| 451 | Dextera qua naris fronti conjungitur imae. |  |
-| 452 | Dissipat et cerebrum galeae cum parte revulsum |  |
-| 453 | Ossaque confossi spargit Tydeius ensis. |  |
-| 454 | Jamque manum Aeneas simul et Calydonius heros |  |
-| 455 | Contulerant jactisque inter se cominus hastis | 455 |
-| 456 | Undique rimabant inimico corpora ferro, |  |
-| 457 | Et modo cedebant retro, modo deinde coibant. |  |
-| 458 | Postquam utrique diu steterant nec vulnera magnus |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 444 | Cominus hunc gladio, jaculo ferit eminus illum. | 前者を白兵戦で剣をもって、後者を遠くから投げ槍をもって討つ。 |  |
+| 445 | Inde premit Polyidon Abantaque cuspide forti | 次いで強大な槍をもってポリュイドスとアバスを激しく圧迫し、 | 445 |
+| 446 | Et notum bello Xanthum vastumque Thoonem. | そして戦で名高いクサントスと、巨躯のトオンを。 |  |
+| 447 | Post hos infestus Chromiumque et Echemona telo | 彼らの後、敵意に満ちて、クロミオスとエケモンをも武器で―― |  |
+| 448 | Proturbat celeri pariterque ad Tartara mittit. | 素早いもので追い散らし、諸共にタルタロスへと送り届ける。 |  |
+| 449 | Tu quoque Tydidae prostratus, Pandare, dextra | 汝もまたテュディデスの右手に薙ぎ倒され、パンダロスよ、 |  |
+| 450 | Occidis, infelix, accepto vulnere turpi, | 命を落とす、不幸な男よ、恥ずべき傷を受け、 | 450 |
+| 451 | Dextera qua naris fronti conjungitur imae. | 右の鼻孔が額の最下部に接するその場所で。 |  |
+| 452 | Dissipat et cerebrum galeae cum parte revulsum | そして兜の一部とともに引き裂かれた脳を撒き散らし、 |  |
+| 453 | Ossaque confossi spargit Tydeius ensis. | 刺し貫かれた男の骨を撒き散らす、テュデウスの子の剣が。 |  |
+| 454 | Jamque manum Aeneas simul et Calydonius heros | そして今や、アイネイアスとカリュドンの英雄は一騎打ちに |  |
+| 455 | Contulerant jactisque inter se cominus hastis | 交わり、互いに近距離で槍を投げ合って、 | 455 |
+| 456 | Undique rimabant inimico corpora ferro, | あらゆる側から彼らは敵意ある刃をもって互いの肉体の隙を探り、 |  |
+| 457 | Et modo cedebant retro, modo deinde coibant. | 時に後退し、時に再び詰め寄っていた。 |  |
+| 458 | Postquam utrique diu steterant nec vulnera magnus | 双方が長く持ちこたえた後、傷を、力強き |  |
 
 ### 写本異読
 
@@ -1278,25 +1278,25 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 35 (101) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 459 | Qua daret infesto Tydides ense videbat, |  |
-| 460 | Saxum ingens, medio quod forte jacebat in agro, | 460 |
-| 461 | Bis seni quod vix juvenes tellure levarent, |  |
-| 462 | Sustulit et magno conamine misit in hostem. |  |
-| 463 | Ille ruit prostratus humi cum fortibus armis; |  |
-| 464 | Quem Venus aethereas genetrix delapsa per auras |  |
-| 465 | Excipit, et nigra corpus caligine texit. | 465 |
-| 466 | Non tulit Oenides animis nebulasque per ipsas |  |
-| 467 | Fertur et in Venerem flagrantibus irruit armis |  |
-| 468 | Et neque quem demens ferro petat inspicit ante |  |
-| 469 | Caelestemque manum mortali vulnerat hasta. |  |
-| 470 | Icta petit caelum terris Cytherea relictis | 470 |
-| 471 | Atque ibi sidereae queritur sua vulnera matri. |  |
-| 472 | Dardanium Aenean servat Trojanus Apollo |  |
-| 473 | Accenditque animos iterumque ad bella reducit. |  |
-| 474 | Undique consurgunt acies et pulvere caelum |  |
-| 475 | Conditur horrendisque sonat clamoribus aether. | 475 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 459 | Qua daret infesto Tydides ense videbat, | テュディデスが敵意ある剣でどこに負わせられるか見出せないでいると、 |  |
+| 460 | Saxum ingens, medio quod forte jacebat in agro, | 野の真ん中にたまたま転がっていた巨大な岩を、 | 460 |
+| 461 | Bis seni quod vix juvenes tellure levarent, | 十二人の若者でも地面から持ち上げるのがやっとであるほどの岩を、 |  |
+| 462 | Sustulit et magno conamine misit in hostem. | 彼は持ち上げ、渾身の力を込めて敵に向かって投げつけた。 |  |
+| 463 | Ille ruit prostratus humi cum fortibus armis; | 敵は強固な武具とともに、地面に薙ぎ倒されて崩れ落ち、 |  |
+| 464 | Quem Venus aethereas genetrix delapsa per auras | 彼を、母なるウェヌスが天の空を滑り降りて |  |
+| 465 | Excipit, et nigra corpus caligine texit. | 抱き留め、その身体を黒い霧で覆った。 | 465 |
+| 466 | Non tulit Oenides animis nebulasque per ipsas | オエニデスは心の中でそれに耐えられず、雲そのものを通って |  |
+| 467 | Fertur et in Venerem flagrantibus irruit armis | 突進し、燃え盛る武具を身に纏ってウェヌスへと襲いかかり、 |  |
+| 468 | Et neque quem demens ferro petat inspicit ante | 狂気の中で、自らが誰を刃で襲っているのかを前もって見ようともせず、 |  |
+| 469 | Caelestemque manum mortali vulnerat hasta. | そしてその天の御手を、死すべき人間の槍をもって傷つける。 |  |
+| 470 | Icta petit caelum terris Cytherea relictis | 撃たれたキュテレアは、地上を去り、天を目指し、 | 470 |
+| 471 | Atque ibi sidereae queritur sua vulnera matri. | そしてそこで、天上の母に自らの傷を訴える。 |  |
+| 472 | Dardanium Aenean servat Trojanus Apollo | トロイアのアポロがダルダニアのアイネイアスを救う。 |  |
+| 473 | Accenditque animos iterumque ad bella reducit. | そして彼の心を奮い立たせ、再び戦いへと引き戻す。 |  |
+| 474 | Undique consurgunt acies et pulvere caelum | あらゆる側から戦列が立ち上がり、立ち込める塵で空は |  |
+| 475 | Conditur horrendisque sonat clamoribus aether. | 覆い隠され、大気は恐るべき叫び声で鳴り響く。 | 475 |
 
 ### 写本異読
 
@@ -1323,29 +1323,29 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 36 (102) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 476 | Hic alius rapido dejectus in aequora curru |  |
-| 477 | Proteritur pedibusque simul calcatur equorum; |  |
-| 478 | Atque alius volucri trajectus pectora telo |  |
-| 479 | Quadrupedis tergo pronus ruit; illius ense |  |
-| 480 | Dejectum longe caput a cervice cucurrit; | 480 |
-| 481 | Hic jacet exanimis fuso super arma cerebro : |  |
-| 482 | Sanguine manat humus, campi sudore madescunt. |  |
-| 483 | Emicat interea Veneris pulcherrima proles |  |
-| 484 | Densaque Grajorum premit agmina nudaque late |  |
-| 485 | Terga metit gladio funestaque proelia miscet. | 485 |
-| 486 | Nec cessat spes una Phrygum fortissimus Hector |  |
-| 487 | Sternere caede viros atque agmina vertere Grajum. |  |
-| 488 | Ut lupus in campis pecudes cum vidit apertis, |  |
-| 489 | Non actor gregis ipse comes, non horrida terret |  |
-| 490 | Turba canum; fremit esuriens et neglegit omnes | 490 |
-| 491 | In mediosque greges avidus ruit : haut secus Hector |  |
-| 492 | Invadit Danaos et territat ense cruento. |  |
-| 493 | Deficiunt Grajorum acies, Phryges acrius instant |  |
-| 494 | Attolluntque animos : geminat victoria vires. |  |
-| 495 | Ut vidit socios infesto cedere Marti | 495 |
-| 496 | Rex Danaum, sublimis equo volat agmina circum |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 476 | Hic alius rapido dejectus in aequora curru | ここである者は、疾走する戦車から平原へと投げ出され、 |  |
+| 477 | Proteritur pedibusque simul calcatur equorum; | 押し潰され、同時に馬たちの蹄の下に踏み躙られる。 |  |
+| 478 | Atque alius volucri trajectus pectora telo | またある者は、飛び来る飛び道具に胸を刺し貫かれて |  |
+| 479 | Quadrupedis tergo pronus ruit; illius ense | 馬の背からうつ伏せに崩れ落ちる。かの者の、剣によって |  |
+| 480 | Dejectum longe caput a cervice cucurrit; | 刎ね飛ばされた首は、頸から遥か遠くへと転がった。 | 480 |
+| 481 | Hic jacet exanimis fuso super arma cerebro : | ここである男は息絶えて横たわり、脳髄は武具の上に散乱している。 |  |
+| 482 | Sanguine manat humus, campi sudore madescunt. | 大地には血潮が流れ、野は汗でびしょ濡れとなる。 |  |
+| 483 | Emicat interea Veneris pulcherrima proles | その間に、ウェヌスの最も美しき御子が躍り出て、 |  |
+| 484 | Densaque Grajorum premit agmina nudaque late | ギリシア勢の密集した戦列を激しく圧迫し、広範囲にわたってその無防備な |  |
+| 485 | Terga metit gladio funestaque proelia miscet. | 背中を剣で刈り取り、死の戦いを巻き起こす。 | 485 |
+| 486 | Nec cessat spes una Phrygum fortissimus Hector | プリュギア人の唯一の希望、最も雄々しきヘクトルもまたやめず、 |  |
+| 487 | Sternere caede viros atque agmina vertere Grajum. | 殺戮をもって男たちを薙ぎ倒し、ギリシア勢の戦列を敗走させることを。 |  |
+| 488 | Ut lupus in campis pecudes cum vidit apertis, | 狼が、開けた野で羊の群れを目にしたとき、 |  |
+| 489 | Non actor gregis ipse comes, non horrida terret | ――群れの番人自身も恐れさせず、付き従う猛々しい |  |
+| 490 | Turba canum; fremit esuriens et neglegit omnes | 犬の群れも――飢えて唸り声を上げ、そのすべてを無視して、 | 490 |
+| 491 | In mediosque greges avidus ruit : haut secus Hector | 貪欲に群れの真っ只中へと突進するように、それと変わらずヘクトルは |  |
+| 492 | Invadit Danaos et territat ense cruento. | ダナオイを襲い、血塗られた剣をもって彼らを恐怖に陥れる。 |  |
+| 493 | Deficiunt Grajorum acies, Phryges acrius instant | ギリシア勢の戦列は崩れ、プリュギア人はより激しく迫り、 |  |
+| 494 | Attolluntque animos : geminat victoria vires. | その士気を高める。勝利は彼らの力を倍加させる。 |  |
+| 495 | Ut vidit socios infesto cedere Marti | 敵意あるマルスの前に味方が退却するのを目にすると、 | 495 |
+| 496 | Rex Danaum, sublimis equo volat agmina circum | ダナオイの王は馬上に高く乗り、戦列の周囲を疾駆し、 |  |
 
 ### 写本異読
 
@@ -1370,27 +1370,27 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 37 (103) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 497 | Hortaturque duces animosque in proelia firmat. |  |
-| 498 | Mox ipse in medios audax se proripit hostes |  |
-| 499 | Oppositasque acies stricto diverberat ense. |  |
-| 500 | Ut Libycus cum forte leo procul agmina vidit | 500 |
-| 501 | Laeta boum passim virides errare per herbas, |  |
-| 502 | Attollit cervice jubas sitiensque cruoris |  |
-| 503 | In mediam erecto contendit pectore turbam : |  |
-| 504 | Sic ferus Atrides adversos fertur in hostes |  |
-| 505 | Infestasque Phrygum proturbat cuspide turmas. | 505 |
-| 506 | Virtus clara ducis vires {{ascendit\|accendit}} Achivum, |  |
-| 507 | Et spes exacuit languentia militis arma : |  |
-| 508 | Funduntur Teucri, Danai laetantur ovantes. |  |
-| 509 | Tandem hic Aenean immisso tendere curru |  |
-| 510 | Conspicit Atrides strictoque occurrere ferro | 510 |
-| 511 | Comparat et jaculum, quantas furor ipse movebat, |  |
-| 512 | Viribus intorquet, quod detulit error ab illo |  |
-| 513 | Pectus in aurigae stomachoque infigitur alto : |  |
-| 514 | Ille ruens ictu media inter lora rotasque |  |
-| 515 | Volvitur et vitam calido cum sanguine fundit. | 515 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 497 | Hortaturque duces animosque in proelia firmat. | 指揮官たちを鼓舞し、戦いへとその士気を固める。 |  |
+| 498 | Mox ipse in medios audax se proripit hostes | 間もなく自ら敵陣の真っ只中へと果敢に身を投じ、 |  |
+| 499 | Oppositasque acies stricto diverberat ense. | 抜いた剣をもって立ちはだかる戦列を切り裂く。 |  |
+| 500 | Ut Libycus cum forte leo procul agmina vidit | リビュアの獅子が、遠くにたまたま群れを目にしたとき、 | 500 |
+| 501 | Laeta boum passim virides errare per herbas, | 肥えた牛たちがあちこちと緑の草地を彷徨うのを、 |  |
+| 502 | Attollit cervice jubas sitiensque cruoris | 首筋の鬣を逆立て、血に飢えつつ、 |  |
+| 503 | In mediam erecto contendit pectore turbam : | 胸を高く張り、群れの真っ只中へと突進するように、 |  |
+| 504 | Sic ferus Atrides adversos fertur in hostes | そのように猛々しきアトリデスは立ちはだかる敵へと突進し、 |  |
+| 505 | Infestasque Phrygum proturbat cuspide turmas. | 槍の切っ先をもってプリュギア人の敵意ある部隊を追い散らす。 | 505 |
+| 506 | Virtus clara ducis vires {{ascendit\|accendit}} Achivum, | 指導者の輝かしい武勇はアカイア人の力を燃え立たせ、 |  |
+| 507 | Et spes exacuit languentia militis arma : | 希望は兵士たちの鈍った武具を研ぎ澄ます。 |  |
+| 508 | Funduntur Teucri, Danai laetantur ovantes. | テウクロイは敗走し、ダナオイは勝ち誇って歓喜する。 |  |
+| 509 | Tandem hic Aenean immisso tendere curru | ついにここで、戦車に手綱を緩めて進み来るアイネイアスを、 |  |
+| 510 | Conspicit Atrides strictoque occurrere ferro | アトリデスが目にし、抜いた剣をもって迎え撃とうと | 510 |
+| 511 | Comparat et jaculum, quantas furor ipse movebat, | 彼は備え、己の激怒そのものが奮い起こすあらん限りの力で、投げ槍を |  |
+| 512 | Viribus intorquet, quod detulit error ab illo | 渾身の力を込めて投じる。しかし外れがそれを彼から逸らし、 |  |
+| 513 | Pectus in aurigae stomachoque infigitur alto : | 御者の胸へと、そして胃の深くに突き刺さる。 |  |
+| 514 | Ille ruens ictu media inter lora rotasque | かの者は一撃に倒れ、手綱と車輪の真っ只中を |  |
+| 515 | Volvitur et vitam calido cum sanguine fundit. | 転がり、温かい血潮とともに命を注ぎ出す。 | 515 |
 
 ### 写本異読
 
@@ -1415,21 +1415,21 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 38 (104) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 516 | Ingemit Aeneas curruque animosus ab alto |  |
-| 517 | Desilit et valido Crethonaque cominus ictu |  |
-| 518 | Orsilochumque ferit, quorum post funera victus |  |
-| 519 | Paphlagonum ductor Menelai concidit armis, |  |
-| 520 | Antilochique Mydon ; post hos Jovis inclita proles | 520 |
-| 521 | Sarpedon subiit funestaque proelia miscet. |  |
-| 522 | Quem contra infelix non aequis dimicat armis |  |
-| 523 | Tlepolemus magno satus Hercule, sed neque vires |  |
-| 524 | Hunc servare patris nec tot potuere labores, |  |
-| 525 | Quin caderet tenuemque daret de corpore vitam. | 525 |
-| 526 | Saucius egreditur medio certamine belli |  |
-| 527 | Sarpedon, fraudisque subit commentor Ulixes |  |
-| 528 | Et septem juvenum fortissima corpora fundit. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 516 | Ingemit Aeneas curruque animosus ab alto | アイネイアスは呻き、気概を挫かれることなく、高い戦車から |  |
+| 517 | Desilit et valido Crethonaque cominus ictu | 飛び降り、強力な一撃をもって白兵戦でクレトンと |  |
+| 518 | Orsilochumque ferit, quorum post funera victus | オルシロコスを討つ。彼らの死ののち、圧倒され、 |  |
+| 519 | Paphlagonum ductor Menelai concidit armis, | パフラゴニア勢の指揮官はメネラオスの武具の前に斃れ、 |  |
+| 520 | Antilochique Mydon ; post hos Jovis inclita proles | そしてアンティロコスの前にミュドンが。彼らの後、ユピテルの名高い御子 | 520 |
+| 521 | Sarpedon subiit funestaque proelia miscet. | サルペドンが進み出て、死の戦いを巻き起こす。 |  |
+| 522 | Quem contra infelix non aequis dimicat armis | 彼に対して、不運にも、互角ならぬ武具をもって戦うのは |  |
+| 523 | Tlepolemus magno satus Hercule, sed neque vires | 偉大なるヘラクレスから生まれたトレポレモスであるが、力も、 |  |
+| 524 | Hunc servare patris nec tot potuere labores, | 父のそれもあまたの難行も、彼を救うことはできなかった、 |  |
+| 525 | Quin caderet tenuemque daret de corpore vitam. | 斃れてその肉体から微かな命を差し出すことからは。 | 525 |
+| 526 | Saucius egreditur medio certamine belli | 傷を負い、戦争の戦いの渦中から退却するのは |  |
+| 527 | Sarpedon, fraudisque subit commentor Ulixes | サルペドンである。そして謀略の考案者ウリクセスが進み出て、 |  |
+| 528 | Et septem juvenum fortissima corpora fundit. | そして七人の非常に雄々しい若者たちの身体を薙ぎ倒す。 |  |
 
 ### 写本異読
 
@@ -1454,17 +1454,17 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 39 (105) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 529 | Hinc pugnat patriae columen Mavortius Hector, |  |
-| 530 | Illinc Tydides : sternuntur utrimque virorum | 530 |
-| 531 | Corpora per campos et sanguine prata rigantur. |  |
-| 532 | Pugnat bellipotens casta cum Pallade Mavors |  |
-| 533 | Ingentemque movet clipeum; quem sancta virago |  |
-| 534 | Egit et extrema percussum cuspide caedit, |  |
-| 535 | Attonitumque simul caelum petere ipsa coegit; | 535 |
-| 536 | Hic ille aethereo queritur sua vulnera regi |  |
-| 537 | Saucius et magni genitoris jurgia suffert. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 529 | Hinc pugnat patriae columen Mavortius Hector, | こちらでは祖国の支柱、マウォルスのヘクトルが戦い、 |  |
+| 530 | Illinc Tydides : sternuntur utrimque virorum | あちらではテュディデスが。両軍の男たちの、薙ぎ倒される | 530 |
+| 531 | Corpora per campos et sanguine prata rigantur. | 身体が野一面にあり、牧草地は血潮で潤される。 |  |
+| 532 | Pugnat bellipotens casta cum Pallade Mavors | 戦に強大なるマウォルスが貞淑なパラスと戦い、 |  |
+| 533 | Ingentemque movet clipeum; quem sancta virago | 巨大な盾を動かす。彼を聖なる戦乙女が |  |
+| 534 | Egit et extrema percussum cuspide caedit, | 追い立て、槍の切っ先で打たれた彼を傷つける。 |  |
+| 535 | Attonitumque simul caelum petere ipsa coegit; | そして彼女自身が、呆然とする彼を、直ちに天を目指すよう強いた。 | 535 |
+| 536 | Hic ille aethereo queritur sua vulnera regi | ここで彼は天の王に自らの傷を訴える、 |  |
+| 537 | Saucius et magni genitoris jurgia suffert. | 傷を負い、偉大なる父の叱責に耐える。 |  |
 
 ### 写本異読
 
@@ -1484,19 +1484,19 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: VI.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 538 | Interea magnis Acamantem viribus Ajax |  |
-| 539 | Interimit, vastumque capit Menelaus Adrastum |  |
-| 540 | Et rapit ad classes manibus post terga revinctis, | 540 |
-| 541 | Ut vivo ducat laetos ex hoste triumphos. |  |
-| 542 | Incumbunt Danai, cedit Trojana juventus |  |
-| 543 | Tergaque nuda tegit; sensit Mavortius Hector, |  |
-| 544 | Pro Danais pugnare deos validasque suorum |  |
-| 545 | Virginis armigerae subduci numine vires, | 545 |
-| 546 | Continuoque petit muros Hecubamque vocari |  |
-| 547 | Imperat et divae placari numina suadet. |  |
-| 548 | Protinus auratas innuptae Palladis arces |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 538 | Interea magnis Acamantem viribus Ajax | その間に大いなる力をもってアカマスをアイアスが |  |
+| 539 | Interimit, vastumque capit Menelaus Adrastum | 討ち取り、メネラオスは巨大なアドラストスを捕らえ、 |  |
+| 540 | Et rapit ad classes manibus post terga revinctis, | そして両手を背後に縛られた彼を船団へと引き立てる、 | 540 |
+| 541 | Ut vivo ducat laetos ex hoste triumphos. | 生ける敵から歓喜に満ちた凱旋を導くために。 |  |
+| 542 | Incumbunt Danai, cedit Trojana juventus | ダナオイが前進し、トロイアの若者たちは退き、 |  |
+| 543 | Tergaque nuda tegit; sensit Mavortius Hector, | 無防備な背後を覆う。マウォルスのヘクトルは悟った、 |  |
+| 544 | Pro Danais pugnare deos validasque suorum | 神々がダナオイのために戦い、味方の強大な |  |
+| 545 | Virginis armigerae subduci numine vires, | 力が武装した処女の力によって奪われていることを、 | 545 |
+| 546 | Continuoque petit muros Hecubamque vocari | そして直ちに城壁を目指し、ヘカベが呼ばれるよう、 |  |
+| 547 | Imperat et divae placari numina suadet. | 彼は命じ、女神の神威が宥められるよう促す。 |  |
+| 548 | Protinus auratas innuptae Palladis arces | 直ちに未婚のパラスの金色に輝く城塞へと |  |
 
 ### 写本異読
 
@@ -1513,24 +1513,24 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 41 (107) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 549 | Iliades subeunt : festis altaria sertis |  |
-| 550 | Exornant caeduntque sacras de more bidentes. | 550 |
-| 551 | Dumque preces Hecube supplex ad templa Minervae |  |
-| 552 | Pro caris genetrix natis et conjuge fundit, |  |
-| 553 | Interea Glaucus stricto decernere ferro |  |
-| 554 | Cum Diomede parat nomenque genusque roganti, |  |
-| 555 | Quis sit et unde satus, magnis cum viribus hastam | 555 |
-| 556 | Mittere temptabat, temptanti Aetolius heros |  |
-| 557 | « Quo ruis? » exclamat « quae te, scelerate, furentem |  |
-| 558 | Mens agit imparibus mecum concurrere telis? |  |
-| 559 | Hospitis arma vides, Veneris qui vulnere dextram |  |
-| 560 | Perculit et summo pupugit certamine Martem. | 560 |
-| 561 | Pone truces animos infestaque tela coerce ». |  |
-| 562 | Post haec inter se posito certamine pugnae |  |
-| 563 | Commutant clipeos inimicaque proelia {{lincunt\|linquunt}}. |  |
-| 564 | Colloquium petit interea fidissima conjunx |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 549 | Iliades subeunt : festis altaria sertis | イリアデスが登る。祭壇を祝祭の花輪で |  |
+| 550 | Exornant caeduntque sacras de more bidentes. | 彼女たちは飾り、慣習に従って聖なる羊を屠る。 | 550 |
+| 551 | Dumque preces Hecube supplex ad templa Minervae | そしてその間、ヘカベは嘆願者として、ミネルウァの神殿で祈りを |  |
+| 552 | Pro caris genetrix natis et conjuge fundit, | 愛する子供たちと夫のために、母として注ぎ出す、 |  |
+| 553 | Interea Glaucus stricto decernere ferro | その間にグラウコスは、抜き身の鋼をもって決着をつけようと |  |
+| 554 | Cum Diomede parat nomenque genusque roganti, | ディオメデスと構え、自らの名と血統を尋ねる者に向かって、 |  |
+| 555 | Quis sit et unde satus, magnis cum viribus hastam | 自分が誰であり誰の子として生まれたのか、大いなる力をもって槍を | 555 |
+| 556 | Mittere temptabat, temptanti Aetolius heros | 放とうとしていた。放とうとする彼にアイトリアの英雄は、 |  |
+| 557 | « Quo ruis? » exclamat « quae te, scelerate, furentem | 叫ぶ。「どこへ突進するのか？ 悪漢め、狂乱するお前を、いかなる |  |
+| 558 | Mens agit imparibus mecum concurrere telis? | 精神が、不釣り合いな武器をもって私と激突するよう駆り立てるのか？ |  |
+| 559 | Hospitis arma vides, Veneris qui vulnere dextram | お前が見ているのは客友の武具だ、傷によってウェヌスの右手を |  |
+| 560 | Perculit et summo pupugit certamine Martem. | 討ち据え、戦いの最高潮においてマルスを刺し貫いた者の。 | 560 |
+| 561 | Pone truces animos infestaque tela coerce ». | 凶暴な怒りを捨て、敵意ある武器を抑えよ」。 |  |
+| 562 | Post haec inter se posito certamine pugnae | こののち、互いの戦いの争いをやめ、 |  |
+| 563 | Commutant clipeos inimicaque proelia {{lincunt\|linquunt}}. | 盾を交換し、敵意ある戦いを放棄する。 |  |
+| 564 | Colloquium petit interea fidissima conjunx | その間に最も忠実な妻が対話を求め、 |  |
 
 ### 写本異読
 
@@ -1554,18 +1554,18 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 42 (108) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 565 | Hectoris Andromache parvumque ad pectora natum | 565 |
-| 566 | Astyanacta tenet ; cujus dum maximus heros |  |
-| 567 | Oscula grata petit, subito perterritus infans |  |
-| 568 | Convertit timidos materna ad pectora vultus |  |
-| 569 | Terribilemque fugit galeam cristamque micantem. |  |
-| 570 | Utque caput juvenis posito detexerat aere, | 570 |
-| 571 | Protinus infantem geminis amplectitur ulnis |  |
-| 572 | Attollensque manus « Precor, o pater optime » dixit, |  |
-| 573 | Ut meus hic, pro quo tua numina natus adoro, |  |
-| 574 | Virtutes patrias primis imitetur ab annis ». |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 565 | Hectoris Andromache parvumque ad pectora natum | ヘクトルのアンドロマケ、そして幼い息子を胸に、 | 565 |
+| 566 | Astyanacta tenet ; cujus dum maximus heros | アステュアナクスを抱く。そしてその間、強大な英雄は、 |  |
+| 567 | Oscula grata petit, subito perterritus infans | 喜ばしい口づけを求め、突然怯えた幼子は |  |
+| 568 | Convertit timidos materna ad pectora vultus | 怯えた顔を母の胸へと向け直す、 |  |
+| 569 | Terribilemque fugit galeam cristamque micantem. | 恐ろしい兜ときらめく兜飾りから身を引く。 |  |
+| 570 | Utque caput juvenis posito detexerat aere, | そして若武者が青銅を脇に置いて頭を露わにすると、 | 570 |
+| 571 | Protinus infantem geminis amplectitur ulnis | 直ちに両腕で幼子を抱きしめる、 |  |
+| 572 | Attollensque manus « Precor, o pater optime » dixit, | そして両手を掲げ、彼は言った、「最善の父よ、私は祈ります、 |  |
+| 573 | Ut meus hic, pro quo tua numina natus adoro, | そのために私があなたの神威に願う、この我が子が、 |  |
+| 574 | Virtutes patrias primis imitetur ab annis ». | 幼い年頃から父の徳を倣うことができるようにと」。 |  |
 
 ### 写本異読
 
@@ -1585,19 +1585,19 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: VII.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 575 | Haec ait, et portis acies petit acer apertis; | 575 |
-| 576 | Una deinde Paris. Postquam ad certamina ventum est, |  |
-| 577 | Protinus in medium procedit maximus Hector |  |
-| 578 | Grajorumque duces invictis provocat armis. |  |
-| 579 | Nec mora : continuo fraudis commentor Ulixes |  |
-| 580 | Et ferus Idomeneus et notus gente paterna | 580 |
-| 581 | Meriones Grajumque simul dux acer Atrides |  |
-| 582 | Ajacesque duo, claris speciosus in armis |  |
-| 583 | Eurypylus magnoque Thoas Andraemone natus |  |
-| 584 | Quique manum Veneris violavit vulnere tristi |  |
-| 585 | Procedunt; aberat nam Troum terror Achilles | 585 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 575 | Haec ait, et portis acies petit acer apertis; | こう語ると、開かれた門を通って戦列を勇んで目指し、 | 575 |
+| 576 | Una deinde Paris. Postquam ad certamina ventum est, | 次いでパリスが彼と共に行く。戦いの中へと到着したとき、 |  |
+| 577 | Protinus in medium procedit maximus Hector | 最も偉大なヘクトルが直ちに中央へと進み出た、 |  |
+| 578 | Grajorumque duces invictis provocat armis. | そして無敗の武具をもってギリシア勢の指導者たちに挑む。 |  |
+| 579 | Nec mora : continuo fraudis commentor Ulixes | 遅滞なく、直ちに計略の考案者ウリクセス、 |  |
+| 580 | Et ferus Idomeneus et notus gente paterna | そして猛々しいイドメネウス、父の血統ゆえに名高い | 580 |
+| 581 | Meriones Grajumque simul dux acer Atrides | メリオネス、彼らと共にギリシア勢の勇壮な指導者アトリデス、 |  |
+| 582 | Ajacesque duo, claris speciosus in armis | 二人のアイアス。輝く武具をまとい華麗な |  |
+| 583 | Eurypylus magnoque Thoas Andraemone natus | エウリュピュロス、偉大なアンドライモンの子トアス、 |  |
+| 584 | Quique manum Veneris violavit vulnere tristi | そして痛ましい傷によってウェヌスの手を傷つけた者が、 |  |
+| 585 | Procedunt; aberat nam Troum terror Achilles | 進み出る。というのもトロイア勢の恐怖アキレウスは不在であったからだ、 | 585 |
 
 ### 写本異読
 
@@ -1617,26 +1617,26 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 44 (110) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 586 | Et cithara dulci durum lenibat amorem. |  |
-| 587 | Ergo ubi dejectis auratam regis Atridae |  |
-| 588 | Sortibus in galeam magnus processerat Ajax, |  |
-| 589 | Principio jactis committunt proelia telis, |  |
-| 590 | Mox rigidos stringunt enses et fortibus armis | 590 |
-| 591 | Decernunt partesque oculis rimantur apertas |  |
-| 592 | Et modo terga petunt, duros modo fortibus ictus |  |
-| 593 | Depellunt clipeis; ingens ad sidera clamor |  |
-| 594 | Tollitur et vastis impletur vocibus aether. |  |
-| 595 | Non sic setigeri exacuunt fervoribus iras | 595 |
-| 596 | Pectoribusque fremunt vastis, mox dentibus uncis |  |
-| 598 | Fortia terga petunt spumantque per ora vicissim, | [598] |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 586 | Et cithara dulci durum lenibat amorem. | そして甘美なキタラをもって苛烈な愛を慰めていた。 |  |
+| 587 | Ergo ubi dejectis auratam regis Atridae | そこで、投じられたとき、王アトリデスの金箔を施した |  |
+| 588 | Sortibus in galeam magnus processerat Ajax, | 兜の中へ籤が、強大なアイアスが進み出ていた、 |  |
+| 589 | Principio jactis committunt proelia telis, | まず槍を投じることで戦いを始め、 |  |
+| 590 | Mox rigidos stringunt enses et fortibus armis | まもなく硬い剣を抜き放ち、強固な武具をもって | 590 |
+| 591 | Decernunt partesque oculis rimantur apertas | 戦い、無防備な箇所を目で探り、 |  |
+| 592 | Et modo terga petunt, duros modo fortibus ictus | ある時は背後を狙い、ある時は激しい打撃を強靭な |  |
+| 593 | Depellunt clipeis; ingens ad sidera clamor | 盾で払いのける。星々に向かって巨大な叫び声が |  |
+| 594 | Tollitur et vastis impletur vocibus aether. | 沸き上がり、天空は大きな声で満たされる。 |  |
+| 595 | Non sic setigeri exacuunt fervoribus iras | 剛毛の野猪も、これほど熱狂して怒りを研ぎ澄ましはしない、 | 595 |
+| 596 | Pectoribusque fremunt vastis, mox dentibus uncis | そして巨大な胸で唸りを上げ、やがて鉤状の牙をもって |  |
+| 598 | Fortia terga petunt spumantque per ora vicissim, | 互いの強固な背に襲いかかり、交互に口から泡を吹く。 | [598] |
 
 ### 本文下欄
 
-| Verse | Text | Printed |
-|---|---|---|
-| 597 | Alterni librant gladios et vulnera miscent | 597 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 597 | Alterni librant gladios et vulnera miscent | 彼らは交互に剣を振るい、傷を交わし合う。 | 597 |
 
 ウェルンスドルフとミュラーが削除した。これは単なる注記（グロッサー）にすぎない。
 
@@ -1662,25 +1662,25 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 45 (111) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 599 | Fumiferae nubes et crebri fulminis ignes |  |
-| 600 | Jactantur magnoque implentur murmure silvae. | 600 |
-| 602 | Tandem animis armisque furens Telamonius Ajax | [602] |
-| 603 | Insignem bello petit Hectora, quaque patescit |  |
-| 604 | Nuda viri cervix, fulgentem derigit hastam : |  |
-| 605 | Ille ictum celeri praevidit callidus astu | 605 |
-| 606 | Tergaque summisit ferrumque umbone repellit. |  |
-| 607 | Sed levis extremas clipei perlabitur oras |  |
-| 608 | Cuspis et exiguo cervicem vulnere libat. |  |
-| 609 | Acrius impugnans rursus consurgit in hostem |  |
-| 610 | Priamides nec jam ferro Telamone creatum, | 610 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 599 | Fumiferae nubes et crebri fulminis ignes | 煙を帯びた雲と、絶え間ない稲妻の炎が |  |
+| 600 | Jactantur magnoque implentur murmure silvae. | 吹き飛ばされ、森は大いなる鳴動で満たされる。 | 600 |
+| 602 | Tandem animis armisque furens Telamonius Ajax | ついに心と武具において荒れ狂うテラモンのアイアスが、 | [602] |
+| 603 | Insignem bello petit Hectora, quaque patescit | 戦に名高いヘクトルを襲い、露わになっている所へ、 |  |
+| 604 | Nuda viri cervix, fulgentem derigit hastam : | その男の剥き出しの首に、輝く槍を向ける。 |  |
+| 605 | Ille ictum celeri praevidit callidus astu | 彼は素早い機知をもってその一撃を予見し、 | 605 |
+| 606 | Tergaque summisit ferrumque umbone repellit. | 背をかがめ、盾の突起部をもって鋼の刃を撥ね返す。 |  |
+| 607 | Sed levis extremas clipei perlabitur oras | しかし軽やかに盾の外縁に沿って滑り抜け、 |  |
+| 608 | Cuspis et exiguo cervicem vulnere libat. | その穂先は、わずかな傷をもって彼の首をかすめる。 |  |
+| 609 | Acrius impugnans rursus consurgit in hostem | より激しく攻め立て、再び敵に向かって立ち上がる、 |  |
+| 610 | Priamides nec jam ferro Telamone creatum, | プリアミデスは。そしてもはや鋼をもってではなく、テラモンの子を、 | 610 |
 
 ### 本文下欄
 
-| Verse | Text | Printed |
-|---|---|---|
-| 601 | Talis Priamides similisque Aeacides armis | 601 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 601 | Talis Priamides similisque Aeacides armis | プリアミデスはそのようであり、武具においてアエアキデスも彼に似ていた。 | 601 |
 
 シュラーダーとヒヒトが偽作と認めた。
 
@@ -1705,29 +1705,29 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 46 (112) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 611 | Sed magno saxi jactu petit; at ferus Ajax |  |
-| 612 | Ingentem clipeo septemplice reppulit ictum |  |
-| 613 | Et juvenem saxo percussum sternit eodem. |  |
-| 614 | Quem levat exceptum Grais inimicus Apollo, |  |
-| 615 | Integrat atque animum ; jam rursus ad arma coibant | 615 |
-| 616 | Stringebantque iterum gladios, cum fessus in undas |  |
-| 617 | Coeperat igniferos Titan immergere currus |  |
-| 618 | Noxque subire polum : juxta mittuntur utrimque |  |
-| 619 | Qui dirimant a caede viros; nec segnius illi |  |
-| 620 | Deponunt animos. Tum bello maximus Hector | 620 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 611 | Sed magno saxi jactu petit; at ferus Ajax | しかし石の大いなる投擲をもって襲う。しかし猛々しいアイアスは |  |
+| 612 | Ingentem clipeo septemplice reppulit ictum | 七重の盾で巨大な打撃を押し返し、 |  |
+| 613 | Et juvenem saxo percussum sternit eodem. | 同じ石で打たれた若武者を打ち倒す。 |  |
+| 614 | Quem levat exceptum Grais inimicus Apollo, | ギリシア勢に敵対するアポロが彼を受け止めて立たせ、 |  |
+| 615 | Integrat atque animum ; jam rursus ad arma coibant | 勇気を回復させる。いまや再び戦いへと両者は接近し、 | 615 |
+| 616 | Stringebantque iterum gladios, cum fessus in undas | 再び剣を抜き放っていた、そのとき、疲れ果て波間へと |  |
+| 617 | Coeperat igniferos Titan immergere currus | ティタンはその火をもたらす戦車を沈め始めていた、 |  |
+| 618 | Noxque subire polum : juxta mittuntur utrimque | そして夜が空へと昇り始めていた。すぐ近くへ双方から送られる、 |  |
+| 619 | Qui dirimant a caede viros; nec segnius illi | 男たちを殺戮から引き離す使者たちが。そして彼らは劣らず速やかに、 |  |
+| 620 | Deponunt animos. Tum bello maximus Hector | 熱情を捨てる。そのとき戦において最も偉大なヘクトルは、 | 620 |
 
 ### 本文下欄
 
-| Verse | Text | Printed |
-|---|---|---|
-| 621 | « Quae te terra virum, qui te genuere parentes? | 621 |
-| 622 | Viribus es proles generosa atque inclita » dixit. |  |
-| 623 | At contra referre parat Telamonius Ajax : |  |
-| 624 | « Hesione de matre vides Telamone creatum; |  |
-| 625 | Nobilis est domus et fama generosa propago ». | 625 |
-| 626 | Hector ut Hesionae nomen casusque recordat : |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 621 | « Quae te terra virum, qui te genuere parentes? | 「いかなる土地がお前のような男を生み、いかなる両親がお前を産んだのか？ | 621 |
+| 622 | Viribus es proles generosa atque inclita » dixit. | 力によってお前は高貴にして名高い息子であることが分かる」と彼は言った。 |  |
+| 623 | At contra referre parat Telamonius Ajax : | しかし対してテラモンのアイアスが答える用意をし、 |  |
+| 624 | « Hesione de matre vides Telamone creatum; | 「母ヘシオネから、テラモンによって生まれた者をそなたは見ている。 |  |
+| 625 | Nobilis est domus et fama generosa propago ». | わが家は高貴であり、わが血統は名高い」。 | 625 |
+| 626 | Hector ut Hesionae nomen casusque recordat : | ヘクトルは、ヘシオネの名とその不幸を思い起こすと、 |  |
 
 ### 写本異読
 
@@ -1752,24 +1752,24 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 47 (113) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 627 | « Absistamus » ait, « nam vis communis utrique »; | [627] |
-| 628 | Et prior Ajacem fulgenti munerat ense |  |
-| 629 | Inque vicem, quo se bellator cinxerat Ajax, |  |
-| 630 | Accipit insignem vario caelamine balteum. | 630 |
-| 631 | Post haec extemplo Danaum Troumque catervae |  |
-| 632 | Discedunt, caelumque tegit nox atra tenebris. |  |
-| 633 | Implentur dapibus largis Bacchique liquore |  |
-| 634 | Atque avidi placido tradunt sua corpora somno. |  |
-| 635 | Postera cum primum stellas Aurora fugarat, | 635 |
-| 636 | In coetum venere Phryges; tum maximus Hector |  |
-| 637 | Cum sociis memorans hesternae funera caedis |  |
-| 638 | Suadet ut invictis Helene reddatur Achivis |  |
-| 639 | Praedaque quae duros Menelai mulceat ignes. |  |
-| 640 | Idque placet cunctis. Tum saevo missus Atridae | 640 |
-| 641 | Pertulit Idaeus Troum mandata, neque ille |  |
-| 642 | Aut animum praedae aut dictis accommodat aures, |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 627 | « Absistamus » ait, « nam vis communis utrique »; | 「やめよう」と彼は言った、「力は我ら双方に共通しているのだから」。 | [627] |
+| 628 | Et prior Ajacem fulgenti munerat ense | そして先んじてアイアスに輝く剣を贈り、 |  |
+| 629 | Inque vicem, quo se bellator cinxerat Ajax, | 返礼として、戦士アイアスが自らに帯びていたものを、 |  |
+| 630 | Accipit insignem vario caelamine balteum. | 多彩な彫刻によって際立つ帯を受け取る。 | 630 |
+| 631 | Post haec extemplo Danaum Troumque catervae | こののち直ちにダナオイとトロイア勢の群勢が |  |
+| 632 | Discedunt, caelumque tegit nox atra tenebris. | 立ち去り、黒い夜が暗闇で空を覆う。 |  |
+| 633 | Implentur dapibus largis Bacchique liquore | 豊富な食事とバックスの葡萄酒で腹を満たし、 |  |
+| 634 | Atque avidi placido tradunt sua corpora somno. | 熱心にその肉体を穏やかな眠りへと委ねる。 |  |
+| 635 | Postera cum primum stellas Aurora fugarat, | 翌日アウロラが星々を追い払うやいなや、 | 635 |
+| 636 | In coetum venere Phryges; tum maximus Hector | プリュギア人たちが集会に集まった。そのとき最も偉大なヘクトルが、 |  |
+| 637 | Cum sociis memorans hesternae funera caedis | 昨日の殺戮における死を仲間たちとともに思い起こしつつ、 |  |
+| 638 | Suadet ut invictis Helene reddatur Achivis | 無敗のアカイア人にヘレネが返還されるよう促す、 |  |
+| 639 | Praedaque quae duros Menelai mulceat ignes. | そしてメネラオスの苛烈な炎を宥めるための略奪品も。 |  |
+| 640 | Idque placet cunctis. Tum saevo missus Atridae | これには全員が同意する。そのとき猛々しいアトリデスのもとへ送られた | 640 |
+| 641 | Pertulit Idaeus Troum mandata, neque ille | イダイオスがトロイア勢の伝言を伝えた。しかし彼は |  |
+| 642 | Aut animum praedae aut dictis accommodat aures, | 略奪品に心を向けず、言葉にも耳を貸そうとはせず、 |  |
 
 ### 写本異読
 
@@ -1793,15 +1793,15 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 48 (114) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 643 | Ultro etiam castris Idaeum excedere jussit. |  |
-| 644 | Paruit is monitis iterumque ad castra reversus |  |
-| 645 | Troica contemptum duro se reddit ab hoste. | 645 |
-| 646 | Interea Danai confusa caede suorum |  |
-| 647 | Ingentes struxere pyras collectaque passim |  |
-| 648 | Fortia tradiderunt sociorum corpora flammis; |  |
-| 649 | Tum renovant fossas et vallum robore cingunt. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 643 | Ultro etiam castris Idaeum excedere jussit. | それどころかイダイオスに陣営から退去するよう命じた。 |  |
+| 644 | Paruit is monitis iterumque ad castra reversus | 彼は命令に従い、再び陣営へと引き返し、 |  |
+| 645 | Troica contemptum duro se reddit ab hoste. | トロイア勢の。苛烈な敵から軽蔑された身で戻る。 | 645 |
+| 646 | Interea Danai confusa caede suorum | その間にダナオイは、味方の入り乱れた殺戮ののち、 |  |
+| 647 | Ingentes struxere pyras collectaque passim | 巨大な積み薪を築き、あちこちから集められた |  |
+| 648 | Fortia tradiderunt sociorum corpora flammis; | 仲間たちの勇敢な遺体を炎へと委ねた。 |  |
+| 649 | Tum renovant fossas et vallum robore cingunt. | そのとき彼らは塹壕を修復し、塁壁を樫の柵で囲む。 |  |
 
 ### 写本異読
 
@@ -1821,19 +1821,19 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: VIII.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 650 | Ut nitidum Titan radiis patefecerat orbem, | 650 |
-| 651 | Convocat in coetum superos Jovis et monet omnes, |  |
-| 652 | Ne contra sua dicta velint contendere divi. |  |
-| 653 | Ipse per aethereas caeli delabitur auras |  |
-| 654 | Umbrosisque simul consedit montibus Idae; |  |
-| 655 | Inde acies videt Iliacas dextraque potenti | 655 |
-| 656 | Sustinet auratas aequato pondere lances |  |
-| 657 | Fataque dura Phrygum casusque expendit Achivum |  |
-| 658 | Et Grajum clades gravibus praeponderat armis. |  |
-| 659 | Interea Danaos, ingenti concitus ira, |  |
-| 660 | Priamides agit et gradiens supereminet omnes, | 660 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 650 | Ut nitidum Titan radiis patefecerat orbem, | ティタンがその光線によって輝く世界を顕にしたとき、 | 650 |
+| 651 | Convocat in coetum superos Jovis et monet omnes, | ユピテルは天上の神々を集会に召集し、皆に警告する、 |  |
+| 652 | Ne contra sua dicta velint contendere divi. | 神々が彼の言葉に反して争うことを望まぬようにと。 |  |
+| 653 | Ipse per aethereas caeli delabitur auras | 彼自身は天の高い大気を通って滑り降り、 |  |
+| 654 | Umbrosisque simul consedit montibus Idae; | 直ちにイダの木陰多き山々に腰を下ろした。 |  |
+| 655 | Inde acies videt Iliacas dextraque potenti | そこから彼はイリオンの戦列を見渡し、強力な右手で | 655 |
+| 656 | Sustinet auratas aequato pondere lances | 均等な重さの皿を持つ黄金の天秤を掲げ、 |  |
+| 657 | Fataque dura Phrygum casusque expendit Achivum | プリュギア人の過酷な運命とアカイア人の没落を量る、 |  |
+| 658 | Et Grajum clades gravibus praeponderat armis. | そしてギリシア勢の破滅が、重い武具とともに沈む。 |  |
+| 659 | Interea Danaos, ingenti concitus ira, | その間にダナオイを、計り知れない怒りに駆られ、 |  |
+| 660 | Priamides agit et gradiens supereminet omnes, | プリアミデスが追い立て、闊歩して皆の上にそびえ立つ、 | 660 |
 
 ### 写本異読
 
@@ -1854,27 +1854,27 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 50 (116) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 661 | Unum quippe decus Phrygiae; turbantur Achivi |  |
-| 662 | Doricaque ingenti complentur castra tumultu. |  |
-| 663 | Hortatur socios muris inclusus Atrides |  |
-| 664 | Languentesque animos juvenum in certamina firmat. |  |
-| 665 | Princeps Tydides ardentibus emicat armis, | 665 |
-| 666 | Per mediosque hostes immani turbine fertur. |  |
-| 667 | Hic illi occurrit fatis Agelaus iniquis, |  |
-| 668 | Telum immane manu quatiens, quem maximus heros |  |
-| 669 | Occupat et duro medium transverberat ense. |  |
-| 670 | Hinc Phrygas Ajacis vastis protectus in armis | 670 |
-| 671 | Teucer agit spargitque leves in terga sagittas. |  |
-| 672 | Gorgythiona ferum letali vulnere fundit, |  |
-| 673 | Mox alias acies petit aurigamque superbi |  |
-| 674 | Hectoris obtruncat. Quem saxo Troius heros |  |
-| 675 | Occupat excussoque incautum proterit arcu : | 675 |
-| 676 | Ast illum fidi rapiunt de caede sodales |  |
-| 677 | Prostratumque levant. Ruit undique turbidus Hector |  |
-| 678 | Adversasque acies infesta cuspide terret. |  |
-| 679 | Sic rursus Danai turbati caede suorum |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 661 | Unum quippe decus Phrygiae; turbantur Achivi | 実に彼こそがプリュギアの唯一の栄光であるからだ。アカイア人は混乱し、 |  |
+| 662 | Doricaque ingenti complentur castra tumultu. | ドリスの陣営は巨大な騒乱で満たされる。 |  |
+| 663 | Hortatur socios muris inclusus Atrides | 壁の内に閉じ込められたアトリデスは仲間たちを励まし、 |  |
+| 664 | Languentesque animos juvenum in certamina firmat. | 戦いへと若者たちの萎えた心を奮い立たせる。 |  |
+| 665 | Princeps Tydides ardentibus emicat armis, | 先頭に立つテュディデスは、燃え盛る武具をまとって躍り出て、 | 665 |
+| 666 | Per mediosque hostes immani turbine fertur. | 計り知れない旋風となって敵の渦中を突き進む。 |  |
+| 667 | Hic illi occurrit fatis Agelaus iniquis, | ここに不吉な運命を背負ったアゲラオスが彼と出くわし、 |  |
+| 668 | Telum immane manu quatiens, quem maximus heros | 手の中に巨大な武器を振りかざすが、最も偉大な英雄が |  |
+| 669 | Occupat et duro medium transverberat ense. | 機先を制し、硬い剣をもってその胴中を刺し貫く。 |  |
+| 670 | Hinc Phrygas Ajacis vastis protectus in armis | 次いでプリュギア人を、アイアスの巨大な武具に守られ、 | 670 |
+| 671 | Teucer agit spargitque leves in terga sagittas. | テウクロスが追い立て、彼らの背中へと軽い矢を撒き散らす。 |  |
+| 672 | Gorgythiona ferum letali vulnere fundit, | 猛々しいゴルギュティオンを致命的な傷をもって討ち倒し、 |  |
+| 673 | Mox alias acies petit aurigamque superbi | まもなく他の隊列を襲い、御者を――誇り高き |  |
+| 674 | Hectoris obtruncat. Quem saxo Troius heros | ヘクトルの――討ち倒す。その彼をトロイアの英雄は石をもって |  |
+| 675 | Occupat excussoque incautum proterit arcu : | 機先を制し、弓を弾き飛ばして油断した彼を打ち倒す。 | 675 |
+| 676 | Ast illum fidi rapiunt de caede sodales | しかし忠実な仲間たちが殺戮の中から彼を救い出し、 |  |
+| 677 | Prostratumque levant. Ruit undique turbidus Hector | 打ち倒された彼を抱き起こす。ヘクトルは至る所で狂乱して突進し、 |  |
+| 678 | Adversasque acies infesta cuspide terret. | 敵対する隊列を威嚇的な槍先をもって恐れさせる。 |  |
+| 679 | Sic rursus Danai turbati caede suorum | こうして再びダナオイは、味方の殺戮に動揺し、 |  |
 
 ### 写本異読
 
@@ -1900,14 +1900,14 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 51 (117) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 680 | Convertunt, iterumque leves in castra catervae | 680 |
-| 681 | Confugiunt portasque objecto robore firmant. |  |
-| 682 | At Phryges obsidunt inclusos aggere Grajos |  |
-| 683 | Excubituque premunt muros flammisque coronant. |  |
-| 684 | Cetera per campos sternunt sua corpora pubes |  |
-| 685 | Indulgentque mero, curis animosque resolvunt. | 685 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 680 | Convertunt, iterumque leves in castra catervae | 身を返し、再び足の速い部隊は陣営へと | 680 |
+| 681 | Confugiunt portasque objecto robore firmant. | 逃げ込み、樫の閂を差し入れて門を固める。 |  |
+| 682 | At Phryges obsidunt inclusos aggere Grajos | しかしプリュギア人は塁壁に閉じ込められたギリシア勢を包囲し、 |  |
+| 683 | Excubituque premunt muros flammisque coronant. | 歩哨をもって壁を圧迫し、炎をもってそれを冠のように囲む。 |  |
+| 684 | Cetera per campos sternunt sua corpora pubes | 残りの若者たちは野原一面にその体を横たえ、 |  |
+| 685 | Indulgentque mero, curis animosque resolvunt. | 葡萄酒に耽り、心を憂いから解き放つ。 | 685 |
 
 ### 写本異読
 
@@ -1925,23 +1925,23 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: IX.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 686 | Attoniti Danaum proceres discrimine tanto |  |
-| 687 | Nec dapibus relevant animos nec corpora curant, |  |
-| 688 | Sed miseri sua fata gemunt. Jam, nocte recepti, |  |
-| 689 | Legatos mittunt dextramque hortantur Achillis, |  |
-| 690 | Ut ferat auxilium miseris. Thetideius heros | 690 |
-| 691 | Nec Danaum capit aure preces nec munera regis |  |
-| 692 | Ulla referre cupit; non illum redditus ignis |  |
-| 693 | Atque intacta suo Briseis corpore movit: |  |
-| 694 | Irrita legati referunt responsa Pelasgis. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 686 | Attoniti Danaum proceres discrimine tanto | かくも大きな危機に呆然自失となり、ダナオイの指導者たちは |  |
+| 687 | Nec dapibus relevant animos nec corpora curant, | 食事で気力を回復させることも、身体の手入れをすることもなく、 |  |
+| 688 | Sed miseri sua fata gemunt. Jam, nocte recepti, | しかし惨めにも彼らは自らの運命を嘆く。今や、夜に迎えられて、 |  |
+| 689 | Legatos mittunt dextramque hortantur Achillis, | 彼らは使節を送り、アキレウスの右手に懇請する、 |  |
+| 690 | Ut ferat auxilium miseris. Thetideius heros | 惨めな境遇にある彼らに助けをもたらすようにと。テティスの子なる英雄は、 | 690 |
+| 691 | Nec Danaum capit aure preces nec munera regis | ダナオイの祈りを耳で受け入れることも、王の贈り物の |  |
+| 692 | Ulla referre cupit; non illum redditus ignis | いずれをも受け取ることを望まない。返還された彼の炎も、 |  |
+| 693 | Atque intacta suo Briseis corpore movit: | そしてその身体に触れられていないブリセイスも、彼の心を動かした。 |  |
+| 694 | Irrita legati referunt responsa Pelasgis. | 使節たちはペラスゴイのもとへ無益な返答を持ち帰り、 |  |
 
 ### 本文下欄
 
-| Verse | Text | Printed |
-|---|---|---|
-| 695 | Et dapibus curant animos lenique sopore | 695 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 695 | Et dapibus curant animos lenique sopore | そして食事と心地よい眠りで気力を回復させる。 | 695 |
 
 ### 写本異読
 
@@ -1966,19 +1966,19 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: X.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 696 | Ulterius tenebrae tarde labentibus astris [696] |  |
-| 697 | Restabatque super tacitae pars tertia noctis, |  |
-| 698 | Cum Danaum jussu castris Aetolius heros |  |
-| 699 | Egreditur sociumque sibi delegit Ulixem, |  |
-| 700 | Qui secum tacitae sublustri noctis in umbra | 700 |
-| 701 | Scrutetur studio, quae sit fiducia Troum |  |
-| 702 | Quidve agitent quantasve parent in proelia vires. |  |
-| 703 | Dumque iter horrendum loca per non tuta paventes |  |
-| 704 | Carpebant, venit ecce Dolon, quem Troia pubes |  |
-| 705 | Miserat, ut Danaum sollerti pectore vires | 705 |
-| 706 | Perspiceret sensusque ducum plebisque referret. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 696 | Ulterius tenebrae tarde labentibus astris [696] | さらに、星々がゆるやかに巡るなか、暗闇が、 |  |
+| 697 | Restabatque super tacitae pars tertia noctis, | 静まり返った夜のなお三分の一が残されていたが、 |  |
+| 698 | Cum Danaum jussu castris Aetolius heros | そのとき、ダナオイの命により陣営からアイトリアの英雄が |  |
+| 699 | Egreditur sociumque sibi delegit Ulixem, | 出陣し、自らの道連れとしてウリクセスを選び出す、 |  |
+| 700 | Qui secum tacitae sublustri noctis in umbra | 静まり返った夜の薄明かりの陰のなか、彼とともに | 700 |
+| 701 | Scrutetur studio, quae sit fiducia Troum | トロイア勢の気概がどのようなものかを熱心に探り、 |  |
+| 702 | Quidve agitent quantasve parent in proelia vires. | 彼らが何を企て、戦いに向けどれほどの戦力を整えているかを探るために。 |  |
+| 703 | Dumque iter horrendum loca per non tuta paventes | そしてその間、恐れつつ、安全ならざる場所を通って恐ろしい道のりを |  |
+| 704 | Carpebant, venit ecce Dolon, quem Troia pubes | 進んでいたが、見よ、ドロンがやって来る。彼をトロイアの若者たちが |  |
+| 705 | Miserat, ut Danaum sollerti pectore vires | 派遣していたのだ、抜け目のない知恵をもってダナオイの戦力を | 705 |
+| 706 | Perspiceret sensusque ducum plebisque referret. | 見極め、指導者たちと民衆の意向を報告するようにと。 |  |
 
 ### 写本異読
 
@@ -2001,28 +2001,28 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 54 (120) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 707 | Quem procul ut vidit socius Diomedis Ulixes, |  |
-| 708 | Abdiderunt occultantes sua corpora furtim |  |
-| 709 | Post densos fructices, dum spe percussus inani |  |
-| 710 | Tros Eumediades cursu praecederet illos, | 710 |
-| 711 | Ne facile oppressus gressum in sua castra referret. |  |
-| 712 | Post ubi transierat fidens animoque manuque, |  |
-| 713 | Prosiluere viri juvenemque evadere cursu |  |
-| 714 | Conantem capiunt ferroque manuque minantur. |  |
-| 715 | Ille, timore pavens, « Vitam concedite » dixit | 715 |
-| 716 | « Hoc unum satis est; quodsi perstatis in ira, |  |
-| 717 | Quanta ex morte mea capietis praemia laudis ? |  |
-| 718 | At si cur veniam tacitis exquiritis umbris : |  |
-| 719 | Maxima Troja mihi currum promisit Achillis, |  |
-| 720 | Si vestras cepisset opes. Haec dona secutus | 720 |
-| 721 | In dubios casus, coram quod cernitis ipsi, |  |
-| 722 | Infelix cecidi. Nunc vos per numina divum, |  |
-| 723 | Per mare, per Ditis fluctus obtestor opaci, |  |
-| 724 | Ne rapere hanc animam crudeli caede velitis. |  |
-| 725 | Haec pro concessa referetis dona salute : | 725 |
-| 726 | Consilium Priami remque omnem ex ordine gentis |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 707 | Quem procul ut vidit socius Diomedis Ulixes, | ディオメデスの道連れウリクセスが彼を遠くから見ると、 |  |
+| 708 | Abdiderunt occultantes sua corpora furtim | 二人は密かに身を潜め、その身体を隠していた、 |  |
+| 709 | Post densos fructices, dum spe percussus inani | 生い茂る茂みの背後に、――それまで、空しい希望に動かされた |  |
+| 710 | Tros Eumediades cursu praecederet illos, | トロイアのエウメディアデスが駆け抜けて彼らの前を行く、 | 710 |
+| 711 | Ne facile oppressus gressum in sua castra referret. | 圧倒されても、自らの陣営へと容易に歩みを戻すことができないように。 |  |
+| 712 | Post ubi transierat fidens animoque manuque, | その後、自らの気概と腕力に自信を抱きつつ彼が通り過ぎると、 |  |
+| 713 | Prosiluere viri juvenemque evadere cursu | 二人の男たちは飛び出し、その若者を、走って逃れることを |  |
+| 714 | Conantem capiunt ferroque manuque minantur. | 試みる彼を捕らえ、刃と手で彼を脅かす。 |  |
+| 715 | Ille, timore pavens, « Vitam concedite » dixit | 彼は恐怖に震えつつ言った、「命をお助けください、 | 715 |
+| 716 | « Hoc unum satis est; quodsi perstatis in ira, | それだけで十分です。しかしもし怒りにとどまられるのなら、 |  |
+| 717 | Quanta ex morte mea capietis praemia laudis ? | 私の死からどれほどの誉れの報酬を得られるというのですか？ |  |
+| 718 | At si cur veniam tacitis exquiritis umbris : | だが、なぜ私が静かな暗闇を通ってやって来るのかとお尋ねなら、 |  |
+| 719 | Maxima Troja mihi currum promisit Achillis, | 強大なトロイアが私にアキレウスの戦車を約束したのです、 |  |
+| 720 | Si vestras cepisset opes. Haec dona secutus | もしあなた方の富を奪い取ったならばと。これらの贈り物を追い求めて、 | 720 |
+| 721 | In dubios casus, coram quod cernitis ipsi, | 不確かな危難の中へと、ご自身で目の前にご覧のとおり、 |  |
+| 722 | Infelix cecidi. Nunc vos per numina divum, | 不運にも陥ったのです。今、あなた方に、神々の神威にかけて、 |  |
+| 723 | Per mare, per Ditis fluctus obtestor opaci, | 海にかけて、暗きディスの波にかけて、懇願いたします、 |  |
+| 724 | Ne rapere hanc animam crudeli caede velitis. | 残酷な殺戮によってこの命を奪おうとなさらないでください。 |  |
+| 725 | Haec pro concessa referetis dona salute : | 命をお許しくださることの返礼として、以下の贈り物をあなた方はお受け取りになるでしょう。 | 725 |
+| 726 | Consilium Priami remque omnem ex ordine gentis | プリアモスの計略と、順を追って、その民のあらゆる事情を―― |  |
 
 ### 写本異読
 
@@ -2047,22 +2047,22 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 55 (121) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 727 | Expediam Phrygiae ». Postquam quid Troja pararet |  |
-| 728 | Cognovere viri, fauces mucrone recluso |  |
-| 729 | Diffindunt juveni : post haec tentoria Rhesi |  |
-| 730 | Intrant atque ipsum somno vinoque sepultum | 730 |
-| 731 | Obtruncant, spoliantque virum, fusosque per herbam |  |
-| 732 | Exanimant socios; tristi tum caede peracta |  |
-| 733 | Praeda umeros onerant, multo candore nitentes |  |
-| 734 | Thracas equos rapiunt, quos nec praecederet Eurus |  |
-| 735 | Nec posset volucri cursu superare sagitta. | 735 |
-| 736 | Inde iterum Argolicas primae sub tempore lucis |  |
-| 737 | Ad classes redeunt, quos Nestoris excipit aetas |  |
-| 738 | Ac recipit portis. Postquam sua castra tenebant, |  |
-| 739 | Facta duci referunt : laudat Pelopeius heros, |  |
-| 740 | Fessaque jocundae tradunt sua membra quieti. | 740 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 727 | Expediam Phrygiae ». Postquam quid Troja pararet | プリュギアの――解き明かしましょう」。その後、トロイアが何を準備しているかを |  |
+| 728 | Cognovere viri, fauces mucrone recluso | 男たちは知ると、刃を抜き放ち、喉を、 |  |
+| 729 | Diffindunt juveni : post haec tentoria Rhesi | 若者のために切り裂く。この後、レソスの天幕へと |  |
+| 730 | Intrant atque ipsum somno vinoque sepultum | 彼らは踏み入り、彼自身が眠りとワインに沈んでいるところを | 730 |
+| 731 | Obtruncant, spoliantque virum, fusosque per herbam | その男を斬り殺して所持品を剥ぎ、草の上に身を投げ出していた |  |
+| 732 | Exanimant socios; tristi tum caede peracta | 仲間たちを息絶えさせる。そして陰惨な殺戮が終わると、 |  |
+| 733 | Praeda umeros onerant, multo candore nitentes | 獲物を両肩に負う。ひときわ白く輝く |  |
+| 734 | Thracas equos rapiunt, quos nec praecederet Eurus | トラキアの軍馬を彼らは奪う、エウルスも追い越すことができず、 |  |
+| 735 | Nec posset volucri cursu superare sagitta. | 飛ぶ矢もその飛翔で凌駕することができない。 | 735 |
+| 736 | Inde iterum Argolicas primae sub tempore lucis | そこから再びアルゴスの、曙光の差す時刻に |  |
+| 737 | Ad classes redeunt, quos Nestoris excipit aetas | 船団へと帰還し、彼らを高齢のネストルが迎え入れ、 |  |
+| 738 | Ac recipit portis. Postquam sua castra tenebant, | 陣門で迎え入れる。彼らは自らの陣営に入ると、 |  |
+| 739 | Facta duci referunt : laudat Pelopeius heros, | その武勲を総司令官に報告する。ペロプス家の英雄が称賛し、 |  |
+| 740 | Fessaque jocundae tradunt sua membra quieti. | 彼らは疲れた肢体を快い休息に委ねる。 | 740 |
 
 ### 写本異読
 
@@ -2087,18 +2087,18 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: XI.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 741 | Lux exorta viros in pristina bella remisit, |  |
-| 742 | Instaurantque animos recreato milite pugnae |  |
-| 743 | Dardanidum Danaumque duces : volat undique nubes |  |
-| 744 | Telorum, ferro ferrum sonat, undique mixtis |  |
-| 745 | Inter se strident mucronibus : instat utrimque | 745 |
-| 746 | Densa acies, mixtusque fluit cum sanguine sudor. |  |
-| 747 | Tandem ferventi Danaum rex concitus ira |  |
-| 748 | Antiphon ingenti prostratum vulnere fudit |  |
-| 749 | Pisandrumque simul fratremque ad bella ruentem |  |
-| 750 | Hippolochum ; post hos gladio petit Iphidamanta. | 750 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 741 | Lux exorta viros in pristina bella remisit, | 夜明けが男たちを以前の戦いへと送り返し、 |  |
+| 742 | Instaurantque animos recreato milite pugnae | そして兵士たちが回復して、彼らは戦いに向けて気力を新たにする、 |  |
+| 743 | Dardanidum Danaumque duces : volat undique nubes | ダルダニア勢とダナオイの指導者たちは。四方から飛び交う雲が、 |  |
+| 744 | Telorum, ferro ferrum sonat, undique mixtis | 飛び道具の。鉄と鉄が鳴り響き、四方で交わり、 |  |
+| 745 | Inter se strident mucronibus : instat utrimque | 刃が互いに擦れ合って軋む。両側から迫り来る、 | 745 |
+| 746 | Densa acies, mixtusque fluit cum sanguine sudor. | 密集した戦列、そして汗が血と混じり合って流れる。 |  |
+| 747 | Tandem ferventi Danaum rex concitus ira | ついにダナオイの王が、煮えたぎる怒りに駆られ、 |  |
+| 748 | Antiphon ingenti prostratum vulnere fudit | 巨大な傷で倒れたアンティポスを討ち倒した、 |  |
+| 749 | Pisandrumque simul fratremque ad bella ruentem | そしてペイサンドロスを同時に、そして戦いへと突進する彼の兄弟を、 |  |
+| 750 | Hippolochum ; post hos gladio petit Iphidamanta. | ヒッポロコスをも。これらの者の後、彼は剣でイピダマスに襲いかかる。 | 750 |
 
 ### 写本異読
 
@@ -2120,15 +2120,15 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 57 (123) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 751 | Hic regis dextram frater ferit; ille dolore |  |
-| 752 | Acrior accepto fugientem Antenore natum |  |
-| 753 | Persequitur traxitque ferox cum vulnere poenas. |  |
-| 754 | Hector tum pugnae subit acri concitus ira |  |
-| 755 | Priamides et percussos agit undique Grajos; | 755 |
-| 756 | Nec Paris hostiles cessat prosternere turmas |  |
-| 757 | Eurypylique femur contento vulnerat arcu. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 751 | Hic regis dextram frater ferit; ille dolore | ここで兄弟が王の右腕を突く。彼は痛みを、 |  |
+| 752 | Acrior accepto fugientem Antenore natum | 受けていっそう獰猛となり、逃走するアンテノルの子を |  |
+| 753 | Persequitur traxitque ferox cum vulnere poenas. | 追撃し、自らも傷を負いながら猛々しく報復を遂げた。 |  |
+| 754 | Hector tum pugnae subit acri concitus ira | その時ヘクトルが激しい怒りに駆られて戦いに加わり、 |  |
+| 755 | Priamides et percussos agit undique Grajos; | プリアミデスは、打たれたギリシア勢を四方に追い立てる。 | 755 |
+| 756 | Nec Paris hostiles cessat prosternere turmas | パリスもまた敵の部隊を薙ぎ倒すことをやめず、 |  |
+| 757 | Eurypylique femur contento vulnerat arcu. | 引き絞った弓でエウリュピュロスの太腿を負傷させる。 |  |
 
 ### 写本異読
 
@@ -2147,22 +2147,22 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: XII.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 758 | Incumbunt Troes, fugiunt in castra Pelasgi |  |
-| 759 | Viribus exhaustis et vastis undique firmant |  |
-| 760 | Obicibus muros. Tum saxo Martius Hector | 760 |
-| 761 | Perfringit portas ferrataque robora laxat. |  |
-| 762 | Irrumpunt aditus Phryges atque in limine primo |  |
-| 763 | Restantes sternunt Grajos valloque catervas |  |
-| 764 | Deturbant, {{alti\|alii}} scalas in moenia poscunt |  |
-| 765 | Et jaciunt ignes : praebet victoria vires. | 765 |
-| 766 | De muris pugnant Danai turresque per altas |  |
-| 767 | Saxa volant, subeunt acta testudine Troes |  |
-| 768 | Ascenduntque aditus et totis viribus instant. |  |
-| 769 | Turbati fugiunt omnes, en, castra Pelasgi |  |
-| 770 | Et scandunt puppes ; urguet Trojana juventus | 770 |
-| 771 | Telaque crebra jacit : resonat clamoribus aether. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 758 | Incumbunt Troes, fugiunt in castra Pelasgi | トロイア勢が押し寄せ、ペラスゴイは陣営へと逃走する、 |  |
+| 759 | Viribus exhaustis et vastis undique firmant | 力を使い果たして。そして四方で固める、巨大な |  |
+| 760 | Obicibus muros. Tum saxo Martius Hector | 閂で防壁を。その時、好戦的なヘクトルが岩をもって | 760 |
+| 761 | Perfringit portas ferrataque robora laxat. | 陣門を打ち破り、鉄で固めた木組みを緩める。 |  |
+| 762 | Irrumpunt aditus Phryges atque in limine primo | プリュギア人が進入路に乱入し、まさにその敷居で |  |
+| 763 | Restantes sternunt Grajos valloque catervas | 抵抗するギリシア兵を討ち倒し、防壁から部隊を |  |
+| 764 | Deturbant, {{alti\|alii}} scalas in moenia poscunt | 駆逐する。他の者たちは城壁へ向けて梯子を求め、 |  |
+| 765 | Et jaciunt ignes : praebet victoria vires. | 燃えさしを投げつける。勝利が彼らに力を与える。 | 765 |
+| 766 | De muris pugnant Danai turresque per altas | ダナオイは城壁の上から、高き塔を通じて戦う。 |  |
+| 767 | Saxa volant, subeunt acta testudine Troes | 石が飛び交い、トロイア勢は亀甲陣を進めて迫り、 |  |
+| 768 | Ascenduntque aditus et totis viribus instant. | 進入路を登り、全力をもって迫る。 |  |
+| 769 | Turbati fugiunt omnes, en, castra Pelasgi | 動転したペラスゴイは皆――見よ――陣営から逃走し、 |  |
+| 770 | Et scandunt puppes ; urguet Trojana juventus | そして船によじ登る。トロイアの若者たちが押し寄せ、 | 770 |
+| 771 | Telaque crebra jacit : resonat clamoribus aether. | 飛び道具を次々と投げつける。天空は叫び声で鳴り響く。 |  |
 
 ### 写本異読
 
@@ -2188,15 +2188,15 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: XIII.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 772 | Neptunus vires Danais animumque ministrat. |  |
-| 773 | Pugna ingens oritur, furit istinc hostis et illinc. |  |
-| 774 | Idomenei dextra cadit Asius; Hector atrocem |  |
-| 775 | Amphimachum obtruncat, nec non occumbit in armis | 775 |
-| 776 | Anchisae gener Alcathous, quem fuderat ense |  |
-| 777 | Magnanimus ductor Rhythieus; tum fervidus hasta |  |
-| 778 | Deiphobus ferit Ascalaphum mergitque sub umbras. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 772 | Neptunus vires Danais animumque ministrat. | ネプトゥヌスがダナオイに力と勇気を授ける、 |  |
+| 773 | Pugna ingens oritur, furit istinc hostis et illinc. | 巨大な戦闘が沸き起こり、こちらでもあちらでも敵が荒れ狂う。 |  |
+| 774 | Idomenei dextra cadit Asius; Hector atrocem | イドメネウスの右手によってアシオスが斃れる。ヘクトルは獰猛な |  |
+| 775 | Amphimachum obtruncat, nec non occumbit in armis | アムピマコスを討ち取る。また武具をまとって斃れる、 | 775 |
+| 776 | Anchisae gener Alcathous, quem fuderat ense | アンキセスの婿アルカトオスが。彼を剣で打ち倒していたのは、 |  |
+| 777 | Magnanimus ductor Rhythieus; tum fervidus hasta | 度量の大きい指揮官リュティエウス。その時、槍を携えて猛々しい |  |
+| 778 | Deiphobus ferit Ascalaphum mergitque sub umbras. | デイポボスがアスカラポスを討ち、影の国へと沈める。 |  |
 
 ### 写本異読
 
@@ -2215,19 +2215,19 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: XIV.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 779 | Hector ubique ferox violento pectore saevit, |  |
-| 780 | Quem saxo ingenti percussum maximus Ajax | 780 |
-| 781 | Reppulit et toto prostratum corpore fudit. |  |
-| 782 | Concurrit Trojana manus juvenemque vomentem |  |
-| 783 | Sanguineos fluctus Xanthi lavere fluento. |  |
-| 784 | Inde iterum ad pugnam redeunt, fit maxima caedes |  |
-| 785 | Amborum, et manat tellus infecta cruore. | 785 |
-| 786 | Polydamas valido Prothoenora percutit ictu, |  |
-| 787 | Archilochumque Antenoriden Telamonius Ajax, |  |
-| 788 | Boeotumque Acamas Promachum, quem sternit atrocis |  |
-| 789 | Penelei dextra ; inde cadit Priameia pubes. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 779 | Hector ubique ferox violento pectore saevit, | 獰猛なヘクトルは激しい心をもって至るところで荒れ狂い、 |  |
+| 780 | Quem saxo ingenti percussum maximus Ajax | 巨大な石で打たれた彼を、強大なアイアスが | 780 |
+| 781 | Reppulit et toto prostratum corpore fudit. | 押し戻し、全身を伸ばして倒れ伏させた。 |  |
+| 782 | Concurrit Trojana manus juvenemque vomentem | トロイアの一隊が駆け寄り、嘔吐する若者を、 |  |
+| 783 | Sanguineos fluctus Xanthi lavere fluento. | 血の奔流を、クサントスの流れる水で洗った。 |  |
+| 784 | Inde iterum ad pugnam redeunt, fit maxima caedes | そこから再び彼らは戦闘へと戻る。甚大な殺戮が生じる、 |  |
+| 785 | Amborum, et manat tellus infecta cruore. | 双方に、そして大地は血糊に染まって流れる。 | 785 |
+| 786 | Polydamas valido Prothoenora percutit ictu, | ポリュダマスが強力な一撃でプロトエノルを打ち、 |  |
+| 787 | Archilochumque Antenoriden Telamonius Ajax, | そしてアンテノリデスであるアルキロコスを、テラモンのアイアスが、 |  |
+| 788 | Boeotumque Acamas Promachum, quem sternit atrocis | そしてアカマスはボイオティア人プロマコスを討つ。彼を討ち倒すのは獰猛な |  |
+| 789 | Penelei dextra ; inde cadit Priameia pubes. | ペネレオスの右手である。そこからプリアモスの若者たちが斃れる。 |  |
 
 ### 写本異読
 
@@ -2252,23 +2252,23 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: XV.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 790 | Acrius assurgunt Troes ; at Achaica turba | 790 |
-| 792 | Pulsa metu vallumque et muros aggere saeptos |  |
-| 793 | Transiliunt, alii fossas volvuntur in ipsas. |  |
-| 794 | Advolat interea Danaum metus impiger Hector. |  |
-| 795 | Confugiunt iterum ad classes Agamemnonis alae | 795 |
-| 796 | Atque inde adversis propellunt viribus hostem. |  |
-| 797 | Fit pugna ante rates; saevit Mavortius Hector |  |
-| 798 | Et poscit flammas totamque incendere classem |  |
-| 799 | Apparat; huic validis obsistit viribus Ajax, |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 790 | Acrius assurgunt Troes ; at Achaica turba | トロイア勢はいっそう激しく立ち上がる。しかしアカイアの群衆は | 790 |
+| 792 | Pulsa metu vallumque et muros aggere saeptos | 恐怖に駆られ、防壁をも、土手で囲まれた城壁をも |  |
+| 793 | Transiliunt, alii fossas volvuntur in ipsas. | 飛び越え、他の者たちは堀そのものの中へと転がり落ちる。 |  |
+| 794 | Advolat interea Danaum metus impiger Hector. | その間にダナオイの恐怖、疲れを知らぬヘクトルが飛来する、 |  |
+| 795 | Confugiunt iterum ad classes Agamemnonis alae | 再び船団へと避難のために逃亡する、アガメムノンの部隊が、 | 795 |
+| 796 | Atque inde adversis propellunt viribus hostem. | そしてそこから立ち向かう力をもって敵を押し戻す。 |  |
+| 797 | Fit pugna ante rates; saevit Mavortius Hector | 戦闘が船々の前で戦われ、マウォルスのヘクトルが荒れ狂い、 |  |
+| 798 | Et poscit flammas totamque incendere classem | 火を要求し、全船団を焼き払おうと |  |
+| 799 | Apparat; huic validis obsistit viribus Ajax, | 構える。彼に強大な力をもってアイアスが立ちはだかり、 |  |
 
 ### 本文下欄
 
-| Verse | Text | Printed |
-|---|---|---|
-| 791 | Instaurantque manus, cedit Pelopea juventus | 791 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 791 | Instaurantque manus, cedit Pelopea juventus | 戦いを新たにし、ペロプスの若者たちは退く、 | 791 |
 
 ### 写本異読
 
@@ -2290,13 +2290,13 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 62 (128) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 800 | Stans prima in puppi, clipeoque incendia saeva | 800 |
-| 801 | Sustinet et solus defendit mille carinas. |  |
-| 802 | Hinc jaciunt Danai robustae cuspidis hastas, |  |
-| 803 | Illinc ardentes taedas Phryges undique jactant : |  |
-| 804 | Sudor per vastos pugnantum defluit artus. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 800 | Stans prima in puppi, clipeoque incendia saeva | まさに船尾に立ち、盾で猛烈な火炎を | 800 |
+| 801 | Sustinet et solus defendit mille carinas. | 防ぎ止め、一人で千隻の船を守り抜く。 |  |
+| 802 | Hinc jaciunt Danai robustae cuspidis hastas, | こちらからはダナオイが頑丈な穂先の槍を投げ、 |  |
+| 803 | Illinc ardentes taedas Phryges undique jactant : | あちらからはプリュギア人があらゆる方角から燃える松明を投げつける。 |  |
+| 804 | Sudor per vastos pugnantum defluit artus. | 戦う者たちの巨大な四肢を汗が流れ落ちる。 |  |
 
 ### 写本異読
 
@@ -2310,19 +2310,19 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: XVI.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 805 | Non valet ulterius cladem spectare suorum | 805 |
-| 806 | Patroclus subitoque armis munitus Achillis |  |
-| 807 | Provolat et falsa conterret imagine Troas. |  |
-| 808 | Qui modo turbabant Danaos animisque fremebant, |  |
-| 809 | Nunc trepidi fugiunt : fugientibus imminet ille |  |
-| 810 | Proturbatque ferox acies vastumque per agmen | 810 |
-| 811 | Saevit et ingenti Sarpedona vulnere fundit |  |
-| 812 | Et nunc hos curru, nunc illos praeterit ardens |  |
-| 813 | Proeliaque horrendi sub imagine versat Achillis. |  |
-| 814 | Quem postquam socias miscentem caede catervas |  |
-| 815 | Turbantemque acies respexit fervidus Hector, | 815 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 805 | Non valet ulterius cladem spectare suorum | 味方の殺戮をもはやこれ以上見ていることに耐えかね、 | 805 |
+| 806 | Patroclus subitoque armis munitus Achillis | パトロクロスは、そして突如としてアキレウスの武具で武装し、 |  |
+| 807 | Provolat et falsa conterret imagine Troas. | 前へと飛び出し、偽りの姿でトロイア勢を恐怖に陥れる。 |  |
+| 808 | Qui modo turbabant Danaos animisque fremebant, | 先ほどまでダナオイを混乱させ、その心で咆哮していた者たちが、 |  |
+| 809 | Nunc trepidi fugiunt : fugientibus imminet ille | 今や恐れおののいて逃走する。逃げる者たちに彼は迫り、 |  |
+| 810 | Proturbatque ferox acies vastumque per agmen | 獰猛にもその戦列を押し返し、広大な軍勢の中を | 810 |
+| 811 | Saevit et ingenti Sarpedona vulnere fundit | 荒れ狂い、巨大な傷をもってサルペドンを討ち倒す、 |  |
+| 812 | Et nunc hos curru, nunc illos praeterit ardens | そして燃え立つように戦車を駆り、今やこれらの者を、今やそれらの者を追い抜き、 |  |
+| 813 | Proeliaque horrendi sub imagine versat Achillis. | 恐るべきアキレウスの姿の下で戦闘を繰り広げる。 |  |
+| 814 | Quem postquam socias miscentem caede catervas | 彼が同盟軍の諸部隊を殺戮によって混乱させているのを、ひとたび |  |
+| 815 | Turbantemque acies respexit fervidus Hector, | そして戦列を乱しているのを見た熱情に燃えるヘクトルは、 | 815 |
 
 ### 写本異読
 
@@ -2344,24 +2344,24 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 64 (130) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 816 | Tollit atrox animos vastisque immanis in armis |  |
-| 817 | Ocurrit contra magnoque haec increpat ore : |  |
-| 818 | « Huc age nunc converte gradum, fortissime Achilles : |  |
-| 819 | Jam nosces, ultrix quid Troica dextera possit |  |
-| 820 | Et quantum in bello valeat fortissimus Hector. | 820 |
-| 821 | Nam licet ipse suis Mavors te protegat armis, |  |
-| 822 | Invito tamen haec perimet te dextera Marte ». |  |
-| 823 | Ille silet spernitque minas animosaque dicta, |  |
-| 824 | Ut quem mentitur verus credatur Achilles. |  |
-| 825 | Tunc prior intorquet collectis viribus hastam | 825 |
-| 826 | Dardanides, lapsam celeri quam decipit astu |  |
-| 827 | Patroclus redditque vices et mutua dona ; |  |
-| — | Obicit et saxum magno cum robore missum | [827 bis] |
-| 828 | Quod clipeo excussum viridi tellure resedit. |  |
-| 829 | Tunc rigidos stringunt enses et cominus arma |  |
-| 830 | Inter se miscent, donec Trojanus Apollo | 830 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 816 | Tollit atrox animos vastisque immanis in armis | 獰猛にも勇気を奮い立たせ、巨大な武具に身を包んだ巨躯をもって |  |
+| 817 | Ocurrit contra magnoque haec increpat ore : | 対峙して迎え撃ち、大声でこう言葉を投げかける、 |  |
+| 818 | « Huc age nunc converte gradum, fortissime Achilles : | 「さあ今こそ、歩みを向けよ、最も勇猛なアキレウスよ。 |  |
+| 819 | Jam nosces, ultrix quid Troica dextera possit | 復讐に燃えるトロイアの右手に何ができるか、今こそ知るがよい、 |  |
+| 820 | Et quantum in bello valeat fortissimus Hector. | そして最も勇敢なヘクトルが戦いにおいてどれほど強いかを。 | 820 |
+| 821 | Nam licet ipse suis Mavors te protegat armis, | たとえマウォルス自身がその武具でそなたを守ろうとも、 |  |
+| 822 | Invito tamen haec perimet te dextera Marte ». | それでもマルスの意に反して、この右手がそなたを破滅させるであろう」 |  |
+| 823 | Ille silet spernitque minas animosaque dicta, | 彼は沈黙を守り、その脅しと気概に満ちた言葉を軽蔑して退ける、 |  |
+| 824 | Ut quem mentitur verus credatur Achilles. | 自らが偽っている相手、真のアキレウスであると信じられるように。 |  |
+| 825 | Tunc prior intorquet collectis viribus hastam | その時、力を込めてまず槍を投げつけるのは | 825 |
+| 826 | Dardanides, lapsam celeri quam decipit astu | ダルダニデス。その滑り飛ぶ槍を素早い機転でかわす、 |  |
+| 827 | Patroclus redditque vices et mutua dona ; | パトロクロスが。そしてやり返し、贈り物には贈り物を返す。 |  |
+| — | Obicit et saxum magno cum robore missum | そして大いなる力で投じた岩を彼に投げつける、 | [827 bis] |
+| 828 | Quod clipeo excussum viridi tellure resedit. | それは盾によって弾かれ、緑の大地に落ちて止まった。 |  |
+| 829 | Tunc rigidos stringunt enses et cominus arma | その時彼らは硬い剣を抜き放ち、間近で武具を |  |
+| 830 | Inter se miscent, donec Trojanus Apollo | 交え合う、ついにトロイアのアポロが | 830 |
 
 ### 写本異読
 
@@ -2387,13 +2387,13 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 65 (131) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 831 | Mentitos vultus simulati pandit Achillis |  |
-| 832 | Denudatque virum; quem bello maximus Hector |  |
-| 833 | Pugnantem falsis postquam deprendit in armis, |  |
-| 834 | Irruit et juvenem nudato pectore ferro |  |
-| 835 | Traicit et victo Vulcania detrahit arma. | 835 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 831 | Mentitos vultus simulati pandit Achillis | 偽りのアキレウスの偽装された顔貌を暴き、 |  |
+| 832 | Denudatque virum; quem bello maximus Hector | その男を剥き出しにする。戦いにおいて最大なるヘクトルが、 |  |
+| 833 | Pugnantem falsis postquam deprendit in armis, | 偽りの武具の中で戦う彼を見咎めると、 |  |
+| 834 | Irruit et juvenem nudato pectore ferro | 襲いかかり、胸を剥き出しにされたその若者を剣で |  |
+| 835 | Traicit et victo Vulcania detrahit arma. | 刺し貫き、敗者からウルカヌスの武具を剥ぎ取る。 | 835 |
 
 ### 写本異読
 
@@ -2406,11 +2406,11 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: XVII.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 836 | Vindicat exstincti corpus Telamonius Ajax |  |
-| 837 | Oppositoque tegit clipeo. Priameia pubes |  |
-| 838 | Laetitia exsultat, Danai sua funera maerent. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 836 | Vindicat exstincti corpus Telamonius Ajax | 死せる者の遺体をテラモンのアイアスが守り、 |  |
+| 837 | Oppositoque tegit clipeo. Priameia pubes | 前に構えた盾でそれを覆う。プリアモスの若者たちは |  |
+| 838 | Laetitia exsultat, Danai sua funera maerent. | 歓喜に沸き立ち、ダナオイは自らの死者を嘆く。 |  |
 
 ### 写本異読
 
@@ -2427,21 +2427,21 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: XVIII.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 839 | Interea juvenis tristi cum pube suorum |  |
-| 840 | Nestorides in castra ferunt miserabile corpus. | 840 |
-| 841 | Hic ut Pelidae devenerat horror ad aures |  |
-| 842 | Palluit infelix juvenis; calor ossa reliquit, |  |
-| 845 | Unguibus ora secat, comptos in pulvere crines | 845 |
-| 846 | Deformat scinditque suas de pectore vestes |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 839 | Interea juvenis tristi cum pube suorum | その間に、その民の悲しむ若者たちとともに、若き男 |  |
+| 840 | Nestorides in castra ferunt miserabile corpus. | ネストリデスが、痛ましい遺体を陣営へと運ぶ。 | 840 |
+| 841 | Hic ut Pelidae devenerat horror ad aures | ここで、ペリデスの耳に恐ろしい報せが届くと、 |  |
+| 842 | Palluit infelix juvenis; calor ossa reliquit, | 不運な若者は青ざめ、温もりがその骨を去った。 |  |
+| 845 | Unguibus ora secat, comptos in pulvere crines | 爪で顔を掻きむしり、手入れされた髪を砂塵の中で | 845 |
+| 846 | Deformat scinditque suas de pectore vestes | 汚し、胸から衣服を引き裂く、 |  |
 
 ### 本文下欄
 
-| Verse | Text | Printed |
-|---|---|---|
-| 843 | Membra simul lacrimans materno nectit amictu | 843 |
-| 844 | Deflens Aeacides tristi de caede sodalis. | 844 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 843 | Membra simul lacrimans materno nectit amictu | 涙を流しながら同時に、母から与えられた衣で手足を包む、 | 843 |
+| 844 | Deflens Aeacides tristi de caede sodalis. | アエアキデスは、親友の痛ましい殺害を激しく嘆きながら。 | 844 |
 
 ### 写本異読
 
@@ -2464,32 +2464,32 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 68 (134) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 847 | Et super exstincti prostratus membra sodalis |  |
-| 848 | Crudeles fundit questus atque oscula figit. |  |
-| 849 | Mox ubi depositi gemitus lacrimaeque quierunt, |  |
-| 850 | « Non impune mei laetabere caede sodalis, | 850 |
-| 851 | Hector, » ait « magnasque meo, violente, dolori |  |
-| 852 | Persolves poenas atque istis victor in armis, |  |
-| 853 | In quibus exsultas, fuso moriere cruore ». |  |
-| 854 | Post haec accensus furiis decurrit ad aequor |  |
-| 855 | Fortiaque arma Thetin supplex rogat : illa relictis | 855 |
-| 856 | Fluctibus auxilium Vulcani protinus orat. |  |
-| 857 | Excitat Aetnaeos calidis fornacibus ignes |  |
-| 858 | Mulciber et validis fulvum domat ictibus aurum. |  |
-| 859 | Mox effecta refert divinis artibus arma |  |
-| 860 | Et donat Thetidi. Quae postquam magnus Achilles | 860 |
-| 861 | Induit, in clipeum vultus convertit atroces. |  |
-| 862 | Illic Ignipotens mundi caelaverat arcem |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 847 | Et super exstincti prostratus membra sodalis | そして死せる親友の遺体の上に身を伏せ、 |  |
+| 848 | Crudeles fundit questus atque oscula figit. | 過酷な嘆きを注ぎ出し、口づけを浴びせる。 |  |
+| 849 | Mox ubi depositi gemitus lacrimaeque quierunt, | やがて横たえられた死者への呻きと涙が静まると、 |  |
+| 850 | « Non impune mei laetabere caede sodalis, | 「我が親友の殺戮を罰せられずに喜ぶことは許さぬ、 | 850 |
+| 851 | Hector, » ait « magnasque meo, violente, dolori | ヘクトルよ」と彼は言う、「向こう見ずな者よ、私の悲痛に対し、大いなる |  |
+| 852 | Persolves poenas atque istis victor in armis, | そなたは償いを果たすであろう。そして勝者としてその武具の中で、 |  |
+| 853 | In quibus exsultas, fuso moriere cruore ». | その中でそなたが歓喜している、血を流して死ぬであろう」 |  |
+| 854 | Post haec accensus furiis decurrit ad aequor | この後、怒りに燃え盛って彼は海へと駆け下り、 |  |
+| 855 | Fortiaque arma Thetin supplex rogat : illa relictis | 嘆願者としてテティスに強固な武具を懇請する。彼女は離れ、 | 855 |
+| 856 | Fluctibus auxilium Vulcani protinus orat. | 波を、ただちにウルカヌスの助力を乞う。 |  |
+| 857 | Excitat Aetnaeos calidis fornacibus ignes | 熱い炉の中にエトナの火を燃え立たせ、 |  |
+| 858 | Mulciber et validis fulvum domat ictibus aurum. | ムルキベルが、そして力強い打撃で黄がねを飼いならす。 |  |
+| 859 | Mox effecta refert divinis artibus arma | まもなく彼は神の技によって仕上げられた武具を持ち帰る。 |  |
+| 860 | Et donat Thetidi. Quae postquam magnus Achilles | そしてそれをテティスに与える。大いなるアキレウスは | 860 |
+| 861 | Induit, in clipeum vultus convertit atroces. | それを身につけると、盾へと獰猛な視線を向ける。 |  |
+| 862 | Illic Ignipotens mundi caelaverat arcem | そこにイグニポテンスは天の円蓋を彫り刻んでいた、 |  |
 
 ### 本文下欄
 
-| Verse | Text | Printed |
-|---|---|---|
-| 863 | Sideraque et liquidas redimitas undique Nymphas | 863 |
-| — | Fecerat et mira liquidas Nereidas arte | [863 bis] |
-| 864 | Oceanum terris et cinctum Nerea circum. | 864 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 863 | Sideraque et liquidas redimitas undique Nymphas | そして星々と、四方を取り囲まれた水のニンフたち、 | 863 |
+| — | Fecerat et mira liquidas Nereidas arte | また驚くべき技で、水に棲むネレイスたちを造り出した、 | [863 bis] |
+| 864 | Oceanum terris et cinctum Nerea circum. | オケアヌスと、大地の周囲に配されたネレウス。 | 864 |
 
 ### 写本異読
 
@@ -2511,24 +2511,24 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 69 (135) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 865 | Astrorumque vices dimensaque tempora noctis, | 865 |
-| 866 | Quattuor et mundi partes, quantum Arctus ab Austro |  |
-| 867 | Et quantum occasus roseo distaret ab ortu, |  |
-| 868 | Lucifer unde suis, unde Hesperus unus uterque |  |
-| 869 | Exoreretur equis, et quantus in orbe mearet |  |
-| — | \<Sol. . . . . . . . . . . . . . > | [869 bis] |
-| 870 | Luna cava et nitida lustraret lampade caelum; | 870 |
-| 871 | Addideratque fretis sua numina, Nerea magnum |  |
-| 872 | Oceanumque senem nec eundem Protea semper, |  |
-| 874 | Fecerat et liquidas mira Nereidas arte |  |
-| 873 | Tritonesque feros et amantem Dorida fluctus; |  |
-| 875 | Terra gerit silvas horrendaque monstra ferarum | 875 |
-| 876 | Fluminaque et montes cumque altis oppida muris, |  |
-| 877 | In quibus exercent leges animosaque jura |  |
-| 878 | Certantes populi; sedet illic aequus utrisque |  |
-| 879 | Judex et litem discernit fronte serena. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 865 | Astrorumque vices dimensaque tempora noctis, | 星々のめぐりと、夜の測られた時、 | 865 |
+| 866 | Quattuor et mundi partes, quantum Arctus ab Austro | そして世界の四つの方位、アルクトスがアウステルからどれほど隔たり、 |  |
+| 867 | Et quantum occasus roseo distaret ab ortu, | 日の入りが薔薇色の日の出からどれほど離れているか、 |  |
+| 868 | Lucifer unde suis, unde Hesperus unus uterque | どこからルキフェルが自らの、どこからヘスペルスが、その双方は一つであるが、 |  |
+| 869 | Exoreretur equis, et quantus in orbe mearet | 馬で昇るか、またどれほど大きく軌道を巡るか、 |  |
+| — | \<Sol. . . . . . . . . . . . . . > | \<太陽 . . . . . . . . . . . . . . > | [869 bis] |
+| 870 | Luna cava et nitida lustraret lampade caelum; | 三日月ルナが、そして輝く灯火で天を照らすかを。 | 870 |
+| 871 | Addideratque fretis sua numina, Nerea magnum | さらに彼は海にも固有の神々を加えた。大いなるネレウス、 |  |
+| 872 | Oceanumque senem nec eundem Protea semper, | 老いたるオケアヌス、決して姿の同じでないプロテウス、 |  |
+| 874 | Fecerat et liquidas mira Nereidas arte | また驚くべき技で、水に棲むネレイスたちを造り出した。 |  |
+| 873 | Tritonesque feros et amantem Dorida fluctus; | 荒ぶるトリトンたち、波を愛するドリスを。 |  |
+| 875 | Terra gerit silvas horrendaque monstra ferarum | 大地は森と恐ろしい怪獣を抱き、 | 875 |
+| 876 | Fluminaque et montes cumque altis oppida muris, | 川々や山々、そして高い城壁を持つ町々を、 |  |
+| 877 | In quibus exercent leges animosaque jura | その町々の中で法律と気概ある権利を行使する、 |  |
+| 878 | Certantes populi; sedet illic aequus utrisque | 争い合う人々が。そこに座す、双方に公平な |  |
+| 879 | Judex et litem discernit fronte serena. | 裁判官が、そして穏やかな面持ちで争いごとを裁いている。 |  |
 
 ### 写本異読
 
@@ -2555,20 +2555,20 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 70 (136) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 880 | Parte alia resonant castae paeana puellae | 880 |
-| 881 | Dantque choros molles; haec dextra tympana pulsat, |  |
-| 882 | Illa lyrae graciles extenso pollice chordas |  |
-| 883 | Percurrit septemque modis modulatur amoenis |  |
-| 884 | Stamina compositum mundi resonantia motum. |  |
-| 885 | Rura colunt alii, sulcant gravia arva juvenci | 885 |
-| 886 | Maturasque metit robustus messor aristas |  |
-| 887 | Et gaudet pressis immundus vinitor uvis; |  |
-| 888 | Tondent prata greges, pendent in rupe capellae. |  |
-| 889 | Haec inter nitidis stabat Mars aureus armis, |  |
-| 890 | Post quem diva potens belli; circaque sedebant | 890 |
-| 891 | Sanguineis maestae Clotho Lachesisque quasillis. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 880 | Parte alia resonant castae paeana puellae | 別の場所では、貞潔な乙女たちがパエアンを響かせ、 | 880 |
+| 881 | Dantque choros molles; haec dextra tympana pulsat, | たおやかな舞踏を舞う。この女は右手でタンバリンを打ち鳴らし、 |  |
+| 882 | Illa lyrae graciles extenso pollice chordas | あの女は伸ばした親指で竪琴の細い弦を、 |  |
+| 883 | Percurrit septemque modis modulatur amoenis | かき鳴らし、七つの心地よい調べで奏でる、 |  |
+| 884 | Stamina compositum mundi resonantia motum. | 宇宙の秩序ある運行を響かせる弦を。 |  |
+| 885 | Rura colunt alii, sulcant gravia arva juvenci | ほかの者たちは田野を耕し、若い雄牛たちが肥沃な畑に畝を刻み、 | 885 |
+| 886 | Maturasque metit robustus messor aristas | そして逞しい刈り手が熟した穀物の穂を刈り取り、 |  |
+| 887 | Et gaudet pressis immundus vinitor uvis; | そして汚れたブドウ栽培人が、圧搾されたブドウを喜ぶ。 |  |
+| 888 | Tondent prata greges, pendent in rupe capellae. | 家畜の群れが牧草地を食み、小さな牝山羊たちが崖にしがみついている。 |  |
+| 889 | Haec inter nitidis stabat Mars aureus armis, | これらの間に、輝く武具をまとった黄金のマルスが立っていた、 |  |
+| 890 | Post quem diva potens belli; circaque sedebant | その後ろには戦に強き女神。そして周囲に座していたのは | 890 |
+| 891 | Sanguineis maestae Clotho Lachesisque quasillis. | 血の色の糸籠を持った悲痛なクロトとラケシス。 |  |
 
 ### 写本異読
 
@@ -2595,17 +2595,17 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: XIX-XX.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 892 | Talibus ornatus donis Thetideius heros |  |
-| 893 | In medias acies immani turbine fertur, |  |
-| 894 | Cui vires praebet casta cum Pallade Juno |  |
-| 895 | Dantque animos juveni ; contra Cythereius heros | 895 |
-| 896 | Occurrit fortis, sed enim non viribus aequis, |  |
-| 897 | Aeacidae nec erat compar; tamen ira coegit |  |
-| 898 | Conferre invictis juvenem cum viribus arma. |  |
-| 899 | Quem nisi servasset magnarum rector aquarum, |  |
-| 900 | Ut profugus Latiis Trojam repararet in arvis | 900 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 892 | Talibus ornatus donis Thetideius heros | このような贈り物を身にまとい、テティスの子である英雄は、 |  |
+| 893 | In medias acies immani turbine fertur, | 巨大な旋風に乗って戦列のただなかへと運ばれる、 |  |
+| 894 | Cui vires praebet casta cum Pallade Juno | 彼に、貞潔なパラスとともにユノーが力を与え、 |  |
+| 895 | Dantque animos juveni ; contra Cythereius heros | そして若者に勇気を与える。彼に対してキュテラの英雄は | 895 |
+| 896 | Occurrit fortis, sed enim non viribus aequis, | 勇敢に迎え撃つが、しかし力は等しくなく、 |  |
+| 897 | Aeacidae nec erat compar; tamen ira coegit | アエアキデスの好敵手ではなかった。それでも怒りが駆り立て、 |  |
+| 898 | Conferre invictis juvenem cum viribus arma. | この若者を、無敵の力に対して武器を交えるように。 |  |
+| 899 | Quem nisi servasset magnarum rector aquarum, | 大いなる水を統べる者が彼を救っていなかったなら、 |  |
+| 900 | Ut profugus Latiis Trojam repararet in arvis | 亡命者としてラティウムの野でトロイアを復興するように、 | 900 |
 
 ### 写本異読
 
@@ -2626,18 +2626,18 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 72 (138) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 901 | Augustumque genus claris submitteret astris, |  |
-| 902 | Non pulcrae gentis nobis mansisset origo. |  |
-| 903 | Inde agit Aeacides infesta cuspide Teucros |  |
-| 904 | Ingentemque modum prosternit caede virorum, |  |
-| 905 | Sanguinis Hectorei sitiens; at Dardana pubes | 905 |
-| 906 | Confugit ad Xanthi rapidos perterrita fluctus |  |
-| 907 | Auxiliumque petit divini fluminis; ille |  |
-| 908 | Instat et in mediis bellatur gurgitis undis. |  |
-| 909 | Ira dabat vires; stringuntur sanguine ripae |  |
-| 910 | Sparsaque per totos volvuntur corpora fluctus. | 910 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 901 | Augustumque genus claris submitteret astris, | そして輝く星のもとでアウグストゥスの血統を生み出すように、 |  |
+| 902 | Non pulcrae gentis nobis mansisset origo. | 美しき一族の祖が我らのために生き残ることはなかったであろう。 |  |
+| 903 | Inde agit Aeacides infesta cuspide Teucros | それからアエアキデスは脅威の槍でテウクロイを追い立て、 |  |
+| 904 | Ingentemque modum prosternit caede virorum, | 男たちの殺戮によって夥しい数の者を打ち倒す、 |  |
+| 905 | Sanguinis Hectorei sitiens; at Dardana pubes | ヘクトルの血に飢えながら。しかしダルダニアの若者たちは | 905 |
+| 906 | Confugit ad Xanthi rapidos perterrita fluctus | 恐怖のあまりクサントスの急流へと逃げ込み、 |  |
+| 907 | Auxiliumque petit divini fluminis; ille | 神なる河の助けを乞う。彼は |  |
+| 908 | Instat et in mediis bellatur gurgitis undis. | 迫り、渦巻く波のただなかで戦が行われる。 |  |
+| 909 | Ira dabat vires; stringuntur sanguine ripae | 怒りが彼に力を与えていた。岸辺は血に染まり、 |  |
+| 910 | Sparsaque per totos volvuntur corpora fluctus. | 散乱した死骸があらゆる波間を転がり流れていく。 | 910 |
 
 ### 写本異読
 
@@ -2658,18 +2658,18 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: XXI.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 911 | At Venus et Phrygiae gentis tutator Apollo |  |
-| 912 | Cogunt in Danaos Xanthi consurgere fluctus, |  |
-| 913 | Ut fera terribili miscentem proelia dextra |  |
-| 914 | Obruat Aeaciden : qui protinus undique totis |  |
-| 915 | Exspatiatur aquis et vasto gurgite praeceps | 915 |
-| 916 | Volvitur atque virum torrentibus impedit undis |  |
-| 917 | Praetardatque gradus; ille omni corpore saevas |  |
-| 918 | Contra pugnat aquas adversaque flumina rumpit |  |
-| 919 | Et modo disjectos umeris modo pectore vasto |  |
-| 920 | Propellit fluctus. Quem longe provida Juno | 920 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 911 | At Venus et Phrygiae gentis tutator Apollo | だがウェヌスと、プリュギアの民の守護神アポロは、 |  |
+| 912 | Cogunt in Danaos Xanthi consurgere fluctus, | ダナオイに向かってクサントスの波を湧き立たせる、 |  |
+| 913 | Ut fera terribili miscentem proelia dextra | 恐るべき右手で獰猛な戦いを煽る男、 |  |
+| 914 | Obruat Aeaciden : qui protinus undique totis | アエアキデスを圧倒するようにと。すると河はただちに四方からすべての |  |
+| 915 | Exspatiatur aquis et vasto gurgite praeceps | 水を溢れさせ、巨大な渦となって勢いよく | 915 |
+| 916 | Volvitur atque virum torrentibus impedit undis | 押し寄せ、激流の波でその男を阻み、 |  |
+| 917 | Praetardatque gradus; ille omni corpore saevas | 歩みを鈍らせる。彼は全身をもって荒れ狂う、 |  |
+| 918 | Contra pugnat aquas adversaque flumina rumpit | 水に抗って戦い、逆巻く激流を押し破り、 |  |
+| 919 | Et modo disjectos umeris modo pectore vasto | そしてある時は肩で、ある時は広い胸で打ち散らされた、 |  |
+| 920 | Propellit fluctus. Quem longe provida Juno | 波を押し返す。彼を、遠くから深慮あるユノーが | 920 |
 
 ### 写本異読
 
@@ -2691,18 +2691,18 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 74 (140) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 921 | Asseruit, rabidaene cederet ignibus undae. |  |
-| 922 | Sanctaque pugnarunt inter se numina divum. |  |
-| 923 | Rursus agit Phrygias ingenti caede catervas |  |
-| 924 | Horridus Aeacides bellique ardore resumpto |  |
-| 925 | Funereas acies horrendaque proelia miscet. | 925 |
-| 926 | Non illum vis ulla movet; non saeva fatigat |  |
-| 927 | Pectora pugnando; vires successus adauget. |  |
-| 928 | Percussi dubitant trepida formidine Troes |  |
-| 929 | Atque intra muros exhausta paene salute |  |
-| 930 | Confugiunt portasque objecto robore firmant. | 930 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 921 | Asseruit, rabidaene cederet ignibus undae. | 救い出した、猛る波に屈することのないよう、火をもって。 |  |
+| 922 | Sanctaque pugnarunt inter se numina divum. | そして神々の聖なる力は互いに争い合った。 |  |
+| 923 | Rursus agit Phrygias ingenti caede catervas | 再び夥しい殺戮をもってプリュギアの部隊を追い立てる、 |  |
+| 924 | Horridus Aeacides bellique ardore resumpto | 猛々しきアエアキデスは、戦への熱情を再び燃え立たせ、 |  |
+| 925 | Funereas acies horrendaque proelia miscet. | 死の戦列を乱し、恐るべき戦いを掻き立てる。 | 925 |
+| 926 | Non illum vis ulla movet; non saeva fatigat | いかなる力も彼を動かさず、彼は獰猛な |  |
+| 927 | Pectora pugnando; vires successus adauget. | 心を戦いによって疲れさせることもない。成功が彼の力を増大させる。 |  |
+| 928 | Percussi dubitant trepida formidine Troes | 震える恐怖に打たれ、トロイア勢は動揺し、 |  |
+| 929 | Atque intra muros exhausta paene salute | 城壁の内側へと、もはや安全も尽き果てんばかりに、 |  |
+| 930 | Confugiunt portasque objecto robore firmant. | 逃げ込み、木材を当てて門を固める。 | 930 |
 
 ### 写本異読
 
@@ -2722,23 +2722,23 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: XXII.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 931 | Unus tota salus in quo Trojana manebat |  |
-| 932 | Hector adest, quem non durae timor undique mortis |  |
-| 933 | Nec patriae tenuere preces, quin obvius iret |  |
-| 934 | Et contra magnum vellet contendere Achillem. |  |
-| 935 | Quem procul ut vidit tectum caelestibus armis, | 935 |
-| 937 | Praemetuit clausisque fugit sua moenia circum |  |
-| 938 | Infelix portis; sequitur Nereius heros. |  |
-| 939 | In somnis veluti, cum pectora terruit ira, |  |
-| 940 | Hic cursu super insequitur, fugere ille videtur, | 940 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 931 | Unus tota salus in quo Trojana manebat | トロイアのすべての安全が残されていた唯一の男、 |  |
+| 932 | Hector adest, quem non durae timor undique mortis | ヘクトルがそこにいる。彼を、四方からの過酷な死の恐怖も、 |  |
+| 933 | Nec patriae tenuere preces, quin obvius iret | 父の祈りも引き止めることはできなかった、迎え撃ちに向かうことを、 |  |
+| 934 | Et contra magnum vellet contendere Achillem. | そして強大なアキレウスと戦おうとすることも。 |  |
+| 935 | Quem procul ut vidit tectum caelestibus armis, | 彼が天の武具に覆われたその男を遠くから見ると、 | 935 |
+| 937 | Praemetuit clausisque fugit sua moenia circum | 彼は前もって恐れおののき、閉ざされていて、みずからの城壁の周囲を逃げる、 |  |
+| 938 | Infelix portis; sequitur Nereius heros. | 不運な者として、門は。ネレウスの英雄が追う。 |  |
+| 939 | In somnis veluti, cum pectora terruit ira, | 夢の中のように、怒りが胸を恐怖せしめるとき、 |  |
+| 940 | Hic cursu super insequitur, fugere ille videtur, | ひとりは疾走して追いすがり、もうひとりは逃げるように見え、 | 940 |
 
 ### 本文下欄
 
-| Verse | Text | Printed |
-|---|---|---|
-| 936 | Ante oculos subito visa est Tritonia Pallas | 936 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 936 | Ante oculos subito visa est Tritonia Pallas | その眼前に、トリトニア・パラスが突如として姿を現した。 | 936 |
 
 バルト、クーテン、ベーレンスが 947 行からの挿入句として削除した。
 
@@ -2761,29 +2761,29 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 76 (142) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 941 | Festinantque ambo; gressum labor ipse moratur. |  |
-| 943 | Nec requies aderat : timor undique concitat ira. |  |
-| 944 | Spectant de muris miseri sua fata parentes |  |
-| 945 | Pallentemque vident extremo tempore natum, | 945 |
-| 946 | Quem jam summa dies suprema luce premebat. |  |
-| 947 | Huic subito ante oculos similis Tritonia fratri |  |
-| 948 | Occurrens juvenem simulato decipit ore : |  |
-| 949 | Nam dum Deiphobi tutum se credidit armis, |  |
-| 950 | Transtulit ad Danaos iterum sua numina Pallas. | 950 |
-| 951 | Concurrunt jactis inter se cominus hastis |  |
-| 952 | Invicti juvenes : hic vastis intonat armis, |  |
-| 953 | Ille hastam valido nequicquam umbone repellit |  |
-| 954 | Alternisque feros mutant congressibus ictus. |  |
-| 955 | Sudor agit rivos, ensem terit horridus ensis, | 955 |
-| 956 | Collatusque haeret pede pes et dextera dextrae. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 941 | Festinantque ambo; gressum labor ipse moratur. | 双方が急ぐものの、その骨折りそのものが歩みを遅らせ、 |  |
+| 943 | Nec requies aderat : timor undique concitat ira. | 休息はなく、四方からの恐怖が怒りを掻き立てる。 |  |
+| 944 | Spectant de muris miseri sua fata parentes | 城壁の上から惨めな両親はみずからの運命を見つめ、 |  |
+| 945 | Pallentemque vident extremo tempore natum, | 息子の最後の時に青ざめている姿を目にする、 | 945 |
+| 946 | Quem jam summa dies suprema luce premebat. | その息子には最後の光を伴う命脈の尽きる日がすでに迫っていた。 |  |
+| 947 | Huic subito ante oculos similis Tritonia fratri | 彼の眼前に突如として、トリトニアがその兄弟の姿で、 |  |
+| 948 | Occurrens juvenem simulato decipit ore : | 現れ、偽りの顔で若者を欺く。 |  |
+| 949 | Nam dum Deiphobi tutum se credidit armis, | というのも、彼がデイポボスの武器の加護のもとで安全であると信じている間に、 |  |
+| 950 | Transtulit ad Danaos iterum sua numina Pallas. | パラスはみずからの神意を再びダナオイへと移したからである。 | 950 |
+| 951 | Concurrunt jactis inter se cominus hastis | 互いに槍を投げ交わしたのち、間近で激突する、 |  |
+| 952 | Invicti juvenes : hic vastis intonat armis, | 無敗の若者たちが。ひとりは強大な武具に身を包んで轟き、 |  |
+| 953 | Ille hastam valido nequicquam umbone repellit | もうひとりはその槍を強靭な盾のボスで空しく押し返し、 |  |
+| 954 | Alternisque feros mutant congressibus ictus. | 二人は打ち合うたびに獰猛な打撃を交わす。 |  |
+| 955 | Sudor agit rivos, ensem terit horridus ensis, | 汗は筋となって流れ、凄まじい剣が剣を擦り、 | 955 |
+| 956 | Collatusque haeret pede pes et dextera dextrae. | 間近に迫って足と足、右手と右手が組み合う。 |  |
 
 ### 本文下欄
 
-| Verse | Text | Printed |
-|---|---|---|
-| 942 | Alternis poterant insistere coepta periclis | 942 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 942 | Alternis poterant insistere coepta periclis | それぞれ交互に命の危険にさらされながら、競走を続けることができ、 | 942 |
 
 ミュラーが削除した。
 
@@ -2810,24 +2810,24 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 77 (143) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 957 | Hastam jam manibus saevus librabat Achilles |  |
-| 958 | Inque virum magnis emissam viribus egit; |  |
-| 959 | Quam praeterlapsam vitavit callidus Hector. |  |
-| 960 | Exclamant Danai. Contra Priameius heros | 960 |
-| 961 | Libratum jaculum Vulcania torquet in arma. |  |
-| 962 | Nec successus adest; nam duro inflectitur auro; |  |
-| 963 | Desiluit mucro; gemuerunt agmina Troum. |  |
-| 964 | Concurrunt iterum collatis fortiter armis |  |
-| 965 | Inque vicem duros evitant cominus enses. | 965 |
-| 966 | Nec sufferre valet ultra sortemque supremam |  |
-| 967 | Horruit instantem defectus viribus Hector; |  |
-| 968 | Dumque retrocedit fraternaque rebus in artis |  |
-| 969 | Respicit auxilia et nullam videt esse salutem, |  |
-| 970 | Sensit adesse dolos : quid agat? quae numina supplex | 970 |
-| 971 | Invocet? en toto languescunt corpore vires |  |
-| 972 | Auxiliumque negant; retinet vix dextera ferrum. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 957 | Hastam jam manibus saevus librabat Achilles | いまや獰猛なアキレウスは両手で槍を構え、 |  |
+| 958 | Inque virum magnis emissam viribus egit; | 大いなる力で放たれた槍をその男に向かって投げつけた。 |  |
+| 959 | Quam praeterlapsam vitavit callidus Hector. | 通り過ぎるその槍を、抜け目のないヘクトルは躱した。 |  |
+| 960 | Exclamant Danai. Contra Priameius heros | ダナオイが叫び声をあげる。これに応えてプリアモスの息子なる英雄は、 | 960 |
+| 961 | Libratum jaculum Vulcania torquet in arma. | 狙い定めた投げ槍をウルカヌスの武具に向かって投げつける。 |  |
+| 962 | Nec successus adest; nam duro inflectitur auro; | 成功も訪れない。というのも、硬い黄金に当たって曲がり、 |  |
+| 963 | Desiluit mucro; gemuerunt agmina Troum. | 切っ先が跳ね飛んだ。トロイア勢の戦列が呻いた。 |  |
+| 964 | Concurrunt iterum collatis fortiter armis | 二人は武具を打ち合わせ、雄々しく再び激突し、 |  |
+| 965 | Inque vicem duros evitant cominus enses. | 間近で互いの硬い剣を躱し合う。 | 965 |
+| 966 | Nec sufferre valet ultra sortemque supremam | もはや耐えることができない、最後の運命にも、 |  |
+| 967 | Horruit instantem defectus viribus Hector; | 迫り来る者に、ヘクトルは身を震わせた。その力は衰えていた。 |  |
+| 968 | Dumque retrocedit fraternaque rebus in artis | そして彼が後退し、窮地にあって兄弟の |  |
+| 969 | Respicit auxilia et nullam videt esse salutem, | 助けを求めて振り返り、いかなる救いもないと知る間に、 |  |
+| 970 | Sensit adesse dolos : quid agat? quae numina supplex | 彼は計略の存在を悟った。どうすべきか？ 嘆願者としていかなる神々を | 970 |
+| 971 | Invocet? en toto languescunt corpore vires | 呼び求めればよいのか？ 見よ、全身で力は衰え、 |  |
+| 972 | Auxiliumque negant; retinet vix dextera ferrum. | 助けを拒む。右手は刃を辛うじて握りしめ、 |  |
 
 ### 写本異読
 
@@ -2854,25 +2854,25 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 78 (144) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 973 | Nox oculos inimica tegit nec subvenit ullum |  |
-| 974 | Defesso auxilium; pugnat moriturus et alto |  |
-| 975 | Corde trahit gemitus. Instat Nereius heros | 975 |
-| 976 | Turbatumque premit procul undique, tum jacit hastam |  |
-| 977 | Et medias rigida transfixit cuspide fauces. |  |
-| 978 | Exsultant Danai, Troes sua funera maerent. |  |
-| 979 | Tum sic amissis infelix viribus Hector : |  |
-| 980 | « En concede meos miseris genitoribus artus, | 980 |
-| 981 | Quos pater infelix multo mercabitur auro. |  |
-| 982 | Dona feres victor. Priami nunc filius orat, |  |
-| 983 | Te Priami, dux ille ducum, quem Graecia solum |  |
-| 984 | Pertimuit : si nec precibus nec vulnere victi |  |
-| 985 | Nec lacrimis miseri nec clara gente moveris, | 985 |
-| 986 | Afflicti miserere patris, moveat tua Peleus |  |
-| 987 | Pectora pro Priamo, pro nostro corpore Pyrrhus ». |  |
-| 988 | Talia Priamides; contra quem durus Achilles : |  |
-| 989 | « Quid mea supplicibus temptas inflectere dictis |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 973 | Nox oculos inimica tegit nec subvenit ullum | 敵意ある夜が両目を覆い、助けに来るものは何もない、 |  |
+| 974 | Defesso auxilium; pugnat moriturus et alto | 疲弊した彼に救いは。死ぬ運命にある彼は戦い、深く、 |  |
+| 975 | Corde trahit gemitus. Instat Nereius heros | 胸から呻きを漏らす。ネレウスの英雄が迫り、 | 975 |
+| 976 | Turbatumque premit procul undique, tum jacit hastam | 混乱して遠くへ追いやられた彼を四方から追い詰める。そのとき彼は槍を投じる、 |  |
+| 977 | Et medias rigida transfixit cuspide fauces. | そして硬い槍の穂先で喉の中央を刺し貫いた。 |  |
+| 978 | Exsultant Danai, Troes sua funera maerent. | ダナオイは歓喜し、トロイア勢はみずからの死者を悼む。 |  |
+| 979 | Tum sic amissis infelix viribus Hector : | そのとき、力を失った不運なヘクトルは次のように語った。 |  |
+| 980 | « En concede meos miseris genitoribus artus, | 「さあ、私の四肢を哀れな両親に引き渡してくれ、 | 980 |
+| 981 | Quos pater infelix multo mercabitur auro. | 不運な父が多くの黄金でそれを買い戻すであろう。 |  |
+| 982 | Dona feres victor. Priami nunc filius orat, | お前は勝者として贈り物を持ち去るであろう。いまプリアモスの息子が懇願している、 |  |
+| 983 | Te Priami, dux ille ducum, quem Graecia solum | プリアモスの子であるお前に、あの指揮官たちの指揮官に。ギリシアがただひとりその男を、 |  |
+| 984 | Pertimuit : si nec precibus nec vulnere victi | 大いに恐れた。もし、祈りにも傷にも屈せず、 |  |
+| 985 | Nec lacrimis miseri nec clara gente moveris, | 惨めな者の涙にも高貴な家柄にも動かされないのなら、 | 985 |
+| 986 | Afflicti miserere patris, moveat tua Peleus | 打ちひしがれた父を憐れんでくれ。ペレウスがお前の、 |  |
+| 987 | Pectora pro Priamo, pro nostro corpore Pyrrhus ». | 心をプリアモスのために、ピュロスが我が肉体のために動かさんことを」 |  |
+| 988 | Talia Priamides; contra quem durus Achilles : | プリアミデスはそう語った。頑ななアキレウスは彼に答えた。 |  |
+| 989 | « Quid mea supplicibus temptas inflectere dictis | 「なぜ嘆願の言葉で和らげようとするのか、我が、 |  |
 
 ### 写本異読
 
@@ -2897,27 +2897,27 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 79 (145) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 990 | Pectora, quem possem discerptum more ferarum, | 990 |
-| 991 | Si sineret natura, meis absumere malis? |  |
-| 992 | Te vero tristesque ferae cunctaeque volucres |  |
-| 993 | Diripient, avidosque canes tua viscera pascent. |  |
-| 994 | Haec ex te capient Patrocli gaudia manes, |  |
-| 995 | Si capiunt umbrae ». Dum talia magnus Achilles | 995 |
-| 996 | Ore truci jactat, vitam miserabilis Hector |  |
-| 997 | Reddidit. Hunc animi nondum satiatus Achilles |  |
-| 998 | Deligat ad currum pedibusque exsanguia membra |  |
-| 999 | Ter circum muros victor trahit : altior ipsos |  |
-| 1000 | Fert domini successus equos. Tum maximus heros | 1000 |
-| 1001 | Detulit ad Danaos foedatum pulvere corpus. |  |
-| 1002 | Laetantur Danai, plangunt sua funera Troes. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 990 | Pectora, quem possem discerptum more ferarum, | 心を。野獣のようにずたずたに引き裂かれたお前を、私は、 | 990 |
+| 991 | Si sineret natura, meis absumere malis? | もし自然が許すなら、自らの顎で喰らうことができるのに？ |  |
+| 992 | Te vero tristesque ferae cunctaeque volucres | それどころか、獰猛な野獣やすべての鳥どもがお前を |  |
+| 993 | Diripient, avidosque canes tua viscera pascent. | 引き裂き、お前の内臓が飢えた犬どもを養うであろう。 |  |
+| 994 | Haec ex te capient Patrocli gaudia manes, | パトロクロスの亡霊はお前からこの歓びを得るであろう、 |  |
+| 995 | Si capiunt umbrae ». Dum talia magnus Achilles | 死者の影がそれを受け止められるなら」。大いなるアキレウスがこのような言葉を、 | 995 |
+| 996 | Ore truci jactat, vitam miserabilis Hector | 獰猛な口から放つ間に、哀れなヘクトルは命を、 |  |
+| 997 | Reddidit. Hunc animi nondum satiatus Achilles | 返した。この彼を、心がいまだ満たされぬアキレウスは、 |  |
+| 998 | Deligat ad currum pedibusque exsanguia membra | 戦車に縛りつけ、足を引いて血の気のない四肢を、 |  |
+| 999 | Ter circum muros victor trahit : altior ipsos | 勝者として城壁の周囲を三度引きずり回す。より高く、まさにその、 |  |
+| 1000 | Fert domini successus equos. Tum maximus heros | 馬たちを主人の成功が運ぶ。それから最大の英雄は、 | 1000 |
+| 1001 | Detulit ad Danaos foedatum pulvere corpus. | 塵に汚された遺体をダナオイのもとへと連れ帰った。 |  |
+| 1002 | Laetantur Danai, plangunt sua funera Troes. | ダナオイは歓喜し、トロイア勢はみずからの死者を打ち嘆く。 |  |
 
 ### 本文下欄
 
-| Verse | Text | Printed |
-|---|---|---|
-| 1003 | Et pariter raptum deflent cum funere corpus | 1003 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 1003 | Et pariter raptum deflent cum funere corpus | そして引きずられた彼の身体を、その死とともに等しく嘆き悲しむ。 | 1003 |
 
 ミュラーがすでに角括弧で囲んだ。
 
@@ -2947,15 +2947,15 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: XXIII.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 1004 | Interea victor defleti corpus amici |  |
-| 1005 | Funerat Aeacides pompasque ac munera ducit. | 1005 |
-| 1006 | Ter circa tumulum miseros rapit Hectoris artus |  |
-| 1007 | Et varios cineri ludorum indicit honores. |  |
-| 1008 | Tydides cunctos curru pedibusque ferorum |  |
-| 1009 | Magnanimus superat; luctando vincitur Ajax |  |
-| 1010 | Cujus decepit vires Laertius astu; | 1010 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 1004 | Interea victor defleti corpus amici | その間、勝者は悼まれた友の遺体を、 |  |
+| 1005 | Funerat Aeacides pompasque ac munera ducit. | 葬る、アエアキデスが、そして行列と贈り物を率いる。 | 1005 |
+| 1006 | Ter circa tumulum miseros rapit Hectoris artus | 三たび塚の周囲を、ヘクトルの憐れむべき四肢を引きずり、 |  |
+| 1007 | Et varios cineri ludorum indicit honores. | そして灰のために競技会のさまざまな栄誉を布告する。 |  |
+| 1008 | Tydides cunctos curru pedibusque ferorum | テュディデスは戦車と駿馬の足とで、皆を |  |
+| 1009 | Magnanimus superat; luctando vincitur Ajax | 気宇壮大にも打ち負かす。組打ちではアイアスが敗れる、 |  |
+| 1010 | Cujus decepit vires Laertius astu; | その力をラエルテスの子が機知によって欺いた。 | 1010 |
 
 ### 写本異読
 
@@ -2976,12 +2976,12 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 81 (147) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 1011 | Caestibus adversos cunctos superavit Epeus |  |
-| 1012 | Et disco fortis Polypoetes depulit omnes |  |
-| 1013 | Merionesque arcu ; tandem certamine misso |  |
-| 1014 | In sua castra redit turbis comitatus Achilles. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 1011 | Caestibus adversos cunctos superavit Epeus | 革紐の手袋をつけて、エペイオスは相対する全員を打ち負かした。 |  |
+| 1012 | Et disco fortis Polypoetes depulit omnes | そして円盤に強いポリュポイテスが全員を凌駕した。 |  |
+| 1013 | Merionesque arcu ; tandem certamine misso | そして弓ではメリオネスが。ついに競技会が終わり、 |  |
+| 1014 | In sua castra redit turbis comitatus Achilles. | 群衆を伴ってアキレウスはみずからの陣営へと戻る。 |  |
 
 ### 写本異読
 
@@ -2998,20 +2998,20 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 巻見出し: XXIV.
 
-| Verse | Text | Printed |
-|---|---|---|
-| 1015 | Flent miseri amissum Phryges Hectora, totaque maesto | 1015 |
-| 1016 | Troja sonat planctu; fundit miseranda querellas |  |
-| 1017 | Infelix Hecube saevisque arat unguibus ora; |  |
-| 1018 | Andromacheque suas scindit de pectore vestes, |  |
-| 1019 | Heu tanto spoliata viro ! Ruit omnis in uno |  |
-| 1020 | Hectore causa Phrygum, ruit et defessa senectus | 1020 |
-| 1021 | Afflicti miseranda patris, quem nec sua conjunx |  |
-| 1022 | Turbaque natorum nec magni gloria regni |  |
-| 1023 | Oblitum tenuit vitae, quin iret inermis |  |
-| 1024 | Et solum invicti castris se redderet hostis. |  |
-| 1025 | Mirantur Danaum proceres, miratur et ipse | 1025 |
-| 1026 | Aeacides animum miseri senis; ille trementes |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 1015 | Flent miseri amissum Phryges Hectora, totaque maesto | 惨めなプリュギア人たちは失われたヘクトルを悼み、全体が、物悲しい、 | 1015 |
+| 1016 | Troja sonat planctu; fundit miseranda querellas | 哀哭にトロイアは響き渡る。哀れにも嘆きを溢れさせる、 |  |
+| 1017 | Infelix Hecube saevisque arat unguibus ora; | 不運なヘカベが。そして獰猛な爪で顔を耕すように掻きむしる。 |  |
+| 1018 | Andromacheque suas scindit de pectore vestes, | そしてアンドロマケは胸からみずからの衣服を引き裂く、 |  |
+| 1019 | Heu tanto spoliata viro ! Ruit omnis in uno | ああ、あれほど偉大な夫を奪われて。すべてが崩れ落ちる、ただひとりの男、 |  |
+| 1020 | Hectore causa Phrygum, ruit et defessa senectus | ヘクトルにおいて、プリュギア人の大義は。疲れ果てた老境もまた崩れ落ちる、 | 1020 |
+| 1021 | Afflicti miseranda patris, quem nec sua conjunx | 打ちひしがれた父の、哀れにも。その父をみずからの妻も、 |  |
+| 1022 | Turbaque natorum nec magni gloria regni | そして大勢の子供たちも、偉大な王国の栄光も、 |  |
+| 1023 | Oblitum tenuit vitae, quin iret inermis | みずからの生命を顧みぬ彼を引き止めなかった、丸腰で赴き、 |  |
+| 1024 | Et solum invicti castris se redderet hostis. | 無敗の敵の陣営へと単身その身を委ねることから。 |  |
+| 1025 | Mirantur Danaum proceres, miratur et ipse | ダナオイの武将たちが驚嘆し、彼自身もまた驚嘆する、 | 1025 |
+| 1026 | Aeacides animum miseri senis; ille trementes | アエアキデスが、惨めな老人の勇気に。彼は震える、 |  |
 
 ### 写本異読
 
@@ -3033,23 +3033,23 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 83 (149) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 1027 | Affusus genibus tendens ad sidera palmas |  |
-| 1028 | Haec ait : « O Grajae gentis fortissime Achilles, |  |
-| 1029 | O regnis inimice meis, te Dardana solum |  |
-| 1030 | Victa tremit pubes, te sensit nostra senectus | 1030 |
-| 1031 | Crudelem nimium : nunc sis mihi mitior, oro, |  |
-| 1032 | Et patris afflicti genibus miserere precantis |  |
-| 1033 | Donaque quae porto miseri pro corpore nati |  |
-| 1034 | Accipias ; si nec precibus nec flecteris auro, |  |
-| 1035 | In senis extremis tua dextera saeviat annis : | 1035 |
-| 1036 | Saltim saeva pater comitabor funera nati. |  |
-| 1037 | Non vitam mihi nec magnos concedere honores, |  |
-| 1038 | Sed funus crudele peto : miserere parentis |  |
-| 1039 | Et pater esse meo mitis de vulnere disce. |  |
-| 1040 | Hectoris interitu vicisti Dardana regna, | 1040 |
-| 1041 | Vicisti Priamum : sortis reminiscere victor |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 1027 | Affusus genibus tendens ad sidera palmas | 掌を、その膝にひれ伏し、星々へと伸ばしながら、 |  |
+| 1028 | Haec ait : « O Grajae gentis fortissime Achilles, | こう語った。「おお、ギリシアの民の最も勇敢なアキレウスよ、 |  |
+| 1029 | O regnis inimice meis, te Dardana solum | おお、我が諸王国の仇敵よ。お前ひとりに、ダルダニアの、 |  |
+| 1030 | Victa tremit pubes, te sensit nostra senectus | 征服された若者たちはおののく。我が老境はお前を痛感してきた、 | 1030 |
+| 1031 | Crudelem nimium : nunc sis mihi mitior, oro, | あまりにも残酷な者として。いま私にもっと慈悲深くあってくれと祈る、 |  |
+| 1032 | Et patris afflicti genibus miserere precantis | そして膝元で嘆願する打ちひしがれた父を憐れんでくれ、 |  |
+| 1033 | Donaque quae porto miseri pro corpore nati | 私が携えてきた贈り物を、哀れな息子の遺体と引き換えに |  |
+| 1034 | Accipias ; si nec precibus nec flecteris auro, | 受け取ってくれ。もし祈りにも黄金にも心を動かされないのなら、 |  |
+| 1035 | In senis extremis tua dextera saeviat annis : | 老人の晩年に、お前の右手が猛威を振るうがよい。 | 1035 |
+| 1036 | Saltim saeva pater comitabor funera nati. | せめて父である私は、息子の無残な死に同行しよう！ |  |
+| 1037 | Non vitam mihi nec magnos concedere honores, | 私に生命も大いなる栄誉も与えてくれるなと願う、 |  |
+| 1038 | Sed funus crudele peto : miserere parentis | ただ残酷な死を私は求める。父を憐れんでくれ、 |  |
+| 1039 | Et pater esse meo mitis de vulnere disce. | そして我が傷から慈悲深い父となることを学んでくれ。 |  |
+| 1040 | Hectoris interitu vicisti Dardana regna, | ヘクトルの討死によって、お前はダルダニアの諸王国に打ち勝ち、 | 1040 |
+| 1041 | Vicisti Priamum : sortis reminiscere victor | プリアモスに打ち勝った。勝者として、運命を思い起こしてくれ、 |  |
 
 ### 写本異読
 
@@ -3073,28 +3073,28 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 84 (150) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 1042 | Humanae variosque ducum tu respice casus ». |  |
-| 1043 | His tandem precibus grandaevum motus Achilles |  |
-| 1044 | Allevat a terra corpusque exsangue parenti |  |
-| 1045 | Reddidit Hectoreum, post haec sua dona reportat. | 1045 |
-| 1046 | Jamque redit Priamus tristesque ex more suorum |  |
-| 1047 | Comparat exsequias supremaque funera ducit. |  |
-| 1048 | Tum pyra construitur, quo bis sex corpora Grajum |  |
-| 1049 | Quadrupedesque adduntur equi currusque tubaeque |  |
-| 1050 | Et clipei galeaeque cavae Argivaque tela. | 1050 |
-| 1051 | Haec super ingenti gemitu componitur Hector : |  |
-| 1052 | Stant circum Iliades matres manibusque decoros |  |
-| 1053 | Abscindunt crines laniataque pectora plangunt. |  |
-| 1055 | Tollitur et juvenum magno cum murmure clamor | 1055 |
-| 1056 | Flebilis : ardebat flamma namque Ilion illa. |  |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 1042 | Humanae variosque ducum tu respice casus ». | 人間の、そして指揮官たちの移ろう運勢を省みてくれ」 |  |
+| 1043 | His tandem precibus grandaevum motus Achilles | これらの祈りについに心を動かされたアキレウスは、老いた男を |  |
+| 1044 | Allevat a terra corpusque exsangue parenti | 大地から抱き起こし、血の気のない遺体を父へと、 |  |
+| 1045 | Reddidit Hectoreum, post haec sua dona reportat. | 返還した、ヘクトルの遺体を。こののち彼はみずからの贈り物を持ち帰る、 | 1045 |
+| 1046 | Jamque redit Priamus tristesque ex more suorum | そして今やプリアモスは帰還し、みずからの民の慣習に従って物悲しい、 |  |
+| 1047 | Comparat exsequias supremaque funera ducit. | 葬送の儀を整え、最後の葬礼を執り行う。 |  |
+| 1048 | Tum pyra construitur, quo bis sex corpora Grajum | それから火葬の薪が築かれ、その上に12体のギリシア兵の遺体、 |  |
+| 1049 | Quadrupedesque adduntur equi currusque tubaeque | そして四つ足の馬が加えられ、戦車、ラッパ、 |  |
+| 1050 | Et clipei galeaeque cavae Argivaque tela. | そして盾、空洞の兜、アルゴスの武器が。 | 1050 |
+| 1051 | Haec super ingenti gemitu componitur Hector : | これらの上に、大いなる呻き声の中でヘクトルが横たえられる。 |  |
+| 1052 | Stant circum Iliades matres manibusque decoros | イリオンの母たちが周りに立ち、両手でみずからの美しき、 |  |
+| 1053 | Abscindunt crines laniataque pectora plangunt. | 髪を切り落とし、引き裂かれた胸を打ち叩く。 |  |
+| 1055 | Tollitur et juvenum magno cum murmure clamor | そして大いなるどよめきの中で若者たちが叫び声をあげる、 | 1055 |
+| 1056 | Flebilis : ardebat flamma namque Ilion illa. | 悲嘆の。あの炎の中にイリオンが燃え盛っていたからである。 |  |
 
 ### 本文下欄
 
-| Verse | Text | Printed |
-|---|---|---|
-| 1054 | Illo namque rogo natorum funera cernunt | 1054 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 1054 | Illo namque rogo natorum funera cernunt | というのも、あの薪の中に彼女たちは我が子の葬礼を見ているからである。 | 1054 |
 
 ### 写本異読
 
@@ -3120,22 +3120,22 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 <!-- p. 85 (151) -->
 
-| Verse | Text | Printed |
-|---|---|---|
-| 1057 | Inter quos gemitus laniato corpore conjunx |  |
-| 1058 | Provolat Andromache mediosque immittere in ignes |  |
-| 1059 | Se cupit Astyanacta tenens, quam maesta suarum |  |
-| 1060 | Turba rapit; contra tantum tamen illa resistit, | 1060 |
-| 1061 | Donec collapsae ceciderunt robora flammae |  |
-| 1062 | Inque leves abiit tantus dux ille favillas. |  |
-| 1063 | Sed jam siste gradum finemque impone labori, |  |
-| 1064 | Calliope, vatisque tui moderare carinam, |  |
-| 1065 | Raris quam cernis stringentem litora remis, | 1065 |
-| 1066 | Iamque tenens portum metamque potentis Homeri, |  |
-| 1067 | Pieridum comitata cohors, summitte rudentes; |  |
-| 1068 | Sanctaque virgineos lauro redimita capillos, |  |
-| 1069 | Ipsa, tuas depone lyras, ades, inclita Pallas, |  |
-| 1070 | Tuque fave vati, cursu jam, Phoebe, peracto. | 1070 |
+| Verse | Text | Translation | Printed |
+|---|---|---|---|
+| 1057 | Inter quos gemitus laniato corpore conjunx | これら呻き声のただなかで、身体を引き裂かれた妻 |  |
+| 1058 | Provolat Andromache mediosque immittere in ignes | アンドロマケが駆け出し、炎のただなかへと投じようと、 |  |
+| 1059 | Se cupit Astyanacta tenens, quam maesta suarum | 自らを望む、アステュアナクスを抱きながら。悲しみに沈んだ彼女を、彼女自身の女たちの、 |  |
+| 1060 | Turba rapit; contra tantum tamen illa resistit, | 群れが引き離す。それでも彼女はそれほどまでに抗う、 | 1060 |
+| 1061 | Donec collapsae ceciderunt robora flammae | 崩れゆく炎の勢いが衰えるまで、 |  |
+| 1062 | Inque leves abiit tantus dux ille favillas. | そしてあの偉大なる指導者が軽き灰へと化した。 |  |
+| 1063 | Sed jam siste gradum finemque impone labori, | だが、いまや歩みを止め、労苦に終わりをもたらせ、 |  |
+| 1064 | Calliope, vatisque tui moderare carinam, | カリオペーよ、そして汝の詩人の舟を導け、 |  |
+| 1065 | Raris quam cernis stringentem litora remis, | まばらな櫂で岸辺をかすめて進むその船を、汝は見ている。 | 1065 |
+| 1066 | Iamque tenens portum metamque potentis Homeri, | そしていまや港と、強大なるホメロスの目標を捉えつつ、 |  |
+| 1067 | Pieridum comitata cohors, summitte rudentes; | 付き従うピエリデスの隊列よ、帆を降ろせ、 |  |
+| 1068 | Sanctaque virgineos lauro redimita capillos, | そして月桂冠を処女の髪に戴いた聖なる者よ、 |  |
+| 1069 | Ipsa, tuas depone lyras, ades, inclita Pallas, | 汝みずから竪琴を置け。臨在せよ、栄光あるパラスよ、 |  |
+| 1070 | Tuque fave vati, cursu jam, Phoebe, peracto. | そしてポエブスよ、航路が今や完了したところで、詩人に加護を与えよ。 | 1070 |
 
 ### 写本異読
 
