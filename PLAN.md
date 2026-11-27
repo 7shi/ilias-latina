@@ -59,8 +59,10 @@ What is done:
   reading/{en,ja}/NN/, the words cited from them, and the Latin of the
   proper names), has its long vowels marked and consonantal u written
   v, in the spelling of the *Oxford Latin Dictionary*, Ørberg and
-  Wheelock; English names keep their English forms.  The Latin page of
-  each book shows the text of The Latin Library as it is, which stays
+  Wheelock; English names keep their English forms.  The pages of the
+  commentary and the readings show the verses as the section files
+  quote them, macronized; the Latin page of each book shows the text
+  of The Latin Library as it is, which stays
   the base text (see [Rules](#rules)); only the spelling changes, never
   a word.  The output of the Latin Macronizer was read through in all
   24 books, with each correction recorded in macron/REVIEW.tsv and the

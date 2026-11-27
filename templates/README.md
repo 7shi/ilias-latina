@@ -76,9 +76,10 @@ file|description
   their verses and their summaries in a line (commentary/BOOKS.tsv).  The Latin page is a table of the verses with their numbers;
   a translation has the summary of the book (its README.md), then each
   section file (`NNNN.md`): its heading (`### 1–8 (*Iliad* 1.1–7)`,
-  with the anchor `#s1`), its verses as a table with the Latin from
-  ilias.txt and the translation without its parentheses, and the
-  commentary.  Every verse has the anchor `#v` and its number on the
+  with the anchor `#s1`), its verses as a table with the Latin as the
+  file quotes it, macronized (see [../macron/](../macron/README.md)),
+  and the translation without its parentheses, and the commentary;
+  only the Latin page keeps the spelling of ilias.txt.  Every verse has the anchor `#v` and its number on the
   three pages, its number links to it, and the tabs carry the verse in
   view over.  The editorial signs of The Latin Library (`<que>` a word
   supplied, `<>` the missing verse 791, `*…*` and a final `*` a doubtful

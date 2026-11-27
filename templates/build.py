@@ -319,18 +319,20 @@ def load_books() -> list[Book]:
 
 def parse_section(path: Path) -> dict:
     """A section file of the commentary: its heading ("1–8 (*Iliad*
-    1.1–7)"), the translations of its verses, and the commentary after
-    them."""
+    1.1–7)"), the verses quoted (in the spelling of macron/ilias.txt), the
+    translations of them, and the commentary after them."""
     heading, quote, body = path.read_text().split("\n\n", 2)
     lines = [re.sub(r"^> ?", "", line) for line in quote.split("\n")]
-    verses = {}
+    latin, verses = {}, {}
     for i, line in enumerate(lines):
-        if m := re.match(r"(\d+) ", line):
+        if m := re.match(r"(\d+) (.*)", line):
+            latin[int(m.group(1))] = m.group(2)
             verses[int(m.group(1))] = lines[i + 1].strip()[1:-1]  # without ( ) or （ ）
     heading = heading.removeprefix("### ")
     return {
         "heading": heading,
         "first": min(verses),
+        "latin": latin,
         "verses": verses,
         "body": body.strip(),
     }
@@ -417,11 +419,10 @@ def render_book(book: Book, variant: str) -> str:
     if variant.endswith("-reading"):
         return render_reading(book, variant.removesuffix("-reading"))
     other = os.path.basename(book.outs(variant + "-reading"))
-    latin = dict(book.verses)
     src = COMMENTARY_DIR / variant / f"{book.number:02d}" / "README.md"
     parts = [f'<h2 class="summary" id="summary">{UI[variant]["summary"]}</h2>', render(book.summaries[variant], src, out)]
     for s in book.sections[variant]:
-        rows = [(n, latin[n], inline(tr, src, out)) for n, tr in s["verses"].items()]
+        rows = [(n, s["latin"][n], inline(tr, src, out)) for n, tr in s["verses"].items()]
         parts += [
             f'<h2 id="s{s["first"]}">{inline(s["heading"], src, out)}'
             + section_link(f'{other}#s{s["first"]}', UI[variant]["to_reading"]) + "</h2>",
