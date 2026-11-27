@@ -284,6 +284,15 @@ from *corr* to *cō*, now `{{cō.|cō}} ex {{corr|corr.}} sit`.  The texts
 were rebuilt with `make join` and `make notes`; the translations carry
 the same marks.  `INDEX*.tsv` keeps the corrected forms without braces.
 
+### 13. A blot in Baehrens's verse 703 (Claude Opus 5.5, 2026-11-27)
+
+Found while translating the verses: Baehrens 703 read "loca per \`non
+nota pauentes".  The page image (p. 45) shows only a small dot before
+*non*, a blot rather than a sign of the edition, so the backtick is
+removed: "loca per non nota pauentes".  The texts were rebuilt with
+`make join` and `make notes`, and the verse tables of the translations
+are corrected the same way.
+
 ## Prompts
 
 The prompts were given in Japanese; they are translated here.

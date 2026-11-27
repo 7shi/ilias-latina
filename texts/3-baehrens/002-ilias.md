@@ -1467,7 +1467,7 @@ Italici Ilias Latina, ed. E. Baehrens, *Poetae Latini Minores* III
 | 700 | 700 | Qui secum tutae sublustri noctis in umbra | 700 |  |
 | 701 | 701 | Scrutetur studio, quae sit fiducia Troum |  |  |
 | 702 | 702 | Quidue agitent quantasue parent in praelia uires. |  |  |
-| 703 | 703 | Dumque iter horrendum loca per `non nota pauentes |  |  |
+| 703 | 703 | Dumque iter horrendum loca per non nota pauentes |  |  |
 
 ### Apparatus
 
