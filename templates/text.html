@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}{{ text.title }} — {{ site_title }}{% endblock %}
+{% block content %}
+<header class="page-header">
+    <p class="eyebrow"><a href="index.html">{{ edition.name }}</a> · pp. {{ text.printed }}</p>
+    <h1>{{ text.section[:1]|upper }}{{ text.section[1:] }}</h1>
+    <div class="source-note">{{ header|safe }}</div>
+</header>
+<article class="transcription" lang="la">
+    {{ body|safe }}
+</article>
+<nav class="pager">
+    {% if prev %}<a class="prev" href="{{ prev.name }}.html">&larr; {{ prev.section }}</a>{% else %}<span></span>{% endif %}
+    {% if next %}<a class="next" href="{{ next.name }}.html">{{ next.section }} &rarr;</a>{% else %}<span></span>{% endif %}
+</nav>
+{% endblock %}
+{% block footer %}<p><span class="sic">Highlighted</span> words mark a misprint in the original edition.</p>{% endblock %}

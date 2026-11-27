@@ -209,6 +209,13 @@ are the source of the editions in [texts/](texts/README.md), which are
 joined from them by a script and hold only the Latin; their English
 and Japanese translations are in [translations/](translations/README.md).
 
+[templates/](templates/README.md) builds a static website for GitHub
+Pages, published in stages: at present it gives the transcriptions of
+the four editions, each edition with its overview and the contents of
+its volume.  `make build` in this directory builds it into `dist/`,
+`make serve` shows it locally and `make deploy` publishes it to the
+`gh-pages` branch.
+
 ## References
 
 - "[Ilias Latina](https://en.wikipedia.org/wiki/Ilias_Latina)", English

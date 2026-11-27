@@ -41,7 +41,25 @@ parts are complete:
 
 ### Website
 
-On hold.  Do not start it until the user gives the instruction.
+Built step by step in [templates/](templates/README.md), deployed like
+dante-commentary (`make build`, `make serve`, `make deploy` in the
+root; Jinja2 into `dist/`, pushed to the `gh-pages` branch), with a new
+design and the index in a sidebar on the left.  The page bodies are
+static HTML, so that they can be found by search engines.
+
+1. Done: the transcriptions of the four editions (texts/*/NNN-*.md),
+   each edition with the overview from its README and the contents of
+   its volume from src/INDEX.md.  The site shows only what the books
+   print: the numbers of the Internet Archive list are left out of the
+   URLs and names, the verse tables give each edition's own verse
+   numbers instead of The Latin Library's (see templates/README.md),
+   and GitHub is linked only as the repository.
+2. Not yet deployed: `make deploy` and the setting of GitHub Pages wait
+   for the user's instruction.
+3. Next, to be discussed with the user: what to add and how.  The
+   English and Japanese are to be switched as in bou-thakuranir_haat,
+   keeping the page bodies static; whether by a static page for each
+   language (linked with `hreflang`) is still to be decided.
 
 ## Completed workflows
 

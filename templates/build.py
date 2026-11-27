@@ -1,0 +1,516 @@
+"""Static site builder for ilias-latina.
+
+Reads the section files of the four editions in texts/EDITION/NNN-*.md
+(built by `make join` in texts/ from the page files in ocr/), their
+README.md and INDEX.md, and generates:
+
+- dist/index.html                   landing page
+- dist/texts/EDITION/index.html     per-edition page: the overview from the
+                                    edition's README.md and its files
+- dist/texts/EDITION/NNN-NAME.html  per-file page: the transcription as it
+                                    stands, with an anchor for each printed
+                                    page (#p-515, #p-xli) and each verse of
+                                    The Latin Library numbering (#v123)
+- dist/assets/                      static assets (style.css)
+
+Links in the Markdown that point to a file published on the site are
+rewritten to its page; links to any other file of the repository point to
+it on GitHub.
+"""
+
+from __future__ import annotations
+
+import os
+import re
+import shutil
+import xml.etree.ElementTree as etree
+from dataclasses import dataclass, field
+from pathlib import Path
+
+import markdown as md
+from jinja2 import Environment, FileSystemLoader, select_autoescape
+from markdown.extensions import Extension
+from markdown.treeprocessors import Treeprocessor
+
+ROOT = Path(__file__).resolve().parent.parent
+TEMPLATES_DIR = ROOT / "templates"
+STATIC_DIR = TEMPLATES_DIR / "static"
+DIST_DIR = ROOT / "dist"
+TEXTS_DIR = ROOT / "texts"
+INDEX_MD = ROOT / "src" / "INDEX.md"
+REPO_URL = "https://github.com/7shi/ilias-latina"
+SITE_TITLE = "Ilias Latina"
+
+EDITIONS = ["2-lemaire", "3-baehrens", "4-plessis", "6-vollmer"]
+ITEM_NOTE_RE = re.compile(r"\s*\(item \d+ of the \[Internet Archive\]\([^)]*\) list\)")
+EDITION_LINK_RE = re.compile(r"\[(\d-([a-z]+))/\]\(")
+
+PAGE_RE = re.compile(r"<!-- p\. (\[?[0-9IVXLC]+\]?) \((\d+)\) -->")
+SIC_RE = re.compile(r"\{\{(.+?)\}\}")
+GENERATED_RE = re.compile(
+    r"\s*Generated\s+by\s+`texts/scripts/join\.py`\s+from\s+\[[^\]]*\]\([^)]*\);"
+    r"\s+see\s+\[README\.md\]\(README\.md\)\."
+)
+TABLE_LINK_RE = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
+# A block of short lines (quoted verse) keeps its line breaks; a block of
+# long lines is wrapped prose.
+VERSE_LINE_MAX = 64
+
+
+@dataclass
+class TextFile:
+    edition: str
+    name: str  # e.g. "003-ilias"
+    section: str  # from INDEX.md, e.g. "text and notes"
+    printed: str  # printed pages, e.g. "515–610"
+    title: str = ""
+    pages: list[dict] = field(default_factory=list)
+
+    @property
+    def src(self) -> Path:
+        return TEXTS_DIR / self.edition / f"{self.name}.md"
+
+    @property
+    def out(self) -> str:
+        return f"texts/{slug(self.edition)}/{self.name}.html"
+
+
+@dataclass
+class Edition:
+    key: str
+    name: str  # README heading, e.g. "Lemaire"
+    files: list[TextFile]
+
+    @property
+    def out(self) -> str:
+        return f"texts/{slug(self.key)}/index.html"
+
+
+def slug(key: str) -> str:
+    """The name of an edition on the site, without the number of the
+    Internet Archive list that prefixes it in the repository."""
+    return key.split("-", 1)[1]
+
+
+def page_id(label: str) -> str:
+    return "p-" + label.strip("[]").lower()
+
+
+# --- links --------------------------------------------------------------
+
+
+def site_target(repo_path: str) -> str | None:
+    """The page on the site that publishes a repository file, if any."""
+    m = re.fullmatch(r"texts/([^/]+)/(?:README\.md)?", repo_path)
+    if m and m.group(1) in EDITIONS:
+        return f"texts/{slug(m.group(1))}/index.html"
+    m = re.fullmatch(r"texts/([^/]+)/(\d{3}-[^/]+)\.md", repo_path)
+    if m and m.group(1) in EDITIONS:
+        return f"texts/{slug(m.group(1))}/{m.group(2)}.html"
+    return None
+
+
+def rewrite_href(href: str, src: Path, out: str, github: bool) -> str | None:
+    """The link on the site for a link in the Markdown.  A file of the
+    repository that is not published is linked on GitHub where `github` is
+    set (the landing page), and otherwise not at all (None)."""
+    if re.match(r"^[a-z]+:", href) or href.startswith("#"):
+        return href
+    path, _, frag = href.partition("#")
+    repo_path = os.path.relpath(os.path.normpath(src.parent / path), ROOT)
+    if path.endswith("/"):
+        repo_path += "/"
+    target = site_target(repo_path)
+    if target is None:
+        if not github:
+            return None
+        kind = "tree" if (ROOT / repo_path).is_dir() else "blob"
+        return f"{REPO_URL}/{kind}/main/{repo_path.rstrip('/')}" + ("#" + frag if frag else "")
+    url = os.path.relpath(target, os.path.dirname(out) or ".")
+    return url + ("#" + frag if frag else "")
+
+
+class SiteTreeprocessor(Treeprocessor):
+    def __init__(self, md_instance, src: Path, out: str, github: bool):
+        super().__init__(md_instance)
+        self.src = src
+        self.out = out
+        self.github = github
+
+    def run(self, root: etree.Element) -> None:
+        for a in root.iter("a"):
+            href = a.get("href")
+            if href:
+                new = rewrite_href(href, self.src, self.out, self.github)
+                if new is None:
+                    a.tag = "span"
+                    del a.attrib["href"]
+                else:
+                    a.set("href", new)
+        seen: set[str] = set()
+        for table in root.iter("table"):
+            heads = [(th.text or "").strip() for th in table.iter("th")]
+            classes = ["col-" + re.sub(r"\W+", "-", h.lower()).strip("-") for h in heads]
+            for row in table.iter("tr"):
+                for cell, cls in zip(list(row), classes):
+                    cell.set("class", cls)
+            if "Verse" not in heads:
+                continue
+            col = heads.index("Verse")
+            table.set("class", "verses")
+            tbody = table.find("tbody")
+            for row in tbody if tbody is not None else []:
+                verse = "".join(row[col].itertext()) if len(row) > col else ""
+                verse = re.sub(r"[^0-9a-z]", "", verse.lower())
+                if verse and verse not in seen:
+                    seen.add(verse)
+                    row.set("id", f"v{verse}")
+                    # The number is the permalink of its verse.
+                    cell = row[col]
+                    a = etree.Element("a", {"href": f"#v{verse}", "title": "Permalink to this verse"})
+                    a.text, cell.text = cell.text, None
+                    for child in list(cell):
+                        cell.remove(child)
+                        a.append(child)
+                    cell.append(a)
+
+
+class SiteExtension(Extension):
+    def __init__(self, src: Path, out: str, github: bool):
+        super().__init__()
+        self.src = src
+        self.out = out
+        self.github = github
+
+    def extendMarkdown(self, md_instance):
+        md_instance.treeprocessors.register(
+            SiteTreeprocessor(md_instance, self.src, self.out, self.github), "site", 0
+        )
+
+
+def render(text: str, src: Path, out: str, github: bool = False) -> str:
+    return md.markdown(
+        text,
+        extensions=["tables", "sane_lists", SiteExtension(src, out, github)],
+        output_format="html",
+    )
+
+
+# --- sources ------------------------------------------------------------
+
+
+def keep_verse_lines(body: str) -> str:
+    """Give the blocks of quoted verse a line break at each line."""
+    blocks = re.split(r"(\n\s*\n)", body)
+    for i, block in enumerate(blocks):
+        lines = block.strip("\n").split("\n")
+        if len(lines) < 2 or lines[0].lstrip().startswith(("|", "-", "<", "#")):
+            continue
+        if max(len(line) for line in lines[:-1]) <= VERSE_LINE_MAX:
+            blocks[i] = "<br>\n".join(lines)
+    return "".join(blocks)
+
+
+def split_row(line: str) -> list[str]:
+    """The cells of a Markdown table row (a `\\|` is not a separator)."""
+    return [c.strip() for c in re.split(r"(?<!\\)\|", line.strip())[1:-1]]
+
+
+# Own numbers that neither the counted columns nor the printed numbers give:
+# Plessis prints The Latin Library's 874 before 873 and numbers them in his
+# order, as his index shows (see texts/4-plessis/README.md, INDEX.tsv).
+# Keyed by the source's Verse; a row with a printed number keeps it.
+OWN_NUMBER_FIXES = {"4-plessis": {"874": "873", "873": "874"}}
+# Book numbers added where the book prints none, as an exception: Baehrens
+# numbers the books from II, and book I is shown at the first verse.
+BOOK_ADDITIONS = {"3-baehrens": {"1": "I"}}
+
+
+def verse_tables(body: str, edition: str) -> str:
+    """Rewrite the verse tables for reading: the Verse column of the source
+    (the numbering of The Latin Library, added in the repository) gives way
+    to the edition's own number of every verse, which also replaces the
+    Printed column; a number printed in the book (every fifth verse, as
+    printed, e.g. "[109]", "[245 bis]") is in bold.  The own number is the
+    counted Wernsdorf or Baehrens column, and for Plessis and Vollmer, who
+    number as The Latin Library, the printed number or else the source's
+    Verse.  The margins come before it: Book (Baehrens) and Homer
+    (Vollmer's Margin, the lines of the *Iliad*)."""
+    out: list[str] = []
+    heads: list[str] | None = None
+    for line in body.split("\n"):
+        if line.startswith("| Verse |"):
+            heads = split_row(line)
+            cols = (["Book"] if "Book" in heads else []) + (["Homer"] if "Margin" in heads else [])
+            cols += ["Verse", "Text"]
+            out.append("| " + " | ".join(cols) + " |")
+            continue
+        if heads is None or not line.startswith("|"):
+            heads = None
+            out.append(line)
+            continue
+        if line.startswith("|---"):
+            out.append("|" + "---|" * len(cols))
+            continue
+        c = dict(zip(heads, split_row(line)))
+        printed = c.get("Printed", "")
+        if "Wernsdorf" in c:
+            own = c["Wernsdorf"]
+        elif "Baehrens" in c:
+            own = c["Baehrens"]
+        else:
+            own = printed or OWN_NUMBER_FIXES.get(edition, {}).get(c["Verse"], c["Verse"])
+        own = "" if own == "—" else own
+        book = c.get("Book") or BOOK_ADDITIONS.get(edition, {}).get(c["Verse"], "")
+        cells = [book] if "Book" in heads else []
+        cells += [c["Margin"]] if "Margin" in heads else []
+        cells += [f"**{own}**" if printed and own else own, c["Text"]]
+        out.append("| " + " | ".join(cells) + " |")
+    return "\n".join(out)
+
+
+TITLE_RE = re.compile(r"^Title: (.*)$", re.M)
+TRANSCRIBER_RE = re.compile(
+    r"^((?:List of manuscripts \(not in the text layer|Stemma \(a diagram, described here\)).*?)(?:\n\n|\n*\Z)",
+    re.M | re.S,
+)
+LL_LABEL_RE = re.compile(r" \(LL (?:\d+|—)\)")
+CONT_RE = re.compile(r"^- (\*\*)?\(cont\.\)\1", re.M)
+
+
+def preprocess(body: str, pages: list[dict], edition: str) -> str:
+    body = verse_tables(body, edition)
+    # Other additions of the repository: Lemaire's "(LL n)" is dropped;
+    # "(cont.)", the title of Lemaire's text and the notes of the
+    # transcriber are set apart from the text of the book.
+    body = LL_LABEL_RE.sub("", body)
+    body = CONT_RE.sub('- <span class="cont">(cont.)</span>', body)
+    body = TITLE_RE.sub(
+        lambda m: '<div class="book-title">' + m.group(1).replace(" / ", "<br>") + "</div>", body
+    )
+    body = TRANSCRIBER_RE.sub(
+        lambda m: '<div class="transcriber-note">' + " ".join(m.group(1).split()) + "</div>\n\n",
+        body,
+    )
+    body = body.replace("\\<", "&lt;")
+    body = SIC_RE.sub(
+        r'<span class="sic" title="A misprint in the original edition">\1</span>', body
+    )
+
+    def page_mark(m: re.Match) -> str:
+        label, pdf = m.group(1), m.group(2)
+        pid = page_id(label)
+        pages.append({"label": label, "id": pid, "pdf": pdf})
+        return f'<div class="page-mark" id="{pid}"><a href="#{pid}">p. {label}</a></div>'
+
+    body = PAGE_RE.sub(page_mark, body)
+    return keep_verse_lines(body)
+
+
+def split_header(text: str) -> tuple[str, str, str]:
+    """Split a section file into its title, header paragraph and body."""
+    lines = text.split("\n")
+    assert lines[0].startswith("# "), lines[0]
+    title = lines[0][2:].strip()
+    rest = "\n".join(lines[1:]).lstrip("\n")
+    header, _, body = rest.partition("\n\n")
+    header = GENERATED_RE.sub("", header).strip()
+    return title, header, body
+
+
+def table_rows(text: str) -> list[list[str]]:
+    rows = []
+    for line in text.splitlines():
+        if line.startswith("|") and not line.startswith("|---"):
+            rows.append([c.strip() for c in line.strip().strip("|").split("|")])
+    return rows[1:]  # without the header row
+
+
+def load_edition(key: str) -> Edition:
+    readme = (TEXTS_DIR / key / "README.md").read_text()
+    name = readme.splitlines()[0].lstrip("# ").strip()
+    files = []
+    for row in table_rows((TEXTS_DIR / key / "INDEX.md").read_text()):
+        m = TABLE_LINK_RE.fullmatch(row[0])
+        stem = m.group(1).removesuffix(".md")
+        files.append(TextFile(key, stem, row[1], row[3]))
+    return Edition(key, name, files)
+
+
+def edition_intro(key: str) -> str:
+    """The README of an edition up to its Files section, without the heading."""
+    readme = (TEXTS_DIR / key / "README.md").read_text()
+    body = readme.split("\n", 1)[1]
+    return ITEM_NOTE_RE.sub("", body.split("\n## Files\n", 1)[0])
+
+
+# Rows of src/INDEX.md that belong to the scan rather than to the book.
+SCAN_ROW_RE = re.compile(r"^(Blank|Section half-title)|title page", re.I)
+# Remarks on the scan within a row: a parenthesis or a part of one.
+SCAN_NOTE_RE = re.compile(r"PDF|scan|blank|text layer|ends at item", re.I)
+
+
+def inline(text: str, src: Path, out: str) -> str:
+    html = render(text, src, out)
+    return html.removeprefix("<p>").removesuffix("</p>")
+
+
+def clean_section(cell: str) -> str:
+    """A row of src/INDEX.md as an entry of a book's contents: without the
+    bold that marks the published rows and the remarks on the scan."""
+    cell = cell.replace("**", "")
+    cell = re.sub(r";\s*blank verso \(\d+\)", "", cell)
+
+    def paren(m: re.Match) -> str:
+        parts = [s for s in m.group(1).split(";") if not SCAN_NOTE_RE.search(s)]
+        return f" ({';'.join(parts).strip()})" if parts else ""
+
+    return re.sub(r"\s*\(([^()]*(?:\([^()]*\)[^()]*)*)\)", paren, cell).strip()
+
+
+def first_page(cell: str) -> str:
+    """The first printed page of a range, as in a book's contents."""
+    return re.split(r"[–-]", cell.replace("*", ""))[0].strip().strip("[]")
+
+
+def edition_contents(key: str, out: str) -> dict:
+    """The contents of the volume of an edition, like those of a book, from
+    its section in src/INDEX.md: the volume (the heading of the section),
+    its title, the number of pages of the scan, and the parts of the
+    volume, each a list of entries with their first printed page.  The rows
+    of the scan (leaves without a printed page, blank pages, title pages)
+    and the remarks on it are left out; an entry published on the site
+    links to its page at its first printed page."""
+    number = key.split("-", 1)[0]
+    section = next(
+        s for s in re.split(r"\n---\n", INDEX_MD.read_text())
+        if s.lstrip().startswith(f"## {number}. ")
+    ).strip()
+    heading, _, body = section.partition("\n")
+    head, _, parts = body.partition("\n### ")
+    bullets = re.split(r"\n(?=- \*\*)", head.strip())
+    title = next(b for b in bullets if b.startswith("- **Title**"))
+    title = re.sub(r"^- \*\*Title\*\*: ", "", title).replace("**", "")
+    title = re.sub(r"\n  (?=\s*- )", "\n", title)  # sub-bullets to a list
+    title = re.sub(r":\n- ", ":\n\n- ", title, count=1)
+    scan = next(b for b in bullets if b.startswith("- **Scan**"))
+    groups = []
+    for block in ("### " + parts).split("\n### "):
+        lines = block.removeprefix("### ").splitlines()
+        group = {"heading": inline(lines[0], INDEX_MD, out), "entries": []}
+        for line in lines[1:]:
+            if not line.startswith("|") or line.startswith("|---") or "Printed Pages" in line:
+                continue
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            pages, section_cell, published = cells[0], cells[2], cells[3]
+            if pages == "—" or SCAN_ROW_RE.search(section_cell.replace("*", "")):
+                continue
+            entry = clean_section(section_cell).replace("\\<", "&lt;")
+            page = first_page(pages)
+            # A half-title of a part, which repeats the heading of the part,
+            # is left out of a row that lists the pages after it.
+            m = re.fullmatch(r"Half-title: .*?; (.*) \((.*?),? ?p\. (\S+)\)", entry)
+            if m:
+                entry = f"{m.group(1)} ({m.group(2)})" if m.group(2) else m.group(1)
+                page = m.group(3)
+            link = TABLE_LINK_RE.search(published)
+            if link:
+                entry = f"[{entry}]({link.group(2)}#{page_id(page)})"
+            group["entries"].append({"title": inline(entry, INDEX_MD, out), "page": page})
+        groups.append(group)
+    return {
+        "volume": inline(heading.split(" — ", 1)[1], INDEX_MD, out),
+        "title": render(title, INDEX_MD, out),
+        "total": int(re.search(r"\((\d+) PDF pages\)", scan).group(1)),
+        "groups": groups,
+    }
+
+
+def landing_intro() -> tuple[str, str]:
+    """The opening and 'About the poem' of the root README, and the list
+    of editions at the top of texts/README.md."""
+    root = (ROOT / "README.md").read_text()
+    about = re.search(r"\n## About the poem\n(.*?)\n## ", root, re.S).group(1)
+    texts = (TEXTS_DIR / "README.md").read_text().split("\n", 1)[1]
+    editions = texts.split("\n\nThe texts of the editions", 1)[0]
+    editions = ITEM_NOTE_RE.sub("", editions)
+    editions = EDITION_LINK_RE.sub(
+        lambda m: f"[{load_edition(m.group(1)).name}](", editions
+    )
+    return about.strip(), editions.strip()
+
+
+# --- build --------------------------------------------------------------
+
+
+def main() -> None:
+    env = Environment(
+        loader=FileSystemLoader(TEMPLATES_DIR),
+        autoescape=select_autoescape(["html"]),
+        trim_blocks=True,
+        lstrip_blocks=True,
+    )
+    editions = [load_edition(key) for key in EDITIONS]
+
+    if DIST_DIR.exists():
+        shutil.rmtree(DIST_DIR)
+    (DIST_DIR / "assets").mkdir(parents=True)
+    for f in STATIC_DIR.iterdir():
+        shutil.copy(f, DIST_DIR / "assets" / f.name)
+
+    # Render the text pages first: their page lists go into the sidebar.
+    rendered: dict[str, tuple[str, str]] = {}
+    for ed in editions:
+        for tf in ed.files:
+            title, header, body = split_header(tf.src.read_text())
+            tf.title = title
+            body = preprocess(body, tf.pages, ed.key)
+            rendered[tf.out] = (render(header, tf.src, tf.out), render(body, tf.src, tf.out))
+
+    def write(out: str, template: str, **ctx) -> None:
+        base = os.path.relpath(".", os.path.dirname(out) or ".")
+        base = "" if base == "." else base + "/"
+        html = env.get_template(template).render(
+            base=base, editions=editions, site_title=SITE_TITLE, repo_url=REPO_URL, **ctx
+        )
+        path = DIST_DIR / out
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(html)
+
+    about, editions_md = landing_intro()
+    write(
+        "index.html",
+        "index.html",
+        about=render(about, ROOT / "README.md", "index.html", github=True),
+        editions_intro=render(editions_md, TEXTS_DIR / "README.md", "index.html", github=True),
+    )
+
+    for ed in editions:
+        src = TEXTS_DIR / ed.key / "README.md"
+        write(
+            ed.out,
+            "edition.html",
+            edition=ed,
+            intro=render(edition_intro(ed.key), src, ed.out),
+            contents=edition_contents(ed.key, ed.out),
+            current_edition=ed.key,
+        )
+        for i, tf in enumerate(ed.files):
+            header, body = rendered[tf.out]
+            write(
+                tf.out,
+                "text.html",
+                edition=ed,
+                text=tf,
+                header=header,
+                body=body,
+                prev=ed.files[i - 1] if i > 0 else None,
+                next=ed.files[i + 1] if i + 1 < len(ed.files) else None,
+                current_edition=ed.key,
+                current_file=tf.name,
+            )
+    print(f"Built {DIST_DIR.relative_to(ROOT)}/")
+
+
+if __name__ == "__main__":
+    main()

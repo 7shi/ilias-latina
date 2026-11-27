@@ -1,0 +1,105 @@
+# Site templates
+
+Jinja2 templates and static assets used by [build.py](build.py) to
+generate the static site published to GitHub Pages.  The site is built
+in stages; at present it publishes the transcriptions of the four
+editions in [../texts/](../texts/README.md).
+
+file|description
+----|----
+[base.html](base.html) | page skeleton shared by all pages: sidebar, main column and footer (with the link to the repository on GitHub)
+[_sidebar.html](_sidebar.html) | sidebar: the editions and their files, with the printed pages of the current file
+[index.html](index.html) | landing page: "About the poem" from the root [README.md](../README.md) and the list of editions from [texts/README.md](../texts/README.md)
+[edition.html](edition.html) | per-edition page (`texts/NAME/index.html`, the name of the edition without the number of the Internet Archive list: `texts/lemaire/`): the edition's README up to its Files section, and the full contents of its scan
+[text.html](text.html) | per-file page (`texts/NAME/NNN-SECTION.html`; the number keeps the order of the files in the book): one section file of an edition
+[static/](static/) | CSS copied as-is into `dist/assets/`
+[deploy.sh](deploy.sh) | publishes `dist/` to the `gh-pages` branch
+
+## What build.py reads
+
+- **Editions**: the four directories of texts/; each edition's name is
+  the heading of its README.md, and its files, with their sections and
+  printed pages, are the rows of its INDEX.md.
+- **Edition pages**: the README.md of each edition up to `## Files`,
+  i.e. the bibliographic paragraph and the overview (`## The edition`),
+  with the link to the scan on the Internet Archive; then the contents
+  of the volume, like those of a book, from the section of the edition
+  in [../src/INDEX.md](../src/INDEX.md): its title, the number of pages
+  of the scan, and an entry for each row with its first printed page,
+  the parts not published included.  The rows that belong to the scan
+  (leaves without a printed page, blank pages, title pages, half-titles
+  of sections, and of a part where its row lists the pages after it),
+  the remarks on the scan (PDF pages, blank versos, the
+  text layer) and the bold of INDEX.md are left out; an entry published
+  on the site links to the page of its file at its first printed page
+  (`003-ilias.html#p-3`).  The sidebar lists only the published files.
+- **Text pages**: the section files `NNN-*.md`, as built by `make join`
+  in texts/.  The title is the file's heading and the source note its
+  first paragraph, without the sentence on how it was generated.
+  - `<!-- p. N (NNN) -->` becomes a page mark with the anchor `#p-N`
+    (`#p-515`, `#p-xli`; `[453]` is `#p-453`), listed in the sidebar.
+  - The verse tables are rewritten for reading, without what the
+    repository adds to the books (see
+    [Added information](../texts/README.md#added-information)): the
+    source's Verse column (the numbering of The Latin Library) and the
+    Printed column give way to a column **Verse** with the edition's own
+    number of every verse.  For Lemaire and Baehrens it is the counted
+    Wernsdorf or Baehrens column; Plessis and Vollmer number as The Latin
+    Library, so it is the printed number where there is one (as printed:
+    `[109]`, `[245 bis]`, Vollmer's 958 at the verse he moves before 957)
+    and otherwise the source's Verse.  A number printed in the book
+    (every fifth verse) is in bold.  The margins come first: Book
+    (Baehrens's right margin) and **Homer** (Vollmer's left margin, the
+    source's Margin column, the lines of the *Iliad*).  So the "Verse" of
+    the site is not the Verse of the source.  Where neither gives the
+    edition's own number, `OWN_NUMBER_FIXES` in build.py does: Plessis
+    prints The Latin Library's 874 before 873 and numbers them in his
+    order (873 *Nereidas*, 874 *Tritones*), as his index shows.  As an
+    exception, Baehrens's Book has "I" at the first verse
+    (`BOOK_ADDITIONS`), though he numbers the books only from II.
+  - The row of each verse has the anchor `#v` and its number
+    (`#v123`, `#v245bis`; the first row only, where a verse is printed
+    twice), and its number links to it as a permalink, like the page
+    marks.  Every cell has the class `col-` and the header of its
+    column (`col-verse`, `col-text`, `col-homer`, …).
+  - The other additions: "(LL n)" in Lemaire's note labels is dropped;
+    "(cont.)", the title before Lemaire's text ("Title: …", set as a
+    title) and the two notes of the transcriber (Plessis p. 2, Vollmer
+    p. X) are set apart from the text of the book.
+  - `{{...}}`, a misprint in the original (see the READMEs of the
+    editions), is highlighted.
+  - `\<` is a literal `<` (Python-Markdown does not take it as an
+    escape).
+  - A block of short lines (quoted verse) keeps its line breaks; a block
+    of long lines is wrapped prose.
+
+The numbers that prefix the editions in the repository (their items
+in the [Internet Archive](../README.md#internet-archive) list of the
+root README) are internal and not shown: the URLs leave them out, the
+list of editions on the landing page names each edition by the heading of its README instead of
+its directory, and "(item N of the Internet Archive list)" is dropped
+from the READMEs.
+
+Links to a file published on the site (an edition's README or section
+file) are rewritten to its page.  Links to any other file of the
+repository point to it on GitHub on the landing page (the Internet
+Archive list of the root README) and are dropped elsewhere, keeping
+their text.
+
+## Build and deploy
+
+Run in the root of the repository ([../Makefile](../Makefile)):
+
+```bash
+make build       # build the pages into dist/
+make serve       # serve dist/ at http://localhost:8000
+make deploy      # build, then push dist/ to the gh-pages branch
+make clean-dist  # remove dist/
+```
+
+`deploy.sh` checks out the `gh-pages` branch into `.gh-pages-worktree/`
+via `git worktree`, replaces its contents with `dist/`, and commits and
+pushes.  It is a no-op when there is nothing to deploy.  The branch is
+created on the first `make deploy`; then, in **Settings → Pages** on
+GitHub, set **Source** to `Deploy from a branch` and **Branch** to
+`gh-pages` / `/ (root)`.

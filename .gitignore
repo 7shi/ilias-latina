@@ -11,3 +11,6 @@ wheels/
 
 # Downloaded and generated files
 /tmp/
+
+# GitHub Pages deployment
+/.gh-pages-worktree/

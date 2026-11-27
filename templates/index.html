@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block meta %}<meta name="description" content="The Ilias Latina in four public-domain editions: Wernsdorf (Lemaire), Baehrens, Plessis and Vollmer, transcribed page by page.">{% endblock %}
+{% block content %}
+<header class="page-header">
+    <p class="eyebrow">Baebius Italicus</p>
+    <h1>Ilias Latina</h1>
+</header>
+<section class="prose">
+    {{ about|safe }}
+</section>
+<section class="prose">
+    <h2>The editions</h2>
+    {{ editions_intro|safe }}
+</section>
+{% endblock %}

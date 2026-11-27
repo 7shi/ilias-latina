@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}{{ edition.name }} — {{ site_title }}{% endblock %}
+{% block content %}
+<header class="page-header">
+    <p class="eyebrow">Edition</p>
+    <h1>{{ edition.name }}</h1>
+</header>
+<section class="prose">
+    {{ intro|safe }}
+</section>
+<section class="contents">
+    <h2>Contents of the volume</h2>
+    <p class="volume">{{ contents.volume|safe }}</p>
+    <div class="volume-title">{{ contents.title|safe }}</div>
+    <p class="note">{{ contents.total }} pages in the scan; the parts published here are linked.</p>
+    {% for group in contents.groups %}
+    <h3>{{ group.heading|safe }}</h3>
+    <ol class="toc">
+        {% for e in group.entries %}
+        <li><span class="toc-title">{{ e.title|safe }}</span><span class="toc-page">{{ e.page }}</span></li>
+        {% endfor %}
+    </ol>
+    {% endfor %}
+</section>
+{% endblock %}

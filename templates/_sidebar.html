@@ -1,0 +1,24 @@
+<nav class="sidebar" aria-label="Contents">
+    <div class="sidebar-title"><a href="{{ base }}index.html">{{ site_title }}</a></div>
+    <p class="sidebar-group">Editions</p>
+    {% for ed in editions %}
+    <section class="sidebar-edition{% if current_edition is defined and current_edition == ed.key %} current{% endif %}">
+        <h2><a href="{{ base }}{{ ed.out }}"{% if current_edition is defined and current_edition == ed.key and current_file is not defined %} class="active" aria-current="page"{% endif %}>{{ ed.name }}</a></h2>
+        <ul class="sidebar-files">
+            {% for tf in ed.files %}
+            {% set active = current_file is defined and current_edition == ed.key and current_file == tf.name %}
+            <li>
+                <a href="{{ base }}{{ tf.out }}"{% if active %} class="active" aria-current="page"{% endif %}>{{ tf.section }}</a>
+                {% if active and tf.pages %}
+                <ul class="sidebar-pages" aria-label="Pages">
+                    {% for p in tf.pages %}
+                    <li><a href="#{{ p.id }}">{{ p.label }}</a></li>
+                    {% endfor %}
+                </ul>
+                {% endif %}
+            </li>
+            {% endfor %}
+        </ul>
+    </section>
+    {% endfor %}
+</nav>
