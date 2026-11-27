@@ -5,10 +5,27 @@ commentary/README.md, texts/README.md and src/README.md first.
 
 ## Current state and next work
 
-The work is complete in content.  What remains is to publish it:
-`make deploy` (the first run creates the `gh-pages` branch), the
-setting of GitHub Pages, and pushing `main`, which is ahead of
-`origin/main`.  These wait for the user's instruction.
+The work is complete in content.  Two more steps come before it is
+published; how each is done is to be settled with the user first:
+
+1. Macrons in the Latin, marking the long vowels.  The Latin Library's
+   text stays the base text (see [Rules](#rules)), so where the marked
+   Latin is kept and shown is part of what is to be settled.
+2. A review of the Japanese translation by other models, for wording
+   that is correct but hard to follow.  The reading of book 1 found
+   such places: in its summary, "笏を執るアトリデス、アガメムノン" read
+   as two people (ead0876, where the English had the same fault and
+   was corrected too), and 敵手 for someone the speaker is not
+   fighting suggested the Trojans (428f2dc, in the commentary and the
+   readings of four books).  Similar places are likely throughout the
+   commentary and the readings.  What is found is reported first and
+   corrected after the user agrees, in the English as well where the
+   cause is there.
+
+Then it is published: `make deploy` (the first run creates the
+`gh-pages` branch), the setting of GitHub Pages, and pushing `main`,
+which is ahead of `origin/main`.  These wait for the user's
+instruction.
 
 What is done:
 
