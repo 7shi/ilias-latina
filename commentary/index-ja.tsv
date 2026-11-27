@@ -137,22 +137,22 @@ verse	edition	headword	headword-ja	form	description
 94	6	Thetis	テティス	diva	magni diva maris 94
 95	6	Achilles	アキレウス	nati	nati 83. 88. 95
 97	6	Nereis	ネレイス	sororibus	sororibus 97 を参照
-98	4	JUNO	ユノー	Juno	気を損ねて
-98	6	Iuno	ユノー	Iuno	Iuno 98. 894
+98	4	JUNO	ユノ	Juno	気を損ねて
+98	6	Iuno	ユノ	Iuno	Iuno 98. 894
 98	6	Iuppiter	ユピテル	coniunx	optime coniunx 98
-99	4	ACHILLES	アキレウス	Achilli	Achilli:彼にはそれほどのものが負われている(ユノーが語る)
-99	4	THETIS	テティス	Doride	Doride nata:ドリスの娘はそれほどの力を持つ(ユノーがユピテルに呼びかける)
+99	4	ACHILLES	アキレウス	Achilli	Achilli:彼にはそれほどのものが負われている(ユノが語る)
+99	4	THETIS	テティス	Doride	Doride nata:ドリスの娘はそれほどの力を持つ(ユノがユピテルに呼びかける)
 99	6	Achilles	アキレウス	Achilli	-i 99
 99	6	Doris	ドリス	Doride	-de nata 99
-100	6	Iuno	ユノー	coniunx	coniunx tua 100 を参照
-101	4	GRAI	ギリシア人	Achivos	Achivos:愛するアカイア人たち(怒ったユノーが言葉でユピテルを責める)
+100	6	Iuno	ユノ	coniunx	coniunx tua 100 を参照
+101	4	GRAI	ギリシア人	Achivos	Achivos:愛するアカイア人たち(怒ったユノが言葉でユピテルを責める)
 101	6	Achivi	アカイア人	Achivos	-os 101
-102	4	TROJANI	トロイア人	Troum	Troum:トロイア人の力を戦いのために新たにしようと望むのか(ユノーがユピテルに呼びかける)
+102	4	TROJANI	トロイア人	Troum	Troum:トロイア人の力を戦いのために新たにしようと望むのか(ユノがユピテルに呼びかける)
 102	6	Tros	トロイア人	Troum	Troum 102. 281. 339. 357. 438. 631. 641. 701. 963
-104	4	JUPPITER	ユピテル	Tonantem	Tonantem:怒ったユノーが言葉で雷神を責める
+104	4	JUPPITER	ユピテル	Tonantem	Tonantem:怒ったユノが言葉で雷神を責める
 104	6	Tonans	雷神	Tonantem	-tem 104
 105	6	Iuppiter	ユピテル	regis	summi . . . regis 6. 105
-106	4	VULCANUS	ウルカヌス	Ignipotente	Ignipotente interposito:火の主が間に入ると、ユノーとユピテルの争いが収まる
+106	4	VULCANUS	ウルカヌス	Ignipotente	Ignipotente interposito:火の主が間に入ると、ユノとユピテルの争いが収まる
 106	6	Ignipotens	イグニポテンス	Ignipotente	*-nte (omnipot- trad.) 106:ウルカヌス
 107	4	JUPPITER	ユピテル	genitor	Genitor:父が会議を解散する
 107	4	OLYMPUS	オリュンポス	Olympo	[—]
@@ -325,7 +325,7 @@ verse	edition	headword	headword-ja	form	description
 205	6	Aiax (Telamonius)	アイアス（テラモンの子）	Aiax	Telamonius -ax 205. 363. 602. 623. 787. 836
 205	6	Telamonius	テラモンの	Telamonius	Telamonius Aiax 205. 363. 602. 623. 787. 836
 206	4	GUNEUS	グネウス	Gunei	Gunei:グネウスの恐るべき怒りが二十二隻の船を率いる
-206	6	Guneus	グネウス	Guneus	*Guneus 206:アカルナーニア人の将
+206	6	Guneus	グネウス	Guneus	*Guneus 206:アカルナニア人の将
 208	4	CRETAEUS	クレタ人	Cretaeus	uterque(両者とも)(イドメネウスとメリオネス)
 208	4	IDOMENEUS	イドメネウス	Idomeneus	クレタ人、メリオネスとともに八十隻をトロイアへ率いる
 208	4	MERIONES	メリオネス	Meriones	とイドメネウス、二人ともクレタ人で、八十隻を率いる
@@ -1338,9 +1338,9 @@ verse	edition	headword	headword-ja	form	description
 891	6	Lachesis	ラケシス	Lachesis	Lachesis 891
 892	4	ACHILLES	アキレウス	Thetideius	— ウルカヌスの武具で飾られて
 892	6	Thetideius	テティスの子	Thetideius	Thetideius heros 690. 892:アキレウス
-894	4	JUNO	ユノー	Juno	— ミネルウァとともにアキレウスに力を与える
-894	4	MINERVA	ミネルウァ	Pallade	貞潔なパラスとともにユノーがアキレウスに力を与える
-894	6	Iuno	ユノー	Iuno	Iuno 98. 894
+894	4	JUNO	ユノ	Juno	— ミネルウァとともにアキレウスに力を与える
+894	4	MINERVA	ミネルウァ	Pallade	貞潔なパラスとともにユノがアキレウスに力を与える
+894	6	Iuno	ユノ	Iuno	Iuno 98. 894
 894	6	Pallas	パラス	Pallade	casta cum -de 532. 894
 895	4	AENEAS	アイネイアス	Cythereius	Cythereius heros:アキレウスに立ち向かい、ネプトゥヌスに救われる
 895	6	Cythereius	キュテラの	Cythereius	Cythereius heros 895:アイネイアス
@@ -1378,8 +1378,8 @@ verse	edition	headword	headword-ja	form	description
 912	6	Xanthus (fluvius)	クサントス(河)	Xanthi	-i . . . fluctus 912
 914	4	ACHILLES	アキレウス	Aeaciden	Aeaciden:クサントスがアエアキデスを圧倒するように
 914	6	Aeacides (Achilles)	アエアキデス（アキレウス）	Aeaciden	-den 914
-920	4	JUNO	ユノー	Juno	— 遠くまで見通す者、クサントスの波と戦うアキレウスを守る
-920	6	Iuno	ユノー	Iuno	longe provida -o 920
+920	4	JUNO	ユノ	Juno	— 遠くまで見通す者、クサントスの波と戦うアキレウスを守る
+920	6	Iuno	ユノ	Iuno	longe provida -o 920
 923	4	TROJANI	トロイア人	Phrygias	Phrygiae catervae Phrygias catervas:アキレウスはプリュギアの部隊を大殺戮で追い立てる
 923	6	Phrygius	プリュギアの	Phrygias	-ias . . . catervas 923
 924	4	ACHILLES	アキレウス	Aeacides	— 恐るべき者、再びトロイア人を追い立てる
@@ -1557,10 +1557,10 @@ verse	edition	headword	headword-ja	form	description
 1059	4	ASTYANAX	アステュアナクス	Astyanacta	— 彼を抱くアンドロマケ
 1059	6	Astyanax	アステュアナクス	Astyanacta	Andromache . . . -cta tenens 1059
 1062	6	Hector	ヘクトル	dux	tantus dux 1062
-1064	4	CALLIOPE	カリオペー	Calliope	呼格(われらの詩人が祈る)
+1064	4	CALLIOPE	カリオペ	Calliope	呼格(われらの詩人が祈る)
 1064	6	Baebius	バエビウス	vatis	vatis 1064. 1070 を参照
-1064	6	Calliope	カリオペー	Calliope	Calliope 呼格 1064
-1066	4	HOMERUS	ホメロス	Homeri	Homeri:カリオペーはわれらの詩人とともに、力強きホメロスの終点に達する
+1064	6	Calliope	カリオペ	Calliope	Calliope 呼格 1064
+1066	4	HOMERUS	ホメロス	Homeri	Homeri:カリオペはわれらの詩人とともに、力強きホメロスの終点に達する
 1066	6	Homerus	ホメロス	Homeri	metam . . . potentis Homeri 1066
 1067	4	PIERIDES	ピエリデス	Pieridum	Pieridum cohors:ピエリデスの一団
 1067	6	Pieris	ピエリス	Pieridum	Pieridum . . . cohors 1067

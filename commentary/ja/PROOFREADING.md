@@ -22,7 +22,7 @@ from PLAN.md. The general naming policy remains in
 [proper_noun.md](proper_noun.md) records occurrences by book.
 
 - Gods, in the verses and wherever the commentary speaks of the Latin:
-  Iuppiter ユピテル, Iuno ユノー, Venus ウェヌス, Mars マルス, Minerva
+  Iuppiter ユピテル, Iuno ユノ, Venus ウェヌス, Mars マルス, Minerva
   ミネルウァ, Pallas パラス, Vulcan ウルカヌス, Neptune ネプトゥヌス,
   Apollo アポロ, Phoebus ポエブス, Titan ティタン, Iris イリス, Thetis
   テティス, Latona ラトナ, Nereus ネレウス, Doris ドリス,
@@ -32,7 +32,7 @@ from PLAN.md. The general naming policy remains in
   ゼウス, Hera ヘラ, Athena アテナ, Hephaestus ヘパイストス, Poseidon
   ポセイドン, Ares アレス, Aphrodite アプロディテ, Odysseus オデュッセウス,
   Apollo アポロン, Phoebus ポイボス, Asclepius アスクレピオス,
-  Enyalius エニュアリオス, Paeon パイオン, Hebe ヘーベー,
+  Enyalius エニュアリオス, Paeon パイオン, Hebe ヘベ,
   Dawn 曙の女神.
 - Names that the English keeps in Latin are katakana of the Latin, and
   the commentary explains them as the English does: Atrides アトリデス,
@@ -47,7 +47,7 @@ from PLAN.md. The general naming policy remains in
   Eumediades エウメディアデス, Iliades イリアデス,
   Antenorides アンテノリデス, Rhytieus リュティエウス,
   Nestorides ネストリデス, Clotho クロト, Lachesis ラケシス,
-  Calliope カリオペー,
+  Calliope カリオペ,
   Luna ルナ, Paean パエアン,
   Eurus エウルス, Hesperus ヘスペルス, Pierides ピエリデス;
   the others of the kind (Arctos, Lucifer, Luna …) likewise.
@@ -525,7 +525,7 @@ than the boat itself, skirts the coast and reaches the harbor. Ilian and
 Ilion use イリオンの and イリオン; Homer's Ilios remains イリオス. The 35-row name
 table separates those names, Argive, Greek, Dardanian, Phoebus and
 Apollo, adds missing gods, peoples and the work's title, and records
-Calliope カリオペー and Pierides ピエリデス. Plessis' six bodies at 1048 and the
+Calliope カリオペ and Pierides ピエリデス. Plessis' six bodies at 1048 and the
 different readings at 1050 remain as in the sources. The recipient of
 the lyres at 1068–1069 remains uncertain.
 

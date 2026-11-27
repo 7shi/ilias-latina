@@ -97,9 +97,9 @@ The form:
 
 The names: heroes and peoples in the usual Japanese forms from the
 Greek, the gods in their Roman forms, as the English does.  Long
-vowels are generally left out (ホメロス, not ホメーロス; ヘクトル), but
+vowels are generally left out (ホメロス, not ホメロス; ヘクトル), but
 where a form with a long vowel is the one in common use, it is
-preferred (ムーサ, ユノー).  The same person is always written the same
+preferred (ムーサ, ユノ).  The same person is always written the same
 way, in the verses and in the commentary.
 
 The Japanese forms are recorded in

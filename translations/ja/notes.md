@@ -54,7 +54,7 @@
 
 6 Confiebat enim summi sententia regis,
 - [2] 6 Confiebat enim summi sententia regis,
-  - **(cont.)** … 動詞 *confiebat* はホメロスのギリシア語 Διὸς δ᾽ ἐτελείετο βουλή を最も見事に表現しており、同様に Virg. Aeneid. IV, 116 でもその動詞が用いられている: « nunc qua ratione, quod instat, Confieri possit, paucis, adverte, docebo »。ルクレーティウスもこれを用いており、III, 413: « Id quoque enim sine pernicie confiet eorum »、同 IV, 292: « quoniam res confit utroque »。
+  - **(cont.)** … 動詞 *confiebat* はホメロスのギリシア語 Διὸς δ᾽ ἐτελείετο βουλή を最も見事に表現しており、同様に Virg. Aeneid. IV, 116 でもその動詞が用いられている: « nunc qua ratione, quod instat, Confieri possit, paucis, adverte, docebo »。ルクレティウスもこれを用いており、III, 413: « Id quoque enim sine pernicie confiet eorum »、同 IV, 292: « quoniam res confit utroque »。
 - [3] 6 Confiebat enim summi sententia regis,
 - [4] 6 Confiebat enim summi sententia regis,
 - [6] 6 Confiebat enim summi sententia regis,
@@ -101,10 +101,10 @@
 
 11 infestam regi pestem in praecordia misit
 - [2] 11 Infestus regi pestem in praecordia misit,
-  - … というのも、ホメーロスの言葉、9 行の ὃ γὰρ βασιλῆϊ χολωθείς がそれを意味しており、作者自身も下の 55 行で « Haec ait: Infesti placemus numina Phoebi » と確証しているからである。…*Pestem in praecordia misit*（胸のうちに破滅を送り込んだ）：すなわち、彼らにとって破滅的なものとなる怒りのことである。オウィディウスの Metam. VIII, 791 で、ケーレースがエリュシクトーンに送り込まれた飢餓について次のように述べるのと同様である: « ea se in praecordia condat Sacrilegi scelerata jube »。
+  - … というのも、ホメロスの言葉、9 行の ὃ γὰρ βασιλῆϊ χολωθείς がそれを意味しており、作者自身も下の 55 行で « Haec ait: Infesti placemus numina Phoebi » と確証しているからである。…*Pestem in praecordia misit*（胸のうちに破滅を送り込んだ）：すなわち、彼らにとって破滅的なものとなる怒りのことである。オウィディウスの Metam. VIII, 791 で、ケレスがエリュシクトンに送り込まれた飢餓について次のように述べるのと同様である: « ea se in praecordia condat Sacrilegi scelerata jube »。
 - [3] 11 Infestus regi pestem in praetoria misit
 - [4] 11 Infestus regi pestem in praecordia misit
-  - Infestus …。『イーリアス』I, 9 : βασιλῆϊ χολωθείς を参照。…
+  - Infestus …。『イリアス』I, 9 : βασιλῆϊ χολωθείς を参照。…
 - [6] 11 infestus regi pestem in praecordia misit
   - Infestus (χολωθείς) … pestem すなわち amorem Chryseidos (26行を参照) …
 
@@ -119,7 +119,7 @@
 
 13 Nam quondam Chryses, sollemni tempora uitta
 - [2] 13 Nam quondam Chryses solenni tempora vitta
-  - … 彼は鉢巻（*vitta*）を頭に結ばれた祭司の印と呼んでおり、これはアポロの犠牲式や奉仕において厳かに用いられるべきものであった。オウィディウスの Met. V, 110 でケーレースの祭司が « albenti velatus tempora vitta » と言われているのと同様である。…
+  - … 彼は鉢巻（*vitta*）を頭に結ばれた祭司の印と呼んでおり、これはアポロの犠牲式や奉仕において厳かに用いられるべきものであった。オウィディウスの Met. V, 110 でケレスの祭司が « albenti velatus tempora vitta » と言われているのと同様である。…
 - [3] 13 Nam quondam Chryses, sollemni tempora uitta
 - [4] 13 Nam Chryses quondam, sollemni tempora vitta
   - Chryses (CHRYSES; クリュセス): 奪われた娘のために泣く
@@ -179,7 +179,7 @@
 
 21 ut sibi causa suae reddatur nata salutis.
 - [2] 21 Ut sibi caussa suae reddatur nata salutis:
-  - *Ut sibi caussa suae*（みずからの…の原因として彼に）。Ovid. Met. VI, 499 で、パンディオーンが娘について次のように述べている: « Per Superos oro ..... Et mihi sollicitae lenimen dulce senectae Quamprimum (omnis erit nobis mora longa) remittas »。
+  - *Ut sibi caussa suae*（みずからの…の原因として彼に）。Ovid. Met. VI, 499 で、パンディオンが娘について次のように述べている: « Per Superos oro ..... Et mihi sollicitae lenimen dulce senectae Quamprimum (omnis erit nobis mora longa) remittas »。
 - [3] 21 Ut sibi causa suae reddatur nata salutis.
 - [4] 21 Ut sibi causa suae reddatur nata salutis.
 - [6] 21 ut sibi causa suae reddatur nata salutis.
@@ -193,7 +193,7 @@
 
 23 Myrmidones reddique patri Chryseida censent.
 - [2] 23 Myrmidones , reddique patri Chryseida censent.
-  - *Myrmidones*（ミュルミドン）。バルトは前掲箇所で、十分な慎重さを欠いて、この作者によって「ミュルミドン」が全ギリシア人の換称として用いられていると述べ、ウェルギリウス（マロー）は同じ意味でダナオイ、アルゴス人、ペラスゴイを用いているが、この用法は新しいがゆえに賛同できない、その上ミュルミドンは事情が異なり、その名においてまったく固有の民族的起源を示しており、それを他の者たちにまで拡張することは歴史を知らぬ者のような印象を与える、と論じている。
+  - *Myrmidones*（ミュルミドン）。バルトは前掲箇所で、十分な慎重さを欠いて、この作者によって「ミュルミドン」が全ギリシア人の換称として用いられていると述べ、ウェルギリウス（マロ）は同じ意味でダナオイ、アルゴス人、ペラスゴイを用いているが、この用法は新しいがゆえに賛同できない、その上ミュルミドンは事情が異なり、その名においてまったく固有の民族的起源を示しており、それを他の者たちにまで拡張することは歴史を知らぬ者のような印象を与える、と論じている。
 - [3] 23 Myrmidones reddique patri Chryseida censent.
 - [4] 23 Myrmidones reddique patri Chryseida censent.
   - Chryseida (CHRYSEIS; クリュセイス): Chryseida:ミュルミドンは彼女を父に返すべきだと考える
@@ -258,7 +258,7 @@
 
 31 Fatidici his sacras compellat uocibus aures:
 - [2] 31 Fatidici sacras compellat vocibus aras :
-  - … われらの作者は神々をその職能の名だけで呼ぶのが常であり、ユピテルを *rex*（王）、ウルカヌスを *ignipotens*（火を支配する者）、ミネルウァを *armigera*（武具を帯びる者）と呼ぶごときである。アポロが神託を下し、未来のことをあらかじめ予言して告げる（*fatur*）がゆえに *Fatidicus* の名が帰せられることは周知の通りである。オウィディウスは Fast. II, 262 および V, 626 でポエブスを明白にそう呼んでいる。またホラーティウスが Carm. I, 2, 32 でアポロに帰している *augur*（占い師）の名も同じことを意味している。…なぜなら君主や神々の「聖なる耳」に祈りを届けるというのは、とりわけラテン語の後代において一般的な言い回しだからである。カルプルニウス第 1 詩最終行に対するわれわれの注を参照のこと。またアポロには、祈る者たちに傾けられやすい耳が特に帰せられる。それゆえアポロに捧げられる祈りにおいては叫び声がとりわけ頻繁に現れ、ここホメロスの Κλῦθί μευ と同様に、ラテン人たちの間では *Audi Apollo*（聞きたまえ、アポロ）となる。Horat. Carm. Saec. v. 34 を見よ。それどころかスパルタ人たちの間ではアポロンが τετράωτος（四つの耳をもつ者）と呼ばれ、その神像が四つの耳を備えて作られていたことを、ジラルドゥスが『諸神の歴史論纂』(*Histor. Deor. Syntagm.*) VII の冒頭近くで注記している。
+  - … われらの作者は神々をその職能の名だけで呼ぶのが常であり、ユピテルを *rex*（王）、ウルカヌスを *ignipotens*（火を支配する者）、ミネルウァを *armigera*（武具を帯びる者）と呼ぶごときである。アポロが神託を下し、未来のことをあらかじめ予言して告げる（*fatur*）がゆえに *Fatidicus* の名が帰せられることは周知の通りである。オウィディウスは Fast. II, 262 および V, 626 でポエブスを明白にそう呼んでいる。またホラティウスが Carm. I, 2, 32 でアポロに帰している *augur*（占い師）の名も同じことを意味している。…なぜなら君主や神々の「聖なる耳」に祈りを届けるというのは、とりわけラテン語の後代において一般的な言い回しだからである。カルプルニウス第 1 詩最終行に対するわれわれの注を参照のこと。またアポロには、祈る者たちに傾けられやすい耳が特に帰せられる。それゆえアポロに捧げられる祈りにおいては叫び声がとりわけ頻繁に現れ、ここホメロスの Κλῦθί μευ と同様に、ラテン人たちの間では *Audi Apollo*（聞きたまえ、アポロ）となる。Horat. Carm. Saec. v. 34 を見よ。それどころかスパルタ人たちの間ではアポロンが τετράωτος（四つの耳をもつ者）と呼ばれ、その神像が四つの耳を備えて作られていたことを、ジラルドゥスが『諸神の歴史論纂』(*Histor. Deor. Syntagm.*) VII の冒頭近くで注記している。
 - [3] 31 Fatidici sacras compellat uocibus aras:
 - [4] 31 Fatidici sacras compellat vocibus aures :
   - Fatidici (APOLLO; アポロ): Fatidicus Fatidici:クリュセスは予言の神の耳に言葉で呼びかける
@@ -294,7 +294,7 @@
 
 36 En, haec desertae redduntur dona senectae?
 - [2] 36 En haec desertae redduntur dona senectae.
-  - … なぜならこの語は老境にとってほぼ固有かつ最も慣用される語であり、娘の喪失が語られているこの箇所にきわめて適切だからである。――本叢書第 2 巻 263 頁のルケイウスの墓碑銘（*Epitaph. Luceii*）でも同様である: « Me desolatum, me desertum ac spoliatum Clamarem »。この箇所およびペトローニウス『内乱』(*Bellum civile*) 286 行に対するわれわれの注を参照のこと。パリ編者。
+  - … なぜならこの語は老境にとってほぼ固有かつ最も慣用される語であり、娘の喪失が語られているこの箇所にきわめて適切だからである。――本叢書第 2 巻 263 頁のルケイウスの墓碑銘（*Epitaph. Luceii*）でも同様である: « Me desolatum, me desertum ac spoliatum Clamarem »。この箇所およびペトロニウス『内乱』(*Bellum civile*) 286 行に対するわれわれの注を参照のこと。パリ編者。
 - [3] 36 En, haec desertae redduntur dona senectae?
 - [4] 36 En, haec desertae redduntur dona senectae?
 - [6] 36 en, haec desertae redduntur dona senectae?
@@ -366,7 +366,7 @@
 
 46 immittit populos: uulgus ruit undique Graium
 - [2] 46 Immittit populos : vulgus ruit undique Graium,
-  - *Vulgus ruit undique*（民衆は至る所で斃れる）。すなわち、倒れる、死んで斃れるの意。Seneca, Oedipi v. 53: « sed omnis aetas pariter et sexus ruit » と同様である。バルトは前掲箇所で、この殺戮の描写が詩的で機知に富んでいる（*argutam*）ことを認めている。しかしボンダムとファン・デル・デュッセンは、同じバルトとともに、これがオウィディウスに負うていることを認めている。実際 Ovid. Metam. VII, 611 にこうある: « Qui lacryment, desunt, indefletaeque vagantur Natarum matrumque animae, juvenesque senesque. Nec locus in tumulos, nec sufficit arbor in ignes »。アッティカの疫病について述べる Manilius, lib. I, 883 seqq. や、テーバイの殺戮について述べるセネカの『オイディプース』第 1 幕 37 行以下（これもオウィディウスの箇所ときわめてよく似ている）を付け加えることができる。
+  - *Vulgus ruit undique*（民衆は至る所で斃れる）。すなわち、倒れる、死んで斃れるの意。Seneca, Oedipi v. 53: « sed omnis aetas pariter et sexus ruit » と同様である。バルトは前掲箇所で、この殺戮の描写が詩的で機知に富んでいる（*argutam*）ことを認めている。しかしボンダムとファン・デル・デュッセンは、同じバルトとともに、これがオウィディウスに負うていることを認めている。実際 Ovid. Metam. VII, 611 にこうある: « Qui lacryment, desunt, indefletaeque vagantur Natarum matrumque animae, juvenesque senesque. Nec locus in tumulos, nec sufficit arbor in ignes »。アッティカの疫病について述べる Manilius, lib. I, 883 seqq. や、テーバイの殺戮について述べるセネカの『オイディプス』第 1 幕 37 行以下（これもオウィディウスの箇所ときわめてよく似ている）を付け加えることができる。
 - [3] 46 Inmittit populos: uulgus ruit undique Graium,
 - [4] 46 Immittit populos : vulgus ruit undique Grajum,
   - Grajum (GRAI; ギリシア人): Grajum:ギリシア人の群れが四方から押し寄せる
@@ -519,7 +519,7 @@
 
 65 multaque dona super. Quam cunctis notus Vlixes
 - [2] 65 Multaque dona super : quam cunctis notus Ulysses
-  - … ――*Cunctis notus Ulysses*（万人に知られたオデュッセウス）。…ギリシア語ではオデュッセウスは πολύμητις（多くの計略をもつ者）と呼ばれる。要約（エピトメー）の作者はこの語を、あたかも多くの人々の口の端に上る者、あるいは多くの物語が語られる者を意味する πολύμυθος や πολύμνητος であるかのように理解し、その結果 *cunctis notus*（万人に知られた）と解釈したように思われる。
+  - … ――*Cunctis notus Ulysses*（万人に知られたオデュッセウス）。…ギリシア語ではオデュッセウスは πολύμητις（多くの計略をもつ者）と呼ばれる。要約（エピトメ）の作者はこの語を、あたかも多くの人々の口の端に上る者、あるいは多くの物語が語られる者を意味する πολύμυθος や πολύμνητος であるかのように理解し、その結果 *cunctis notus*（万人に知られた）と解釈したように思われる。
 - [3] 65 Multaque dona super; quam cunctis notus Ulixes
 - [4] 65 Multaque dona super; quam cunctis notus Ulixes
   - Ulixes (ULIXES; ウリクセス): 皆に知られた者、クリュセイスを祖国に連れ帰る
@@ -624,7 +624,7 @@
 
 78 Quod nisi casta manu Pallas tenuisset Achillem,
 - [2] 78 Et nisi casta manu Pallas tenuisset Achillem,
-  - *Et nisi casta manu*（そして貞淑な女神がその手で…でなかったなら）。要約（エピトメー）の作者は、ホメロスが保っていた事象の順序と叙述を少し変更している。ホメロスは、ブリセイスがアキレウスから奪い去られる前に、アキレウスがアガメムノンに対して剣を抜こうとしてミネルウァに制止されたと物語る。われらの作者はその衝突について、あたかもブリセイスが連れ去られた後に生じたかのように語っている。
+  - *Et nisi casta manu*（そして貞淑な女神がその手で…でなかったなら）。要約（エピトメ）の作者は、ホメロスが保っていた事象の順序と叙述を少し変更している。ホメロスは、ブリセイスがアキレウスから奪い去られる前に、アキレウスがアガメムノンに対して剣を抜こうとしてミネルウァに制止されたと物語る。われらの作者はその衝突について、あたかもブリセイスが連れ去られた後に生じたかのように語っている。
 - [3] 77 Quod nisi casta manu Pallas tenuisset Achillem,
 - [4] 78 Quod nisi casta manu Pallas tenuisset Achillem.
   - Achillem (ACHILLES; アキレウス): — パラスは、アキレウスが剣でアガメムノンに向かわぬよう、手で押さえる
@@ -642,7 +642,7 @@
 
 80 gentibus Argolicis. Contempta uoce minisque
 - [2] 80 Gentibus Argolicis : contentus voce minisque ,
-  - … すなわち、アキレウスは（ミネルウァが彼に命じたように）手や刃によってではなく、声と罵倒と脅迫によってアガメムノーンと争ったことに満足し、自身に加えられた不正に対する復讐を母に求めるのである。
+  - … すなわち、アキレウスは（ミネルウァが彼に命じたように）手や刃によってではなく、声と罵倒と脅迫によってアガメムノンと争ったことに満足し、自身に加えられた不正に対する復讐を母に求めるのである。
 - [3] 79 Gentibus Argolicis. contempta uoce minisque
 - [4] 80 Gentibus Argolicis. Contenta voce minisque
   - Argolicis (ARGOLICUS; アルゴスの): Argolicis gentibus
@@ -703,7 +703,7 @@
 
 87 Tunc genibus regis sparsis affusa capillis:
 - [2] 86 Tunc genibus regis sparsis affusa capillis:
-  - … ここでわれらの作者は、娘プロセルピナのためにユピテルに嘆願するケーレースについて語るオウィディウスの Met. V, 513 を明白に模倣している: « Ante Jovem passis stetit invidiosa capillis, Proque meo venio supplex tibi, Jupiter, inquit, Sanguine, proque tuo。
+  - … ここでわれらの作者は、娘プロセルピナのためにユピテルに嘆願するケレスについて語るオウィディウスの Met. V, 513 を明白に模倣している: « Ante Jovem passis stetit invidiosa capillis, Proque meo venio supplex tibi, Jupiter, inquit, Sanguine, proque tuo。
 - [3] 87 Tunc genibus regis sparsis affusa capillis
 - [4] 87 Tunc genibus regis sparsis affusa capillis :
 - [6] 87 tunc genibus regis sparsis affusa capillis
@@ -713,7 +713,7 @@
 - [2] 87 « Pro nato veni genitrix en ad tua supplex
 - [3] 88 'Pro nato ueni genetrix en ad tua supplex
 - [4] 88 « Pro nato venio genetrix, en, ad tua supplex
-  - … 『アエネーイス』VIII, 382 および『変身物語』V, 514 を参照）。
+  - … 『アエネイス』VIII, 382 および『変身物語』V, 514 を参照）。
 - [6] 88 'pro nato veni genetrix en ad tua supplex
   - nato (Achilles; アキレウス): nati 83. 88. 95
   - genetrix (Thetis; テティス): genetrix 88
@@ -745,7 +745,7 @@
 
 92 turpiter occiderit superata libidine uirtus."
 - [2] 91 Turpiter occiderit superata libidine virtus».
-  - … 作者はこの趣旨を自らの創意から付け加えている。ホメロスではテティスはそのようなことは語らない。他方で彼は、テティスがユピテルに何よりも求めたこと、そしてそれに続くユノーの詰問が念頭に置いていること、すなわちギリシア勢が
+  - … 作者はこの趣旨を自らの創意から付け加えている。ホメロスではテティスはそのようなことは語らない。他方で彼は、テティスがユピテルに何よりも求めたこと、そしてそれに続くユノの詰問が念頭に置いていること、すなわちギリシア勢が
   - **(cont.)** （前頁からの続き）心を改め、彼女の息子に受けるべき名誉を回復するまで（許すよう求めたこと）。
 - [3] 92 Turpiter occiderit superata libidine uirtus.'
 - [4] 92 Turpiter occiderit superata libidine virtus. »
@@ -761,7 +761,7 @@
 
 94 magni diua maris, mecum labor iste manebit.
 - [2] 93 Magni Diva maris , mecum labor iste manebit :
-  - … すなわち、私はこの事を丹念に、たゆまず配慮するであろう、の意。Homer. v. 523: ἐμοὶ δέ κε ταῦτα μελήσεται, ὄφρα τελέσσω。――われらの作者は Virg. Aeneid. IV, 115: « Mecum erit iste labor » を模倣しており、同時に Virg. Aen. I, 256 におけるユピテルのウェヌスへの言葉 « Parce metu, Cytherea: manent immota tuorum Fata tibi »、あるいは Aen. I, 76 でアイオロスがユノーに述べた言葉 « tuus, o regina, quid optes, Explorare labor, mihi jussa capessere fas est » を念頭に置いていたように思われる。われらの作者の言葉と反対なのは、Virg. Aen. II, 595 の « quonam nostri tibi cura recessit » である。
+  - … すなわち、私はこの事を丹念に、たゆまず配慮するであろう、の意。Homer. v. 523: ἐμοὶ δέ κε ταῦτα μελήσεται, ὄφρα τελέσσω。――われらの作者は Virg. Aeneid. IV, 115: « Mecum erit iste labor » を模倣しており、同時に Virg. Aen. I, 256 におけるユピテルのウェヌスへの言葉 « Parce metu, Cytherea: manent immota tuorum Fata tibi »、あるいは Aen. I, 76 でアイオロスがユノに述べた言葉 « tuus, o regina, quid optes, Explorare labor, mihi jussa capessere fas est » を念頭に置いていたように思われる。われらの作者の言葉と反対なのは、Virg. Aen. II, 595 の « quonam nostri tibi cura recessit » である。
 - [3] 94 Magni diua maris, mecum labor iste manebit.
 - [4] 94 Magni diva maris, mecum labor iste manebit.
   - diva (THETIS; テティス): ユピテルがテティスに呼びかけて「大いなる海の女神」という言葉を用いていることもここに加えよ
@@ -780,7 +780,7 @@
 - [3] 96 Dixit; at illa leuis caeli delapsa per auras
 - [4] 96 Dixit; at illa leves caeli delapsa per auras
 - [6] 96 dixit, at illa leves caeli delapsa per auras
-  - leues … ウェルギリウス『アエネーイス』11, 595 を参照
+  - leues … ウェルギリウス『アエネイス』11, 595 を参照
 
 97 litus adit patrium gratasque sororibus undas.
 - [2] 96 Litus adit patrium gratasque sororibus undas.
@@ -793,35 +793,35 @@
 - [2] 97 Offensa est Juno, «Tantumque, ait, optime conjux,
 - [3] 98 Offensa est Iuno 'tantum'que ait, 'optime coniunx,
 - [4] 98 Offensa est Juno : « Tantumque » ait « optime conjunx,
-  - Juno (JUNO; ユノー): 気を損ねて
+  - Juno (JUNO; ユノ): 気を損ねて
 - [6] 98 offensa est Iuno 'tantum'que ait, 'optime coniunx,
-  - Iuno (Iuno; ユノー): Iuno 98. 894
+  - Iuno (Iuno; ユノ): Iuno 98. 894
   - coniunx (Iuppiter; ユピテル): optime coniunx 98
 
 99 Doride nata ualet, tantum debetur Achilli,
 - [2] 98 Doride nata valet, tantum debetur Achilli,
-  - … アントン・デ・ローイによってプロペルティウスが引用されている（第 1 巻 18, 25）: « At vos aequoreae formosa Doride natae, Candida felici solvite vela choro »。ドリスから生まれた娘たちとは、ウェルギリウスが Georg. IV, 341 で呼んでいるように、オーケアニデス（大洋の娘たち）のことである。バルトは『雑考』2753 頁でこう述べている：「しかしこのように、ユノーは自らもまたオーケアノスの娘であることを忘れて、罵倒としてテティスを愚かにもそのように呼んでいる。ホメロスは『イリアス』第 23 巻でオーケアノスについてこう書いている：Ὠκεανόν τε θεῶν γένεσιν καὶ μητέρα Τηθύν」。
+  - … アントン・デ・ローイによってプロペルティウスが引用されている（第 1 巻 18, 25）: « At vos aequoreae formosa Doride natae, Candida felici solvite vela choro »。ドリスから生まれた娘たちとは、ウェルギリウスが Georg. IV, 341 で呼んでいるように、オケアニデス（大洋の娘たち）のことである。バルトは『雑考』2753 頁でこう述べている：「しかしこのように、ユノは自らもまたオケアノスの娘であることを忘れて、罵倒としてテティスを愚かにもそのように呼んでいる。ホメロスは『イリアス』第 23 巻でオケアノスについてこう書いている：Ὠκεανόν τε θεῶν γένεσιν καὶ μητέρα Τηθύν」。
 - [3] 99 Doride nata ualet, tantum debetur Achilli,
 - [4] 99 Doride nata valet, tantum debetur Achilli,
-  - Achilli (ACHILLES; アキレウス): Achilli:彼にはそれほどのものが負われている(ユノーが語る)
-  - Doride (THETIS; テティス): Doride nata:ドリスの娘はそれほどの力を持つ(ユノーがユピテルに呼びかける)
+  - Achilli (ACHILLES; アキレウス): Achilli:彼にはそれほどのものが負われている(ユノが語る)
+  - Doride (THETIS; テティス): Doride nata:ドリスの娘はそれほどの力を持つ(ユノがユピテルに呼びかける)
 - [6] 99 Doride nata valet, tantum debetur Achilli,
   - Achilli (Achilles; アキレウス): -i 99
   - Doride (Doris; ドリス): -de nata 99
 
 100 ut mihi quae coniunx dicor tua quaeque sororis
 - [2] 99 Ut mihi, quae conjux dicor tua , quaeque sororis
-  - *Ut mihi, quae conjux*（妻である私に対して…）。同様に Virg. Aen. I, 46 のユノー：« Ast ego, quae Divum incedo regina, Jovisque Et soror et conjux »。――そして同様の強調をもって、われらの卓越した詩人ラシーヌの『ブリタニクス』第 1 幕第 2 場 29 行：« Moi, fille, femme, soeur et mère de vos maîtres »。パリ編者。
+  - *Ut mihi, quae conjux*（妻である私に対して…）。同様に Virg. Aen. I, 46 のユノ：« Ast ego, quae Divum incedo regina, Jovisque Et soror et conjux »。――そして同様の強調をもって、われらの卓越した詩人ラシーヌの『ブリタニクス』第 1 幕第 2 場 29 行：« Moi, fille, femme, soeur et mère de vos maîtres »。パリ編者。
 - [3] 100 Ut mihi, quae coniunx dicor tua quaeque sororis
 - [4] 100 Ut mihi, quae conjunx dicor tua quaeque sororis
 - [6] 100 ut mihi, quae coniunx dicor tua quaeque sororis
-  - coniunx (Iuno; ユノー): coniunx tua 100 を参照
+  - coniunx (Iuno; ユノ): coniunx tua 100 を参照
 
 101 dulce fero nomen, dilectos fundere Achiuos
 - [2] 100 Dulce fero nomen, dilectos fundere Achivos,
 - [3] 101 Dulce fero nomen, dilectos fundere Achiuos
 - [4] 101 Dulce fero nomen, dilectos fundere Achivos
-  - Achivos (GRAI; ギリシア人): Achivos:愛するアカイア人たち(怒ったユノーが言葉でユピテルを責める)
+  - Achivos (GRAI; ギリシア人): Achivos:愛するアカイア人たち(怒ったユノが言葉でユピテルを責める)
 - [6] 101 dulce fero nomen, dilectos fundere Achivos
   - Achivos (Achivi; アカイア人): -os 101
 
@@ -829,7 +829,7 @@
 - [2] 101 Et Troum renovare velis in praelia vires?
 - [3] 102 Et Troum renouare uelis in praelia uires?
 - [4] 102 Et Troum renovare velis in proelia vires ?
-  - Troum (TROJANI; トロイア人): Troum:トロイア人の力を戦いのために新たにしようと望むのか(ユノーがユピテルに呼びかける)
+  - Troum (TROJANI; トロイア人): Troum:トロイア人の力を戦いのために新たにしようと望むのか(ユノがユピテルに呼びかける)
 - [6] 102 et Troum renovare velis in proelia vires?
   - Troum (Tros; トロイア人): Troum 102. 281. 339. 357. 438. 631. 641. 701. 963
 
@@ -845,7 +845,7 @@
   - *Talibus incusat*（そのような言葉で非難する）：ウェルギリウスの Aen. I, 410 より。
 - [3] 104 Talibus incusat dictis irata Tonantem
 - [4] 104 Talibus incusat dictis irata Tonantem
-  - Tonantem (JUPPITER; ユピテル): Tonantem:怒ったユノーが言葉で雷神を責める
+  - Tonantem (JUPPITER; ユピテル): Tonantem:怒ったユノが言葉で雷神を責める
 - [6] 104 talibus incusat dictis irata Tonantem
   - Tonantem (Tonans; 雷神): -tem 104
 
@@ -858,10 +858,10 @@
 
 106 Tandem interposito lis Ignipotente resedit
 - [2] 105 Tandem interposito lis Ignipotente resedit,
-  - … ウルカヌスが理解される。なぜなら彼が諍いを起こしているユピテルとユノーの間に割って入り、激励し、多くの杯を勧めることによって両親を宥め、陽気さへと転じさせたからである。Hom. Iliad. I, 571: Τοῖσιν δ᾽ Ἥφαιστος κλυτοτέχνης ἦρχ᾽ ἀγορεύειν と同様である。ウルカヌスはわれらの作者や他の詩人たちによって *Ignipotens*（火の主）と呼ばれている。下の 867 行：« Illic Ignipotens mundi caelaverat axem »；また Virg. Aen. VIII, 414: « Haud secus Ignipotens, nec tempore segnior illo »。さらに Aen. X, 243 の « clypeum cape quem dedit ipse Invictum Ignipotens, etc. » を付け加えるべきである。パリ編者。
+  - … ウルカヌスが理解される。なぜなら彼が諍いを起こしているユピテルとユノの間に割って入り、激励し、多くの杯を勧めることによって両親を宥め、陽気さへと転じさせたからである。Hom. Iliad. I, 571: Τοῖσιν δ᾽ Ἥφαιστος κλυτοτέχνης ἦρχ᾽ ἀγορεύειν と同様である。ウルカヌスはわれらの作者や他の詩人たちによって *Ignipotens*（火の主）と呼ばれている。下の 867 行：« Illic Ignipotens mundi caelaverat axem »；また Virg. Aen. VIII, 414: « Haud secus Ignipotens, nec tempore segnior illo »。さらに Aen. X, 243 の « clypeum cape quem dedit ipse Invictum Ignipotens, etc. » を付け加えるべきである。パリ編者。
 - [3] 106 Tandem interposito lis Ignipotente resedit,
 - [4] 106 Tandem interposito lis Ignipotente resedit,
-  - Ignipotente (VULCANUS; ウルカヌス): Ignipotente interposito:火の主が間に入ると、ユノーとユピテルの争いが収まる
+  - Ignipotente (VULCANUS; ウルカヌス): Ignipotente interposito:火の主が間に入ると、ユノとユピテルの争いが収まる
 - [6] 106 tandem interposito lis Ignipotente resedit
   - Ignipotente (Ignipotens; イグニポテンス): *-nte (omnipot- trad.) 106:ウルカヌス
 
@@ -925,7 +925,7 @@
 
 114 "Vade age per tenues auras, lenissime diuum,
 - [2] 113 « Vade, age, per tenues auras, lenissime Divum ,
-  - *Vade, age*（行け、さあ）。バルトは前掲箇所で、これらが傑出しており最高の詩人に値するものとして称賛している。しかし作者にはここで模倣すべき古代の詩人たちの多くの箇所があった。とりわけアルキュオネーに送り込まれた夢に関するオウィディウスの Met. XI, 586 seqq.、およびオウィディウスを模倣したスタティウスの Theb. X, 84 seqq. である。――*Lenissime divum*（神々の中で最も穏やかなる者よ）。Ovid. Met. XI, 623: « placidissime, Somne, Deorum »。Stat. Silv. V, 4, 1: « placidissime Divum »、および Theb. X, 126: « mitissime Divum »。
+  - *Vade, age*（行け、さあ）。バルトは前掲箇所で、これらが傑出しており最高の詩人に値するものとして称賛している。しかし作者にはここで模倣すべき古代の詩人たちの多くの箇所があった。とりわけアルキュオネに送り込まれた夢に関するオウィディウスの Met. XI, 586 seqq.、およびオウィディウスを模倣したスタティウスの Theb. X, 84 seqq. である。――*Lenissime divum*（神々の中で最も穏やかなる者よ）。Ovid. Met. XI, 623: « placidissime, Somne, Deorum »。Stat. Silv. V, 4, 1: « placidissime Divum »、および Theb. X, 126: « mitissime Divum »。
 - [3] 114 'Vade age per tenues auras, lenissime diuum,
 - [4] 114 « Vade age per tenues auras, lenissime divum,
 - [6] 114 'vade age per tenues auras, lenissime divum,
@@ -992,7 +992,7 @@
 
 123 Ad quem sic loquitur curarum operumque leuator:
 - [2] 122 Ad quem sic loquitur curarum operumque levator:
-  - *Curarum operumque levator*（憂いと労苦を和らげる者）。ナーソー（オウィディウス）が Met. XI, 624 でより冗長に述べていることを、作者はより簡潔に言い表している：« Pax animi, quem cura fugit; qui corda diurnis Fessa ministeriis mulces, reparasque labori »。
+  - *Curarum operumque levator*（憂いと労苦を和らげる者）。ナソ（オウィディウス）が Met. XI, 624 でより冗長に述べていることを、作者はより簡潔に言い表している：« Pax animi, quem cura fugit; qui corda diurnis Fessa ministeriis mulces, reparasque labori »。
 - [3] 123 Ad quem sic loquitur curarum operumque leuator:
 - [4] 123 Ad quem sic loquitur curarum operumque levator :
 - [6] 123 ad quem sic loquitur curarum operumque levator:
@@ -1064,7 +1064,7 @@
 - [4] 131 Convocat attonitus visis Pelopeius heros
   - Pelopeius (AGAMEMNON; アガメムノン): Pelopeius heros:将たちを呼び集める
 - [6] 131 convocat attonitus iussis Pelopeius heros
-  - iussis … ウェルギリウス『アエネーイス』3, 172 を参照
+  - iussis … ウェルギリウス『アエネイス』3, 172 を参照
   - Pelopeius (Pelopeius; ペロプス家の): Pelopeius heros 131. 739:アガメムノン
 
 132 in coetum proceres remque omnibus ordine pandit:
@@ -1155,7 +1155,7 @@
 144 Tandem sollertis prudentia Nestoris aeuo
 - [2] 143 Tandem solertis prudentia Nestoris aevo
   - … *Prudentia Nestoris aevo*（年齢においてネストルの思慮分別）、すなわち年齢と経験により思慮深いネストルのこと。われらの詩人はしばしば抽象概念によって自身の英雄たちを
-  - **(cont.)** （前頁からの続き）指し示すのが常であり、これはホメロスやその他の前例にならったものである。別の箇所における、ネストル自身を表す *Nestoris aetas*（ネストルの年齢）、*Menelai ardor*（メネラオスの熱情）、*Ithaci solertia*（イタケ人の老練さ）、またホラーティウスにおける *virtus Catonis*（カトーの徳）などがそれである。
+  - **(cont.)** （前頁からの続き）指し示すのが常であり、これはホメロスやその他の前例にならったものである。別の箇所における、ネストル自身を表す *Nestoris aetas*（ネストルの年齢）、*Menelai ardor*（メネラオスの熱情）、*Ithaci solertia*（イタケ人の老練さ）、またホラティウスにおける *virtus Catonis*（カトーの徳）などがそれである。
 - [3] 144 Tandem sollertis prudentia Nestoris aeuo
 - [4] 144 Tandem sollerti prudentia Nestoris aevo
   - Nestoris (NESTOR; ネストル): Nestoris:ネストルの思慮が、年の功で群衆を鎮める
@@ -1290,7 +1290,7 @@
 
 161 Vos mihi nunc, Musae - quid enim non ordine nostis? -,
 - [2] 160 Vos mihi nunc, Musae, quid enim non ordine nostis?
-  - *Quid enim non ordine nostis?*（あなた方が順序正しく知らぬものなどあろうか）。同様にマロー［ウェルギリウス］も Aen. VII, 645 および IX, 529 で: « Et meministis enim, Divae, et memorare potestis »。
+  - *Quid enim non ordine nostis?*（あなた方が順序正しく知らぬものなどあろうか）。同様にマロ［ウェルギリウス］も Aen. VII, 645 および IX, 529 で: « Et meministis enim, Divae, et memorare potestis »。
 - [3] 161 Vos mihi nunc, Musae (quid enim non ordine nostis?),
 - [4] 161 Vos mihi nunc, Musae (quid enim non ordine nostis ?),
   - Musae (MUSAE; ムーサたち): 呼格
@@ -1358,7 +1358,7 @@
 
 169 Boeoti decies quinas egere carinas
 - [2] 168 Boeotas decies quinas duxere carinas,
-  - … ホメーロスの『イーリアス』II, 510 から *Boeotas* または *Boeotum* と読むべきである。…
+  - … ホメロスの『イリアス』II, 510 から *Boeotas* または *Boeotum* と読むべきである。…
 - [3] 169 Boeoti decies quinas egere carinas
 - [4] 169 Boeoti decies quinas egere carinas
   - Boeoti（同所 495 および 509）。…
@@ -1483,10 +1483,10 @@
 
 184 Euryalus Sthenelusque duces et fortis in armis
 - [2] 183 Euryalus, Sthenelusque ferox, et fortis in armis
-  - … ホメロス自身が『イリアス』II, 565 で彼をステネロスやディオメデスと結びつけているからである。またプリュギアのダレース第 14 章にも、「アルゴスからのディオメデス、エウリュアロス、ステネロス」が 80 隻の船を率いたとある（« Diomedes, Euryalus, Sthenelus ex Argis », navibus LXXX）。これに対して、ホメロスが 736 行でギリシア勢の指揮官の一人として 40 隻の船とともに数え上げているものの、われらの駄作詩人（poetaster）は名を挙げていないように思われるエウリュピュロスについて、ボンダムは 189 行で導入されていると考えており、そのことはわれわれ自身もその詩行において注記することとする。
+  - … ホメロス自身が『イリアス』II, 565 で彼をステネロスやディオメデスと結びつけているからである。またプリュギアのダレス第 14 章にも、「アルゴスからのディオメデス、エウリュアロス、ステネロス」が 80 隻の船を率いたとある（« Diomedes, Euryalus, Sthenelus ex Argis », navibus LXXX）。これに対して、ホメロスが 736 行でギリシア勢の指揮官の一人として 40 隻の船とともに数え上げているものの、われらの駄作詩人（poetaster）は名を挙げていないように思われるエウリュピュロスについて、ボンダムは 189 行で導入されていると考えており、そのことはわれわれ自身もその詩行において注記することとする。
 - [3] 184 Euryalus Sthenelusque . . . . et fortis in armis
 - [4] 184 Euryalus Sthenelusque duces et fortis in armis
-  - Euryalus …――duces クーテンが正当にも保持。『イリアス』II, 563 以下 ἡγεμόνευε、およびヴァイティングが見事に称賛する『アエネーイス』II, 261「Thessandrus Sthenelusque duces」を参照。…
+  - Euryalus …――duces クーテンが正当にも保持。『イリアス』II, 563 以下 ἡγεμόνευε、およびヴァイティングが見事に称賛する『アエネイス』II, 261「Thessandrus Sthenelusque duces」を参照。…
   - Tydides (DIOMEDES; ディオメデス): Tydides:武器において勇敢
   - Euryalus (EURYALUS; エウリュアロス): メキステウスの子、ディオメデスの下の将
   - Sthenelus (STHENELUS; ステネロス): ギリシアの将たちの中に
@@ -1537,7 +1537,7 @@
 
 190 instruxit puppes totidemque Euhaemone natus,
 - [2] 189 Instruxit puppes , totidemque Evaemone natus ;
-  - … しかし私はホメロスの軍船表にアバントールの息子を見出さない。著名なボンダムは『異読考』146 頁で、ホメロスによって指揮官の中に名を挙げられているもののわれらの詩人には見出されないエウリュピュロスがこの詩行で示されていると考え、したがって次のように書かれていたと推測している: « Instruxit puppes, totidemque Evaemone natus »。なぜならエウリュピュロスはホメロスの 736 行で Εὐαίμονος ἀγλαὸς υἱός（エウアイモンの輝かしき息子）と呼ばれ、同じく 40 隻の船を率いたと述べられているからである。彼はヒュギーヌスの『神話集』(fab.) 94 でもエウアイモンとオーピスの息子と呼ばれている。…
+  - … しかし私はホメロスの軍船表にアバントルの息子を見出さない。著名なボンダムは『異読考』146 頁で、ホメロスによって指揮官の中に名を挙げられているもののわれらの詩人には見出されないエウリュピュロスがこの詩行で示されていると考え、したがって次のように書かれていたと推測している: « Instruxit puppes, totidemque Evaemone natus »。なぜならエウリュピュロスはホメロスの 736 行で Εὐαίμονος ἀγλαὸς υἱός（エウアイモンの輝かしき息子）と呼ばれ、同じく 40 隻の船を率いたと述べられているからである。彼はヒュギヌスの『神話集』(fab.) 94 でもエウアイモンとオピスの息子と呼ばれている。…
 - [3] 190 Instruxit puppes totidemque Euhaemone natus.
 - [4] 190 Instruxit puppes totidemque Euhaemone natus.
   - Euaemone …（『イリアス』II, 736 を参照）。
@@ -1583,7 +1583,7 @@
 
 195 et tribus assumptis ratibus secat aequora Teucer
 - [2] 194 Et tribus adsumptis ratibus secat aequora Nireus,
-  - … ホメロスが自らの軍船表においてこのテウクロスに全く言及していないだけでなく、その兄であるテラモンの子アイアスが 12 隻の船をトロイアへ率いたと語っており（これにはわれらの詩人も 204 行で一致している）、さらに他の著述家たち、例えばディクテュス（第 1 巻 13 章および 17 章）もアイアスを船団の指揮官とし、弟のテウクロスはその同行者にして盟友であったと述べているからである。プリュギアのダレース第 14 章は明快に「サラミスからのテラモンの子アイアスは弟テウクロスを伴った」（« Ajax Telamonius ex Salamine adduxit secum Teucrum fratrem »）と記している。ヒュギーヌスはたしかに『神話集』(fab.) 97 でテラモンの子アイアスが 12 隻の船を率い、弟テウクロスも同数を率いたと述べている。しかし、われらの詩人において流布本の読みがテウクロスに割り当てている船の数はこれとは異なり、彼がわずか 3 隻の船を率いたとされている。しかるにホメロスにおいて 3 隻の船が割り当てられているのはニレウスだけであり、この人物だけが、テウクロスの代わりに名指しされるのでない限り、梗概作者によって沈黙されているのである。…なぜならディクテュス I, 17 に「シュメからのニレウスが 3 隻、ピュラケからのポダルケスとプロテシラオスが 40 隻の船」（« Nireus ex Syme tres, Podarces et Protesilaus ex Phylaca naves XL »）とあるからである。
+  - … ホメロスが自らの軍船表においてこのテウクロスに全く言及していないだけでなく、その兄であるテラモンの子アイアスが 12 隻の船をトロイアへ率いたと語っており（これにはわれらの詩人も 204 行で一致している）、さらに他の著述家たち、例えばディクテュス（第 1 巻 13 章および 17 章）もアイアスを船団の指揮官とし、弟のテウクロスはその同行者にして盟友であったと述べているからである。プリュギアのダレス第 14 章は明快に「サラミスからのテラモンの子アイアスは弟テウクロスを伴った」（« Ajax Telamonius ex Salamine adduxit secum Teucrum fratrem »）と記している。ヒュギヌスはたしかに『神話集』(fab.) 97 でテラモンの子アイアスが 12 隻の船を率い、弟テウクロスも同数を率いたと述べている。しかし、われらの詩人において流布本の読みがテウクロスに割り当てている船の数はこれとは異なり、彼がわずか 3 隻の船を率いたとされている。しかるにホメロスにおいて 3 隻の船が割り当てられているのはニレウスだけであり、この人物だけが、テウクロスの代わりに名指しされるのでない限り、梗概作者によって沈黙されているのである。…なぜならディクテュス I, 17 に「シュメからのニレウスが 3 隻、ピュラケからのポダルケスとプロテシラオスが 40 隻の船」（« Nireus ex Syme tres, Podarces et Protesilaus ex Phylaca naves XL »）とあるからである。
 - [3] 195 Et tribus assumptis ratibus secat aequora Nireus,
 - [4] 195 Et tribus ab Sume ratibus secat aequora Nireus,
   - … Nireus ボンダム、ヒヒト（『イリアス』II, 671 以下）。
@@ -1596,7 +1596,7 @@
 
 196 Tlepolemusque nouem Rhodius, quos uiribus acer
 - [2] 195 Tlepolemusque novem Rhodius, quos viribus acer
-  - … ホメロスは『イリアス』II, 653 で、彼がロドスから 9 隻の船を率いてきたと述べている。ディクテュス前掲箇所: 「トレポレモスはロドスおよびその周囲の他の島々から 8 隻の船でやって来た」。プリュギアのダレース第 14 章: « Tlepolemus ex Rhodo navibus numero novem »（ロドスからのトレポレモスは 9 隻の船で）。
+  - … ホメロスは『イリアス』II, 653 で、彼がロドスから 9 隻の船を率いてきたと述べている。ディクテュス前掲箇所: 「トレポレモスはロドスおよびその周囲の他の島々から 8 隻の船でやって来た」。プリュギアのダレス第 14 章: « Tlepolemus ex Rhodo navibus numero novem »（ロドスからのトレポレモスは 9 隻の船で）。
 - [3] 196 Tlepolemusque nouem Rhodius, quos uiribus acer
 - [4] 196 Tlepolemusque novem Rhodius, quos viribus acer
   - Tlepolemus …（『イリアス』II, 653 を参照）。
@@ -1608,7 +1608,7 @@
 
 197 Eumelus sequitur, minus una naue profectus
 - [2] 196 Eumelus sequitur, minus una nave profectus.
-  - … ホメロスの権威（『イリアス』II, 714）に基づくものであり、そこではアドメトスの息子 Εὔμηλος がペライからの 11 隻の船を指揮したと述べられている。ペライはテッサリアの都市である。ディクテュス前掲箇所: « Eumelus XI Pheris »（ペライからのエウメロスが 11 隻）。ここから、エウメロスがペライビア出身であると書くヒュギーヌスは訂正されるべきと思われる。われらの作者は *minus una nave*（1隻少ない船で）によって、11隻で出発した（profe-）と述べており――
+  - … ホメロスの権威（『イリアス』II, 714）に基づくものであり、そこではアドメトスの息子 Εὔμηλος がペライからの 11 隻の船を指揮したと述べられている。ペライはテッサリアの都市である。ディクテュス前掲箇所: « Eumelus XI Pheris »（ペライからのエウメロスが 11 隻）。ここから、エウメロスがペライビア出身であると書くヒュギヌスは訂正されるべきと思われる。われらの作者は *minus una nave*（1隻少ない船で）によって、11隻で出発した（profe-）と述べており――
   - **(cont.)** （前頁からの続き）[-profe-]ctum dicit（出航したと言う）。というのも、彼は先行する指導者たちの船、すなわちニレウスの3隻とトレポレモスの9隻を合算しているからである。
 - [3] 197 Eumelus sequitur, minus una naue profectus
 - [4] 197 Eumelus sequitur, minus una nave profectus
@@ -1640,7 +1640,7 @@
 
 200 Euboeae magnis Elephenor finibus ortus
 - [2] 199 Euboeae magnis Elephenor finibus ortus,
-  - … オウィディウス『悲歌』(*Trist.*) 第3巻において、おそらく同じエルペーノール、すなわちキルケーによって豚に変えられ、その後に人間の姿に戻されて、軽率な逃走の熱意に駆られてウリクセスのもとへ急ぐあまり、高所から転落して死んだウリクセスの部下の一人が言及されている。パリ編者。
+  - … オウィディウス『悲歌』(*Trist.*) 第3巻において、おそらく同じエルペノル、すなわちキルケーによって豚に変えられ、その後に人間の姿に戻されて、軽率な逃走の熱意に駆られてウリクセスのもとへ急ぐあまり、高所から転落して死んだウリクセスの部下の一人が言及されている。パリ編者。
 - [3] 200 Euboeae magnis Elephenor finibus ortus
 - [4] 200 Euboeae longis Elephenor finibus ortus
   - Elephenor (ELEPHENOR; エレペノル): エウボイアの<長い>地に生まれた者
@@ -1702,7 +1702,7 @@
   - **206-207** Gunei Ira … 『イリアス』II, 748）。
   - Gunei (GUNEUS; グネウス): Gunei:グネウスの恐るべき怒りが二十二隻の船を率いる
 - [6] 206 egregia virtute potens; simul horrida Guneus
-  - Guneus (Guneus; グネウス): *Guneus 206:アカルナーニア人の将
+  - Guneus (Guneus; グネウス): *Guneus 206:アカルナニア人の将
 
 207 ire bis undenis temptabat in arma carinis.
 - [2] 206 Ire bis undenis tentabat in arma carinis.
@@ -1730,7 +1730,7 @@
 
 210 et totidem puppes clara de gente Menestheus
 - [2] 209 Et totidem puppes clara de gente Menestheus
-  - メネステウスはアテナイから50隻の船を率いた。ホメロス『イリアス』II, 552。ディクテュスとダレースは彼をムネステウス（Mnestheus）と呼び、同数の船を彼に割り当てている。…
+  - メネステウスはアテナイから50隻の船を率いた。ホメロス『イリアス』II, 552。ディクテュスとダレスは彼をムネステウス（Mnestheus）と呼び、同数の船を彼に割り当てている。…
 - [3] 210 Et totidem puppes clara de gente Menestheus
 - [4] 210 Et totidem puppes clara de gente Menestheus
   - Menestheus …（同所 552）。
@@ -1838,7 +1838,7 @@
 
 221 bis septem uenere minus quam mille ducentae.
 - [2] 220 Bis septem venere minus, quam mille ducentae.
-  - *Quam mille ducentae*（1200隻より）、すなわち1186隻の船［1200隻より2×7＝14隻少ない］。ホメロス自身の数である。バルトが前掲書で指摘しているように、ディクテュスはトロイアに来航した船の数を1117隻、ダレースは1148隻としている。アンヌ・ダシエはディクテュスからギリシア軍の船を1153隻、ダレースから1140隻と数えており、エウリーピデース『オレステース』の古註者は1155隻、ケドレーノスは1148隻、ツゥキュディデースおよびクリュソストモスは1200隻と数えていると述べている。
+  - *Quam mille ducentae*（1200隻より）、すなわち1186隻の船［1200隻より2×7＝14隻少ない］。ホメロス自身の数である。バルトが前掲書で指摘しているように、ディクテュスはトロイアに来航した船の数を1117隻、ダレスは1148隻としている。アンヌ・ダシエはディクテュスからギリシア軍の船を1153隻、ダレスから1140隻と数えており、エウリピデス『オレステス』の古註者は1155隻、ケドレノスは1148隻、トゥキュディデスおよびクリュソストモスは1200隻と数えていると述べている。
 - [3] 221 Bis septem uenere minus quam mille ducentae.
 - [4] 221 Bis septem venere minus quam mille ducentae.
 - [6] 221 bis septem venere minus quam mille ducentae.
@@ -2029,7 +2029,7 @@
 
 242 magnanimique duces Odiusque et Epistrophus ingens
 - [2] 241 Magnanimique duces Hodius et Epistrophus ingens,
-  - オディオスとエピストロポスはハリゾネスの王ミーノースの子である。ディクテュス II, 35 はこのように記し、ホメロスも856行で同じ両者を結びつけている。…
+  - オディオスとエピストロポスはハリゾネスの王ミノスの子である。ディクテュス II, 35 はこのように記し、ホメロスも856行で同じ両者を結びつけている。…
 - [3] 242 Magnanimique duces Hodiusque et Epistrophus ingens
 - [4] 242 Magnanimique duces Hodiusque et Epistrophus ingens
   - **242, 243, 244** Hodius, Pyraechmes, Mesthles …（同所 856, 848, 864）。
@@ -2119,11 +2119,11 @@
 
 249 Sarpedon claraque satus tellure Coroebus.
 - [2] 248 Sarpedon, claraque satus tellure Coroebus.
-  - … なおホメロスはこのコロイボスを挙げていないが、ウェルギリウスは彼をミュグドンの子と呼び、トロイア軍の救援に駆けつけてペネレオスに討たれたと伝えている（Aen. II, 341 および 425）。クイントゥス・スミュルナエウス（クイントゥス・カラベル）XIII, 168 以下では、彼はディオメデスに討たれるとされている。これに対してホメロスはパプラゴニア人の指導者ピュライメネスをトロイア軍の同盟者の中に挙げているが、われらの詩人は、私の見誤りでなければ、彼を省いている。コロイボスについては、名士ハイネが『アエネーイス』第2巻への補論（Excurs. X）で記した多くの注記を参照されたい。――別のコロイボスがスターティウスの Theb. I, 650 で言及されている。パリ編者。
+  - … なおホメロスはこのコロイボスを挙げていないが、ウェルギリウスは彼をミュグドンの子と呼び、トロイア軍の救援に駆けつけてペネレオスに討たれたと伝えている（Aen. II, 341 および 425）。クイントゥス・スミュルナエウス（クイントゥス・カラベル）XIII, 168 以下では、彼はディオメデスに討たれるとされている。これに対してホメロスはパプラゴニア人の指導者ピュライメネスをトロイア軍の同盟者の中に挙げているが、われらの詩人は、私の見誤りでなければ、彼を省いている。コロイボスについては、名士ハイネが『アエネイス』第2巻への補論（Excurs. X）で記した多くの注記を参照されたい。――別のコロイボスがスタティウスの Theb. I, 650 で言及されている。パリ編者。
 - [3] 249 Sarpedon claraque satus tellure Pylaemen.
   - … Coroebus …しかしこの人物はホメロスにおいて言及されておらず、Pylaemenes だけがいまだ名指されずに残っている。書写者たちがウェルギリウスから彼を持ち込んだのである。…
 - [4] 249 Sarpedon claraque satus tellure Coroebus.
-  - Coroebus …（『アエネーイス』II, 342 を参照）。…
+  - Coroebus …（『アエネイス』II, 342 を参照）。…
   - Coroebus (COROEBUS; コロイボス): 名高い土地から生まれた者
 - [6] 249 Sarpedon claraque satus tellure Coroebus.
   - Coroebus (Coroebus; コロイボス): clara . . . satus tellure Coroebus 249:ホメロスでは名を挙げられない
@@ -2159,7 +2159,7 @@
 
 253 cum Paris, exitium Troiae funestaque flamma,
 - [2] 252 Quum Paris, exitium Trojae funestaque flamma,
-  - … バルトはこの箇所について『雑考』LIX, 第1章で、致命的な災厄をもたらす張本人を災厄そのものの名で呼ぶのが最良の著作家たちの慣習であると指摘している。ユウェナーリスがドミティアヌス帝について次のように述べる通りである: « si peste et clade sub illa Saevitiam damnare, et honestum afferre liceret Consilium »。カティリーナ弾劾演説の著者: « vigent enim in illa clade res diversissimae pariter, continentia et libido »。ラムプリディウス『ヘリオガバルス伝』: « mirum fortasse cuipiam videatur, quod haec clades, quam retuli, loco principis fuerit »。セネカがメーデアについて: « Abolere ferro pessimam propera luem »。クラウディアヌス『ルフィヌス論』第1巻: « quo tanta lues eruperit ortu »。バルト。――また *flamma*（炎）が保たれるべき最大の理由は、それがパリスの生母ヘカベが松明を産み落とし、それによってトロアス地方と全アジアが火災で荒廃するという夢を見たという神話により適切に合致するからである。パリ編者。
+  - … バルトはこの箇所について『雑考』LIX, 第1章で、致命的な災厄をもたらす張本人を災厄そのものの名で呼ぶのが最良の著作家たちの慣習であると指摘している。ユウェナリスがドミティアヌス帝について次のように述べる通りである: « si peste et clade sub illa Saevitiam damnare, et honestum afferre liceret Consilium »。カティリナ弾劾演説の著者: « vigent enim in illa clade res diversissimae pariter, continentia et libido »。ラムプリディウス『ヘリオガバルス伝』: « mirum fortasse cuipiam videatur, quod haec clades, quam retuli, loco principis fuerit »。セネカがメデアについて: « Abolere ferro pessimam propera luem »。クラウディアヌス『ルフィヌス論』第1巻: « quo tanta lues eruperit ortu »。バルト。――また *flamma*（炎）が保たれるべき最大の理由は、それがパリスの生母ヘカベが松明を産み落とし、それによってトロアス地方と全アジアが火災で荒廃するという夢を見たという神話により適切に合致するからである。パリ編者。
 - [3] 253 Cum Paris, exitium Troiae funestaque flamma,
 - [4] 253 Cum Paris, exitium Trojae funestaque flamma,
   - Paris (PARIS; パリス): — トロイアの滅亡、死をもたらす炎、武装したメネラオスを見つける
@@ -2178,7 +2178,7 @@
 
 255 seque uelut uiso perterritus angue recepit
 - [2] 254 Seque velut viso perterritus angue recepit
-  - … ホメロスが『イリアス』III, 33 以下で行い、われらの詩人がここでごく簡潔に表現している比喩を、ウェルギリウスは『アエネーイス』II, 378 以下でアンドロゲオースについて用いた: « Obstupuit, retroque pedem cum voce repressit. Improvisum aspris veluti qui sentibus anguem Pressit humi nitens, trepidusque repente refugit »。オウィディウスはより簡潔に Fast. II, 341 で: « Attonitusque metu rediit: ceu saepe viator Turbatum viso rettulit angue pedem »。ユウェナーリス I, 43: « Palleat, ut nudis pressit qui calcibus anguem »。
+  - … ホメロスが『イリアス』III, 33 以下で行い、われらの詩人がここでごく簡潔に表現している比喩を、ウェルギリウスは『アエネイス』II, 378 以下でアンドロゲオスについて用いた: « Obstupuit, retroque pedem cum voce repressit. Improvisum aspris veluti qui sentibus anguem Pressit humi nitens, trepidusque repente refugit »。オウィディウスはより簡潔に Fast. II, 341 で: « Attonitusque metu rediit: ceu saepe viator Turbatum viso rettulit angue pedem »。ユウェナリス I, 43: « Palleat, ut nudis pressit qui calcibus anguem »。
 - [3] 255 Seque uelut uiso perterritus angue recepit
 - [4] 255 Seque velut viso perterritus angue recepit
 - [6] 255 seque velut viso perterritus angue recepit
@@ -2216,7 +2216,7 @@
 260 expugnare toros, cuius nunc defugis arma
 - [2] 259 Expugnare toros, cujus nunc defugis arma,
   - *Hospitis expugnare toros*（主人の床を強奪する）、すなわち言い寄りによって妻を捕らえ堕落させること。これと同様に、
-  - **(cont.)** （前頁からの続き）意に反して抵抗しながらも懇願によって屈服させられる者たちは、「攻め落とされる」（*expugnari*）と言われる。スエートーニウスもこのように用いている（Caes. 1, Tiber. 21）。オウィディウスの Her. XVII, 3 で、ヘレネはパリスに向かって次のように言う: « Ausus es, hospitii temeratis, advena, sacris, Legitimam nuptae sollicitare fidem »。プロペルティウス、III, 13, 9: « Haec etiam clausas expugnant arma pudicas »。――ルティリウス、Itin. I, 359: « Aurea legitimas expugnant munera taedas, Virgineosque sinus aureus imber emit »。パリ編者。――動詞 expugnare の用法については、バルトがスタティウスの Theb. IV, 187 への注でさらに多くを記している。
+  - **(cont.)** （前頁からの続き）意に反して抵抗しながらも懇願によって屈服させられる者たちは、「攻め落とされる」（*expugnari*）と言われる。スエトニウスもこのように用いている（Caes. 1, Tiber. 21）。オウィディウスの Her. XVII, 3 で、ヘレネはパリスに向かって次のように言う: « Ausus es, hospitii temeratis, advena, sacris, Legitimam nuptae sollicitare fidem »。プロペルティウス、III, 13, 9: « Haec etiam clausas expugnant arma pudicas »。――ルティリウス、Itin. I, 359: « Aurea legitimas expugnant munera taedas, Virgineosque sinus aureus imber emit »。パリ編者。――動詞 expugnare の用法については、バルトがスタティウスの Theb. IV, 187 への注でさらに多くを記している。
 - [3] 260 Expugnare toros, cuius nunc defugis arma
 - [4] 260 Expugnare toros, cujus nunc defugis arma
 - [6] 260 expugnare toros, cuius nunc defugis arma
@@ -2235,7 +2235,7 @@
 
 263 Hic animos ostende tuos: nihil adiuuat armis
 - [2] 262 Hic animos ostende tuos, nil adjuvat arma
-  - *Hic animos ostende*（ここで勇気を示せ）。ウェルギリウス『アエネーイス』VI, 261: « Nunc animis opus, Aenea, nunc pectore firmo »。…
+  - *Hic animos ostende*（ここで勇気を示せ）。ウェルギリウス『アエネイス』VI, 261: « Nunc animis opus, Aenea, nunc pectore firmo »。…
 - [3] 263 Hic animos ostende tuos: nihil adiuuat arma
 - [4] 263 Hic animos ostende tuos : nihil adjuvat arma
 - [6] 263 hic animos ostende tuos: nihil adiuvat armis
@@ -2259,7 +2259,7 @@
 
 266 scilicet et nostrum fundemus in hoste cruorem.
 - [2] 265 Scilicet, et nostrum fundemus in hoste cruorem.
-  - … *In hoste*（敵を相手に）は、前の *in amore tuo*（お前の愛の中に）に対比されている。なお、これらの詩行において作者はウェルギリウス『アエネーイス』XI, 371 を念頭に置いていたと思われる。そこではドランケースがトゥルヌスに向かって次のように言っている: « Scilicet, ut Turno contingat regia conjux, Nos, animae viles, inhumata infletaque turba, Sternamur campis »。また、我々が上に掲げたパルテノンにおけるアキレウスの演説の作者も、57 行で次のように言っている: « Scilicet, ut conjux viduo reddatur Atridi, Procumbat vilis Teucrorum victima Achilles »。
+  - … *In hoste*（敵を相手に）は、前の *in amore tuo*（お前の愛の中に）に対比されている。なお、これらの詩行において作者はウェルギリウス『アエネイス』XI, 371 を念頭に置いていたと思われる。そこではドランケスがトゥルヌスに向かって次のように言っている: « Scilicet, ut Turno contingat regia conjux, Nos, animae viles, inhumata infletaque turba, Sternamur campis »。また、我々が上に掲げたパルテノンにおけるアキレウスの演説の作者も、57 行で次のように言っている: « Scilicet, ut conjux viduo reddatur Atridi, Procumbat vilis Teucrorum victima Achilles »。
 - [3] 266 Scilicet et nostrum fundemus in hoste cruorem!
 - [4] 266 Scilicet et nostrum fundemus in hoste cruorem !
 - [6] 266 scilicet et nostrum fundemus in hoste cruorem.
@@ -2333,7 +2333,7 @@
 
 275 nec uires temptare uiri dextramque recuso,
 - [2] 275 Nec vires dextramque viri tentare recuso,
-  - *Dextramque viri tentare*（そして勇士の右腕を試すこと）、戦うことによって勇士の武力と右腕に何ができるかを経験してみること。Virg. Aen. II, 334: « vix primi praelia tentant »。…――タキトゥス『ゲルマーニア』(Germ.) XXXIV: « Ipsum quin etiam Oceanum tentavimus »。オウィディウス『書簡詩』(Epist.) VII, 121: « bellis peregrina et femina tentor »。このように *tentare* は企てや試みについて用いられ、*tentare aequor*（海を試みる）、*vias*（道を試みる）などのようである。ウァレリウス・フラックス『アルゴナウティカ』I, 529 へのブルマンの注を参照。パリ編者。
+  - *Dextramque viri tentare*（そして勇士の右腕を試すこと）、戦うことによって勇士の武力と右腕に何ができるかを経験してみること。Virg. Aen. II, 334: « vix primi praelia tentant »。…――タキトゥス『ゲルマニア』(Germ.) XXXIV: « Ipsum quin etiam Oceanum tentavimus »。オウィディウス『書簡詩』(Epist.) VII, 121: « bellis peregrina et femina tentor »。このように *tentare* は企てや試みについて用いられ、*tentare aequor*（海を試みる）、*vias*（道を試みる）などのようである。ウァレリウス・フラックス『アルゴナウティカ』I, 529 へのブルマンの注を参照。パリ編者。
 - [3] 275 Nec uires temptare uiri dextramque recuso,
 - [4] 275 Nec vires temptare viri dextramque recuso,
 - [6] 275 nec vires temptare viri dextramque recuso,
@@ -2367,14 +2367,14 @@
 
 279 foedera iunguntur. Post haec discedit uterque
 - [2] 279 Foedera junguntur : post haec discedit uterque
-  - … ウェルギリウスは『アエネーイス』XII, 696 でトゥルヌスとアイネイアスの同様の一騎打ちを論じて次のように述べる: « Discessere omnes medii, spatiumque dedere »。…
+  - … ウェルギリウスは『アエネイス』XII, 696 でトゥルヌスとアイネイアスの同様の一騎打ちを論じて次のように述べる: « Discessere omnes medii, spatiumque dedere »。…
 - [3] 279 Foedera iunguntur; post haec decedit uterque
 - [4] 279 Foedera junguntur; post haec decedit uterque
 - [6] 279 foedera iunguntur; post haec discedit uterque
 
 280 depositis populus telis campusque patescit.
 - [2] 280 Depositis telis populus, campusque patescit.
-  - … オウィディウス『変身物語』(Met.) XII, 147 でも同様である: « positis pars utraque substitit armis »。ウェルギリウス『アエネーイス』XII, 707: « Armaque deposuere humeris »；および 710 行: « ut vacuo patuerunt aequore campi »。
+  - … オウィディウス『変身物語』(Met.) XII, 147 でも同様である: « positis pars utraque substitit armis »。ウェルギリウス『アエネイス』XII, 707: « Armaque deposuere humeris »；および 710 行: « ut vacuo patuerunt aequore campi »。
 - [3] 280 Depositis populus telis, campusque patescit.
 - [4] 280 Depositis populus telis, campusque patescit.
 - [6] 280 depositis populus telis campusque patescit.
@@ -2411,7 +2411,7 @@
 
 285 "nec longum nostra laetabere coniuge, quae te
 - [2] 285 Nec longum nostra laetabere conjuge, quae te
-  - *Nec longum laetabere*（お前は長く喜ぶことはないだろう）。ウェルギリウス『アエネーイス』X, 740。しかしこの表現全体はオウィディウス『変身物語』(Metam.) V, 64 から採られたものである: « arcus Arripit, et, Mecum tibi sint certamina, dixit, Nec longum pueri fato laetabere »。
+  - *Nec longum laetabere*（お前は長く喜ぶことはないだろう）。ウェルギリウス『アエネイス』X, 740。しかしこの表現全体はオウィディウス『変身物語』(Metam.) V, 64 から採られたものである: « arcus Arripit, et, Mecum tibi sint certamina, dixit, Nec longum pueri fato laetabere »。
 - [3] 285 'Nec longum nostra laetabere coniuge, quae te
 - [4] 285 « Nec longum nostra laetabere conjuge, quam te
 - [6] 285 'nec longum nostra laetabere coniuge, quae te
@@ -2437,7 +2437,7 @@
 - [3] 288 Ille uirum forti uementem reppulit ictu
 - [4] 288 Ille virum forti venientem reppulit ictu
 - [6] 288 ille virum forti venientem reppulit ictu
-  - forti uenientem … 434行、ウェルギリウス『アエネーイス』12, 510 他を参照
+  - forti uenientem … 434行、ウェルギリウス『アエネイス』12, 510 他を参照
   - virum (Menelaus; メネラオス): viri 275. 288. 329
 
 289 seque gradu celeri recipit longeque frementem
@@ -2464,7 +2464,7 @@
 
 292 praedonis Phrygii, ni uastum ferrea pectus
 - [2] 292 Praedonis Phrygii, nisi vastum ferrea corpus
-  - *Praedonis Phrygii*（プリュギアの略奪者の）。姦通者や娘の略奪者に対する *praedo*（強盗、略奪者）という罵倒は頻繁に見られ、とりわけヘレネの略奪ゆえにパリスに対して（スタティウス『アキレイス』I, 45）、またラーウィーニアのゆえにアイネイアスに対して用いられる。ウェルギリウス『アエネーイス』VII, 362: « Perfidus alta petens, abducta virgine, praedo »；および同 XI, 484 では « Phrygius praedo » と呼ばれている。プルートーもプロセルピナの略奪ゆえに、オウィディウスの Met. V, 521 や Fast. IV, 591 でこのように呼ばれている。…
+  - *Praedonis Phrygii*（プリュギアの略奪者の）。姦通者や娘の略奪者に対する *praedo*（強盗、略奪者）という罵倒は頻繁に見られ、とりわけヘレネの略奪ゆえにパリスに対して（スタティウス『アキレイス』I, 45）、またラウィニアのゆえにアイネイアスに対して用いられる。ウェルギリウス『アエネイス』VII, 362: « Perfidus alta petens, abducta virgine, praedo »；および同 XI, 484 では « Phrygius praedo » と呼ばれている。プルートーもプロセルピナの略奪ゆえに、オウィディウスの Met. V, 521 や Fast. IV, 591 でこのように呼ばれている。…
 - [3] 292 Praedonis Phrygii, ni uastum ferrea pectus
 - [4] 292 Praedonis Phrygii, ni vastum ferrea pectus
   - Praedonis (PARIS; パリス): Praedo Phrygius praedonis Phrygii:鉄の胸甲が覆っていなかったならば、メネラオスの槍はプリュギアの略奪者の身体を傷つけていたであろう
@@ -2474,7 +2474,7 @@
 
 293 texisset lorica uiri septemplice tergo.
 - [2] 293 Texisset lorica viri septemplice tergo.
-  - *Septemplice tergo*（七重の革の）：七枚の革で覆われ防御されていたもの。他の箇所でも七重の盾は英雄たちに帰せられるのが通例である。ウェルギリウス『アエネーイス』XII, 925；オウィディウス『変身物語』XIII, 2 および 347。
+  - *Septemplice tergo*（七重の革の）：七枚の革で覆われ防御されていたもの。他の箇所でも七重の盾は英雄たちに帰せられるのが通例である。ウェルギリウス『アエネイス』XII, 925；オウィディウス『変身物語』XIII, 2 および 347。
 - [3] 293 Texisset lorica uiri septemplice tergo.
 - [4] 293 Texisset lorica viri septemplice tergo.
 - [6] 293 texisset lorica viri, septemplice tergo
@@ -2504,7 +2504,7 @@
 - [3] [297] [Corpus collectum tegitur fulgentibus armis.]
 - [4] 297 below Corpus collectum tegitur fulgentibus armis
 - [6] 297 corpus collectum tegitur fulgentibus armis.
-  - … ウェルギリウス『アエネーイス』12, 491 および 10, 412 を参照; armis すなわち盾
+  - … ウェルギリウス『アエネイス』12, 491 および 10, 412 を参照; armis すなわち盾
 
 298 Non aliter fortes nitida de coniuge tauri
 - [2] 298 Non aliter fortes nitida pro conjuge tauri
@@ -2521,7 +2521,7 @@
 
 300 Atque diu rigido captabant corpora ferro,
 - [2] 300 Jamque diu rigido captabant corpora ferro ;
-  - … *Captabant pectora*（胸を狙っていた）、すなわち身体を傷つけるのに都合のよい場所を狙うこと。――ウェルギリウス『アエネーイス』XII, 920 においても同様である: « telum Aeneas fatale coruscat, Sortitus fortunam oculis »。パリ編者。…
+  - … *Captabant pectora*（胸を狙っていた）、すなわち身体を傷つけるのに都合のよい場所を狙うこと。――ウェルギリウス『アエネイス』XII, 920 においても同様である: « telum Aeneas fatale coruscat, Sortitus fortunam oculis »。パリ編者。…
 - [3] 300 Utque diu rigido captabant corpora ferro,
 - [4] 300 Jamque diu rigido captarant corpora ferro,
 - [6] 300 atque diu rigido rimabant corpora ferro,
@@ -2558,12 +2558,12 @@
 
 305 dissiluit mucro; gemuerunt agmina Graium.
 - [2] 305 Dissiluit mucro : gemuerunt agmina Graium.
-  - … われらの作者自身も下方の 968 行で詩行全体としてこれを繰り返している。そしてこれはウェルギリウスの模倣から得たものであり、ウェルギリウスはトゥルヌスの同様の不運を記して『アエネーイス』XII, 741 で次のように述べている: « Mortalis mucro, glacies seu futilis, ictu Dissiluit »。オウィディウス『変身物語』V, 171 以下も同様である: « Non circumspectis exactum viribus ensem Fregit, et extrema percussae parte columnae Lamina dissiluit; dominique in gutture fixa est »。
+  - … われらの作者自身も下方の 968 行で詩行全体としてこれを繰り返している。そしてこれはウェルギリウスの模倣から得たものであり、ウェルギリウスはトゥルヌスの同様の不運を記して『アエネイス』XII, 741 で次のように述べている: « Mortalis mucro, glacies seu futilis, ictu Dissiluit »。オウィディウス『変身物語』V, 171 以下も同様である: « Non circumspectis exactum viribus ensem Fregit, et extrema percussae parte columnae Lamina dissiluit; dominique in gutture fixa est »。
 - [3] 305 Dissiluit mucro; gemuerunt agmina Graium.
 - [4] 305 Dissiluit mucro; gemuerunt agmina Grajum.
   - Grajum (GRAI; ギリシア人): — パリスが傷つけられると、ギリシア人の隊列は呻いた
 - [6] 305 dissiluit mucro; gemuerunt agmina Graium.
-  - Dis(s)iluit … ウェルギリウス『アエネーイス』12, 741 を参照
+  - Dis(s)iluit … ウェルギリウス『アエネイス』12, 741 を参照
   - Graium (Graius; ギリシアの): agmina -um 305. 487
 
 306 Tum uero ardescit, quamuis manus ense carebat,
@@ -2626,14 +2626,14 @@
 
 314 et magnam ualidis contorsit uiribus hastam
 - [2] 314 Et magnam validis contorsit viribus hastam
-  - *Contorsit viribus hastam*（渾身の力で槍を投げつけた）は、ウェルギリウス『アエネーイス』II, 50 の言葉である。
+  - *Contorsit viribus hastam*（渾身の力で槍を投げつけた）は、ウェルギリウス『アエネイス』II, 50 の言葉である。
 - [3] 314 Et magnam ualidis contorsit uiribus hastam
 - [4] 314 Et magnam validis contorsit viribus hastam
 - [6] 314 et magnam validis contorsit viribus hastam
 
 315 in cladem Phrygii, sua quem Venus eripit hosti
 - [2] 315 In cladem Phrygii; sua quem Venus eripit hosti,
-  - *Sua quem Venus*（彼自身のウェヌスが……彼を）。なぜならアレクサンドロス（パリス）は彼女の熱心な信奉者であり、それゆえ彼自身の神と呼んだのである。同様に 877 行でも、海自身の神々が海に加えられたとして次のように言っている: « Addideratque freto sua numina, Nerea magnum »。またホメロスにおいても、ウェヌス自身がパリスをメネラオスの手から救い出した後、自分に献身する彼をヘレネに推薦している。バルト『雑考』(Adv.) LIX, 1。代名詞 *suus* が「好意的な、都合のよい、有益な」を意味することがしばしばあるのは、ローマの作家の読書に親しんだ者なら誰もが知るところであり、これをより多くの例引で示すのは余計なことであろう。ホラーティウス『エポードス』9, 30: « Cretam ventis iturus non suis »。
+  - *Sua quem Venus*（彼自身のウェヌスが……彼を）。なぜならアレクサンドロス（パリス）は彼女の熱心な信奉者であり、それゆえ彼自身の神と呼んだのである。同様に 877 行でも、海自身の神々が海に加えられたとして次のように言っている: « Addideratque freto sua numina, Nerea magnum »。またホメロスにおいても、ウェヌス自身がパリスをメネラオスの手から救い出した後、自分に献身する彼をヘレネに推薦している。バルト『雑考』(Adv.) LIX, 1。代名詞 *suus* が「好意的な、都合のよい、有益な」を意味することがしばしばあるのは、ローマの作家の読書に親しんだ者なら誰もが知るところであり、これをより多くの例引で示すのは余計なことであろう。ホラティウス『エポドス』9, 30: « Cretam ventis iturus non suis »。
 - [3] 315 In cladem Phrygii, sua quem Uenus eripit hosti
 - [4] 315 In cladem Phrygii, sua quem Venus eripit hosti
   - Phrygii (PARIS; パリス): Phrygius in Phrygii cladem:メネラオスはプリュギア人を滅ぼすために槍を投げる
@@ -2645,7 +2645,7 @@
 
 316 et secum in thalamos defert testudine cultos.
 - [2] 316 Et secum in thalamos defert testudine cultos :
-  - … バルトはこの箇所から、われらの作者は他の詩人たちのように後続する文字 *sc* や *st* のために先行する音節を長音化することを常としないと指摘し、われらの作者からの別の例として 791 行の *Promachum quoque sternit atrocem* を挙げている。しかし私としては、優れた詩人たちにおいてこれがなされるのは、語の途中にある場合を除けば極めて稀であると考える。ウェルギリウス『アエネーイス』VI, 687 に例があるが、そこでも異読がある。…なぜならわれらの作者が好んでオウィディウスを模倣しており、オウィディウスは Met. II, 737 で次のように述べているからである: « Pars secreta domus ebore et testudine cultos Tres habuit thalamos »。なお、われらの作者が鼈甲（べっこう）張りの寝室（*thalamos testudineos*）と述べたのは、ホメロスの趣旨や英雄時代の習俗に従ったのではなく、より新しい時代の贅沢によるものである。ホメロスのこの箇所（III, 390）でも寝室に言及されているが、何の素材も示されていない。しかしプリニウスは第 IX 巻第 13 節で、「亀の甲羅を薄板に切り、寝台や戸棚をこれで覆うこと」は、スッラの時代前後に生きたコルネリウス・ポッリオによってローマで最初に始められたと記している。この時代以前には、ユウェナーリス（XI, 93）の言葉を借りるなら、« Nemo inter curas et seria duxit habendum, Qualis in Oceani fluctu testudo na-
+  - … バルトはこの箇所から、われらの作者は他の詩人たちのように後続する文字 *sc* や *st* のために先行する音節を長音化することを常としないと指摘し、われらの作者からの別の例として 791 行の *Promachum quoque sternit atrocem* を挙げている。しかし私としては、優れた詩人たちにおいてこれがなされるのは、語の途中にある場合を除けば極めて稀であると考える。ウェルギリウス『アエネイス』VI, 687 に例があるが、そこでも異読がある。…なぜならわれらの作者が好んでオウィディウスを模倣しており、オウィディウスは Met. II, 737 で次のように述べているからである: « Pars secreta domus ebore et testudine cultos Tres habuit thalamos »。なお、われらの作者が鼈甲（べっこう）張りの寝室（*thalamos testudineos*）と述べたのは、ホメロスの趣旨や英雄時代の習俗に従ったのではなく、より新しい時代の贅沢によるものである。ホメロスのこの箇所（III, 390）でも寝室に言及されているが、何の素材も示されていない。しかしプリニウスは第 IX 巻第 13 節で、「亀の甲羅を薄板に切り、寝台や戸棚をこれで覆うこと」は、スッラの時代前後に生きたコルネリウス・ポッリオによってローマで最初に始められたと記している。この時代以前には、ユウェナリス（XI, 93）の言葉を借りるなら、« Nemo inter curas et seria duxit habendum, Qualis in Oceani fluctu testudo na-
   - **(cont.)** （前頁からの続き）[-taret, Clarum Trojugenis factura ac nobile fulcrum »]。ウェルギリウスは『農耕詩』(Georg.) II, 463 で *varios pulchra testudine postes*（美しい鼈甲で彩られた扉の柱）と言っている。――鼈甲張りの寝台（*testudineum lectum*）については本書第 II 巻 460 頁で見たが、その箇所にマルティアリス XII, 66 [67] を補うことができる: « Gemmantes prima fulgent testudine lecti »。パリ編者。
 - [3] 316 Et secum in thalamos defert testudine cultos.
 - [4] 316 Ac secum in thalamos defert testudine cultos.
@@ -2718,7 +2718,7 @@
 
 325 oscula discuteret; totus mihi, mente reuincta,
 - [2] 325 Oscula discuteret : totus mihi mente relicta
-  - *Discuteret*（打ち砕く、追い払う）：フロンティーヌスが IV, 7, 31 で « consilia hostium discutere »（敵の計略を打ち破る）と言い、シリウス・イタリクス VII, 153（ドラケンボルヒの校訂による）で « discutere dolos »（奸策を打ち破る）と言っているのと同様である。…
+  - *Discuteret*（打ち砕く、追い払う）：フロンティヌスが IV, 7, 31 で « consilia hostium discutere »（敵の計略を打ち破る）と言い、シリウス・イタリクス VII, 153（ドラケンボルヒの校訂による）で « discutere dolos »（奸策を打ち破る）と言っているのと同様である。…
 - [3] 325 Oscula dissiceret; toto mihi mente reuincta
 - [4] 325 Oscula disiceret; toto mihi mente relapsa
 - [6] 325 oscula discuteret; totus mihi mente † relicta
@@ -2740,7 +2740,7 @@
 
 328 An nondum uaga fama tuas peruenit ad aures
 - [2] 328 An nondum vaga fama tuas pervenit ad aures
-  - … ――*Pervenit ad aures*（耳に届いた）。オウィディウス『変身物語』V, 256: « Fama novi fontis nostras pervenit ad aures »；およびウェルギリウス『アエネーイス』II, 81: « Fando aliquid, si forte tuas pervenit ad aures »。パリ編者。
+  - … ――*Pervenit ad aures*（耳に届いた）。オウィディウス『変身物語』V, 256: « Fama novi fontis nostras pervenit ad aures »；およびウェルギリウス『アエネイス』II, 81: « Fando aliquid, si forte tuas pervenit ad aures »。パリ編者。
 - [3] 328 An nondum uaga fama tuas peruenit ad aures
 - [4] 328 An nondum vaga fama tuas pervenit ad aures
 - [6] 328 an nondum vaga fama tuas pervenit ad aures
@@ -2799,7 +2799,7 @@
 
 336 Post haec amplexus per mutua corpora iunctis
 - [2] 336 Post haec amplexu per mutua corpora juncto
-  - … 作者がこれらの詩行においてマロー（ウェルギリウス）のよく知られた箇所、Aeneid. VIII, 405: « Optatos dedit amplexus, placidumque petivit Conjugis infusus gremio per membra soporem » を念頭に置いていたことは疑いようがない。
+  - … 作者がこれらの詩行においてマロ（ウェルギリウス）のよく知られた箇所、Aeneid. VIII, 405: « Optatos dedit amplexus, placidumque petivit Conjugis infusus gremio per membra soporem » を念頭に置いていたことは疑いようがない。
 - [3] 336 Post haec amplexu per mutua corpora iuncto
 - [4] 336 Post haec amplexu per mutua corpora juncto
 - [6] 336 post haec amplexus per mutua corpora iunctis
@@ -2994,7 +2994,7 @@
 
 359 telorumque uolant cunctis e partibus imbres.
 - [2] 359 Telorumque volat cunctis de partibus imber.
-  - … Virg. Aen. XII, 283: « it toto turbida caelo Tempestas telorum, ac ferreus ingruit imber »。――逆の隠喩によって、アウィアーヌスは『寓話』XLI, 16 で矢筒を帯びた雨あるいは雲（*pharetratos imbres seu nubes*）と呼んでいる。われらの詩人の 746 行を比較せよ。パリ編者。
+  - … Virg. Aen. XII, 283: « it toto turbida caelo Tempestas telorum, ac ferreus ingruit imber »。――逆の隠喩によって、アウィアヌスは『寓話』XLI, 16 で矢筒を帯びた雨あるいは雲（*pharetratos imbres seu nubes*）と呼んでいる。われらの詩人の 746 行を比較せよ。パリ編者。
 - [3] 359 Telorumque uolant cunctis e partibus imbres.
 - [4] 359 Telorumque volat cunctis e partibus imber.
 - [6] 359 telorumque volant cunctis e partibus imbres.
@@ -3051,7 +3051,7 @@
 - [3] 365 Purpuream uomit ille animam, cum sanguine misso
 - [4] 365 Purpuream vomit ille animam, sua sanguine multo
 - [6] 365 purpureo vomit ille animam cum sanguine mixtam,
-  - … ウェルギリウス『アエネーイス』9, 349 を参照
+  - … ウェルギリウス『アエネイス』9, 349 を参照
 
 366 ora rigat moriens. Tum magnis Antiphus hastam
 - [2] 366 Ora rigat moriens : tunc maximus Antiphus hastam
@@ -3066,7 +3066,7 @@
   - … ――また *Viribus* は *maximus* にかかる。オウィディウスは Met. XII, 116 で次のように語っている: « hastam Misit in adversum Lycia de plebe Menoeten »。…
 - [3] 367 Uiribus aduersum conisus corpore toto
 - [4] 367 Viribus adversum conisus corpore toto
-  - conisus …（『アエネーイス』V, 642 および X, 127 より校訂）。
+  - conisus …（『アエネイス』V, 642 および X, 127 より校訂）。
 - [6] 367 viribus adversum conatus corpore toto
   - … conatus … (462行およびオウィディウス『変身物語』8, 366 を参照) …
 
@@ -3081,7 +3081,7 @@
 
 369 inque hostem cecidit, transfixit et inguina Leucon:
 - [2] 369 Inque hostem cecidit; nam fixit in inguine Leucon.
-  - … というのも、ここで話題になっている人物は、ホメロス（IV, 491）ではレウコーンではなくレウコス（Leucos）と呼ばれているからである。
+  - … というのも、ここで話題になっている人物は、ホメロス（IV, 491）ではレウコンではなくレウコス（Leucos）と呼ばれているからである。
 - [3] 369 Inque hostem cecidit transfixitque inguine Leucon:
 - [4] 369 Inque hostem cecidit, namque ictus in inguine Leucus.
   - Leucus (LEUCUS; レウコス): アンティポスがアイアスに向けて投げた槍に打たれる
@@ -3096,7 +3096,7 @@
 
 371 et carpit uirides moribundus dentibus herbas.
 - [2] 371 Et carpit virides moribundus dentibus herbas.
-  - *Et carpit virides moribundus*（そして瀕死のうちに青草を喰む）。ここに私は、討たれて瀕死の者が大地に倒れ伏すさまについての異例な表現を見出す。ホメロスの定型句は ὀδὰξ ἑλεῖν οὖδας［歯で大地を噛む］（『イリアス』II, 418；XI, 748 参照）であり、ラテン詩人たち、少なくとも古代の詩人たちは、これを模倣して *mordere* や *mandere humum*（土を噛む、咀嚼する）、あるいは口や噛むことによって土を求める（*petere, adpetere ore, morsu, terram*）と言う。ウェルギリウスの Aen. XI, 418: « Procubuit moriens et humum semel ore momordit »；同書 669 行: « cruentam Mandit humum, moriensque suo se in vulnere versat »。シリウス・イタリクス IX, 383: « Volvitur ille ruens, atque arva hostilia morsu Adpetit »。しかしその意味で *mordere* や *mandere humum* の代わりに、詩人たちが家畜の草食みについて用いる *carpere dentibus herbas*（歯で草を喰む/引きちぎる）と言った者を、私はこれまで誰も見出していない。もっとも文法家ディオメーデースは第1巻 336 頁で、クナエウス・マティウスの『イリアス』第20巻から似た詩行を引いている: « Ille hietans herbam moribundo tenuit ore »。
+  - *Et carpit virides moribundus*（そして瀕死のうちに青草を喰む）。ここに私は、討たれて瀕死の者が大地に倒れ伏すさまについての異例な表現を見出す。ホメロスの定型句は ὀδὰξ ἑλεῖν οὖδας［歯で大地を噛む］（『イリアス』II, 418；XI, 748 参照）であり、ラテン詩人たち、少なくとも古代の詩人たちは、これを模倣して *mordere* や *mandere humum*（土を噛む、咀嚼する）、あるいは口や噛むことによって土を求める（*petere, adpetere ore, morsu, terram*）と言う。ウェルギリウスの Aen. XI, 418: « Procubuit moriens et humum semel ore momordit »；同書 669 行: « cruentam Mandit humum, moriensque suo se in vulnere versat »。シリウス・イタリクス IX, 383: « Volvitur ille ruens, atque arva hostilia morsu Adpetit »。しかしその意味で *mordere* や *mandere humum* の代わりに、詩人たちが家畜の草食みについて用いる *carpere dentibus herbas*（歯で草を喰む/引きちぎる）と言った者を、私はこれまで誰も見出していない。もっとも文法家ディオメデスは第1巻 336 頁で、クナエウス・マティウスの『イリアス』第20巻から似た詩行を引いている: « Ille hietans herbam moribundo tenuit ore »。
 - [3] 371 Et carpit uirides moribundus dentibus herbas.
   - 『ベレンガリウス事績録』II 213 参照 …
 - [4] 371 Et carpit virides moribundis dentibus herbas.
@@ -3248,7 +3248,7 @@
 
 390 agmina Tydides tumidumque increscere Martem,
 - [2] 390 Agmina Tydides, tumidumque increscere Martem,
-  - *Tumidumque increscere Martem*（そして高まる軍神［戦い］が増大するのを）：おそらくマロー（ウェルギリウス）の次の箇所（Aen. IX, 687: « Tum magis increscunt animis discordibus irae »）から形作られたのであろう。
+  - *Tumidumque increscere Martem*（そして高まる軍神［戦い］が増大するのを）：おそらくマロ（ウェルギリウス）の次の箇所（Aen. IX, 687: « Tum magis increscunt animis discordibus irae »）から形作られたのであろう。
 - [3] 390 Agmina Tydides tumidumque increscere Martem,
 - [4] 390 Agmina Tydides tumidumque increscere Martem.
   - Tydides (DIOMEDES; ディオメデス): — ダナオイが退くのを見る
@@ -3338,14 +3338,14 @@
 
 402 instat et exstructos morientum calcat aceruos.
 - [2] 402 Instat, et exstructos morientum calcat acervos.
-  - … そしてこれがナーソー（オウィディウス）から借用されたものであることは Met. V, 88 から明らかである: « Sternit, et exstructos morientum calcat acervos »。…
+  - … そしてこれがナソ（オウィディウス）から借用されたものであることは Met. V, 88 から明らかである: « Sternit, et exstructos morientum calcat acervos »。…
 - [3] 402 Instat et exstructos morientum calcat aceruos.
 - [4] 402 Instat et exstructos morientum calcat acervos.
 - [6] 402 instat et exstructos morientum calcat acervos.
 
 403 Dumque ferit sternitque uiros, uidet ecce Daretis
 - [2] 403 Dumque furit sternitque viros, videt ecce Daretis
-  - … それどころか、ホラーティウスが Carm. I, 15, 27 でディオメーデスの固有の描写であるかのように用いているため、*furit* のほうがなおさら優れている: « Ecce furit te reperire atrox Tydides, melior patre »。…ホメロスが V, 10 でペゲウスとイダイオスの父と呼んでいる *Daretis*（ダレスの）…
+  - … それどころか、ホラティウスが Carm. I, 15, 27 でディオメデスの固有の描写であるかのように用いているため、*furit* のほうがなおさら優れている: « Ecce furit te reperire atrox Tydides, melior patre »。…ホメロスが V, 10 でペゲウスとイダイオスの父と呼んでいる *Daretis*（ダレスの）…
 - [3] 403 Dumque furit sternitque uiros, uidet ecce Daretis
 - [4] 403 Dumque ferit sternitque viros, videt ecce Daretis
   - Daretis (DARES; ダレス): Daretis:ディオメデスは敵の戦列にダレスの息子たちを見つける
@@ -3386,7 +3386,7 @@
 
 408 ingentem torquet Tydides uiribus hastam
 - [2] 408 Ingentem torquet Tydides viribus hastam,
-  - *Ingentem torquet* 等（巨大な［槍を］投げつける）は、『アエネーイス』の引用箇所におけるウェルギリウス自身の言葉である。
+  - *Ingentem torquet* 等（巨大な［槍を］投げつける）は、『アエネイス』の引用箇所におけるウェルギリウス自身の言葉である。
 - [3] 408 Ingentem torquet Tydides uiribus hastam
 - [4] 408 Ingentem torquet Tydides viribus hastam
   - Tydides (DIOMEDES; ディオメデス): — ペゲウスを殺す
@@ -3767,7 +3767,7 @@
 
 456 undique rimabant inimico corpora ferro,
 - [2] 456 Undique rimabant inimico pectora ferro,
-  - … しかし、この動詞が能動態の形でより高名な詩人に見出されるとは到底思えない。だがこれは、とっくに廃れていたこれらの動詞の形態を再び使用へと呼び戻すことが通例であった、後代の証左である。――われわれは別の例、*contemplaverit* を、ネメシアヌスの『鳥刺しについて』断片 3 行（本著作第 I 巻 182 頁）において見た。パリ編者。――なお、*rimabant pectora ferro*（剣で胸を探っていた）という言葉の意味は、敵のどの部分、どの場所に傷を負わせるかを窺い、試みていたということであり、そのことは第 458 行でより明瞭に示され、さらに第 593 行で同じ言回しがより完全に繰り返されている。…サレイウス・バッススも『ピソーへの詩』171 行で同様に述べている: « Et nunc vivaci scrutaris pectora dextra, Nunc latus adversum nec opino percutis ictu »。――シリオスは XIII, 163 で、この探り窺う動作を実に一層見事に描写しているように思われる: « At non idem animus Rutulo; spectatur, et omni Corpore perlustrat, qua sit certissima ferro In vulnus via, nunc vibrat, nunc comprimit hastam, etc. » パリ編者。
+  - … しかし、この動詞が能動態の形でより高名な詩人に見出されるとは到底思えない。だがこれは、とっくに廃れていたこれらの動詞の形態を再び使用へと呼び戻すことが通例であった、後代の証左である。――われわれは別の例、*contemplaverit* を、ネメシアヌスの『鳥刺しについて』断片 3 行（本著作第 I 巻 182 頁）において見た。パリ編者。――なお、*rimabant pectora ferro*（剣で胸を探っていた）という言葉の意味は、敵のどの部分、どの場所に傷を負わせるかを窺い、試みていたということであり、そのことは第 458 行でより明瞭に示され、さらに第 593 行で同じ言回しがより完全に繰り返されている。…サレイウス・バッススも『ピソへの詩』171 行で同様に述べている: « Et nunc vivaci scrutaris pectora dextra, Nunc latus adversum nec opino percutis ictu »。――シリオスは XIII, 163 で、この探り窺う動作を実に一層見事に描写しているように思われる: « At non idem animus Rutulo; spectatur, et omni Corpore perlustrat, qua sit certissima ferro In vulnus via, nunc vibrat, nunc comprimit hastam, etc. » パリ編者。
 - [3] 456 Undique rimabant inimico corpora ferro
 - [4] 456 Undique rimabant inimico corpora ferro,
 - [6] 456 undique rimabant inimico corpora ferro
@@ -3804,7 +3804,7 @@
 - [3] 461 Bis seni quod uix iuuenes tellure mouerent,
 - [4] 461 Bis seni quod vix juvenes tellure levarent,
 - [6] 461 bis seni quod vix iuvenes tellure moverent,
-  - … ウェルギリウス『アエネーイス』12, 899 を参照
+  - … ウェルギリウス『アエネイス』12, 899 を参照
 
 462 sustulit et magno conamine misit in hostem.
 - [2] 462 Sustulit, et magno conamine misit in hostem.
@@ -3840,7 +3840,7 @@
 - [4] 466 Non tulit Oenides animis nebulasque per ipsas
   - Oenides (DIOMEDES; ディオメデス): Oenides:ウェヌスの手を傷つける
 - [6] 466 non tulit Oenides animis nebulasque per ipsas
-  - … animis … ウェルギリウス『アエネーイス』8, 256 を参照 …
+  - … animis … ウェルギリウス『アエネイス』8, 256 を参照 …
   - Oenides (Oenides; オエニデス): *Oenides 466:ディオメデス
 
 467 fertur et in Venerem flagrantibus irruit armis,
@@ -3860,7 +3860,7 @@
 
 469 caelestemque manum mortali uulnerat hasta.
 - [2] 469 Caelestemque manum mortali vulnerat hasta.
-  - … ホメロスが『イリアス』V, 337 でそう伝えており…。ウェルギリウス『アエネーイス』XI, 276 でもディオメデスが自分自身について同様に告白している: « quum ferro caelestia corpora demens Adpetii, et Veneris violavi vulnere dextram »。またオウィディウス Met. XV, 769 でも、ウェヌスが自らについて次のように述べている: « Quam modo Tydidae Calydonia vulneret hasta »。
+  - … ホメロスが『イリアス』V, 337 でそう伝えており…。ウェルギリウス『アエネイス』XI, 276 でもディオメデスが自分自身について同様に告白している: « quum ferro caelestia corpora demens Adpetii, et Veneris violavi vulnere dextram »。またオウィディウス Met. XV, 769 でも、ウェヌスが自らについて次のように述べている: « Quam modo Tydidae Calydonia vulneret hasta »。
 - [3] 469 Caelestemque manum mortali uulnerat hasta.
 - [4] 469 Caelestemque manum mortali vulnerat hasta.
 - [6] 469 caelestemque manum mortali vulnerat hasta.
@@ -3876,7 +3876,7 @@
 471 atque ibi sidereae queritur sua uulnera matri.
 - [2] 471 Atque ibi sidereae queritur sua vulnera matri.
   - … ホメロスも同様のことを命じている。彼は実に、傷ついたウェヌスが
-  - **(cont.)** （前頁からの続き）兄弟神マルスに戦車と馬を求めて天へと運ばれ、そこで母ディオネーに訴え出たと語っている（Iliad. V, 370: Ἡ δ᾽ ἐν γούνασι πῖπτε Διώνης δῖ᾽ Ἀφροδίτη Μητρὸς ἑῆς）。…
+  - **(cont.)** （前頁からの続き）兄弟神マルスに戦車と馬を求めて天へと運ばれ、そこで母ディオネに訴え出たと語っている（Iliad. V, 370: Ἡ δ᾽ ἐν γούνασι πῖπτε Διώνης δῖ᾽ Ἀφροδίτη Μητρὸς ἑῆς）。…
 - [3] 471 Atque ibi sidereae queritur sua uulnera matri.
 - [4] 471 Atque ibi sidereae queritur sua vulnera matri.
 - [6] 471 atque ibi sidereae queritur sua vulnera matri.
@@ -4203,7 +4203,7 @@
 - [3] 513 Pectus in aurigae stomachoque infigitur alto:
 - [4] 513 Pectus in aurigae stomachoque infigitur alto :
 - [6] 513 pectus in aurigae stomachoque infigitur alto:
-  - alto … だがウェルギリウス『アエネーイス』9, 699 を参照
+  - alto … だがウェルギリウス『アエネイス』9, 699 を参照
   - — (Aeneae auriga; アイネイアスの御者): アイネイアスの御者、名は挙げられない 513
 
 514 ille ruens ictu media inter lora rotasque
@@ -4245,7 +4245,7 @@
   - **518, 520** Orsilochum, Antilochique Mydon …（『イリアス』同所および 580）。
   - Orsilochum (ORSILOCHUS; オルシロコス): Orsilochum:アイネイアスがオルシロコスを斬り殺す
 - [6] 518 Orsilochumque ferit, quorum post funera victor
-  - … アエネーアースはメネラーオスとアンティロコスを避けた (E 571 以下)
+  - … アイネイアスはメネラオスとアンティロコスを避けた (E 571 以下)
   - Orsilochum (Orsilochus; オルシロコス): *Orsilochum 518:ディオクレスの子、ペライの人
 
 519 Paphlagonum ductor Menelai concidit armis,
@@ -4320,7 +4320,7 @@
 
 527 Sarpedon fraudisque subit commentor Vlixes
 - [2] 527 Sarpedon, fraudisque subit commentor Ulysses,
-  - ウリクセスは *fraudis commentor*（詐術の考案者）と呼ばれているが、それはあたかもこれが彼の特技であるかのようであり、ホメロスや他の古代人によって常に彼に帰せられている性質である、とバルトは Adv. LIX, 15 で述べている。Virgil. Aen. II, 164: « scelerumque inventor Ulysses »（悪謀の考案者ウリクセス）。われらの詩人も下の 579 行で同じ表現を繰り返している。同様にオウィディウスも彼について Met. XIII, 31 で « quid sanguine cretus Sisyphio, furtisque et fraude simillimus illi » と述べており、すぐ後の 38 行でもその偽り言（*commenta*）を指摘している。ここからまた、ファン・デル・デュッセンがわれらの詩人の 65 行への注で指摘しているように、ドーシアダースの第二の『祭壇』においてウリクセスは φὼρ（盗人）と呼ばれており、サルマシウス（Salmasius）が注釈 156 頁で詳述している通りである。
+  - ウリクセスは *fraudis commentor*（詐術の考案者）と呼ばれているが、それはあたかもこれが彼の特技であるかのようであり、ホメロスや他の古代人によって常に彼に帰せられている性質である、とバルトは Adv. LIX, 15 で述べている。Virgil. Aen. II, 164: « scelerumque inventor Ulysses »（悪謀の考案者ウリクセス）。われらの詩人も下の 579 行で同じ表現を繰り返している。同様にオウィディウスも彼について Met. XIII, 31 で « quid sanguine cretus Sisyphio, furtisque et fraude simillimus illi » と述べており、すぐ後の 38 行でもその偽り言（*commenta*）を指摘している。ここからまた、ファン・デル・デュッセンがわれらの詩人の 65 行への注で指摘しているように、ドシアダスの第二の『祭壇』においてウリクセスは φὼρ（盗人）と呼ばれており、サルマシウス（Salmasius）が注釈 156 頁で詳述している通りである。
 - [3] 527 Sarpedon, fraudisque subit commentor Ulixes
 - [4] 527 Sarpedon, fraudisque subit commentor Ulixes
   - Sarpedon (SARPEDON; サルペドン): — 傷を負って戦いから退く
@@ -4338,7 +4338,7 @@
 
 529 Hinc pugnat patriae columen Mauortius Hector,
 - [2] 529 Hinc pugnat patriae culmen, Mavortius Hector,
-  - ヴォルフェンビュッテル第2写本（G. 2）は語順を異にして *Hinc patriae culmen pugnat* とする。ファン・デル・デュッセンは 29 頁で *columen*（大黒柱／支柱）と読む方を好んでおり、それは実にヘクトルに極めて適しており、上にわれらの詩人が 486 行で彼に与えたもう一つの賛辞 *spes una Phrygum*（プリュギア人の唯一の希望）にも最もよく合致している。同様にセネカの Troad. 126 行で、ヘクトルについて次のようにある: « Columen patriae, mora fatorum, Tu praesidium Phrygibus fessis, Tu murus eras »。――« Graium murus Achilles »（ギリシア人の防壁アキレウス）、Ovid. Met. XIII, 281。スカーエワについて Lucan. VI, 201: « stat non fragilis pro Caesare murus, Pompeiumque tenet »。なおセネカが前掲箇所で付け加えている « Tecum cecidit, summusque dies Hectoris idem patriaeque fuit » を、われらの詩人は下の 1061 行で模倣したように思われる。本著作第2巻329頁のペンタディウスの「ヘクトルの墓碑銘」に対するわれわれの注を参照。パリ編者。――とはいえ、本文自体の語を変更したいとは思わない。なぜなら *culmen*（頂／頂点）もヘクトルに不適切ではなく、少なくとも彼の最高の尊厳を示しているからである。まさしく同様にコルネリウス・セウェルスはキケローを « Egregium semper patriae caput »（常に祖国の卓越した首領）と呼んでいる（本巻の上の211頁）。
+  - ヴォルフェンビュッテル第2写本（G. 2）は語順を異にして *Hinc patriae culmen pugnat* とする。ファン・デル・デュッセンは 29 頁で *columen*（大黒柱／支柱）と読む方を好んでおり、それは実にヘクトルに極めて適しており、上にわれらの詩人が 486 行で彼に与えたもう一つの賛辞 *spes una Phrygum*（プリュギア人の唯一の希望）にも最もよく合致している。同様にセネカの Troad. 126 行で、ヘクトルについて次のようにある: « Columen patriae, mora fatorum, Tu praesidium Phrygibus fessis, Tu murus eras »。――« Graium murus Achilles »（ギリシア人の防壁アキレウス）、Ovid. Met. XIII, 281。スカエワについて Lucan. VI, 201: « stat non fragilis pro Caesare murus, Pompeiumque tenet »。なおセネカが前掲箇所で付け加えている « Tecum cecidit, summusque dies Hectoris idem patriaeque fuit » を、われらの詩人は下の 1061 行で模倣したように思われる。本著作第2巻329頁のペンタディウスの「ヘクトルの墓碑銘」に対するわれわれの注を参照。パリ編者。――とはいえ、本文自体の語を変更したいとは思わない。なぜなら *culmen*（頂／頂点）もヘクトルに不適切ではなく、少なくとも彼の最高の尊厳を示しているからである。まさしく同様にコルネリウス・セウェルスはキケロを « Egregium semper patriae caput »（常に祖国の卓越した首領）と呼んでいる（本巻の上の211頁）。
 - [3] 529 Hinc pugnat patriae columen Mauortius Hector,
 - [4] 529 Hinc pugnat patriae columen Mavortius Hector,
   - Hector (HECTOR; ヘクトル): — 祖国の柱、マウォルスのヘクトルが戦う
@@ -4381,7 +4381,7 @@
 
 534 egit et extrema percussum cuspide caedit
 - [2] 534 Aegide et extrema percussum cuspide caedit,
-  - **(cont.)** … そしてこの出来事を語るホメーロス（Iliad. V, 841）はアイギスについて全く言及していないものの、ホメーロスに忠実に従うことは稀でラテン詩人たちに追随することの多いわれらの詩人は、おそらくこの箇所でホラーティウスを念頭に置いていたのであろう。ホラーティウスは Carm. I, 15, 11 で、パッラスがまさにこの戦いでアイギスを用いたと述べている: « Jam galeam Pallas et aegida Currusque et rabiem parat »。――またオウィディウスも Met. V, 47 で次のように述べている: « Bellica Pallas adest, et protegit aegide fratrem »。パリ編者。
+  - **(cont.)** … そしてこの出来事を語るホメロス（Iliad. V, 841）はアイギスについて全く言及していないものの、ホメロスに忠実に従うことは稀でラテン詩人たちに追随することの多いわれらの詩人は、おそらくこの箇所でホラティウスを念頭に置いていたのであろう。ホラティウスは Carm. I, 15, 11 で、パッラスがまさにこの戦いでアイギスを用いたと述べている: « Jam galeam Pallas et aegida Currusque et rabiem parat »。――またオウィディウスも Met. V, 47 で次のように述べている: « Bellica Pallas adest, et protegit aegide fratrem »。パリ編者。
 - [3] 534 Egit et extrema percussum cuspide caedit
 - [4] 534 Egit et extrema percussum cuspide caedit,
 - [6] 534 egit et extrema percussum cuspide caedit
@@ -4857,7 +4857,7 @@
 
 591 decernunt partesque oculis rimantur apertas
 - [2] 593 Decernunt, partesque oculis rimantur apertas;
-  - … われらの詩人自身がこの行の意味を下掲の 605 行で明らかにしている: « quaque patebat Nuda viri cervix, fulgentem dirigit ensem »（そして男のむき出しの首筋が露出していた箇所へ、輝く剣を向ける）。同様の趣旨で Virgil. Aeneid. XII, 920: « telum Aeneas fatale coruscat, Sortitus fortunam oculis »。――キケロは『ウェッレース弾劾演説』V (VII), 71 で、戦う者たちのこの習慣に言及している: « Si ullum locum aperuerimus suspicioni aut crimini, accipiendum est statim vulnus »（もし疑念や告発に少しでも隙を見せるなら、直ちに傷を受けねばならない）。パリ編者。
+  - … われらの詩人自身がこの行の意味を下掲の 605 行で明らかにしている: « quaque patebat Nuda viri cervix, fulgentem dirigit ensem »（そして男のむき出しの首筋が露出していた箇所へ、輝く剣を向ける）。同様の趣旨で Virgil. Aeneid. XII, 920: « telum Aeneas fatale coruscat, Sortitus fortunam oculis »。――キケロは『ウェッレス弾劾演説』V (VII), 71 で、戦う者たちのこの習慣に言及している: « Si ullum locum aperuerimus suspicioni aut crimini, accipiendum est statim vulnus »（もし疑念や告発に少しでも隙を見せるなら、直ちに傷を受けねばならない）。パリ編者。
 - [3] 591 Decernunt partesque oculis rimantur apertas
 - [4] 591 Decernunt partesque oculis rimantur apertas
 - [6] 591 decernunt partesque oculis rimantur apertas
@@ -5082,7 +5082,7 @@
 - [4] 623 below At contra referre parat Telamonius Ajax :
   - Ajax (AJAX Telamonis filius; アイアス、テラモンの子): [— テラモンの子がヘクトルに答える]
 - [6] 623 at contra se ferre parat Telamonius Aiax:
-  - … ウェルギリウス『アエネーイス』5, 372 を参照
+  - … ウェルギリウス『アエネイス』5, 372 を参照
   - Aiax (Aiax (Telamonius); アイアス（テラモンの子）): Telamonius -ax 205. 363. 602. 623. 787. 836
   - Telamonius (Telamonius; テラモンの): Telamonius Aiax 205. 363. 602. 623. 787. 836
 
@@ -5377,7 +5377,7 @@
 - [2] 662 Priamides agit, et totis gravis imminet armis,
 - [3] 660 Priamides agit et totis grauis imminet aruis,
 - [4] 660 Priamides agit et gradiens supereminet omnes,
-  - gradiens supereminet omnes 筆者（『アエネーイス』I, 501 を参照）…［armis は両肩について解されるべきと思われる……サンテンは Totis armis を「全軍」の意味に解した、クーテン］…
+  - gradiens supereminet omnes 筆者（『アエネイス』I, 501 を参照）…［armis は両肩について解されるべきと思われる……サンテンは Totis armis を「全軍」の意味に解した、クーテン］…
   - Priamides (HECTOR; ヘクトル): — プリュギアのただ一つの誉れ、怒って戦う
 - [6] 660 Priamides agit et totis gravis imminet armis,
   - … armis … すなわち軍勢; 例えばオウィディウス『変身物語』7, 865 を参照
@@ -5698,7 +5698,7 @@
 - [3] 700 Qui secum tutae sublustri noctis in umbra
 - [4] 700 Qui secum tacitae sublustri noctis in umbra
 - [6] 700 qui secum tacitae sublustri noctis in umbra
-  - sublustri … (ウェルギリウス『アエネーイス』9, 373 を参照) …
+  - sublustri … (ウェルギリウス『アエネイス』9, 373 を参照) …
 
 701 scrutetur studio quae sit fiducia Troum
 - [2] 703 Scrutetur studio, quae sit fiducia Troum,
@@ -5791,7 +5791,7 @@
 - [3] 712 Post ubi transierat fidens animoque manuque,
 - [4] 712 Post ubi transierat fidens animoque manuque,
 - [6] 712 post ubi transierat fidens animoque manuque,
-  - fidens … ウェルギリウス『アエネーイス』2, 61 を参照
+  - fidens … ウェルギリウス『アエネイス』2, 61 を参照
 
 713 prosiluere uiri iuuenemque euadere cursu
 - [2] 715 Prosiluere viri, juvenemque evadere cursu
@@ -6026,7 +6026,7 @@
 
 743 Dardanidum Danaumque duces: uolat undique nubes
 - [2] 746 Dardanidum Danaumque duces : volat undique nubes
-  - … ――*Nubem telorum*（飛び道具の雲）という表現は、私の記憶が正しければ、マロー（ウェルギリウス）は事前の直喩による場合（Aen. XI［正しくは X］, 808: « sic obrutus undique telis Aeneas nubem belli, dum detonet, omnem Sustinet »）を除いて用いていない。――しかしマリウス・ウィクトルは carm. ad Salmon. 16 行で *densam telorum nubem* と言っている。本著作集第2巻…を見よ。
+  - … ――*Nubem telorum*（飛び道具の雲）という表現は、私の記憶が正しければ、マロ（ウェルギリウス）は事前の直喩による場合（Aen. XI［正しくは X］, 808: « sic obrutus undique telis Aeneas nubem belli, dum detonet, omnem Sustinet »）を除いて用いていない。――しかしマリウス・ウィクトルは carm. ad Salmon. 16 行で *densam telorum nubem* と言っている。本著作集第2巻…を見よ。
 - [3] 743 Dardanidum Danaumque duces: uolat undique nubes
 - [4] 743 Dardanidum Danaumque duces : volat undique nubes
   - Danaum (GRAI; ギリシア人): — 将たち
@@ -6079,7 +6079,7 @@
   - … ホメロスの Iliad. XI, 122 行に基づき *Pisandrum* および *Hippolochum* を置くべきであることは明白であり、…
 - [3] 749 Pisandrumque simul fratremque ad bella ruentem
 - [4] 749 Pisandrumque simul fratremque ad bella ruentem
-  - **749, 750** Pisandrum, Hippolochum …（『イーリアス』XI, 122）。
+  - **749, 750** Pisandrum, Hippolochum …（『イリアス』XI, 122）。
   - Hippolochum (HIPPOLOCHUS; ヒッポロコス): Hippolochum:アガメムノンは戦いへ突進するヒッポロコスを斬り殺す
   - Pisandrum (PISANDER; ペイサンドロス): Pisandrum:アガメムノンがペイサンドロスを斬り殺す
 - [6] 749 Pisandrumque simul fratremque ad bella ruentem
@@ -6174,7 +6174,7 @@
 
 760 obicibus muros. Tum saxo Martius Hector
 - [2] 763 Obicibus muros ; tum saxo Martius Hector
-  - … バルトは『テーバイド』第1行への注記において、この行と次の行で、作者が文字 a と r を頻繁に結びつけることによって、恐ろしい事象にふさわしい音の粗々しさを意図したと指摘している。
+  - … バルトは『テーバイス』第1行への注記において、この行と次の行で、作者が文字 a と r を頻繁に結びつけることによって、恐ろしい事象にふさわしい音の粗々しさを意図したと指摘している。
 - [3] 760 Obicibus muros, tum saxo Martius Hector
 - [4] 760 Obicibus muros. Tum saxo Martius Hector
   - Hector (HECTOR; ヘクトル): — 好戦的なヘクトルが石で敵陣の門を打ち破る
@@ -6231,7 +6231,7 @@
 - [4] 767 Saxa volant, subeunt acta testudine Troes
   - Troes (TROJANI; トロイア人): — 亀甲隊形を組んで進む
 - [6] 767 saxa volant, subeunt acta testudine Troes
-  - acta … (ウェルギリウス『アエネーイス』2, 441; 9, 505 より) …
+  - acta … (ウェルギリウス『アエネイス』2, 441; 9, 505 より) …
   - Troes (Tros; トロイア人): Troes 758. 767. 928. 978. 1002、いずれも子音の前または最後の不定の位置で
 
 768 ascenduntque aditus et portis uiribus instant.
@@ -6368,7 +6368,7 @@
 - [4] 783 Sanguineos fluctus Xanthi lavere fluento.
   - Xanthi (XANTHUS fluvius; クサントス、河): Xanthi:トロイア人は傷ついたヘクトルをクサントスの波で洗う
 - [6] 783 sanguineos fluctus Xanthi lavere fluentis.
-  - … ウェルギリウス『アエネーイス』4, 143 を参照
+  - … ウェルギリウス『アエネイス』4, 143 を参照
   - Xanthi (Xanthus (fluvius); クサントス(河)): Xanthi . . . fluentis 783
 
 784 Inde iterum ad pugnam redeunt; fit maxima caedes
@@ -6397,7 +6397,7 @@
 - [2] 790 Archelochumque Antenoriden Telamonius Ajax,
 - [3] 787 Archilochumque Antenoriden Telamonius Aiax,
 - [4] 787 Archilochumque Antenoriden Telamonius Ajax,
-  - Archilocum …（『イーリアス』XIV, 462 以下）。
+  - Archilocum …（『イリアス』XIV, 462 以下）。
   - Ajax (AJAX Telamonis filius; アイアス、テラモンの子): — テラモンの子がアルケロコスを打つ
   - Archilochum (ARCHILOCHUS; アルケロコス): Archilochum:テラモンの子アイアスがアンテノルの子アルケロコスを殺す
 - [6] 787 Archelochumque Antenoriden Telamonius Aiax,
@@ -6871,7 +6871,7 @@
 - [3] 845 Unguibus ora secat, comptos dein puluere crines
 - [4] 845 Unguibus ora secat, comptos in pulvere crines
 - [6] 845 unguibus ora secat comptosque in pulvere crines
-  - … ウェルギリウス『アエネーイス』12, 99 を参照 …
+  - … ウェルギリウス『アエネイス』12, 99 を参照 …
 
 846 deformat, scindit firmo de pectore uestes
 - [2] 850 Deformat, scindit firmas de pectore vestes,
@@ -6915,7 +6915,7 @@
 
 851 Hector" - ait - "magnoque meo, uiolente, dolori
 - [2] 856 Hector , ait, magnasque meo, violente, dolori
-  - … なお、バルトは Adv. 2753 頁で、作者は *violentum*（乱暴な者）を罵詈や非難の意で受け取らせようとしたのであり、それゆえそのような語が本来あるべき適切さを欠いて濫用されるようになった時代に書いたように見える、と考えている。しかし私は、ここで罵詈や非難を探し求めるのは無駄であると考える。むしろ大胆不敵で無謀であり、己の力を悪用する者が *violentus* として叱責されているのである。確かに、ここで作者が追随したと思われるオウィディウスも Met. IX, 121 で同様に述べている: « Quo te fiducia, clamat, Vana pedum, violente, rapit »。――ティブルスもマルス自身について IV, 2, 3 で同様に述べている: « at tu, violente, caveto Ne tibi miranti turpiter arma cadant »。そしてオウィディウス『イービス』20 行: « At tibi, calcasti qui me, violente, jacentem »。パリ編者。
+  - … なお、バルトは Adv. 2753 頁で、作者は *violentum*（乱暴な者）を罵詈や非難の意で受け取らせようとしたのであり、それゆえそのような語が本来あるべき適切さを欠いて濫用されるようになった時代に書いたように見える、と考えている。しかし私は、ここで罵詈や非難を探し求めるのは無駄であると考える。むしろ大胆不敵で無謀であり、己の力を悪用する者が *violentus* として叱責されているのである。確かに、ここで作者が追随したと思われるオウィディウスも Met. IX, 121 で同様に述べている: « Quo te fiducia, clamat, Vana pedum, violente, rapit »。――ティブルスもマルス自身について IV, 2, 3 で同様に述べている: « at tu, violente, caveto Ne tibi miranti turpiter arma cadant »。そしてオウィディウス『イビス』20 行: « At tibi, calcasti qui me, violente, jacentem »。パリ編者。
 - [3] 851 Hector' ait, 'magnoque meo, uiolente, dolori
 - [4] 851 Hector, » ait « magnasque meo, violente, dolori
   - Hector (HECTOR; ヘクトル): 呼格:乱暴な者よ(アキレウスがパトロクロスの殺害について)
@@ -6983,7 +6983,7 @@
 
 860 Euolat inde Thetis; quae postquam magnus Achilles
 - [2] 865 Et donat Thetidi : quae postquam magnus Achilles
-  - … *Evolat ad Thetidem*（テティスのもとへ飛び去る）とするが、これはホメーロスによって足萎えと描かれているウゥルカーヌスには全くそぐわない。――そしてそれゆえに彼はカトゥッルス（Carm. 31）によって「鈍足の神（*tardipes Deus*）」と呼ばれている。パリ編者。…
+  - … *Evolat ad Thetidem*（テティスのもとへ飛び去る）とするが、これはホメロスによって足萎えと描かれているウルカヌスには全くそぐわない。――そしてそれゆえに彼はカトゥッルス（Carm. 31）によって「鈍足の神（*tardipes Deus*）」と呼ばれている。パリ編者。…
 - [3] 860 Euolat inde Thetis. quae postquam magnus Achilles
 - [4] 860 Et donat Thetidi. Quae postquam magnus Achilles
   - Achilles (ACHILLES; アキレウス): — 偉大なる者、ウルカヌスの武具をまとう
@@ -7266,10 +7266,10 @@
 - [2] 899 Cui vires praebet casta cum Pallade Juno,
 - [3] 894 Cui uires praebet cum casta Pallade Iuno
 - [4] 894 Cui vires praebet casta cum Pallade Juno
-  - Juno (JUNO; ユノー): — ミネルウァとともにアキレウスに力を与える
-  - Pallade (MINERVA; ミネルウァ): 貞潔なパラスとともにユノーがアキレウスに力を与える
+  - Juno (JUNO; ユノ): — ミネルウァとともにアキレウスに力を与える
+  - Pallade (MINERVA; ミネルウァ): 貞潔なパラスとともにユノがアキレウスに力を与える
 - [6] 894 cui vires praebet casta cum Pallade Iuno
-  - Iuno (Iuno; ユノー): Iuno 98. 894
+  - Iuno (Iuno; ユノ): Iuno 98. 894
   - Pallade (Pallas; パラス): casta cum -de 532. 894
 
 895 dantque animos iuueni. Vidit Cythereius heros
@@ -7282,7 +7282,7 @@
 
 896 occurritque uiro, sed non cum uiribus aequis
 - [2] 901 Occurritque viro, sed non cum viribus aequis,
-  - … 同様にマロー（ウェルギリウス）の Aen. V, 809 で、ネプトゥヌスが次のように述べている: « Pelidae forti Congressum Aeneam, nec Dis, nec viribus aequis »。
+  - … 同様にマロ（ウェルギリウス）の Aen. V, 809 で、ネプトゥヌスが次のように述べている: « Pelidae forti Congressum Aeneam, nec Dis, nec viribus aequis »。
 - [3] 896 Occurrit feruens; sed enim non uiribus aequis,
 - [4] 896 Occurrit fortis, sed enim non viribus aequis,
 - [6] 896 occurritque viro, sed non cum viribus aequis
@@ -7392,7 +7392,7 @@
 - [3] 909 Ira dabat uires; stringuntur sanguine ripae
 - [4] 909 Ira dabat vires; stringuntur sanguine ripae
 - [6] 909 ira dabat vires; stringuntur sanguine ripae
-  - … stringuntur … ウェルギリウス『アエネーイス』8, 62 を参照
+  - … stringuntur … ウェルギリウス『アエネイス』8, 62 を参照
 
 910 sparsaque per totos uoluuntur corpora fluctus.
 - [2] 915 Sparsaque per totos volvuntur corpora fluctus.
@@ -7474,13 +7474,13 @@
 - [2] 925 Propellit fluctus, quem longe provida Juno
 - [3] 920 Propellit fluctus. quem longe prouida Iuno
 - [4] 920 Propellit fluctus. Quem longe provida Juno
-  - Juno (JUNO; ユノー): — 遠くまで見通す者、クサントスの波と戦うアキレウスを守る
+  - Juno (JUNO; ユノ): — 遠くまで見通す者、クサントスの波と戦うアキレウスを守る
 - [6] 920 propellit fluctus. quem longe provida Iuno
-  - Iuno (Iuno; ユノー): longe provida -o 920
+  - Iuno (Iuno; ユノ): longe provida -o 920
 
 921 asseruit, rapidae quia cederet, ignibus, undae,
 - [2] 926 Adseruit, rapidae ne cederet ictibus undae:
-  - … すなわち、支えた、力づけたということである。G. 2 は *Imbribus*, *ignibus*, *fluctibus undae* を掲げる。なおユノーがアキレウスを助けたのは、彼の救援のためにウルカヌスを奮起させ、河の堤と平野を焼き払わせたことによる。
+  - … すなわち、支えた、力づけたということである。G. 2 は *Imbribus*, *ignibus*, *fluctibus undae* を掲げる。なおユノがアキレウスを助けたのは、彼の救援のためにウルカヌスを奮起させ、河の堤と平野を焼き払わせたことによる。
 - [3] 921 Asseruit, rabidae qua cederet ictibus undae.
 - [4] 921 Asseruit, rabidaene cederet ignibus undae.
   - … 筆者としてはクーテンを典拠として ignibus を保持した。『イリアス』XXI, 342, 356, 361, 365 を参照。…
@@ -7489,7 +7489,7 @@
 
 922 sanctaque pugnarunt inter se numina diuum.
 - [2] 927 Sanctaque pugnarunt inter se numina Divum.
-  - … この詩行において作者は、ホメロスの『イリアス』XXI, vv. 385–515 で神々と女神たちがトロイア勢を巡って戦う争いや戦闘――マルスとミネルウァ、ネプトゥヌスとアポロ、ユノーとディアナ――について、いかにもあまりに簡潔にしか触れていない。
+  - … この詩行において作者は、ホメロスの『イリアス』XXI, vv. 385–515 で神々と女神たちがトロイア勢を巡って戦う争いや戦闘――マルスとミネルウァ、ネプトゥヌスとアポロ、ユノとディアナ――について、いかにもあまりに簡潔にしか触れていない。
 - [3] 922 Sanctaque pugnarunt inter se numina diuum.
 - [4] 922 Sanctaque pugnarunt inter se numina divum.
 - [6] 922 sanctaque pugnarunt inter se numina divum.
@@ -7609,7 +7609,7 @@
 
 938 infelix portis, sequitur Nereius heros:
 - [2] 943 Infelix portis : sequitur Nereius heros.
-  - … 下の 980 行でも彼は同様に *Nereius* と呼ばれており、サレイウス［・バッスス］も『ピーソーへの詩』(*Carm. in Pis.*) 164 行でその名を用いている。…
+  - … 下の 980 行でも彼は同様に *Nereius* と呼ばれており、サレイウス［・バッスス］も『ピソへの詩』(*Carm. in Pis.*) 164 行でその名を用いている。…
 - [3] 938 Infelix portis; sequitur Nereius heros.
 - [4] 938 Infelix portis; sequitur Nereius heros.
   - Nereius (ACHILLES; アキレウス): Nereius heros:恐れるヘクトルを追う
@@ -7883,7 +7883,7 @@
 - [3] 974 Defesso auxilium; pugnat moriturus et altos
 - [4] 974 Defesso auxilium; pugnat moriturus et alto
 - [6] 974 defesso auxilium; pugnat moriturus et alto
-  - … alto … ウェルギリウス『アエネーイス』10, 464 を参照
+  - … alto … ウェルギリウス『アエネイス』10, 464 を参照
 
 975 corde premit gemitus. Instat Nereius heros
 - [2] 980 Corde premit gemitus : instat Nereius heros,
@@ -7941,7 +7941,7 @@
 
 982 dona feres uictor. Priami nunc filius orat,
 - [2] 987 Dona feres victor. Priami nunc filius orat,
-  - … 後続の *Te Priamus* にも同時に係ることになって、見事な漸層法（グラダーティオー）をなしている。
+  - … 後続の *Te Priamus* にも同時に係ることになって、見事な漸層法（グラダティオ）をなしている。
 - [3] 982 Dona feres uictor. Priami nunc filius orat
 - [4] 982 Dona feres victor. Priami nunc filius orat,
   - Priami (HECTOR; ヘクトル): Priami filius:かの将の中の将(死に際して自らについて語る)
@@ -8061,7 +8061,7 @@
 
 997 reddidit. Hunc animi nondum satiatus Achilles
 - [2] 1002 Reddidit : hunc animo nondum satiatus Achilles
-  - … *nondum satiatus*（いまだ満ち足りず）という言葉に接して、私は Anthol. Lat. 第1巻94に収められ、『ヘクトルの引きずりについて』と題されたエピグラムを思い起こす：« Funere turbat equos necdum satiatus Achilles, Hector et exanimis funere turbat equos »。このエピグラムにおいて私は *turbat*（かき乱す／怯えさせる）という語に違和感を覚えるが、われらの要約者（エピトマートル）と照らし合わせるならば、誰もがこれが誤って用いられていると考えるであろう。なぜならわれらの詩人は1005行で、アキレウスの馬たちが取り乱したり怯えたりしたのではなく、むしろヘクトルの遺骸によっていっそう誇らしく、傲然と歩んだと述べているからである。それゆえおそらく *turbat* の代わりに、Statius, Achill. I, 88: « modo crassa exire vetabit (Achilles) Flamina, et Hectoreo tardabit funere currus » の例に倣って、*tardat*（遅らせる）と読むべきかもしれない。
+  - … *nondum satiatus*（いまだ満ち足りず）という言葉に接して、私は Anthol. Lat. 第1巻94に収められ、『ヘクトルの引きずりについて』と題されたエピグラムを思い起こす：« Funere turbat equos necdum satiatus Achilles, Hector et exanimis funere turbat equos »。このエピグラムにおいて私は *turbat*（かき乱す／怯えさせる）という語に違和感を覚えるが、われらの要約者（エピトマトル）と照らし合わせるならば、誰もがこれが誤って用いられていると考えるであろう。なぜならわれらの詩人は1005行で、アキレウスの馬たちが取り乱したり怯えたりしたのではなく、むしろヘクトルの遺骸によっていっそう誇らしく、傲然と歩んだと述べているからである。それゆえおそらく *turbat* の代わりに、Statius, Achill. I, 88: « modo crassa exire vetabit (Achilles) Flamina, et Hectoreo tardabit funere currus » の例に倣って、*tardat*（遅らせる）と読むべきかもしれない。
 - [3] 997 Reddidit. hunc animi nondum satiatus Achilles
 - [4] 997 Reddidit. Hunc animi nondum satiatus Achilles
   - Achilles (ACHILLES; アキレウス): — まだ飽き足らず、ヘクトルの手足を戦車に縛りつける
@@ -8077,7 +8077,7 @@
 999 ter circum muros uictor trahit; altius ipsos
 - [2] 1004 Ter circum muros victor trahit : altius ipsos
   - *Ter circum muros victor trahit*（勝者は三度城壁の周りを引きずり回す）。ここでわれらの作者は再び、ホメロスその人からではなく、Aen. I, 483 で « Ter circum Iliacos raptaverat Hectora muros » と述べたウェルギリウスに依拠してホメロスを再現している。しかしホメロス自身は、戦車に結びつけられたヘクトルがアキレウスによって引きずり回されたのは、トロイアの城壁の周りではなく、パトロクロスの塚の周りを三度であったと記している。他の古代ギリシアおよびラテンの詩人たちも城壁の周りを引きずられたと伝えているが、「3度」という数については沈黙している。Ovid. Metam. XII, 591 および in Ib. 336 を見よ。ピエール・ベールは『歴史批評辞典』(*Diction.*) の項目
-  - **(cont.)** （前頁からの続き）「アキレウス」（*Achille*）、注 H において、ウェルギリウス以後の詩人の中でこれを伝えているのは唯一『イリアス・ラティナ』の作者のみであると指摘し、さらにアウソニウスもホメロス『イリアス』第22巻の要約（ペリオカ）で同じことを行っており、そのためにマリアンジェロ［・アックルシオ］から非難されたと付言している。このような特異な点におけるアウソニウスとわれらのホメロス詩人との一致は、仮にこの要約詩（エピトメー）の作者がアウソニウス自身でないとしても、少なくとも『ペリオカ』の作者と同一人物であると推測させ得るほどのものである（もっとも『ペリオカ』がアウソニウスに帰属されること自体、それほど確実というわけではないが）。
+  - **(cont.)** （前頁からの続き）「アキレウス」（*Achille*）、注 H において、ウェルギリウス以後の詩人の中でこれを伝えているのは唯一『イリアス・ラティナ』の作者のみであると指摘し、さらにアウソニウスもホメロス『イリアス』第22巻の要約（ペリオカ）で同じことを行っており、そのためにマリアンジェロ［・アックルシオ］から非難されたと付言している。このような特異な点におけるアウソニウスとわれらのホメロス詩人との一致は、仮にこの要約詩（エピトメ）の作者がアウソニウス自身でないとしても、少なくとも『ペリオカ』の作者と同一人物であると推測させ得るほどのものである（もっとも『ペリオカ』がアウソニウスに帰属されること自体、それほど確実というわけではないが）。
 - [3] 999 Ter circum muros uictor trahit: altior ipsos
 - [4] 999 Ter circum muros victor trahit : altior ipsos
 - [6] 999 ter circum muros victor trahit: altius ipsos
@@ -8152,7 +8152,7 @@
 
 1008 Tydides *tyrsin* cursu pedibusque ferocem
 - [2] 1013 Tydides circi cursu, pedibusque ferorum
-  - **(cont.)** … ここで論じられているのは戦車競走（競馬）のことであり、そこではディオメデスがメリオネスを破ったのだが、ここではメリオネスが足において獰猛（*pedibus ferox*）、あるいは…敏捷（*velox*）と不条理にも言われている。…――詩人たちによって競馬場（ヒッポドロモス）について *circus* が用いられることは、シュラーダーが『校訂考』(*Emend.*) 第8章 160 頁で指摘している。パリ編者。――*equorum*（馬たちの）の代わりに *ferorum*（野獣たちの／猛獣たちの）と言ったのは、Virg. Aen. II, 51、V, 818；Manilius 第5巻 76行（競技場の御者自身について：« Aut quum laxato fregerunt cardine claustra, Exagitare feros, pronumque anteire volantes »）の例に倣ったものである。さらにペトロニウス 89章『トローイアの陥落』(*Trojae halosis*) 12行、およびディオメデスの *feros*、すなわち馬たちと述べているアウソニウスの Epist. 24, 17 を加えよ。…
+  - **(cont.)** … ここで論じられているのは戦車競走（競馬）のことであり、そこではディオメデスがメリオネスを破ったのだが、ここではメリオネスが足において獰猛（*pedibus ferox*）、あるいは…敏捷（*velox*）と不条理にも言われている。…――詩人たちによって競馬場（ヒッポドロモス）について *circus* が用いられることは、シュラーダーが『校訂考』(*Emend.*) 第8章 160 頁で指摘している。パリ編者。――*equorum*（馬たちの）の代わりに *ferorum*（野獣たちの／猛獣たちの）と言ったのは、Virg. Aen. II, 51、V, 818；Manilius 第5巻 76行（競技場の御者自身について：« Aut quum laxato fregerunt cardine claustra, Exagitare feros, pronumque anteire volantes »）の例に倣ったものである。さらにペトロニウス 89章『トロイアの陥落』(*Trojae halosis*) 12行、およびディオメデスの *feros*、すなわち馬たちと述べているアウソニウスの Epist. 24, 17 を加えよ。…
 - [3] 1008 Tydides cunctos curru pedibusque feroces
 - [4] 1008 Tydides cunctos curru pedibusque ferorum
   - Tydides (DIOMEDES; ディオメデス): — <心大いなる者>、戦車ですべての者に勝つ
@@ -8188,7 +8188,7 @@
 
 1012 et disco forti Polypoetes depulit omnes
 - [2] 1017 Et disco fortis Polypoetes depulit omnes ,
-  - *Fortis Polypoetes*（勇敢なるポリュポイテース）：ホメロス Iliad. XXIII, 836 に拠ってこのように書くべきである。…
+  - *Fortis Polypoetes*（勇敢なるポリュポイテス）：ホメロス Iliad. XXIII, 836 に拠ってこのように書くべきである。…
 - [3] 1012 Et disco fortis Polypoetes depulit omnes
 - [4] 1012 Et disco fortis Polypoetes depulit omnes
   - Polypoetes (POLYPOETES; ポリュポイテス): — 葬送競技で円盤においてすべての者に勝つ
@@ -8321,7 +8321,7 @@
 
 1028 haec ait: "O Graiae gentis fortissime Achilles,
 - [2] 1033 Haec ait : «O Graiae gentis fortissime Achilles,
-  - … ホメロスにおいて（Iliad. XXIV, 486 以下）、プリアモスの演説はラテン語ホメーリストにおけるこの演説とはまったく異なっており、ラテン語詩人はこの箇所でも他の箇所と同様に自ら詩人たらんとしたのである。しかし私の考えでは、ホメロスのあの神的な Μνῆσαι πατρὸς σοῖο（汝の父を思い起こされよ）には及ばない。
+  - … ホメロスにおいて（Iliad. XXIV, 486 以下）、プリアモスの演説はラテン語ホメリストにおけるこの演説とはまったく異なっており、ラテン語詩人はこの箇所でも他の箇所と同様に自ら詩人たらんとしたのである。しかし私の考えでは、ホメロスのあの神的な Μνῆσαι πατρὸς σοῖο（汝の父を思い起こされよ）には及ばない。
 - [3] 1028 Haec ait 'o Graiae gentis fortissime Achilles,
 - [4] 1028 Haec ait : « O Grajae gentis fortissime Achilles,
   - Achilles (ACHILLES; アキレウス): — ギリシアの民の最も勇敢な者よ(プリアモスが呼びかける)
@@ -8484,7 +8484,7 @@
 - [4] 1048 Tum pyra construitur, quo bis sex corpora Grajum
   - Grajum (GRAI; ギリシア人): — ギリシア人の六つの亡骸がヘクトルの火葬の薪に載せられる
 - [6] 1048 tum pyra construitur, qua bis sex corpora Graium
-  - **1048/50** （証言） この事柄についてラクタンティウスがスタティウス『テーバイデ』6, 121 の註解で引用 …
+  - **1048/50** （証言） この事柄についてラクタンティウスがスタティウス『テーバイス』6, 121 の註解で引用 …
   - Graium (Graius; ギリシアの): corpora -um 1048
 
 1049 quadrupedesque adduntur equi currusque tubaeque
@@ -8601,10 +8601,10 @@
   - *Calliope*。作者がここでホメロスの詩行の外側において自らのためにムーサに語りかけていることは、彼がホメロスの『イリアス』をラテン語に要約するにあたり、自身の才知と詩人としての務めの双方を発揮したことを示そうとしているように思われる。私はそのことを彼から全面的に否定しようとは思わない。――*Moderare carinam*（船の舵を取れ）。詩人たちが自らの作品を航海になぞらえ、あるいは戦車や四頭立ての馬車になぞらえるのは、実に通例のことであり、スタティウス（Silv. IV, 4, 99）、ネメシアヌス（Cyneg. 59）、クラウディアヌス（『プロセルピナ略奪』第1巻序文）などによってもなされている。しかし、ここでエピローグのほぼ全体を占めている航海の寓意は、この詩の作者が、『ラテン詩文選』(*Anthol. Lat.*) 第3巻エピグラム62に収められ、われわれがこの詩に関する証言集にも収録した、あの航海に関するエピグラムの作者と同一人物である可能性を少なからず高めている。そのエピグラムにおいて作者は、海辺の別荘で『イリアス』すなわちトロイア戦争を描き記したと述べ、同時に海の危険と田園の平穏とを対比しているのである。この問題については、われわれは序論においてさらに詳述した。
 - [3] 1064 Calliope, uatisque tui moderare carinam,
 - [4] 1064 Calliope, vatisque tui moderare carinam,
-  - Calliope (CALLIOPE; カリオペー): 呼格(われらの詩人が祈る)
+  - Calliope (CALLIOPE; カリオペ): 呼格(われらの詩人が祈る)
 - [6] 1064 Calliope, vatisque tui moderare carinam,
   - vatis (Baebius; バエビウス): vatis 1064. 1070 を参照
-  - Calliope (Calliope; カリオペー): Calliope 呼格 1064
+  - Calliope (Calliope; カリオペ): Calliope 呼格 1064
 
 1065 Remis quem cernis stringentem litora paucis,
 - [2] 1070 Quem cernis paucis stringentem litora remis.
@@ -8615,10 +8615,10 @@
 
 1066 Iamque tenet portum metamque potentis Homeri.
 - [2] 1071 Jamque tenens portum metamque patentis Homeri ,
-  - … というのも、詩人はホメーロスの大作を広漠たる外海のように今や測り終えた、と言おうとしているからである。ホラティウスの Carm. II, 16, 1: *in patenti Prensus Aegaeo*（広大なるエーゲ海で捕らえられし者）。――また動詞 *patefecit* は、サレイウス・バッスス『ピソーへの詩』(*Carm. ad Pisonem*) 230 行において、別の注目すべき意味で現れている: « Ausoniamque chelyn gracilis patefecit Horati »。そこで動詞 *patefacere* を「高名にする、世の名声に示す」と正しく解釈できたとすれば、ここでは *patentis Homeri* を「名声が万人にあまねく知れ渡った名高い、誉れ高き詩人の」と解釈することもあながち不当ではあるまい。本巻の前掲箇所註釈（265頁以下）を参照されたい。もっとも私はこの所見をいわば余剰のものとして付け加えるのであり、そのためにヴェルンスドルフの解釈を捨てるべきだとは考えていない。パリ編者。
+  - … というのも、詩人はホメロスの大作を広漠たる外海のように今や測り終えた、と言おうとしているからである。ホラティウスの Carm. II, 16, 1: *in patenti Prensus Aegaeo*（広大なるエーゲ海で捕らえられし者）。――また動詞 *patefecit* は、サレイウス・バッスス『ピソへの詩』(*Carm. ad Pisonem*) 230 行において、別の注目すべき意味で現れている: « Ausoniamque chelyn gracilis patefecit Horati »。そこで動詞 *patefacere* を「高名にする、世の名声に示す」と正しく解釈できたとすれば、ここでは *patentis Homeri* を「名声が万人にあまねく知れ渡った名高い、誉れ高き詩人の」と解釈することもあながち不当ではあるまい。本巻の前掲箇所註釈（265頁以下）を参照されたい。もっとも私はこの所見をいわば余剰のものとして付け加えるのであり、そのためにヴェルンスドルフの解釈を捨てるべきだとは考えていない。パリ編者。
 - [3] 1066 Iamque tenens portum metamque potentis Homeri,
 - [4] 1066 Iamque tenens portum metamque potentis Homeri,
-  - Homeri (HOMERUS; ホメロス): Homeri:カリオペーはわれらの詩人とともに、力強きホメロスの終点に達する
+  - Homeri (HOMERUS; ホメロス): Homeri:カリオペはわれらの詩人とともに、力強きホメロスの終点に達する
 - [6] 1066 Iamque tenet portum metamque potentis Homeri:
   - Homeri (Homerus; ホメロス): metam . . . potentis Homeri 1066
 

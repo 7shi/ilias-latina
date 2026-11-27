@@ -27,7 +27,7 @@ ACHILLES	アキレウス	719	Achillis	— ドロンは、アキレウスの戦�
 ACHILLES	アキレウス	806	Achillis	— アキレウスの武具に守られたパトロクロス
 ACHILLES	アキレウス	813	Achillis	— パトロクロスは恐るべきアキレウスの姿で戦う
 ACHILLES	アキレウス	831	Achillis	— アポロが彼の偽りの顔をあらわにする
-ACHILLES	アキレウス	99	Achilli	Achilli:彼にはそれほどのものが負われている(ユノーが語る)
+ACHILLES	アキレウス	99	Achilli	Achilli:彼にはそれほどのものが負われている(ユノが語る)
 ACHILLES	アキレウス	60	Achillem	Achillem:アガメムノンは偉大なアキレウスを咎める
 ACHILLES	アキレウス	72	Achillem	— 同じ者が偉大なアキレウスからブリセイスを奪う
 ACHILLES	アキレウス	78	Achillem	— パラスは、アキレウスが剣でアガメムノンに向かわぬよう、手で押さえる
@@ -181,7 +181,7 @@ CALCHAS	カルカス	52	Calchas	神々の神意を問う
 CALCHAS	カルカス	152	Calchas	— トロイアが倒れる年を告げていた
 CALCHAS	カルカス	52	Thestoriden	Thestorides Thestoriden:アキレウスはテストルの子に疫病の原因を述べるよう促す
 CALCHAS	カルカス	59	Thestoriden	— アガメムノンは苦い言葉で彼を責める
-CALLIOPE	カリオペー	1064	Calliope	呼格(われらの詩人が祈る)
+CALLIOPE	カリオペ	1064	Calliope	呼格(われらの詩人が祈る)
 CALYDONIUS	カリュドンの			Diomedes を参照
 CHROMIUS dux Mysorum	クロミオス、ミュシア人の将	246-247	Chromius	年盛りの男、トロイア人の同盟者の中に
 CHROMIUS Priami filius	クロミオス、プリアモスの子	447	Chromium	Chromium:ディオメデスが彼を斬り殺す
@@ -292,7 +292,7 @@ GRAI	ギリシア人	657	Achivum	— ユピテルはアカイア人とプリュ�
 GRAI	ギリシア人	69	Achivis	Achivis:[アカイア人に力が戻される]
 GRAI	ギリシア人	387	Achivis	— 彼らの武勇が増す
 GRAI	ギリシア人	638	Achivis	— ヘクトルは、ヘレネを不敗のアカイア人に返すよう勧める
-GRAI	ギリシア人	101	Achivos	Achivos:愛するアカイア人たち(怒ったユノーが言葉でユピテルを責める)
+GRAI	ギリシア人	101	Achivos	Achivos:愛するアカイア人たち(怒ったユノが言葉でユピテルを責める)
 GRAI	ギリシア人	80	Argolicis	Argolicae gentes gentibus Argolicis:アキレウスの恋はアルゴスの民の間に恥ずべき名を残したであろう
 GRAI	ギリシア人	508	Danai	Danai:喜ぶ
 GRAI	ギリシア人	542	Danai	— 押し寄せる
@@ -408,7 +408,7 @@ HIPPOLOCHUS	ヒッポロコス	749-750	Hippolochum	Hippolochum:アガメムノ�
 HIPPOTHOUS	ヒッポトオス	244-245	Hippothous	武器に優れた者、トロイア人の同盟者の中に
 HODIUS	オディオス	242	Hodius	心大いなる将、トロイア人の援軍の中に
 HODIUS	オディオス	427	Hodius	— 不幸な者、アガメムノンに打ち倒される
-HOMERUS	ホメロス	1066	Homeri	Homeri:カリオペーはわれらの詩人とともに、力強きホメロスの終点に達する
+HOMERUS	ホメロス	1066	Homeri	Homeri:カリオペはわれらの詩人とともに、力強きホメロスの終点に達する
 HYPIRON	ヒュペイロン	443	Hypirona	Hypirona:ディオメデスが偉大なヒュペイロンに襲いかかる
 HYPSENOR	ヒュプセノル	434	Hypsenora	Hypsenora:エウリュピュロスは向かって来るヒュプセノルを斬り殺す
 IALMENUS	イアルメノス	187	Ialmenus	とアスカラポス、二人とも猛き者で、三十隻をトロイアへ率いる
@@ -435,9 +435,9 @@ IPHIDAMAS	イピダマス	750	Iphidamanta	Iphidamanta:アガメムノンがイ�
 IRIS	イリス	223	Irim	Irin:ユピテルがイリスをプリアモスのもとへ送る
 ITHACUS	イタケ人			Ulixes を参照
 JOVIS	ユピテル			主格、Juppiter を参照
-JUNO	ユノー	98	Juno	気を損ねて
-JUNO	ユノー	894	Juno	— ミネルウァとともにアキレウスに力を与える
-JUNO	ユノー	920	Juno	— 遠くまで見通す者、クサントスの波と戦うアキレウスを守る
+JUNO	ユノ	98	Juno	気を損ねて
+JUNO	ユノ	894	Juno	— ミネルウァとともにアキレウスに力を与える
+JUNO	ユノ	920	Juno	— 遠くまで見通す者、クサントスの波と戦うアキレウスを守る
 JUPPITER	ユピテル	93	Juppiter	Juppiter:テティスに答える
 JUPPITER	ユピテル	286	Juppiter	— ただ彼が味方してくれさえすれば(メネラオスが語る)
 JUPPITER	ユピテル	651	Jovis	Jovis 主格:天上の神々を集会に呼び集める
@@ -449,7 +449,7 @@ JUPPITER	ユピテル	223	pater	— サトゥルヌスの子がイリスをプ�
 JUPPITER	ユピテル	572	pater	呼格:最善なる者よ(ヘクトルが祈る)
 JUPPITER	ユピテル	345	regnator	Regnator Olympi:オリュンポスの全能の支配者が会議を開く
 JUPPITER	ユピテル	124	Tonantis	Tonans Tonantis:雷神の命令を受けよ(ソムヌスがアガメムノンに呼びかける)
-JUPPITER	ユピテル	104	Tonantem	Tonantem:怒ったユノーが言葉で雷神を責める
+JUPPITER	ユピテル	104	Tonantem	Tonantem:怒ったユノが言葉で雷神を責める
 LACHESIS	ラケシス	891	Lachesis	(アキレウスの盾の上に)
 LAERTIUS	ラエルテスの			Ulixes を参照
 LATIUS	ラティウムの	900	Latiis	Latiis in arvis:ラティウムの野に
@@ -510,7 +510,7 @@ MINERVA	ミネルウァ	1069	Pallas	呼格:名高き者よ、来たれ(詩人が
 MINERVA	ミネルウァ	333	Palladis	Palladis:貞潔なパラスの怒りがパリスを打ち負かした
 MINERVA	ミネルウァ	548	Palladis	トロイアの女たちは未婚のパラスの神殿へ上って行く
 MINERVA	ミネルウァ	532	Pallade	Cum Pallade:マルスは貞潔なパラスと戦う
-MINERVA	ミネルウァ	894	Pallade	貞潔なパラスとともにユノーがアキレウスに力を与える
+MINERVA	ミネルウァ	894	Pallade	貞潔なパラスとともにユノがアキレウスに力を与える
 MINERVA	ミネルウァ	947	Tritonia	Tritonia:デイポボスの顔と武具をまとって、ヘクトルを欺く
 MINERVA	ミネルウァ			Pallas を参照
 MINERVA	ミネルウァ	533	virago	sancta virago:聖なる女戦士がマルスを傷つける
@@ -539,7 +539,7 @@ NIREUS	ニレウス	195	Nireus	三隻でトロイアを目指す
 OCEANUS	オケアヌス	872	Oceanum	Oceanum senem:ウルカヌスはアキレウスの盾に老オケアヌスを作っていた
 OCEANUS	オケアヌス	864	Oceanum	[—]
 OENIDES	オエニデス			Diomedes を参照
-OILEUS	オイレウス			オイーレウスの子アイアースを参照
+OILEUS	オイレウス			オイレウスの子アイアスを参照
 OLYMPUS	オリュンポス	345	Olympi	Olympi regnator:オリュンポスの支配者(ユピテル)
 OLYMPUS	オリュンポス	108	Olympo	Olympo emenso:オリュンポスを渡り終えて太陽が沈む
 OLYMPUS	オリュンポス	107	Olympo	[—]
@@ -633,7 +633,7 @@ PYRRHUS	ピュロス	987	Pyrrhus	ヘクトルのためにピュロスがアキ�
 RHESUS	レソス	729	Rhesi	Rhesi:ウリクセスとディオメデスがレソスの天幕を奪い、彼を殺す
 RHODIUS	ロドスの			Tlepolemus を参照
 RHYTHIEUS	リュティエウス			Idomeneus を参照
-SALAMINIUS	サラミスの			テラモーンの子アイアースを参照
+SALAMINIUS	サラミスの			テラモンの子アイアスを参照
 SARPEDON	サルペドン	248-249	Sarpedon	ユピテルの名高き子、トロイア人の同盟者の中に
 SARPEDON	サルペドン	520-521	Sarpedon	— ユピテルの名高き子が戦う
 SARPEDON	サルペドン	527	Sarpedon	— 傷を負って戦いから退く
@@ -659,7 +659,7 @@ THETIDEIUS	テティスの子			Achilles を参照
 THETIS	テティス	83	Thetis	アキレウスの祈りを聞く
 THETIS	テティス	860	Thetidi	Thetidi:ウルカヌスがテティスに武具を贈る
 THETIS	テティス	855	Thetin	Thetin:アキレウスはテティスに強い武具を求める
-THETIS	テティス	99	Doride	Doride nata:ドリスの娘はそれほどの力を持つ(ユノーがユピテルに呼びかける)
+THETIS	テティス	99	Doride	Doride nata:ドリスの娘はそれほどの力を持つ(ユノがユピテルに呼びかける)
 THETIS	テティス	94	diva	ユピテルがテティスに呼びかけて「大いなる海の女神」という言葉を用いていることもここに加えよ
 THOAS	トアス	201-202	Thoas	心と武器に際立ち、アイトリアの民、アンドライモンの子、ギリシアの将たちの中に
 THOAS	トアス	583	Thoas	— 偉大なアンドライモンの子、ギリシアの他の将たちとともに進み出る
@@ -727,7 +727,7 @@ TROJANI	トロイア人	790	Troes	— より激しく立ち上がる
 TROJANI	トロイア人	928	Troes	— 恐怖でためらう
 TROJANI	トロイア人	978	Troes	— 自らの死者を悼む
 TROJANI	トロイア人	1002	Troes	— 自らの傷を嘆く
-TROJANI	トロイア人	102	Troum	Troum:トロイア人の力を戦いのために新たにしようと望むのか(ユノーがユピテルに呼びかける)
+TROJANI	トロイア人	102	Troum	Troum:トロイア人の力を戦いのために新たにしようと望むのか(ユノがユピテルに呼びかける)
 TROJANI	トロイア人	281	Troum	— パリスがトロイア人の戦列から進み出る
 TROJANI	トロイア人	339	Troum	— メネラオスはトロイア人の戦列の中にパリスを探す
 TROJANI	トロイア人	357	Troum	— トロイア人の部隊が倒れる
@@ -766,7 +766,7 @@ VENUS	ウェヌス	470	Cytherea	— ディオメデスの槍に打たれ、天�
 VULCANIUS	ウルカヌスの	835,961	Vulcania,Vulcania	Vulcania arma:ウルカヌスの武具
 VULCANUS	ウルカヌス	856	Vulcani	Vulcani:テティスはウルカヌスの助けを乞う
 VULCANUS	ウルカヌス	862	Ignipotens	Ignipotens:火の主が盾に世界を彫り刻んでいた
-VULCANUS	ウルカヌス	106	Ignipotente	Ignipotente interposito:火の主が間に入ると、ユノーとユピテルの争いが収まる
+VULCANUS	ウルカヌス	106	Ignipotente	Ignipotente interposito:火の主が間に入ると、ユノとユピテルの争いが収まる
 VULCANUS	ウルカヌス	858	Mulciber	Mulciber:エトナの火を掻き立てる
 XANTHUS Phaenopis filius	クサントス、パイノプスの子	446	Xanthum	Xanthum:ディオメデスが戦で知られたクサントスを殺す
 XANTHUS fluvius	クサントス、河	783	Xanthi	Xanthi:トロイア人は傷ついたヘクトルをクサントスの波で洗う

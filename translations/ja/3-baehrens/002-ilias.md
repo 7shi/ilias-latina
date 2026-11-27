@@ -201,7 +201,7 @@
 | 95 | 95 | Tu solare tui maerentia pectora nati'. | そなたの子の悲嘆に暮れる心を慰めるがよい。」 | 95 |  |
 | 96 | 96 | Dixit; at illa leuis caeli delapsa per auras | 彼は語り終えた。そして彼女は、天の軽やかな大気の中を滑るように降り、 |  |  |
 | 97 | 97 | Litus adit patrium gratasque sororibus undas. | 故郷の岸辺と、姉妹たちに愛された波へと辿り着く。 |  |  |
-| 98 | 98 | Offensa est Iuno 'tantum'que ait, 'optime coniunx, | ユノーは立腹して言った。「それほどまでに、我が秀でた夫よ、 |  |  |
+| 98 | 98 | Offensa est Iuno 'tantum'que ait, 'optime coniunx, | ユノは立腹して言った。「それほどまでに、我が秀でた夫よ、 |  |  |
 | 99 | 99 | Doride nata ualet, tantum debetur Achilli, | ドリスの娘は力を持ち、アキレウスにはそれほど多くが与えられるべきなのですか、 |  |  |
 | 100 | 100 | Ut mihi, quae coniunx dicor tua quaeque sororis | 私があなたの妻と呼ばれ、姉妹という | 100 |  |
 | 101 | 101 | Dulce fero nomen, dilectos fundere Achiuos | 甘やかな名を帯びているにもかかわらず――私が愛するアカイア人を討ち滅ぼし、 |  |  |
@@ -776,7 +776,7 @@
 - **361** B は省略 | thalestiades（第2筆は -dis）E talesiadẻs MN thales ita des FV cadit sitades（cadit s は第2筆により削去箇所に）L; Bondam により訂正
 - **363** Anthemione Bondam: amphione BEMN amphy = = one L amphibione FV | thelam. E thalam L
 - **364** corpora MN | tela E ferro B
-- **365** cum s. misso 私の校訂: cum s. mixtam 0。Schenkl は『アエネーイス』IX 349 からの改竄と見なす。L. Mueller は tum s. multo
+- **365** cum s. misso 私の校訂: cum s. mixtam 0。Schenkl は『アエネイス』IX 349 からの改竄と見なす。L. Mueller は tum s. multo
 - **366** tunc FV | maximus E
 - **367** E は省略、第2筆が余白に追加 | aduersum B および（最後の u は訂正による）L: aduersam 0 | conatus 0、Wernsdorf により訂正 | pectore E 第2筆
 - **368** aiacem EL: eacidē 他の諸本 | telum derrauit 私の校訂: telumq; errauit 0
@@ -1125,7 +1125,7 @@
 - **528** fudit EN
 - **529** Hic B | pu. pat. columen FMNV: pu. pat. culmen L pu. pat. lumen B pat. pu. lumen（第2筆は culmen）E
 - **530** Illic（行間に n を記入）L、E 第2筆 Illuc F
-- **533** sacra E。無残に損なわれた箇所を、ホメーロスに従っておよそ次のように復元したい: Ingentemque egit pinum, quam s. u. Mouit (= submouit)。Wernsdorf は egit の代わりに Aegide、Schenkl は Oenidae pro egit et
+- **533** sacra E。無残に損なわれた箇所を、ホメロスに従っておよそ次のように復元したい: Ingentemque egit pinum, quam s. u. Mouit (= submouit)。Wernsdorf は egit の代わりに Aegide、Schenkl は Oenidae pro egit et
 - **534** percussit F percussus V perculsum ς | cedi = = L laedit ς; laesit Kooten
 
 <!-- p. 34 (038) -->
@@ -1892,7 +1892,7 @@
 | 891 | 891 | Sanguineis maestae Clotho Lachesisque quasillis. | 血の色の糸籠を持った悲痛なクロトとラケシス。 |  |  |
 | 892 | 892 | Talibus ornatus donis Thetideius heros | このような贈り物を身にまとい、テティスの子である英雄は、 |  | XVIIII |
 | 893 | 893 | In medias acies inmani turbine fertur, | 巨大な旋風に乗って戦列のただなかへと運ばれる、 |  |  |
-| 894 | 894 | Cui uires praebet cum casta Pallade Iuno | 彼に、貞潔なパラスとともにユノーが力を与え、 |  |  |
+| 894 | 894 | Cui uires praebet cum casta Pallade Iuno | 彼に、貞潔なパラスとともにユノが力を与え、 |  |  |
 | 895 | 895 | Dantque animos iuueni; contra Cythereius heros | そして若者に勇気を与える。彼に対してキュテラの英雄は | 895 |  |
 | 896 | 896 | Occurrit feruens; sed enim non uiribus aequis, | 燃え立って迎え撃つが、しかし力は等しくなく、 |  |  |
 | 897 | 897 | Aeacidae nec erat conpar; tamen ira coegit | アエアキデスの好敵手ではなかった。それでも怒りが駆り立て、 |  |  |
@@ -1941,7 +1941,7 @@
 | 917 | 917 | Praetardatque gradus; ille omni corpore saeuas | 歩みを鈍らせる。彼は全身をもって荒れ狂う、 |  |  |
 | 918 | 918 | Contra pugnat aquas aduersaque flumina rumpit | 水に抗って戦い、逆巻く激流を押し破り、 |  |  |
 | 919 | 919 | Et modo disiectos umeris modo pectore uasto | そしてある時は肩で、ある時は広い胸で打ち散らされた、 |  |  |
-| 920 | 920 | Propellit fluctus. quem longe prouida Iuno | 波を押し返す。彼を、遠くから深慮あるユノーが | 920 |  |
+| 920 | 920 | Propellit fluctus. quem longe prouida Iuno | 波を押し返す。彼を、遠くから深慮あるユノが | 920 |  |
 | 921 | 921 | Asseruit, rabidae qua cederet ictibus undae. | 救い出した、猛る波の打撃に屈しかけていたところで。 |  |  |
 
 ### 校訂注
@@ -2249,7 +2249,7 @@
 | 1061 | 1061 | Donec conlapsae ceciderunt robora flammae | 崩れゆく炎の勢いが衰えるまで、 |  |  |
 | 1062 | 1062 | Inque leues abiit tantus dux ille fauillas. | そしてあの偉大なる指導者が軽き灰へと化した。 |  |  |
 | 1063 | 1063 | Sed iam siste gradum finemque inpone labori, | だが、いまや歩みを止め、労苦に終わりをもたらせ、 |  |  |
-| 1064 | 1064 | Calliope, uatisque tui moderare carinam, | カリオペーよ、そして汝の詩人の舟を導け、 |  |  |
+| 1064 | 1064 | Calliope, uatisque tui moderare carinam, | カリオペよ、そして汝の詩人の舟を導け、 |  |  |
 | 1065 | 1065 | Remis quam cernis stringentem litora paucis. | わずかな櫂で岸辺をかすめて進むその船を、汝は見ている。 | 1065 |  |
 | 1066 | 1066 | Iamque tenens portum metamque potentis Homeri, | そしていまや港と、強大なるホメロスの目標を捉えつつ、 |  |  |
 | 1067 | 1067 | Pieridem comitata cohors, summitte rudentes; | 付き従うピエリデスの隊列よ、帆を降ろせ、 |  |  |

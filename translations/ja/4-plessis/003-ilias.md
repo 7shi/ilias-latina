@@ -101,7 +101,7 @@
 ### 注釈
 
 - **9** ira tristi contendere jussit 通読（私が語順を入れ替えた。われらの詩人の 257, 308, 966行、プロペルティウス IV, 1, 17「Nulli cura fuit externos quaerere divos」等を参照）。
-- **11** Infestus ブラントスマ。『イーリアス』I, 9 : βασιλῆϊ χολωθείς を参照。――praecordia: ミュラーとベーレンスはヒヒトとシュラーダーから praetoria を採用した。
+- **11** Infestus ブラントスマ。『イリアス』I, 9 : βασιλῆϊ χολωθείς を参照。――praecordia: ミュラーとベーレンスはヒヒトとシュラーダーから praetoria を採用した。
 - **13** Chryses quondam 筆者校訂。
 
 <!-- p. 5 (071) -->
@@ -253,7 +253,7 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 | 95 | Tu solare tui maerentia pectora nati » | そなたの子の悲嘆に暮れる心を慰めるがよい。」 | 95 |
 | 96 | Dixit; at illa leves caeli delapsa per auras | 彼は語り終えた。そして彼女は、天の軽やかな大気の中を滑るように降り、 |  |
 | 97 | Litus adit patrium gratasque sororibus undas. | 故郷の岸辺と、姉妹たちに愛された波へと辿り着く。 |  |
-| 98 | Offensa est Juno : « Tantumque » ait « optime conjunx, | ユノーは立腹して言った。「それほどまでに、我が秀でた夫よ、 |  |
+| 98 | Offensa est Juno : « Tantumque » ait « optime conjunx, | ユノは立腹して言った。「それほどまでに、我が秀でた夫よ、 |  |
 | 99 | Doride nata valet, tantum debetur Achilli, | ドリスの娘は力を持ち、アキレウスにはそれほど多くが与えられるべきなのですか、 |  |
 
 ### 写本異読
@@ -275,7 +275,7 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 ### 注釈
 
 - **85** dextra, gressuque exinde 筆者校訂。dextra, e congressuque inde ベーレンス。dextram congressuque; inde リッチュル、ミュラー。
-- **88** veni ウェルンスドルフ、ベーレンス（しかし『アエネーイス』VIII, 382 および『変身物語』V, 514 を参照）。
+- **88** veni ウェルンスドルフ、ベーレンス（しかし『アエネイス』VIII, 382 および『変身物語』V, 514 を参照）。
 - **90** Pignus ヒヒト。
 
 <!-- p. 9 (075) -->
@@ -345,7 +345,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 
 ### 注釈
 
-- **111** caelo 旧刊本、ウェルンスドルフ（ホラーティウス『エポードス』13, 1 を参照。p. XXXIV, n. 1 を見よ）。
+- **111** caelo 旧刊本、ウェルンスドルフ（ホラティウス『エポドス』13, 1 を参照。p. XXXIV, n. 1 を見よ）。
 - **113** Cum ヒヒト。
 
 <!-- p. 11 (077) -->
@@ -426,7 +426,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 - **144** sollerti 筆者校訂。
 - **145** pondere ベーレンス。
 - **149** corpore ミュラー、ベーレンスが採用。
-- **151** Infit deinde senex ウェルンスドルフ。――アヴェが moneo を復元。――remanete, Pelasgi はオウィディウス『変身物語』XII, 19「Thestorides: Vincemus, ait, gaudete, Pelasgi」に基づいて筆者校訂。われらの詩人はしばしば Pelasgi の語を用いた。ここで Achivi という名は注記（グロッサー）から生じたものと考える。maneo remaneteque, Achivi 通読。――Senex remoror, remoramini, Achivi ベーレンス。
+- **151** Infit deinde senex ウェルンスドルフ。――アヴェが moneo を復元。――remanete, Pelasgi はオウィディウス『変身物語』XII, 19「Thestorides: Vincemus, ait, gaudete, Pelasgi」に基づいて筆者校訂。われらの詩人はしばしば Pelasgi の語を用いた。ここで Achivi という名は注記（グロッサ）から生じたものと考える。maneo remaneteque, Achivi 通読。――Senex remoror, remoramini, Achivi ベーレンス。
 - **153** cadet ec ベーレンス（同注記で「あるいは recidit か？」）。
 
 <!-- p. 13 (079) -->
@@ -509,7 +509,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 
 - **181** Longa quaterdenis シュラーダー。
 - **183** forti] multo シェンクル。
-- **184** Euryalus ボンダム、ヒヒト。――duces クーテンが正当にも保持。『イリアス』II, 563 以下 ἡγεμόνευε、およびヴァイティングが見事に称賛する『アエネーイス』II, 261「Thessandrus Sthenelusque duces」を参照。ferox ウェルンスドルフ（ミュラーとベーレンスは脱落を示した）。
+- **184** Euryalus ボンダム、ヒヒト。――duces クーテンが正当にも保持。『イリアス』II, 563 以下 ἡγεμόνευε、およびヴァイティングが見事に称賛する『アエネイス』II, 261「Thessandrus Sthenelusque duces」を参照。ferox ウェルンスドルフ（ミュラーとベーレンスは脱落を示した）。
 - **185** pulsantes — fluctus ベーレンス（186行で bisque ではなく bis と書いた）。――pontum 通読。
 - **187** acer, uterque ウェルンスドルフ。
 - **190** Euaemone ボンダム。Euhaemone ミュラー（『イリアス』II, 736 を参照）。
@@ -644,7 +644,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 - **223** Cum クーテン、ベーレンス。
 - **224** exisse シェンクル。
 - **230** clipeus laevam ベーレンスが復元。laevam clipeus 通読。
-- **233** quam fortior armis アヴェ校訂。non fortis in armis 通読。nec fortis in armis ベーレンス。quam fortibus armis クーテン注記（ウェルギリウス『アエネーイス』X, 735 を参照）。non fortibus armis シェンクル。
+- **233** quam fortior armis アヴェ校訂。non fortis in armis 通読。nec fortis in armis ベーレンス。quam fortibus armis クーテン注記（ウェルギリウス『アエネイス』X, 735 を参照）。non fortibus armis シェンクル。
 
 <!-- p. 18 (084) -->
 
@@ -662,7 +662,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 
 ### 本文下欄
 
-写本筆写者らによってきわめて無残に損なわれた 245 行を、学者たちが校訂しようと試みた。クーテンおよびクーテンの某無名の友人、ミュラー、その他の人々である。ここにピュライメネースへの言及があったに違いない。なぜなら、ホメーロスが第2巻で言及するトロイアの将たちのうち、彼一人だけがイタリクスによってどこにも挙げられていないからである。筆写者の見落としにより（おそらく文字の類似のために）、1行が失われたことは私には確実と思われる。私はできる限りその間隙を埋めた。唯一の写本 D の読み enci から、ense という語を採用した。
+写本筆写者らによってきわめて無残に損なわれた 245 行を、学者たちが校訂しようと試みた。クーテンおよびクーテンの某無名の友人、ミュラー、その他の人々である。ここにピュライメネスへの言及があったに違いない。なぜなら、ホメロスが第2巻で言及するトロイアの将たちのうち、彼一人だけがイタリクスによってどこにも挙げられていないからである。筆写者の見落としにより（おそらく文字の類似のために）、1行が失われたことは私には確実と思われる。私はできる限りその間隙を埋めた。唯一の写本 D の読み enci から、ense という語を採用した。
 
 ### 写本異読
 
@@ -701,7 +701,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 ### 注釈
 
 - **246** Alcinoo クーテンの友人（アウソニウス『エピタフ』XVII, 23, 2 を参照）。――Alcinooque sati] Ex Enetisque orti ミュラー。
-- **249** Coroebus] Pylaemen ベーレンス。ミュラーは行全体を偽作と見なす。しかしサルペードーンは残されるべきであり、コロイボスについてクーテンが注記で論じたことも軽視すべきではない（『アエネーイス』II, 342 を参照）。筆者自身かつてこれあるいはこれに類するものを推測した：Sarpedon, Lyciis pulcherrima gloria rebus。
+- **249** Coroebus] Pylaemen ベーレンス。ミュラーは行全体を偽作と見なす。しかしサルペドンは残されるべきであり、コロイボスについてクーテンが注記で論じたことも軽視すべきではない（『アエネイス』II, 342 を参照）。筆者自身かつてこれあるいはこれに類するものを推測した：Sarpedon, Lyciis pulcherrima gloria rebus。
 
 <!-- p. 20 (086) -->
 
@@ -780,7 +780,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 - **267** concurret ベーレンス。
 - **270** et cernite ヒヒト。
 - **274** Pravaque シュラーダー、クーテン注記。Pronaque 通読。Privaque ワッケル、ベーレンス。
-- **279** decedit ブラントスマ（『アエネーイス』V, 551 を参照）。
+- **279** decedit ブラントスマ（『アエネイス』V, 551 を参照）。
 
 <!-- p. 22 (088) -->
 
@@ -998,7 +998,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 
 - **355** cruoris utrimque Y utrumque cruoris ELGMB uirumque cr. FVNAI uixque cr. R hinc illincque cr. 『ベレンガリウス帝事跡』
 - **358** mauors が bellum に訂正 E.
-- **359** ex cunctis MN cunctis ex A cunctisque R || uolat — imber Y（『アエネーイス』XII, 284 を参照）uolant — imbres 他の諸本
+- **359** ex cunctis MN cunctis ex A cunctisque R || uolat — imber Y（『アエネイス』XII, 284 を参照）uolant — imbres 他の諸本
 - **360** LBFV は省略、第1筆で欄外に E, R；rigido] Stygias Y || demissus R dimissus Y demersus MN dimersus E diuisus A || ad EA in MN.
 - **361** B は省略、R は欄外に；thalestiades A (— dis 第2筆 E) talestiades R talesiades MN cadit sitades (第2筆で削去の上に cadit s) L thales ita des FY.
 - **362** premuntur A.
@@ -1013,7 +1013,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 - **361** Thalysiades ボンダム（『イリアス』IV, 458）。
 - **363** Anthemione ボンダム（同所 473）。
 - **365-366** 明らかに損なわれた箇所を筆者ができる限り校訂した。365行の後に1行が失われたとアヴェは推測する。
-- **367** conisus ウェルンスドルフ（『アエネーイス』V, 642 および X, 127 より校訂）。
+- **367** conisus ウェルンスドルフ（『アエネイス』V, 642 および X, 127 より校訂）。
 - **368** telum derravit ベーレンス。
 
 <!-- p. 28 (094) -->
@@ -1196,7 +1196,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 - **417** derepta ウェルンスドルフ、ベーレンス。discerpta — viscera バルト、クーテン、ミュラー。
 - **424** acer 旧刊本、ウェルンスドルフ。
 - **425** vulnera 同氏。
-- **427** Hodius ボンダム（『イリアス』V, 39）。――jactae クーテンが採用（『アエネーイス』X, 733 を参照）。vasto ウェルンスドルフ。vastae 通読。
+- **427** Hodius ボンダム（『イリアス』V, 39）。――jactae クーテンが採用（『アエネイス』X, 733 を参照）。vasto ウェルンスドルフ。vastae 通読。
 - **429** ferit シュラーダー、クーテン、ベーレンス。――adversa parte 通読。
 - **430** Maeoniden Phaestum シュラーダー（『イリアス』V, 43）。――laetus ミュラーが保持。Atrides ヒヒトとシュラーダーより通読。
 - **431** E ベーレンス。Et 通読。――Strophio シュラーダー（『イリアス』V, 49）。
@@ -1553,7 +1553,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 ### 注釈
 
 - **551** Hecabe ミュラー。
-- **555** Quis sit et unde satus 筆者校訂。Quis sit et unde foret 旧刊本。Quis sit et unde, ferox ミュラー。Quis sit et unde, ferus ベーレンス。Quis sit quidve ferat ヴァイティング（『アエネーイス』II, 74 を参照。しかし ferat は前行の parat からわれらの詩行に侵入したと強く推測される）。
+- **555** Quis sit et unde satus 筆者校訂。Quis sit et unde foret 旧刊本。Quis sit et unde, ferox ミュラー。Quis sit et unde, ferus ベーレンス。Quis sit quidve ferat ヴァイティング（『アエネイス』II, 74 を参照。しかし ferat は前行の parat からわれらの詩行に侵入したと強く推測される）。
 - **560** pupugit ベーレンスが復元。repulit 旧刊本。pepulit クーテン、ミュラー。
 - **564** Liber VII ミュラー。
 
@@ -1584,7 +1584,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 ### 注釈
 
 - **567** grata 筆者校訂。cara ベーレンス本文（または注記で pura）。parva 通読。
-- **569** cristasque comantes クーテン、ミュラー、ベーレンス（『アエネーイス』III, 468 より）。
+- **569** cristasque comantes クーテン、ミュラー、ベーレンス（『アエネイス』III, 468 より）。
 
 <!-- p. 43 (109) -->
 
@@ -1644,7 +1644,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 |---|---|---|---|
 | 597 | Alterni librant gladios et vulnera miscent | 彼らは交互に剣を振るい、傷を交わし合う。 | 597 |
 
-ウェルンスドルフとミュラーが削除した。これは単なる注記（グロッサー）にすぎない。
+ウェルンスドルフとミュラーが削除した。これは単なる注記（グロッサ）にすぎない。
 
 ### 写本異読
 
@@ -1857,7 +1857,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 ### 注釈
 
 - **658** armis] ulnis シェンクル。
-- **660** gradiens supereminet omnes 筆者（『アエネーイス』I, 501 を参照）。totis gravis imminet armis 通読［armis は両肩について解されるべきと思われる……サンテンは Totis armis を「全軍」の意味に解した、クーテン］。しかし gravis と armis の語が 658行からここに侵入したことは疑い得ない。――totis gravis imminet arvis ベーレンス。
+- **660** gradiens supereminet omnes 筆者（『アエネイス』I, 501 を参照）。totis gravis imminet armis 通読［armis は両肩について解されるべきと思われる……サンテンは Totis armis を「全軍」の意味に解した、クーテン］。しかし gravis と armis の語が 658行からここに侵入したことは疑い得ない。――totis gravis imminet arvis ベーレンス。
 
 <!-- p. 50 (116) -->
 
@@ -2126,7 +2126,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 
 - **744, 745** Telorum et 通読、ベーレンス。mixtis — mucronibus] flictu — mucrones ベーレンス。
 - **748** fudit ベーレンス。fundit 他の諸本。
-- **749, 750** Pisandrum, Hippolochum ボンダム（『イーリアス』XI, 122）。
+- **749, 750** Pisandrum, Hippolochum ボンダム（『イリアス』XI, 122）。
 
 <!-- p. 57 (123) -->
 
@@ -2258,7 +2258,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 
 - **782** Accurrit ミュラー。
 - **783** fluentis 旧刊本。
-- **787** Archilocum ボンダム（『イーリアス』XIV, 462 以下）。
+- **787** Archilocum ボンダム（『イリアス』XIV, 462 以下）。
 - **788-9** atroci Peneleus dextra ウェルンスドルフ注記。
 
 <!-- p. 61 (127) -->
@@ -2617,7 +2617,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 |---|---|---|---|
 | 892 | Talibus ornatus donis Thetideius heros | このような贈り物を身にまとい、テティスの子である英雄は、 |  |
 | 893 | In medias acies immani turbine fertur, | 巨大な旋風に乗って戦列のただなかへと運ばれる、 |  |
-| 894 | Cui vires praebet casta cum Pallade Juno | 彼に、貞潔なパラスとともにユノーが力を与え、 |  |
+| 894 | Cui vires praebet casta cum Pallade Juno | 彼に、貞潔なパラスとともにユノが力を与え、 |  |
 | 895 | Dantque animos juveni ; contra Cythereius heros | そして若者に勇気を与える。彼に対してキュテラの英雄は | 895 |
 | 896 | Occurrit fortis, sed enim non viribus aequis, | 勇敢に迎え撃つが、しかし力は等しくなく、 |  |
 | 897 | Aeacidae nec erat compar; tamen ira coegit | アエアキデスの好敵手ではなかった。それでも怒りが駆り立て、 |  |
@@ -2688,7 +2688,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 | 917 | Praetardatque gradus; ille omni corpore saevas | 歩みを鈍らせる。彼は全身をもって荒れ狂う、 |  |
 | 918 | Contra pugnat aquas adversaque flumina rumpit | 水に抗って戦い、逆巻く激流を押し破り、 |  |
 | 919 | Et modo disjectos umeris modo pectore vasto | そしてある時は肩で、ある時は広い胸で打ち散らされた、 |  |
-| 920 | Propellit fluctus. Quem longe provida Juno | 波を押し返す。彼を、遠くから深慮あるユノーが | 920 |
+| 920 | Propellit fluctus. Quem longe provida Juno | 波を押し返す。彼を、遠くから深慮あるユノが | 920 |
 
 ### 写本異読
 
@@ -2736,7 +2736,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 
 - **921** rabidae ベーレンス。――ne] qua ベーレンス。――ictibus 旧刊本、ウェルンスドルフ。imbribus ミュラー。――筆者としてはクーテンを典拠として ignibus を保持した。『イリアス』XXI, 342, 356, 361, 365 を参照。――Asseruit rapidasque coercuit ignibus undas ヴァイティング。
 - **929** Aut ベーレンスが支持。
-- **930** Aufugiunt ミュラー。Defugiunt ベーレンス。――Diffugiunt と進んで書きたいところである（『アエネーイス』IX, 755 を参照）。
+- **930** Aufugiunt ミュラー。Defugiunt ベーレンス。――Diffugiunt と進んで書きたいところである（『アエネイス』IX, 755 を参照）。
 
 <!-- p. 75 (141) -->
 
@@ -2914,7 +2914,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 - **974-75** alto 筆者校訂、altos 他の諸本。――trahit 筆者校訂。petit クーテン注記、ミュラー、ベーレンス。premit 旧刊本。
 - **980** En] Tu ミュラー。Nunc クーテン。
 - **983** Priami クーテンの友人、ミュラー採用。Priamus 通読。primus ベーレンス。
-- **984** vulnere victi ミュラー、ベーレンスが支持し、クーテンも退けなかった。しかしヘクトールが語っている以上、不調和であるとウェルンスドルフは考えた。しかし 1039行を参照。
+- **984** vulnere victi ミュラー、ベーレンスが支持し、クーテンも退けなかった。しかしヘクトルが語っている以上、不調和であるとウェルンスドルフは考えた。しかし 1039行を参照。
 
 <!-- p. 79 (145) -->
 
@@ -2993,7 +2993,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 
 - **1004** defletum 旧刊本。
 - **1005** in funere シェンクル。
-- **1008** cunctos ベーレンス。circi ウェルンスドルフ。Tirsum 旧刊本。――curru クーテン、ベーレンス。――ferorum、すなわち「馬たちの」、ウェルンスドルフ（マニーリウス V, 77 を参照）。feroces ベーレンス。fugacem ヒヒト。
+- **1008** cunctos ベーレンス。circi ウェルンスドルフ。Tirsum 旧刊本。――curru クーテン、ベーレンス。――ferorum、すなわち「馬たちの」、ウェルンスドルフ（マニリウス V, 77 を参照）。feroces ベーレンス。fugacem ヒヒト。
 - **1009** Magnanimus 筆者校訂。Merionen 通読。Aeolides ベーレンス。
 
 <!-- p. 81 (147) -->
@@ -3127,7 +3127,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 - **1045** hoc D.
 - **1046** Jamque redit] In patriam すべて || tristesque GC tristisque ELFVMN.
 - **1047** Ceperat I Vt pater A || funestaque A || ducum D.
-- **1048-1051** ラクタンティウスがスタティウス『テーバイス』VI, 121 の注釈で引用（「ホメーロスはヘクトールの葬儀において言う」）。
+- **1048-1051** ラクタンティウスがスタティウス『テーバイス』VI, 121 の注釈で引用（「ホメロスはヘクトルの葬儀において言う」）。
 - **1048** Tunc ラクタンティウス pura D pira C || quo LD ラクタンティウス quae E qua 他の諸本
 - **1049** Quadrupedesque AD ラクタンティウス Quadrupedes 他の諸本 (Consequitur E) || traduntur E aduitur ped L.
 - **1050** cau(a)e ELGTCD ラクタンティウス cau(a)eque N cau ≡ eque F cane MN graues Y.
@@ -3152,7 +3152,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 | 1061 | Donec collapsae ceciderunt robora flammae | 崩れゆく炎の勢いが衰えるまで、 |  |
 | 1062 | Inque leves abiit tantus dux ille favillas. | そしてあの偉大なる指導者が軽き灰へと化した。 |  |
 | 1063 | Sed jam siste gradum finemque impone labori, | だが、いまや歩みを止め、労苦に終わりをもたらせ、 |  |
-| 1064 | Calliope, vatisque tui moderare carinam, | カリオペーよ、そして汝の詩人の舟を導け、 |  |
+| 1064 | Calliope, vatisque tui moderare carinam, | カリオペよ、そして汝の詩人の舟を導け、 |  |
 | 1065 | Raris quam cernis stringentem litora remis, | まばらな櫂で岸辺をかすめて進むその船を、汝は見ている。 | 1065 |
 | 1066 | Iamque tenens portum metamque potentis Homeri, | そしていまや港と、強大なるホメロスの目標を捉えつつ、 |  |
 | 1067 | Pieridum comitata cohors, summitte rudentes; | 付き従うピエリデスの隊列よ、帆を降ろせ、 |  |
