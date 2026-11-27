@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}{{ ui.names }} — {{ site_title }}{% endblock %}
+{% block content %}
+<header class="page-header">
+    <p class="eyebrow">{{ ui.poem }}</p>
+    <h1>{{ ui.names }}</h1>
+    {% include "_lang_tabs.html" %}
+    <div class="source-note"><p>{{ ui.names_intro }}</p></div>
+</header>
+<article class="transcription names-page" lang="{{ lang }}">
+<table class="names">
+    <thead><tr>{% for h in ui.names_heads %}<th>{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>
+        {% for n in names %}
+        <tr id="{{ n.id }}">
+            <td class="col-la" lang="la">{{ n.la }}</td>
+            <td class="col-en" lang="en">{{ n.en }}</td>
+            {% if lang == "ja" %}<td class="col-ja">{{ n.ja }}</td>{% endif %}
+            <td class="col-desc">{{ n.desc|safe }}</td>
+            <td class="col-books">{% for num, href in n.refs %}<a href="{{ href }}" title="{{ ui.book.format(n=num) }}">{{ num }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+</article>
+<script>
+// Carry the name in view over to the other language: the rows share their
+// anchors.
+document.querySelectorAll(".variant-tabs a").forEach(function (a) {
+    a.addEventListener("click", function () {
+        var rows = document.querySelectorAll("table.names tbody tr"), id = "";
+        for (var i = 0; i < rows.length; i++) {
+            if (rows[i].getBoundingClientRect().top > 80) break;
+            id = rows[i].id;
+        }
+        if (id) a.href = a.href.split("#")[0] + "#" + id;
+    });
+});
+</script>
+{% endblock %}

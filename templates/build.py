@@ -17,6 +17,12 @@ README.md and INDEX.md, and generates:
                                     the readings of the Latin word by word
                                     (reading/{en,ja}/NN/), with the same
                                     anchors
+- dist/ilias/names{,-ja}.html       all the proper names, a row per person,
+                                    place or word (commentary/proper_noun.tsv),
+                                    each with the books it is found in,
+                                    linked to its row in the table of the
+                                    book (commentary/{en,ja}/proper_noun.md)
+                                    at the end of the commentary (#n-achilles)
 - dist/overview{,-en,-ja}.html       the overview of the editors' views
                                     (texts/overview.md) and its
                                     translations, with an anchor for each
@@ -93,6 +99,9 @@ UI = {
         "commentary_note": 'The translation and commentary were made with LLMs from the Latin, the notes of the editions and the Greek of the <i>Iliad</i>, and proofread; see the <a href="{url}">record of their production</a>.',
         "reading_note": 'The Latin is read in the order of the verse, one word at a time, from what is already known to what is new. The readings were drafted with LLMs from the English commentary and corrected by hand; see the <a href="{url}">record of their production</a>.',
         "to_reading": "Reading",
+        "names": "Proper names",
+        "names_heads": ["Latin", "English", "Description", "Books"],
+        "names_intro": "The proper names of the commentary, a row for each person, place or word; namesakes have a row each. The numbers of the books lead to the table of the proper names at the end of the commentary of each book, where each is listed with its verses and sections.",
         "to_commentary": "Commentary",
         "ll_signs": {"supplied": "Supplied by the editor", "missing": "Missing verse", "doubtful": "Doubtful reading"},
         "ll_footer": '<span class="ll-sign">Highlighted</span> signs are those of The Latin Library: &lt;que&gt; a word supplied, &lt;&gt; a missing verse, * a doubtful reading; their meaning is shown on hover.',
@@ -125,6 +134,9 @@ UI = {
         "commentary_note": '訳と注釈は、LLM がラテン語本文と校訂版の注、『イリアス』のギリシア語をもとに英語で作成し、日本語に訳して校正したものです（<a href="{url}">制作の記録</a>）。',
         "reading_note": 'ラテン語を語順に沿って、既知のものから未知のものへ一語ずつ読んでいきます。LLM が日本語の注釈をもとに作成し、人手で校正したものです（<a href="{url}">制作の記録</a>）。',
         "to_reading": "読解",
+        "names": "固有名詞",
+        "names_heads": ["ラテン語", "英語", "日本語", "説明", "巻"],
+        "names_intro": "解説に現れる固有名詞を、人物・場所・語ごとに 1 行にまとめた一覧です。同名の別人は行を分けています。巻の番号は、各巻の解説の末尾にある固有名詞の表につながり、そこには詩行と解説の箇所を載せています。",
         "to_commentary": "解説",
         "ll_signs": {"supplied": "校訂者による補い", "missing": "欠行", "doubtful": "疑わしい読み"},
         "ll_footer": '<span class="ll-sign">網掛け</span>は The Latin Library の記号：&lt;que&gt; は補った語、&lt;&gt; は欠けた行、* は疑わしい読み。カーソルを載せると意味を示す。',
@@ -263,6 +275,12 @@ class Book:
     lines: dict[str, str] = field(default_factory=dict)  # the summary in a line
     sections: dict[str, list[dict]] = field(default_factory=dict)
     readings: dict[str, list[dict]] = field(default_factory=dict)
+    # The table of its proper names in each language ({"head", "rows"}),
+    # and the anchor of each row, the same in both.
+    names: dict[str, dict] = field(default_factory=dict)
+    name_ids: list[str] = field(default_factory=list)
+    # The anchor of each row on the page of all the names.
+    name_links: list[str] = field(default_factory=list)
 
     def outs(self, variant: str) -> str:
         return f"ilias/{self.number:02d}{'-' + variant if variant else ''}.html"
@@ -400,7 +418,7 @@ def render_book(book: Book, variant: str) -> str:
     other = os.path.basename(book.outs(variant + "-reading"))
     latin = dict(book.verses)
     src = COMMENTARY_DIR / variant / f"{book.number:02d}" / "README.md"
-    parts = [f'<h2 class="summary">{UI[variant]["summary"]}</h2>', render(book.summaries[variant], src, out)]
+    parts = [f'<h2 class="summary" id="summary">{UI[variant]["summary"]}</h2>', render(book.summaries[variant], src, out)]
     for s in book.sections[variant]:
         rows = [(n, latin[n], inline(tr, src, out)) for n, tr in s["verses"].items()]
         parts += [
@@ -409,6 +427,7 @@ def render_book(book: Book, variant: str) -> str:
             verse_table(rows, variant),
             render(s["body"], src, out),
         ]
+    parts += [f'<h2 id="names">{UI[variant]["names"]}</h2>', render_names(book, variant)]
     return "\n".join(parts)
 
 
@@ -432,6 +451,156 @@ def render_reading(book: Book, lang: str) -> str:
                 "</div>",
             ]
     return "\n".join(parts)
+
+
+# --- proper names -------------------------------------------------------
+
+
+# The proper names of each book, a table per book (`## Book N`, `## 第N巻`)
+# in each language, shown at the end of the book's commentary; and all of
+# them, a row per person, place or word, on a page of their own.
+PROPER_NOUN_MD = {lang: COMMENTARY_DIR / lang / "proper_noun.md" for lang in ("en", "ja")}
+PROPER_NOUN_TSV = COMMENTARY_DIR / "proper_noun.tsv"
+NAME_BOOK_RE = re.compile(r"^## (?:Book |第)(\d+)巻?$")
+# A location in the table of a book: a verse, a section of the commentary
+# (by its verses) or the summary.
+NAME_LOCATION_RE = {
+    "en": re.compile(r"v\. (?P<verse>\d+)|commentary (?P<section>\d+)(?:–\d+)?|summary(?: \([^)]*\))?"),
+    "ja": re.compile(r"(?P<section>\d+)(?:–\d+)?行解説|(?P<verse>\d+)行|要約(?:（[^）]*）)?"),
+}
+
+
+def names_out(lang: str) -> str:
+    """The page of all the proper names, in English or Japanese."""
+    return f"ilias/names{'-ja' if lang == 'ja' else ''}.html"
+
+
+def name_id(head: str, used: set[str]) -> str:
+    """The anchor of a name, from its Latin form (or its English form where
+    it has none), numbered where the same name is another person."""
+    base = re.sub(r"[^a-z0-9]+", "-", head.casefold()).strip("-")
+    assert base, head
+    name, n = base, 1
+    while name in used:
+        n += 1
+        name = f"{base}-{n}"
+    used.add(name)
+    return name
+
+
+def name_head(la: str, en: str) -> str:
+    return en if la == "—" else la
+
+
+def load_names(books: list[Book]) -> None:
+    """The table of each book in each language, with an anchor for each row
+    shared by both languages (#n-achilles)."""
+    by_number = {b.number: b for b in books}
+    for lang, path in PROPER_NOUN_MD.items():
+        book = None
+        for line in path.read_text().splitlines():
+            if m := NAME_BOOK_RE.match(line):
+                book = by_number[int(m.group(1))]
+                book.names[lang] = {"head": None, "rows": []}
+            elif book and line.startswith("| ") and not line.startswith("|---"):
+                cells = split_row(line)
+                if book.names[lang]["head"] is None:
+                    book.names[lang]["head"] = cells
+                else:
+                    book.names[lang]["rows"].append(cells)
+    for book in books:
+        en, ja = (book.names[lang]["rows"] for lang in ("en", "ja"))
+        assert [r[:2] for r in en] == [r[:2] for r in ja], book.number
+        used: set[str] = set()
+        book.name_ids = ["n-" + name_id(name_head(r[0], r[1]), used) for r in en]
+
+
+def render_names(book: Book, lang: str) -> str:
+    """The table of the proper names of a book, each location linked to
+    the verse, the section or the summary on the same page."""
+    src, out = PROPER_NOUN_MD[lang], book.outs(lang)
+    verses = {n for n, _ in book.verses}
+    sections = {s["first"] for s in book.sections[lang]}
+    table = book.names[lang]
+
+    def location(loc: str) -> str:
+        m = NAME_LOCATION_RE[lang].fullmatch(loc)
+        assert m, (book.number, loc)
+        if m.group("verse"):
+            assert int(m.group("verse")) in verses, (book.number, loc)
+            href = f"#v{m.group('verse')}"
+        elif m.group("section"):
+            assert int(m.group("section")) in sections, (book.number, loc)
+            href = f"#s{m.group('section')}"
+        else:
+            href = "#summary"
+        return f'<a href="{href}">{html.escape(loc)}</a>'
+
+    classes = ["la", "en", "ja", "desc", "loc"] if lang == "ja" else ["la", "en", "desc", "loc"]
+    out_html = ['<table class="names">', "<thead><tr>"]
+    out_html += [f'<th class="col-{c}">{inline(h, src, out)}</th>' for c, h in zip(classes, table["head"])]
+    out_html += ["</tr></thead>", "<tbody>"]
+    names = os.path.basename(names_out(lang))
+    for id_, link, cells in zip(book.name_ids, book.name_links, table["rows"]):
+        tds = [f'<td class="col-{c}">{inline(x, src, out)}</td>' for c, x in zip(classes[:-1], cells[:-1])]
+        # The Latin, or the English where there is none, links to the row
+        # among all the names.
+        i = 0 if cells[0] != "—" else 1
+        tds[i] = f'<td class="col-{classes[i]}"><a href="{names}#{link}">{inline(cells[i], src, out)}</a></td>'
+        tds.append(f'<td class="col-loc">{", ".join(location(l) for l in cells[-1].split(", "))}</td>')
+        out_html.append(f'<tr id="{id_}">' + "".join(tds) + "</tr>")
+    out_html += ["</tbody>", "</table>"]
+    return "\n".join(out_html)
+
+
+def load_all_names(books: list[Book]) -> list[dict]:
+    """The rows of commentary/proper_noun.tsv, each with its anchor and,
+    for each book it is found in, the anchor of its row in that book's
+    table: the row of the same name, of the same English where the book
+    has more than one."""
+    lines = PROPER_NOUN_TSV.read_text().splitlines()
+    assert lines[0] == "la\ten\ten-desc\tja\tja-desc\trefs", lines[0]
+    by_number = {b.number: b for b in books}
+    used: set[str] = set()
+    rows = []
+    for line in lines[1:]:
+        la, en, en_desc, ja, ja_desc, refs = line.split("\t")
+        head = name_head(la, en)
+        found = []
+        for n in map(int, refs.split(",")):
+            book = by_number[n]
+            cands = [
+                (r[1], id_)
+                for r, id_ in zip(book.names["en"]["rows"], book.name_ids)
+                if name_head(r[0], r[1]) == head
+            ]
+            assert cands, (head, n)
+            same = [id_ for e, id_ in cands if e == en]
+            found.append((book, same[0] if same else cands[0][1]))
+        rows.append({
+            "id": name_id(head, used), "la": la, "en": en, "ja": ja,
+            "desc": {"en": en_desc, "ja": ja_desc}, "refs": found,
+        })
+    ids = {r["id"] for r in rows}
+    for r in rows:
+        for d in r["desc"].values():
+            for target in re.findall(r"\]\(#([^)]*)\)", d):
+                assert target in ids, (r["id"], target)
+    # Each row of a book links back to its row among all the names: the
+    # row of the same name found in that book, of the same English where
+    # there is more than one.
+    for book in books:
+        book.name_links = []
+        for la, en, *_ in book.names["en"]["rows"]:
+            head = name_head(la, en)
+            cands = [
+                r for r in rows
+                if name_head(r["la"], r["en"]) == head and any(b is book for b, _ in r["refs"])
+            ]
+            assert cands, (book.number, head)
+            same = [r for r in cands if r["en"] == en]
+            book.name_links.append((same or cands)[0]["id"])
+    return rows
 
 
 # --- links --------------------------------------------------------------
@@ -909,6 +1078,8 @@ def main() -> None:
     )
     editions = [load_edition(key) for key in EDITIONS]
     books = load_books()
+    load_names(books)
+    all_names = load_all_names(books)
 
     if DIST_DIR.exists():
         shutil.rmtree(DIST_DIR)
@@ -948,7 +1119,7 @@ def main() -> None:
         lang = ctx.pop("lang", "en")
         ctx.setdefault("variant", "ja" if lang == "ja" else "")
         html = env.get_template(template).render(
-            base=base, editions=editions, books=books, poem_out=poem_out, overview=overview, lang=lang, ui=UI[lang], site_title=UI[lang]["site_title"],
+            base=base, editions=editions, books=books, poem_out=poem_out, names_out=names_out, overview=overview, lang=lang, ui=UI[lang], site_title=UI[lang]["site_title"],
             repo_url=REPO_URL, **ctx
         )
         path = DIST_DIR / out
@@ -997,6 +1168,22 @@ def main() -> None:
             lang=lang,
             alternates=[{"lang": l, "href": poem_out(l)} for l in ("en", "ja")],
             current_poem=True,
+        )
+
+    # All the proper names in each language, linked to each other.
+    for lang in ("en", "ja"):
+        out = names_out(lang)
+        write(
+            out,
+            "names.html",
+            lang=lang,
+            alternates=[{"lang": l, "href": names_out(l)} for l in ("en", "ja")],
+            names=[
+                dict(r, desc=inline(r["desc"][lang], PROPER_NOUN_TSV, out),
+                     refs=[(b.number, f"{os.path.basename(b.outs(lang))}#{id_}") for b, id_ in r["refs"]])
+                for r in all_names
+            ],
+            current_names=True,
         )
 
     # The poem, book by book: the Latin and its translations with

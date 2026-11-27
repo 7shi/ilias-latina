@@ -9,6 +9,10 @@
             {% endfor %}
         </ul>
     </section>
+    {% set in_names = current_names is defined %}
+    <section class="sidebar-edition sidebar-names{% if in_names %} current{% endif %}">
+        <h2><a href="{{ base }}{{ names_out(lang) }}"{% if in_names %} class="active" aria-current="page"{% endif %}>{{ ui.names }}</a></h2>
+    </section>
     {% set in_overview = current_overview is defined %}
     <section class="sidebar-edition sidebar-overview{% if in_overview %} current{% endif %}">
         <h2><a href="{{ base }}{{ overview.outs[variant] }}"{% if in_overview %} class="active" aria-current="page"{% endif %}>{{ ui.overview }}</a></h2>

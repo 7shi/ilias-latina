@@ -75,11 +75,14 @@ static HTML, so that they can be found by search engines.
    commentary (`NN-en.html`, `NN-ja.html`) and the readings
    (`NN-en-reading.html`, `NN-ja-reading.html`), linked by tabs and
    section by section, with the contents in `ilias/index{,-ja}.html`.
-6. Next: the proper names (`commentary/{en,ja}/proper_noun.md`) on
-   `ilias/names.html` and `ilias/names-ja.html`, "Proper names"
-   (固有名詞) in the sidebar after "Commentary and reading", each
-   location linked to the verse, the section or the summary on the
-   page of the commentary.
+6. Done: the proper names of each book
+   (`commentary/{en,ja}/proper_noun.md`) at the end of its commentary,
+   each location linked to the verse, the section or the summary; and
+   all of them, a row per person, place or word
+   (`commentary/proper_noun.tsv`), on `ilias/names.html` and
+   `ilias/names-ja.html`, "Proper names" (固有名詞) in the sidebar after
+   "Commentary and reading", the numbers of the books linked to the
+   name in the table of each book.
 7. Deploy only when the design has settled: `make deploy` and the
    setting of GitHub Pages wait for the user's instruction.
 
@@ -155,6 +158,28 @@ in [English DONE.md](commentary/en/DONE.md#generation); the Japanese
 translation and checking workflow is recorded in
 [Japanese DONE.md](commentary/ja/DONE.md#translating-into-japanese).
 
+### 5. The proper names
+
+- commentary/en/proper_noun.md and commentary/ja/proper_noun.md: a
+  table per book (`## Book N`, `## 第N巻`) of the names in its
+  commentary, with the Latin, the English (and the Japanese), a
+  description and the locations in that book.  The two have the same
+  rows in the same order, with the same Latin and English.
+- commentary/proper_noun.tsv: all the names, a row per person, place
+  or word, made once by a script from the two tables (the rows of the
+  same name in different books grouped) and merged by hand: the
+  descriptions combined, the English forms made consistent (Troes
+  "Trojans / Trojan", Vlixes "Ulysses / Odysseus"), namesakes kept
+  apart (Acamas, Atrides, Xanthus …), and the rows of the same person
+  under different headwords linked to each other in their descriptions
+  (`[Aiax](#aiax)と同一人物`, also the Greek names such as Zeus and
+  Iuppiter).  It is corrected by hand from then on, not regenerated.
+- The build checks that every location lies in its book, that every
+  row of the TSV is found in the tables of the books in its `refs`, and
+  that every link in a description has its row.  The anchors come from
+  the Latin, or the English where there is none (`#n-achilles` on the
+  book pages, `#achilles` on the names page).
+
 ## Correcting the data
 
 - A note in commentary-en.tsv or commentary-ja.tsv that seems wrong
@@ -177,6 +202,12 @@ translation and checking workflow is recorded in
   `make join` in texts/) and in its translations, without
   braces in INDEX*.tsv, and by hand in commentary/index-{en,ja}.tsv; then
   `make notes` in texts/.
+- A name corrected in the commentary is corrected in the tables of its
+  book in commentary/{en,ja}/proper_noun.md, in both languages, and in
+  its row of commentary/proper_noun.tsv (its forms, description and
+  `refs`).  Changing the Latin or English of a row changes its anchor,
+  so the links to it in the descriptions of the TSV follow; `make
+  build` reports any that no longer resolve.
 - The translations of the editions' files remain drafts outside the
   checked items. Other draft differences are reported before correction;
   completed decisions are kept in the English and Japanese proofreading

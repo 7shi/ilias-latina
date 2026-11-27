@@ -83,6 +83,7 @@ a:hover { text-decoration-thickness: 2px; }
 }
 /* Wider for the verse tables with a translation column. */
 .content:has(table.verses.translated) { max-width: 64rem; }
+.content:has(table.names) { max-width: 64rem; }
 
 /* --- sidebar ----------------------------------------------------------- */
 
@@ -383,6 +384,8 @@ html[lang="ja"] .variant-tabs, html[lang="ja"] .draft-note { font-family: var(--
 
 .sidebar-poem { margin-top: 1.5rem; }
 .sidebar-poem + .sidebar-overview { margin-top: 0; }
+.sidebar-poem + .sidebar-names { margin-top: 0; }
+.sidebar-names + .sidebar-overview { margin-top: 0; }
 .sidebar-poem .sidebar-books { margin-top: 0.4rem !important; }
 .sidebar-books { margin: 0 0 0.5rem !important; }
 .sidebar-books a.active { background: var(--accent-soft); }
@@ -411,3 +414,24 @@ html[lang="ja"] .variant-tabs, html[lang="ja"] .draft-note { font-family: var(--
 .poem h2 .section-link:hover { color: var(--accent); text-decoration: underline; }
 .reading-group { margin-top: 1.25rem; }
 .reading-group table.verses { margin: 0 0 0.6rem; }
+/* The proper names: at the end of the commentary of a book, and all of
+   them on a page of their own. */
+.poem table.names { margin-top: 0.5rem; }
+table.names { font-size: 0.875rem; }
+table.names tr:target td { background: var(--accent-soft); }
+table.names td.col-desc { width: 40%; }
+table.names td.col-books { width: 12%; }
+table.names td.col-loc, table.names td.col-books { font-family: var(--font-ui); font-size: 0.75rem; font-variant-numeric: tabular-nums; color: var(--ink-soft); }
+table.names td a { text-decoration: none; }
+table.names td.col-loc a, table.names td.col-books a { white-space: nowrap; }
+table.names td.col-loc { width: 35%; }
+.poem table.names td.col-desc { width: 30%; }
+table.names td a:hover { text-decoration: underline; }
+@media (max-width: 860px) {
+    /* A row is a block: the names on a line, then the description and the
+       locations. */
+    table.names thead { display: none; }
+    table.names tr { display: block; padding: 0.4rem 0; border-bottom: 1px solid var(--rule-soft); }
+    table.names td { display: inline; padding: 0 0.5rem 0 0; border: none; white-space: normal !important; }
+    table.names td.col-desc, table.names td.col-loc, table.names td.col-books { display: block; width: auto !important; padding: 0.15rem 0 0; }
+}

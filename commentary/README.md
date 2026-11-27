@@ -27,6 +27,15 @@ files, summaries, proper-name table and records of completed work and
 proofreading. Proper names are recorded book by book in
 [ja/proper_noun.md](ja/proper_noun.md).
 
+[proper_noun.tsv](proper_noun.tsv) brings the two tables together, a
+row per person, place or word: its Latin (`la`, `—` where it has none),
+English and Japanese names and descriptions, and the books it is found
+in (`refs`). The rows of the same name in different books were merged
+and their descriptions combined; namesakes keep a row each, and the
+rows of the same person under different headwords link to each other
+in their descriptions (`[Aiax](#aiax)`). The anchors are the Latin
+headword, or the English, in lower case with hyphens.
+
 GPT-6.1 Sol subsequently proofread the Japanese version, corrected
 Japanese and English errors found during the review, organized both
 proper-name tables and maintained the review records and directory
