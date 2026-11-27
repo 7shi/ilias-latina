@@ -7,7 +7,7 @@
 | 142 | 142 | Vix telis caruere manus, ad sidera clamor |  |  |
 | 143 | 143 | Tollitur, et cunctos pugnandi corripit ardor. |  |  |
 | 144 | 144 | Tandem sollertis prudentia Nestoris aeuo |  |  |
-| 145 | 145 | {{Compressam}} miti sedauit pondere turbam | 145 |  |
+| 145 | 145 | {{Compresssam\|Compressam}} miti sedauit pondere turbam | 145 |  |
 | 146 | 146 | Admonuitque duces dictis, responsa recordans |  |  |
 | 147 | 147 | Temporis illius, quo uisus in Aulide serpens |  |  |
 | 148 | 148 | Consumpsit uolucrum bis quattuor arbore fetus |  |  |

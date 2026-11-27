@@ -44,8 +44,9 @@ def words(page):
         cache[page] = None
         return None
     # the printed side of a misprint mark `{{printed}}`, `{{printed|fixed}}`, or `{{printed|LIST|fixed}}`,
-    # which may span lines; no italic marks
-    text = re.sub(r"\{\{([^{}|]*)(?:\|(?:[0-9]+(?:&[0-9]+)*\|)?[^{}|]*)?\}\}", r"\1", f.read_text(encoding="utf-8"))
+    # which may span lines; no italic marks;
+    # the bar is written `\|` in a table row
+    text = re.sub(r"\{\{([^{}|\\]*)(?:\\?\|(?:[0-9]+(?:&[0-9]+)*\\?\|)?[^{}|]*)?\}\}", r"\1", f.read_text(encoding="utf-8"))
     lines = text.split("\n")
     out, carry = [], None
     for n, line in enumerate(lines, 1):

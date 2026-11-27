@@ -5,7 +5,7 @@
 | 291 | 291 | Inque vicem misso fixisset pectora telo |  |
 | 292 | 292 | Praedonis Phrygii, nisi vastum ferrea corpus |  |
 | 293 | 293 | Texisset lorica viri septemplice tergo. |  |
-| 294 | 294 | Insequitur juxta clamor, {{tum}} adversus uterque |  |
+| 294 | 294 | Insequitur juxta clamor, {{tuni\|tum}} adversus uterque |  |
 | 295 | 295 | Constitit, et galea galeam terit, et pede plantam | 295 |
 
 ### Notes

@@ -417,7 +417,7 @@ Translations: [en](../translations/en/notes.md), [ja](../translations/ja/notes.m
 - [2] 49 Transierant, decimusque dies patefecerat orbem;
   - Patefecerat orbem. Et hoc, monente Barthio, ex Ovidio habet, Metam. IX, 794: « Postera lux radiis latum patefecerat orbem ».
 - [3] 49 Transierant decimusque dies patefecerat orbem,
-- [4] 49 Transierant decimusque dies {{patefecerat}} orbem,
+- [4] 49 Transierant decimusque dies {{patefacerat|patefecerat}} orbem,
 - [6] 49 transierant decimusque dies patefecerat orbem,
 
 50 cum Danaum proceres in coetum clarus Achilles
@@ -1191,7 +1191,7 @@ Translations: [en](../translations/en/notes.md), [ja](../translations/ja/notes.m
 145 compressam miti sedauit pectore turbam
 - [2] 144 Compressam miti sedavit pectore turbam ,
   - Compressam miti sedavit. Fortasse petitum est ex his Virgilii Georg. IV, 86: « Hi motus animorum atque haec certamina tanta Pulveris exigui jactu compressa quiescent ». Et sedato pectore dicit Virg. Aen. IX, 740.
-- [3] 145 {{Compressam}} miti sedauit pondere turbam
+- [3] 145 {{Compresssam|Compressam}} miti sedauit pondere turbam
 - [4] 145 Compressam miti sedavit pectore turbam
 - [6] 145 compressam miti sedavit pectore turbam
 
@@ -1818,7 +1818,7 @@ Translations: [en](../translations/en/notes.md), [ja](../translations/ja/notes.m
 
 216 instructas puppes, quot duxit Oileos Aiax;
 - [2] [215] [Instructas puppes, quas duxit Oileus Ajax].
-- [3] 216 {{Instructas}} puppes, quot duxit Oileos Aiax.
+- [3] 216 {{Iustructas|Instructas}} puppes, quot duxit Oileos Aiax.
 - [4] 216 Instructas puppes, quot duxit Oileos Ajax.
   - Ajax (AJAX Oilei filius): — Oileos totidem quot ille naves Protesilaus et Podarces instruxerunt
 - [6] 216 instructas puppes, quot duxit Oileos Aiax.
@@ -2506,7 +2506,7 @@ Translations: [en](../translations/en/notes.md), [ja](../translations/ja/notes.m
 - [6] 293 texisset lorica viri, septemplice tergo
 
 294 Insequitur iuxta clamor; tum aduersus uterque
-- [2] 294 Insequitur juxta clamor, {{tum}} adversus uterque
+- [2] 294 Insequitur juxta clamor, {{tuni|tum}} adversus uterque
 - [3] 294 Insequitur iuxta clamor; tum aduersus uterque
 - [4] 294 Insequitur clamor; tum vero adversus uterque
 - [6] 294 insequitur iuxta clamor; tum adversus uterque
@@ -4169,7 +4169,7 @@ Translations: [en](../translations/en/notes.md), [ja](../translations/ja/notes.m
 506 Virtus clara ducis uires accendit Achiuum
 - [2] 506 Virtus clara ducis vires accendit Achivum,
 - [3] 506 Uirtus clara ducis uires accendit Achiuum,
-- [4] 506 Virtus clara ducis vires {{accendit}} Achivum,
+- [4] 506 Virtus clara ducis vires {{ascendit|accendit}} Achivum,
   - Achivum (GRAI): Achivum vires accendit Agamemnonis virtus
 - [6] 506 virtus clara ducis vires accendit Achivum
   - Achivum (Achivi): -um 506. 657
@@ -4643,7 +4643,7 @@ Translations: [en](../translations/en/notes.md), [ja](../translations/ja/notes.m
 563 commutant clipeos inimicaque proelia linquunt.
 - [2] 563 Commutant clypeos, inimicaque praelia linquunt.
 - [3] 563 Commutant clipeos inimicaque praelia lincunt.
-- [4] 563 Commutant clipeos inimicaque proelia {{linquunt}}.
+- [4] 563 Commutant clipeos inimicaque proelia {{lincunt|linquunt}}.
 - [6] 563 commutant clipeos inimicaque proelia linquunt.
 
 ## Book 7
@@ -6233,7 +6233,7 @@ Translations: [en](../translations/en/notes.md), [ja](../translations/ja/notes.m
 764 deturbant, alii scalas in moenia poscunt
 - [2] 767 Deturbant, alii scalas in moenia ponunt,
 - [3] 764 Deturbant, alii scalas in moenia poscunt
-- [4] 764 Deturbant, {{alii}} scalas in moenia poscunt
+- [4] 764 Deturbant, {{alti|alii}} scalas in moenia poscunt
 - [6] 764 deturbant, alii scalas in moenia poscunt
 
 765 et iaciunt ignes: auget uictoria uires.
@@ -8049,7 +8049,7 @@ Translations: [en](../translations/en/notes.md), [ja](../translations/ja/notes.m
 
 992 Te uero tristesque ferae cunctaeque uolucres
 - [2] 997 Te vero tristesque ferae cunctaeque volucres
-- [3] 992 Te uero tristesque ferae {{cunctaeque}} uolucres
+- [3] 992 Te uero tristesque ferae {{cunctaequae|cunctaeque}} uolucres
 - [4] 992 Te vero tristesque ferae cunctaeque volucres
 - [6] 992 te vero tristesque ferae cunctaeque volucres
 

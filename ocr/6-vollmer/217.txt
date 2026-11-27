@@ -10,7 +10,7 @@
 - Diva 1: Musa. divae 547: Minervae
 - *Dolon 704; v. Eumediades
 - Doricus ensis 324. -ca . . . castra 662. v. Graecus
-- amantem Dorida fluctus {{873}}. -de nata 99. v. Thetis
+- amantem Dorida fluctus {{874|873}}. -de nata 99. v. Thetis
 - Dulichius . . . Meges 201
 - Echemmona 447: Priami filium
 - Echepolus] v. Thalysiades
@@ -19,7 +19,7 @@
 - *Ennomus 246: v. Chromius 1
 - caestibus . . . cunctos superavit *Epeos 1011
 - [Ephialtes] v. Pylaeus
-- 1. Schedius . . . et Epistrophus ingens, gloria Myrmidonum, saevi duo {{robora}} belli 179
+- 1. Schedius . . . et Epistrophus ingens, gloria Myrmidonum, saevi duo {{rubora|robora}} belli 179
 - 2. Epistrophus ingens 242: Halizonum dux a partibus Troum
 - Euboeae . . . finibus 200
 - Euhaemone natus 190: Eurypylus

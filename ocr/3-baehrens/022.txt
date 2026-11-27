@@ -6,7 +6,7 @@
 | 213 | 213 | Et clara uirtute Polyxenus atque Diores. |  |  |
 | 214 | 214 | Hi bis uicenas onerarunt milite naues. |  |  |
 | 215 | 215 | Protesilaus agit totidem fortisque Podarces | 215 |  |
-| 216 | 216 | {{Instructas}} puppes, quot duxit Oileos Aiax. |  |  |
+| 216 | 216 | {{Iustructas\|Instructas}} puppes, quot duxit Oileos Aiax. |  |  |
 | 217 | 217 | Et septem Poeante satus dat in arma carinas. |  |  |
 | 218 | 218 | Quem sequitur iuxta Podalirius atque Machaon, |  |  |
 | 219 | 219 | Altaque ter denis sulcarunt aequora proris. |  |  |

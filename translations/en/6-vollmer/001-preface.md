@@ -82,9 +82,9 @@ So much for the manuscripts.  But as to the fact that in them the poem of about 
 | IV | 344—388 | XIII | 772—778 |
 | V | 389—537 | XIV | 779—789 |
 | VI | 538—563 | XV | 790—804 |
-| VII | 564—649 | XVI | 805—{{835}} |
-| VIII | 650—685 | XVII | {{836}}—{{838}} |
-| IX | 686—695 | XVIII | {{839}}—891 |
+| VII | 564—649 | XVI | 805—{{855\|835}} |
+| VIII | 650—685 | XVII | {{856\|836}}—{{858\|838}} |
+| IX | 686—695 | XVIII | {{859\|839}}—891 |
 
 <!-- p. VIII (156) -->
 

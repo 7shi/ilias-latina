@@ -22,7 +22,7 @@ The index of names and subjects, ed. F. Plessis (Paris, 1885), pp.
 - Aeacides ferus nudato ense in Agamemnonem tendit 74; [Aeacides 601]; — [Patrocli caedem luget 844]; — Trojanos agit cuspide 903; — horridus Trojanos rursus agit 924; — Patrocli corpus funerat, 1005; — Priami miseri animum miratur 1026.
 - Aeacidae non erat compar Aeneas 897.
 - Aeaciden ut Xanthus obruat 914.
-- Nereius heros Hectorem metuentem persequitur {{938}}; — Hectori instat 975.
+- Nereius heros Hectorem metuentem persequitur {{937|938}}; — Hectori instat 975.
 - Pelides matris numina invocat 81.
 - Pelidae superbi ira 1; — ad aures devenerat horror (Patrocli caedes) 841.
 - Thetideius heros Graecorum pre-
@@ -138,7 +138,7 @@ The index of names and subjects, ed. F. Plessis (Paris, 1885), pp.
 - Chrysen castris excedere jubet Agamemno 24.
 - CLONIUS Boeotus cum Prothoenore Trojam petit 168-9.
 - CLOTHO (in clipeo Achillis) 891.
-- COROEBUS clara satus tellure {{249}}.
+- COROEBUS clara satus tellure {{250|249}}.
 - CRETAEUS uterque (Idomeneus et Meriones) 208.
 - CRETHON Crethona occidit Aeneas 517.
 - CYGNEIS cf. Helena.
@@ -182,7 +182,7 @@ The index of names and subjects, ed. F. Plessis (Paris, 1885), pp.
 - DULICHIUS cf. Meges.
 - ECHEMON Echemona Diomedes caedit 447.
 - ELEPHENOR Euboeae < longis > finibus ortus 200.
-- ELIS Elide nati {{Amphimachus}} et Thalpius 212.
+- ELIS Elide nati {{Amphimacus|Amphimachus}} et Thalpius 212.
 - ENNOMUS vir florens aetate inter Trojanorum socios 246-7.
 - EPEUS caestibus cunctos superat 1011.
 - EPISTROPHUS Halizonum dux.
@@ -332,7 +332,7 @@ The index of names and subjects, ed. F. Plessis (Paris, 1885), pp.
 - Cum Atrida saevo quis tibi suasit contendere? (Paridi Helena adloq.) 327.
 - MENESTHEUS clara de gente, Athenaeus, naves quinquaginta ducit 210-1.
 - MERIONES et Idomeneus, uterque Cretaeus, naves octoginta ducunt 208; — Phereclum caedit 432; — notus paterna gente in pugnam procedit cum aliis 580-1; — arcu vincit omnes in ludis funebribus 1013.
-- {{MESTHLES}} inter Trojanorum auxilia 244.
+- {{MESTHLFS|MESTHLES}} inter Trojanorum auxilia 244.
 - MINERVA Minervae ad templum supplex Hecuba venit 551.
 - Pallas nominativ. casta Achillem manu tenet ne in Agamemnonem gladio ille tendat 78; — bellica Diomedi in proelio adest 394; [ — Tritonia ante oculos Hectoris subito videtur 936;] — ad Graecos numina sua transfert 950.
 - vocativ. inclita ades (poeta, cur superacto, deam precatur) 1069.
@@ -355,7 +355,7 @@ The index of names and subjects, ed. F. Plessis (Paris, 1885), pp.
 - NEREIDES Nereidas in clipeo Achillis Vulcanius fecerat 873 [et 863 bis].
 - NEREIUS Cf. Achilles.
 - NEREUS [Nerea in clipeo Achillis Vulcanius fecerat 864]; — in eodem, magnum 871.
-- NESTOR fidus sollerti pectore, consilioque potens {{naves}} cum filiis in Trojam ducit nonaginta 176-7.
+- NESTOR fidus sollerti pectore, consilioque potens {{navec|naves}} cum filiis in Trojam ducit nonaginta 176-7.
 - Nestoris prudentia aevo sollerti turbam sedat 144; — aetas laudatur 154; — aetas Diomedem et Ulixem, qui, Dolone trucidato, repetunt castra, excipit 737.
 - NESTORIDES cf. Antilochus.
 - NIREUS cum tribus navibus Trojam petit 195.
@@ -395,7 +395,7 @@ The index of names and subjects, ed. F. Plessis (Paris, 1885), pp.
 - PENELEUS cum ceteris Graecorum ducibus Trojam petit 167.
 - Penelei atrocis dextra Acamantem Antenoris filium sternit 789.
 - PERGAMA cf. Troja.
-- PHAESTUS Phaestum Maeoniden {{Idomeneus}} ferit 430.
+- PHAESTUS Phaestum Maeoniden {{Idemeneus|Idomeneus}} ferit 430.
 - PHEGEUS hastam in Diomedem emittit 405.
 - Phegea videt in agmine Diomedes 405.
 - PHERECLUS Phereclum Meriones occidit 432.
@@ -514,7 +514,7 @@ The index of names and subjects, ed. F. Plessis (Paris, 1885), pp.
 - TYDIDES cf. Diomedes.
 - ULIXES cunctis notus Chryseida ad patriam revehit 65; — consiliis illustris Thersitem sceptro percutit 139; — fraudis commentor Trojanos septem juvenes occidit 527; — fraudis commentor, Hectore duces Graecorum provocante armis, cum aliis procedit 579; — Dolonem adspicit 707.
 - Ulixem socium sibi delegit Diomedes 699.
-- {{Ithacus}} Ithaci sollertia naves duodecim in Trojam ducit 204.
+- {{Itachus|Ithacus}} Ithaci sollertia naves duodecim in Trojam ducit 204.
 - Laertius Ajacem luctando in ludis funebribus vincit 1010.
 - VENUS Paridem Menelao eripit 315; — Aeneam Diomedi 464; — et Apollo Xanthi fluctus in Graecos attollunt 911.
 - Veneris proles Aeneas 236 et 483; — dextram Diomedes vulnerat 559; — manum idem violavit 584.

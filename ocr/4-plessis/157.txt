@@ -4,7 +4,7 @@
 - DULICHIUS cf. Meges.
 - ECHEMON Echemona Diomedes caedit 447.
 - ELEPHENOR Euboeae < longis > finibus ortus 200.
-- ELIS Elide nati {{Amphimachus}} et Thalpius 212.
+- ELIS Elide nati {{Amphimacus|Amphimachus}} et Thalpius 212.
 - ENNOMUS vir florens aetate inter Trojanorum socios 246-7.
 - EPEUS caestibus cunctos superat 1011.
 - EPISTROPHUS Halizonum dux.

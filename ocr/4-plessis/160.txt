@@ -30,7 +30,7 @@
 - Cum Atrida saevo quis tibi suasit contendere? (Paridi Helena adloq.) 327.
 - MENESTHEUS clara de gente, Athenaeus, naves quinquaginta ducit 210-1.
 - MERIONES et Idomeneus, uterque Cretaeus, naves octoginta ducunt 208; — Phereclum caedit 432; — notus paterna gente in pugnam procedit cum aliis 580-1; — arcu vincit omnes in ludis funebribus 1013.
-- {{MESTHLES}} inter Trojanorum auxilia 244.
+- {{MESTHLFS|MESTHLES}} inter Trojanorum auxilia 244.
 - MINERVA Minervae ad templum supplex Hecuba venit 551.
 - Pallas nominativ. casta Achillem manu tenet ne in Agamemnonem gladio ille tendat 78; — bellica Diomedi in proelio adest 394; [ — Tritonia ante oculos Hectoris subito videtur 936;] — ad Graecos numina sua transfert 950.
 - vocativ. inclita ades (poeta, cur superacto, deam precatur) 1069.

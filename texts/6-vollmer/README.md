@@ -138,12 +138,12 @@ header row and four columns:
   it is in the headword.  A remark after a colon (": Diomedes") stays
   with the phrase it follows.
 
-The misprints of the index are corrected in double braces in 003-index.md
-and its translations: "saevi duo {{robora}} belli" (Epistrophus 1,
-printed "rubora"), and three verses that do not have the word,
-Amaryncides {{377}} (printed 337), Doris {{873}} (874) and Phoebus
-{{68}} (69).  The rows of INDEX.tsv and its translations give the
-corrections without braces, in the verse and the description.
+The misprints of the index are marked `{{printed|fixed}}` in 003-index.md
+and its translations: "saevi duo {{rubora|robora}} belli" (Epistrophus 1),
+and three verses that do not have the word, Amaryncides {{337|377}},
+Doris {{874|873}} and Phoebus {{69|68}}.  The rows of INDEX.tsv and its
+translations give the corrections without braces, in the verse and the
+description.
 
 The verses are Vollmer's own numbers.  They are those of The Latin
 Library except at 957 and 958, which he prints in the other order and

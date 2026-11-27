@@ -154,7 +154,7 @@ Book heading: I.
 |---|---|---|
 | 47 | Vixque rogis superest tellus, vix ignibus arbor, |  |
 | 48 | Deerat ager tumulis. Jam noctis sidera nonae |  |
-| 49 | Transierant decimusque dies {{patefecerat}} orbem, |  |
+| 49 | Transierant decimusque dies {{patefacerat\|patefecerat}} orbem, |  |
 | 50 | Cum Danaum proceres in coetum clarus Achilles | 50 |
 | 51 | Convocat et causas hortatur pestis iniquae |  |
 | 52 | Edere Thestoriden. Tunc Calchas numina divum |  |
@@ -1382,7 +1382,7 @@ Book heading: V.
 | 503 | In mediam erecto contendit pectore turbam : |  |
 | 504 | Sic ferus Atrides adversos fertur in hostes |  |
 | 505 | Infestasque Phrygum proturbat cuspide turmas. | 505 |
-| 506 | Virtus clara ducis vires {{accendit}} Achivum, |  |
+| 506 | Virtus clara ducis vires {{ascendit\|accendit}} Achivum, |  |
 | 507 | Et spes exacuit languentia militis arma : |  |
 | 508 | Funduntur Teucri, Danai laetantur ovantes. |  |
 | 509 | Tandem hic Aenean immisso tendere curru |  |
@@ -1530,7 +1530,7 @@ Book heading: VI.
 | 560 | Perculit et summo pupugit certamine Martem. | 560 |
 | 561 | Pone truces animos infestaque tela coerce ». |  |
 | 562 | Post haec inter se posito certamine pugnae |  |
-| 563 | Commutant clipeos inimicaque proelia {{linquunt}}. |  |
+| 563 | Commutant clipeos inimicaque proelia {{lincunt\|linquunt}}. |  |
 | 564 | Colloquium petit interea fidissima conjunx |  |
 
 ### Codices
@@ -2156,7 +2156,7 @@ Book heading: XII.
 | 761 | Perfringit portas ferrataque robora laxat. |  |
 | 762 | Irrumpunt aditus Phryges atque in limine primo |  |
 | 763 | Restantes sternunt Grajos valloque catervas |  |
-| 764 | Deturbant, {{alii}} scalas in moenia poscunt |  |
+| 764 | Deturbant, {{alti\|alii}} scalas in moenia poscunt |  |
 | 765 | Et jaciunt ignes : praebet victoria vires. | 765 |
 | 766 | De muris pugnant Danai turresque per altas |  |
 | 767 | Saxa volant, subeunt acta testudine Troes |  |

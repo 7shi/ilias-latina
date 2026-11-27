@@ -14,7 +14,7 @@
 | 560 | Perculit et summo pupugit certamine Martem. | 560 |
 | 561 | Pone truces animos infestaque tela coerce ». |  |
 | 562 | Post haec inter se posito certamine pugnae |  |
-| 563 | Commutant clipeos inimicaque proelia {{linquunt}}. |  |
+| 563 | Commutant clipeos inimicaque proelia {{lincunt\|linquunt}}. |  |
 | 564 | Colloquium petit interea fidissima conjunx |  |
 
 ### Codices

@@ -5,7 +5,7 @@
 | 989 | 989 | 'Quid mea supplicibus temptas inflectere dictis |  |  |
 | 990 | 990 | Pectora, quem possem discerptum more ferarum, | 990 |  |
 | 991 | 991 | Si sineret natura, meis absumere malis? |  |  |
-| 992 | 992 | Te uero tristesque ferae {{cunctaeque}} uolucres |  |  |
+| 992 | 992 | Te uero tristesque ferae {{cunctaequae\|cunctaeque}} uolucres |  |  |
 | 993 | 993 | Diripient, auidosque canes tua uiscera pascent. |  |  |
 | 994 | 994 | Haec ex te capient Patrocli gaudia manes, |  |  |
 | 995 | 995 | Si capiunt umbrae.' dum talia magnus Achilles | 995 |  |

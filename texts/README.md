@@ -101,8 +101,11 @@ the books should not take them for the editors' own.
   (p. 515), the remark that Plessis's list of manuscripts was
   transcribed from the page image (p. 2), and the description of
   Vollmer's stemma (p. X).
-- **{{…}}**: a misprint of the book, marked in double braces (corrected
-  inside them in the indexes; see the READMEs of the editions).
+- **{{printed|fixed}}**: a misprint of the book, in double braces: the
+  form the book prints, a bar, and the corrected form, e.g.
+  `{{ascendit|accendit}}`, `{{937|938}}`, `{{.|,}}`.  In a row of a
+  Markdown table the bar is escaped, `{{ascendit\|accendit}}`.  See
+  the READMEs of the editions.
 - The **form** of the text: Markdown tables for the verses, lists for
   the notes and the apparatus, and `<!-- p. N (NNN) -->` for the pages.
   The page headers (running heads and page numbers) are left out, and

@@ -265,6 +265,25 @@ reported in his Codices or Notes, and the sense needs *accendit* and
 as {{accendit}} and {{alii}}.  The corrections are carried into the
 translations of `003-ilias.md`, and `make notes` rebuilt the notes.
 
+### 12. Misprints written as {{printed|fixed}} (Claude Opus 5.5, 2026-11-27)
+
+Until now a misprint was written with the corrected form alone,
+`{{fixed}}`, and the printed form survived only in these logs, the
+READMEs and the history.  Every mark of the page files in `ocr/` (48
+in Lemaire, Baehrens, Plessis and Vollmer) now gives both,
+`{{printed|fixed}}`, as `cmpread.py` and `findline.py` already read
+it; in a row of a Markdown table the bar is escaped,
+`{{printed\|fixed}}`.  The printed form of each mark was taken from the
+logs and the history and confirmed in the page images (400 dpi),
+e.g. `{{ascendit|accendit}}`, `{{211|261}}` (Lemaire, Servius ad Aen.
+II), `{{.|,}}` (Plessis p. XXXVIII, twice) and `{{casdere|caedere}}`
+(Plessis 487).  The misprint at Lemaire p. 484, blotted between *c*
+and *n*, is written `{{Theric*n|Theriacon}}`.  One mark was added:
+Baehrens's apparatus at 82 prints "cō.ex corr sit", the period moved
+from *corr* to *cō*, now `{{cō.|cō}} ex {{corr|corr.}} sit`.  The texts
+were rebuilt with `make join` and `make notes`; the translations carry
+the same marks.  `INDEX*.tsv` keeps the corrected forms without braces.
+
 ## Prompts
 
 The prompts were given in Japanese; they are translated here.

@@ -58,8 +58,9 @@ a = ap.parse_args()
 tess_dir = a.tess or a.dir / "tesseract"
 
 # a misprint mark `{{printed}}`, `{{printed|fixed}}`, or `{{printed|LIST|fixed}}`:
-# the printed side; a mark may span lines
-MARK = re.compile(r"\{\{([^{}|]*)(?:\|(?:[0-9]+(?:&[0-9]+)*\|)?[^{}|]*)?\}\}")
+# the printed side; a mark may span lines;
+# the bar is written `\|` in a table row
+MARK = re.compile(r"\{\{([^{}|\\]*)(?:\\?\|(?:[0-9]+(?:&[0-9]+)*\\?\|)?[^{}|]*)?\}\}")
 SUPER = re.compile(r"[¹²³⁴⁵⁶⁷⁸⁹⁰]+")
 TOKEN = re.compile(r"\w+|-|[^\w\s]")
 QUOTES = str.maketrans({"’": "'", "‘": "'", "“": '"', "”": '"', "´": "'", "`": "'",

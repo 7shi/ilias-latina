@@ -6,7 +6,7 @@ Tesseract comparison.  Every line of each listed page was read against the
 image, with the tokens where either OCR differs from the base marked for
 attention.  Fixes were applied with `scripts/txtfix.py` and copied to
 `../texts/2-lemaire/` with `scripts/txtsync.py`.  Misprints are
-recorded with the corrected form in `{{...}}`.
+recorded as `{{printed|fixed}}`.
 
 | PDF page | Printed page | File | Checked | Notes |
 |---|---|---|---|---|
@@ -127,7 +127,7 @@ recorded with the corrected form in `{{...}}`.
 | 578 | 568 | ilias | 2026-11-26 |  |
 | 579 | 569 | ilias | 2026-11-26 |  |
 | 580 | 570 | ilias | 2026-11-26 |  |
-| 581 | 571 | ilias | 2026-11-26 | 3 fixes (Tunc→Tum v. 651, H: ; misprint mark vs. {{1}} for 2) |
+| 581 | 571 | ilias | 2026-11-26 | 3 fixes (Tunc→Tum v. 651, H: ; misprint mark vs. {{2|1}}) |
 | 582 | 572 | ilias | 2026-11-26 | 1 fix (no comma after heros) |
 | 583 | 573 | ilias | 2026-11-26 |  |
 | 584 | 574 | ilias | 2026-11-26 | 2 fixes (infacta→intacta, astris,) |
@@ -168,8 +168,8 @@ recorded with the corrected form in `{{...}}`.
 | 619 | 609 | ilias | 2026-11-26 |  |
 | 620 | 610 | ilias | 2026-11-26 |  |
 | 621 | 611 | excursus | 2026-11-26 |  |
-| 622 | 612 | excursus | 2026-11-26 | 1 misprint ({{IX}} for printed X, Il. IX, 165) |
-| 623 | 613 | excursus | 2026-11-26 | misprint mark lib. {{II}} (printed I; bbef34c had silently corrected) |
+| 622 | 612 | excursus | 2026-11-26 | 1 misprint ({{X|IX}}, Il. IX, 165) |
+| 623 | 613 | excursus | 2026-11-26 | misprint mark lib. {{I|II}} (bbef34c had silently corrected) |
 | 624 | 614 | excursus | 2026-11-26 |  |
 | 625 | 615 | excursus | 2026-11-26 | 3 fixes (Rooy Spicil., lymphis, liquidae) |
 | 626 | 616 | excursus | 2026-11-26 | 2 fixes (axes in quoted verse, Metam. II. 5) |

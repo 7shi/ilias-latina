@@ -713,7 +713,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 | 291 | 291 | Inque vicem misso fixisset pectora telo |  |
 | 292 | 292 | Praedonis Phrygii, nisi vastum ferrea corpus |  |
 | 293 | 293 | Texisset lorica viri septemplice tergo. |  |
-| 294 | 294 | Insequitur juxta clamor, {{tum}} adversus uterque |  |
+| 294 | 294 | Insequitur juxta clamor, {{tuni\|tum}} adversus uterque |  |
 | 295 | 295 | Constitit, et galea galeam terit, et pede plantam | 295 |
 
 ### Notes
@@ -998,7 +998,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **406** *Occupat ille* [He forestalls / strikes]: thus I have written on the authority of codex H. The vulgates, along with A, have *Occupat ante*.
 - **407** *Vibratumque solo* [And quivering in the ground]. The Helmstedt MS reads *Vitatumque* [and avoided], which I wonder whether it ought to be preferred. — *Stetit* [stood] is from Virgil, *Aen.* II, 52, on the spear of Laocoon: « stetit illa tremens ». Ed.
 - **408** *Ingentem torquet*, etc. [Hurls the huge (spear)], are the very words of Virgil in the cited passage of the *Aeneid*.
-- **409** A. and T. have *Transfoditque* [and pierced through]. H. has *Transadiitque*, from which we have given *Transadigit* [and drives through]. Virgil, *Aen.* IX, 544: « pectora duro {{Transfossi}} ligno ».
+- **409** A. and T. have *Transfoditque* [and pierced through]. H. has *Transadiitque*, from which we have given *Transadigit* [and drives through]. Virgil, *Aen.* IX, 544: « pectora duro {{Tansfossi|Transfossi}} ligno ».
 
 <!-- p. 552 (562) -->
 

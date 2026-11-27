@@ -8,7 +8,7 @@ Book heading: XII.
 | 761 | Perfringit portas ferrataque robora laxat. |  |
 | 762 | Irrumpunt aditus Phryges atque in limine primo |  |
 | 763 | Restantes sternunt Grajos valloque catervas |  |
-| 764 | Deturbant, {{alii}} scalas in moenia poscunt |  |
+| 764 | Deturbant, {{alti\|alii}} scalas in moenia poscunt |  |
 | 765 | Et jaciunt ignes : praebet victoria vires. | 765 |
 | 766 | De muris pugnant Danai turresque per altas |  |
 | 767 | Saxa volant, subeunt acta testudine Troes |  |

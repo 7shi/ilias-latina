@@ -22,7 +22,7 @@ descriptions are translated.
 - Aeacides: fierce, makes for Agamemnon with drawn sword 74; [Aeacides 601]; — [mourns the slaughter of Patroclus 844]; — drives the Trojans with his spear 903; — dreadful, drives the Trojans again 924; — holds the funeral of Patroclus's body, 1005; — wonders at the spirit of the wretched Priam 1026.
 - Aeacidae: Aeneas was no match for Aeacides 897.
 - Aeaciden: that Xanthus may overwhelm Aeacides 914.
-- Nereius heros: pursues Hector in his fear {{938}}; — presses Hector 975.
+- Nereius heros: pursues Hector in his fear {{937|938}}; — presses Hector 975.
 - Pelides: invokes the divinity of his mother 81.
 - Pelidae: the wrath of the proud son of Peleus 1; — the horror (the slaughter of Patroclus) had come to his ears 841.
 - Thetideius heros: spurns the prayers of the
@@ -138,7 +138,7 @@ descriptions are translated.
 - Chrysen: Agamemnon orders Chryses to leave the camp 24.
 - CLONIUS, a Boeotian, makes for Troy with Prothoenor 168–9.
 - CLOTHO (on the shield of Achilles) 891.
-- COROEBUS, sprung from a famous land {{249}}.
+- COROEBUS, sprung from a famous land {{250|249}}.
 - CRETAEUS uterque: both Cretans (Idomeneus and Meriones) 208.
 - CRETHON Crethona: Aeneas kills him 517.
 - CYGNEIS cf. Helena.
@@ -332,7 +332,7 @@ descriptions are translated.
 - Cum Atrida: who persuaded you to contend with the savage son of Atreus? (Helen addresses Paris) 327.
 - MENESTHEUS, of a famous family, the Athenian, leads fifty ships 210–1.
 - MERIONES and Idomeneus, both Cretans, lead eighty ships 208; — slays Phereclus 432; — famous for his father's family, comes forward to the fight with the others 580–1; — beats everyone with the bow in the funeral games 1013.
-- {{MESTHLES}} among the auxiliaries of the Trojans 244.
+- {{MESTHLFS|MESTHLES}} among the auxiliaries of the Trojans 244.
 - MINERVA Minervae: Hecuba comes as a suppliant to the temple of Minerva 551.
 - Pallas nominative: the chaste one holds Achilles by the hand so that he may not make for Agamemnon with the sword 78; — the warlike one stands by Diomedes in battle 394; [ — the Tritonian is suddenly seen before Hector's eyes 936;] — transfers her favour to the Greeks 950.
 - vocative: be present, glorious one (the poet, his course run, prays to the goddess) 1069.
@@ -514,7 +514,7 @@ descriptions are translated.
 - TYDIDES cf. Diomedes.
 - ULIXES, known to all, carries Chryseis back to her country 65; — famous for his counsels, strikes Thersites with the sceptre 139; — the contriver of fraud kills seven young Trojans 527; — the contriver of fraud, when Hector challenges the leaders of the Greeks to arms, comes forward with the others 579; — catches sight of Dolon 707.
 - Ulixem: Diomedes chooses Ulysses as his companion 699.
-- {{Ithacus}} Ithaci: the skill of the Ithacan leads twelve ships to Troy 204.
+- {{Itachus|Ithacus}} Ithaci: the skill of the Ithacan leads twelve ships to Troy 204.
 - Laertius: the son of Laertes beats Ajax in wrestling in the funeral games 1010.
 - VENUS snatches Paris from Menelaus 315; — Aeneas from Diomedes 464; — and Apollo raise the waves of Xanthus against the Greeks 911.
 - Veneris: the offspring of Venus, Aeneas 236 and 483; — Diomedes wounds the right hand of Venus 559; — the same violated her hand 584.

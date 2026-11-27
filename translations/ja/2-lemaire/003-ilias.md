@@ -713,7 +713,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 | 291 | 291 | Inque vicem misso fixisset pectora telo |  |
 | 292 | 292 | Praedonis Phrygii, nisi vastum ferrea corpus |  |
 | 293 | 293 | Texisset lorica viri septemplice tergo. |  |
-| 294 | 294 | Insequitur juxta clamor, {{tum}} adversus uterque |  |
+| 294 | 294 | Insequitur juxta clamor, {{tuni\|tum}} adversus uterque |  |
 | 295 | 295 | Constitit, et galea galeam terit, et pede plantam | 295 |
 
 ### 注釈
@@ -998,7 +998,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **406** *Occupat ille*（彼が機先を制する）：H. 写本の権威によりこのように記した。流布本は A. とともに *Occupat ante* とする。
 - **407** *Vibratumque solo*（地面に突き刺さり震える）。ヘルムシュテット写本（H.）は *Vitatumque*（そして躱された）と読んでおり、そちらを優先すべきではないかとも思われる。――*Stetit*（立った、刺さった）はラオコオンの槍についてのウェルギリウス Aen. II, 52 から採られている: « stetit illa tremens »。パリ編者。
 - **408** *Ingentem torquet* 等（巨大な［槍を］投げつける）は、『アエネーイス』の引用箇所におけるウェルギリウス自身の言葉である。
-- **409** A. および T. は *Transfoditque*（そして突き通した）。H. は *Transadiitque* であり、そこからわれわれは *Transadigit*（そして突き通す）を置いた。Virg. Aen. IX, 544: « pectora duro {{Transfossi}} ligno »。
+- **409** A. および T. は *Transfoditque*（そして突き通した）。H. は *Transadiitque* であり、そこからわれわれは *Transadigit*（そして突き通す）を置いた。Virg. Aen. IX, 544: « pectora duro {{Tansfossi|Transfossi}} ligno »。
 
 <!-- p. 552 (562) -->
 

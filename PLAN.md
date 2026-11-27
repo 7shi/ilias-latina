@@ -159,7 +159,7 @@ translation and checking workflow is recorded in
   `make notes` in texts/. Sections translated after the wrong note are corrected too.
 - An index row that seems wrong is checked in the edition's NNN-index.md
   and NNN-ilias.md (the page images as a last resort) and reported.  It is
-  corrected in double braces in the page file of the index in ocr/ (then
+  marked `{{printed|fixed}}` in the page file of the index in ocr/ (then
   `make join` in texts/) and in its translations, without
   braces in INDEX*.tsv, and by hand in commentary/index-{en,ja}.tsv; then
   `make notes` in texts/.

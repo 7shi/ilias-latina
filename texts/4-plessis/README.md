@@ -134,13 +134,12 @@ header row and four columns:
   for the form last named, as in the index.  Brackets are closed within
   the row: [ ] marks a verse Plessis rejects, < > a supplement.
 
-The misprints of the index are corrected in double braces in 004-index.md:
-{{Amphimachus}} (ELIS, printed "Amphimacus"), {{MESTHLES}}
-("MESTHLFS"), {{naves}} (NESTOR, "navec"), {{Idomeneus}} (PHAESTUS,
-"Idemeneus") and {{Ithacus}} (ULIXES, "Itachus"), and two verses,
-{{938}} (ACHILLES, printed 937; *Nereius* is in 938) and {{249}}
-(COROEBUS, printed 250).  The translations keep the braces where they
-quote the Latin, and around the verses.  The rows of INDEX.tsv and its
+The misprints of the index are marked `{{printed|fixed}}` in 004-index.md:
+{{Amphimacus|Amphimachus}} (ELIS), {{MESTHLFS|MESTHLES}},
+{{navec|naves}} (NESTOR), {{Idemeneus|Idomeneus}} (PHAESTUS) and
+{{Itachus|Ithacus}} (ULIXES), and two verses, {{937|938}} (ACHILLES;
+*Nereius* is in 938) and {{250|249}} (COROEBUS).  The translations
+keep the braces where they quote the Latin, and around the verses.  The rows of INDEX.tsv and its
 translations give the corrections without braces.
 
 The verses are Plessis's own numbers.  They are those of The Latin
@@ -217,7 +216,7 @@ All files in this directory ([001-preface.md](001-preface.md),
 scan.  The full image recheck in
 [PROOFREADING.md](../PROOFREADING.md), step 10, includes every verse and
 note, including readings that form valid Latin words.  Suspected errors
-in the printed text are marked inline with double braces.
+in the printed text are marked inline as `{{printed|fixed}}`.
 
 Misread letters, sigla (such as "IV" or "X" for N, "IVI" for M), numbers,
 Greek quotations, double bars (‖), and index entries have been verified

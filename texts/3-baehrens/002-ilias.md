@@ -184,7 +184,7 @@ Italici Ilias Latina, ed. E. Baehrens, *Poetae Latini Minores* III
 - **77** cauta G. T. Suringar
 - **79** Mentibus FLV | contenta L; intenta Hoeufftius | manuque Higtius
 - **80** lacunam unius uersus significaui
-- **82** Ne = L | se Plistheniden Bergkius Philol. XVI p. 623: se (eras. N) plus thetis (t prior ex corr. L) 0; incredibilia anteriores proposuere | cōtra ita ut cō ex {{corr.}} sit B = = tra N; num Plisthenidis probro ?
+- **82** Ne = L | se Plistheniden Bergkius Philol. XVI p. 623: se (eras. N) plus thetis (t prior ex corr. L) 0; incredibilia anteriores proposuere | cōtra ita ut {{cō.|cō}} ex {{corr|corr.}} sit B = = tra N; num Plisthenidis probro ?
 - **84** iuxta petit et monet armis E: praeteruolat inde per auras E m. 2 suprascr., et ita in textu ceteri omnes (p̄ceps uolat V), qui u. 85 omittunt
 - **85** solus E habet a m. 1 post 82 additum; huc reuocauit Ritschelius | dextra e congressuq; inde scripsi: dextre congressū inde E dextram congressuque; inde Ritschelius (dextram et congressibus Bergkius)
 - **86** aetherias EFV
@@ -294,7 +294,7 @@ Italici Ilias Latina, ed. E. Baehrens, *Poetae Latini Minores* III
 | 142 | 142 | Vix telis caruere manus, ad sidera clamor |  |  |
 | 143 | 143 | Tollitur, et cunctos pugnandi corripit ardor. |  |  |
 | 144 | 144 | Tandem sollertis prudentia Nestoris aeuo |  |  |
-| 145 | 145 | {{Compressam}} miti sedauit pondere turbam | 145 |  |
+| 145 | 145 | {{Compresssam\|Compressam}} miti sedauit pondere turbam | 145 |  |
 | 146 | 146 | Admonuitque duces dictis, responsa recordans |  |  |
 | 147 | 147 | Temporis illius, quo uisus in Aulide serpens |  |  |
 | 148 | 148 | Consumpsit uolucrum bis quattuor arbore fetus |  |  |
@@ -460,7 +460,7 @@ Italici Ilias Latina, ed. E. Baehrens, *Poetae Latini Minores* III
 | 213 | 213 | Et clara uirtute Polyxenus atque Diores. |  |  |
 | 214 | 214 | Hi bis uicenas onerarunt milite naues. |  |  |
 | 215 | 215 | Protesilaus agit totidem fortisque Podarces | 215 |  |
-| 216 | 216 | {{Instructas}} puppes, quot duxit Oileos Aiax. |  |  |
+| 216 | 216 | {{Iustructas\|Instructas}} puppes, quot duxit Oileos Aiax. |  |  |
 | 217 | 217 | Et septem Poeante satus dat in arma carinas. |  |  |
 | 218 | 218 | Quem sequitur iuxta Podalirius atque Machaon, |  |  |
 | 219 | 219 | Altaque ter denis sulcarunt aequora proris. |  |  |
@@ -1288,7 +1288,7 @@ Italici Ilias Latina, ed. E. Baehrens, *Poetae Latini Minores* III
 ### Apparatus
 
 - **598** tremunt Kootenus: premunt 0 (petunt MN; terga premunt supra ras. B) | spumant MN spumamq; B | fera scripsi: per 0
-- **599** Fumiferas (e supra as {{m.}} 2) E Fumigere (g et alt. e ex corr.) L | concrescunt scripsi: concretaq; 0 (cō = = ctaq B concreta MN et crebri E m. 2) | fulgura et ig. E: fulguraq; ig. BFL fulgura in ig. V fulmina et ig. MN (fulminis ig. E m. 2)
+- **599** Fumiferas (e supra as {{m|m.}} 2) E Fumigere (g et alt. e ex corr.) L | concrescunt scripsi: concretaq; 0 (cō = = ctaq B concreta MN et crebri E m. 2) | fulgura et ig. E: fulguraq; ig. BFL fulgura in ig. V fulmina et ig. MN (fulminis ig. E m. 2)
 - **600** magnoque impl. murm. L (et sic E m. 2 corr.): impl. magno quoque murm. E magno impl. (inpl.) sic murm. BFV (in hoc sic supra lin. m. 2) magno inpl. tum murm. MN
 - **601** spurium agnouere Schraderus et Higtius (similis F, M m. 1; q; m. 1 sub lin. add. L)
 - **602** animo MN | armisq; E: teloq; ceteri (telo ex corr. m. 2 L)
@@ -2112,7 +2112,7 @@ Italici Ilias Latina, ed. E. Baehrens, *Poetae Latini Minores* III
 | 989 | 989 | 'Quid mea supplicibus temptas inflectere dictis |  |  |
 | 990 | 990 | Pectora, quem possem discerptum more ferarum, | 990 |  |
 | 991 | 991 | Si sineret natura, meis absumere malis? |  |  |
-| 992 | 992 | Te uero tristesque ferae {{cunctaeque}} uolucres |  |  |
+| 992 | 992 | Te uero tristesque ferae {{cunctaequae\|cunctaeque}} uolucres |  |  |
 | 993 | 993 | Diripient, auidosque canes tua uiscera pascent. |  |  |
 | 994 | 994 | Haec ex te capient Patrocli gaudia manes, |  |  |
 | 995 | 995 | Si capiunt umbrae.' dum talia magnus Achilles | 995 |  |

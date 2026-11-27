@@ -391,7 +391,7 @@
 - [2] 49 Transierant, decimusque dies patefecerat orbem;
   - *Patefecerat orbem*（世界を照らし出した）。これもバルトの指摘どおり、Ovid. Metam. IX, 794: « Postera lux radiis latum patefecerat orbem » から取られている。
 - [3] 49 Transierant decimusque dies patefecerat orbem,
-- [4] 49 Transierant decimusque dies {{patefecerat}} orbem,
+- [4] 49 Transierant decimusque dies {{patefacerat|patefecerat}} orbem,
 - [6] 49 transierant decimusque dies patefecerat orbem,
 
 50 cum Danaum proceres in coetum clarus Achilles
@@ -1165,7 +1165,7 @@
 145 compressam miti sedauit pectore turbam
 - [2] 144 Compressam miti sedavit pectore turbam ,
   - *Compressam miti sedavit*（穏やかに抑えつけ鎮めた）。おそらくウェルギリウスの Georg. IV, 86 の次の言葉から取られたものであろう: « Hi motus animorum atque haec certamina tanta Pulveris exigui jactu compressa quiescent »。またウェルギリウスは Aen. IX, 740 で *sedato pectore*（鎮まった胸で）と言っている。
-- [3] 145 {{Compressam}} miti sedauit pondere turbam
+- [3] 145 {{Compresssam|Compressam}} miti sedauit pondere turbam
 - [4] 145 Compressam miti sedavit pectore turbam
 - [6] 145 compressam miti sedavit pectore turbam
 
@@ -1792,7 +1792,7 @@
 
 216 instructas puppes, quot duxit Oileos Aiax;
 - [2] [215] [Instructas puppes, quas duxit Oileus Ajax].
-- [3] 216 {{Instructas}} puppes, quot duxit Oileos Aiax.
+- [3] 216 {{Iustructas|Instructas}} puppes, quot duxit Oileos Aiax.
 - [4] 216 Instructas puppes, quot duxit Oileos Ajax.
   - Ajax (AJAX Oilei filius; アイアス、オイレウスの子): — オイレウスの子:プロテシラオスとポダルケスは彼と同じ数の船を整えた
 - [6] 216 instructas puppes, quot duxit Oileos Aiax.
@@ -2480,7 +2480,7 @@
 - [6] 293 texisset lorica viri, septemplice tergo
 
 294 Insequitur iuxta clamor; tum aduersus uterque
-- [2] 294 Insequitur juxta clamor, {{tum}} adversus uterque
+- [2] 294 Insequitur juxta clamor, {{tuni|tum}} adversus uterque
 - [3] 294 Insequitur iuxta clamor; tum aduersus uterque
 - [4] 294 Insequitur clamor; tum vero adversus uterque
 - [6] 294 insequitur iuxta clamor; tum adversus uterque
@@ -4143,7 +4143,7 @@
 506 Virtus clara ducis uires accendit Achiuum
 - [2] 506 Virtus clara ducis vires accendit Achivum,
 - [3] 506 Uirtus clara ducis uires accendit Achiuum,
-- [4] 506 Virtus clara ducis vires {{accendit}} Achivum,
+- [4] 506 Virtus clara ducis vires {{ascendit|accendit}} Achivum,
   - Achivum (GRAI; ギリシア人): Achivum:アガメムノンの武勇がアカイア人の力を燃え立たせる
 - [6] 506 virtus clara ducis vires accendit Achivum
   - Achivum (Achivi; アカイア人): -um 506. 657
@@ -4617,7 +4617,7 @@
 563 commutant clipeos inimicaque proelia linquunt.
 - [2] 563 Commutant clypeos, inimicaque praelia linquunt.
 - [3] 563 Commutant clipeos inimicaque praelia lincunt.
-- [4] 563 Commutant clipeos inimicaque proelia {{linquunt}}.
+- [4] 563 Commutant clipeos inimicaque proelia {{lincunt|linquunt}}.
 - [6] 563 commutant clipeos inimicaque proelia linquunt.
 
 ## Book 7
@@ -6207,7 +6207,7 @@
 764 deturbant, alii scalas in moenia poscunt
 - [2] 767 Deturbant, alii scalas in moenia ponunt,
 - [3] 764 Deturbant, alii scalas in moenia poscunt
-- [4] 764 Deturbant, {{alii}} scalas in moenia poscunt
+- [4] 764 Deturbant, {{alti|alii}} scalas in moenia poscunt
 - [6] 764 deturbant, alii scalas in moenia poscunt
 
 765 et iaciunt ignes: auget uictoria uires.
@@ -8023,7 +8023,7 @@
 
 992 Te uero tristesque ferae cunctaeque uolucres
 - [2] 997 Te vero tristesque ferae cunctaeque volucres
-- [3] 992 Te uero tristesque ferae {{cunctaeque}} uolucres
+- [3] 992 Te uero tristesque ferae {{cunctaequae|cunctaeque}} uolucres
 - [4] 992 Te vero tristesque ferae cunctaeque volucres
 - [6] 992 te vero tristesque ferae cunctaeque volucres
 

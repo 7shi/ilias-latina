@@ -9,7 +9,7 @@
 | 503 | In mediam erecto contendit pectore turbam : |  |
 | 504 | Sic ferus Atrides adversos fertur in hostes |  |
 | 505 | Infestasque Phrygum proturbat cuspide turmas. | 505 |
-| 506 | Virtus clara ducis vires {{accendit}} Achivum, |  |
+| 506 | Virtus clara ducis vires {{ascendit\|accendit}} Achivum, |  |
 | 507 | Et spes exacuit languentia militis arma : |  |
 | 508 | Funduntur Teucri, Danai laetantur ovantes. |  |
 | 509 | Tandem hic Aenean immisso tendere curru |  |

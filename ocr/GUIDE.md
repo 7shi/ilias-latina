@@ -24,7 +24,7 @@ in what order the work was done) is in [README.md](README.md).
 The method assumes that a base transcription and the page scans exist:
 
 - **Base text (`<edition>/NNN.txt`)**: one file per page, already proofread,
-  with suspected printed misprints marked `{{...}}`.  The page files are the
+  with printed misprints marked `{{printed|fixed}}`.  The page files are the
   source: any texts derived from them are rebuilt from them and never corrected
   by hand.
 - **Page images (`<edition>/NNN.jpg`)**: scans of the same pages (`NNN` the
@@ -102,7 +102,12 @@ Inspect the image and decide each place as one of three outcomes:
 - **misread**: The scan shows the OCR/base reading is wrong — fix it in `*.txt`
   (step 4).
 - **misprint**: The scan itself has a typographical error — keep the printed reading
-  and mark it with `{{...}}` if appropriate.
+  and add the corrected one in the mark `{{printed|fixed}}`, e.g. `{{ascendit|accendit}}`
+  or `{{.|,}}`; in a row of a Markdown table the bar is escaped,
+  `{{ascendit\|accendit}}`.  `cmpread.py` and `findline.py` compare the printed
+  side with the readings; they also accept `{{printed}}` and
+  `{{printed|LIST|fixed}}` (LIST being numbers joined by `&`), which this
+  repository does not use.
 - **printed**: The base reading matches the scan (false positive from GLM-OCR /
   Tesseract or intentional normalization such as `ae`/`oe` for `æ`/`œ`) — keep as-is.
 

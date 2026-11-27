@@ -1,7 +1,7 @@
 - PENELEUS cum ceteris Graecorum ducibus Trojam petit 167.
 - Penelei atrocis dextra Acamantem Antenoris filium sternit 789.
 - PERGAMA cf. Troja.
-- PHAESTUS Phaestum Maeoniden {{Idomeneus}} ferit 430.
+- PHAESTUS Phaestum Maeoniden {{Idemeneus|Idomeneus}} ferit 430.
 - PHEGEUS hastam in Diomedem emittit 405.
 - Phegea videt in agmine Diomedes 405.
 - PHERECLUS Phereclum Meriones occidit 432.

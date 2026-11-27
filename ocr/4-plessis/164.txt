@@ -16,7 +16,7 @@
 - TYDIDES cf. Diomedes.
 - ULIXES cunctis notus Chryseida ad patriam revehit 65; — consiliis illustris Thersitem sceptro percutit 139; — fraudis commentor Trojanos septem juvenes occidit 527; — fraudis commentor, Hectore duces Graecorum provocante armis, cum aliis procedit 579; — Dolonem adspicit 707.
 - Ulixem socium sibi delegit Diomedes 699.
-- {{Ithacus}} Ithaci sollertia naves duodecim in Trojam ducit 204.
+- {{Itachus|Ithacus}} Ithaci sollertia naves duodecim in Trojam ducit 204.
 - Laertius Ajacem luctando in ludis funebribus vincit 1010.
 - VENUS Paridem Menelao eripit 315; — Aeneam Diomedi 464; — et Apollo Xanthi fluctus in Graecos attollunt 911.
 - Veneris proles Aeneas 236 et 483; — dextram Diomedes vulnerat 559; — manum idem violavit 584.
