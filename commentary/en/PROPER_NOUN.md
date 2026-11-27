@@ -157,7 +157,7 @@ Latin verses 111–251.
 | Dūlichius | Dulichium (of Dulichium) | Island in the Echinades whose forces are led by Meges | v. 201, commentary 201, summary |
 | — | Echinades | Islands in the Ionian Sea off the coast of Aetolia | commentary 201 |
 | — | Elean | Forces from Elis | summary |
-| Elephēnōr | Elephenor | Leader of the Abantes of Euboea | v. 200, commentary 200, commentary 201, summary |
+| Elephēnor | Elephenor | Leader of the Abantes of Euboea | v. 200, commentary 200, commentary 201, summary |
 | Ēlis | Elis | Region and city in the western Peloponnese | v. 212, commentary 212, commentary 213–214 |
 | Ennomus | Ennomus | Leader of the Mysians; bird-diviner; son of Arsinous | v. 246, commentary 246, commentary 247–248, summary |
 | — | Enyalius | God of war (another name for Ares or a war deity) | commentary 208–209 |
@@ -258,7 +258,7 @@ Latin verses 111–251.
 | Priamus | Priam | Aged king of Troy | v. 223, commentary 223–225, commentary 226–235, commentary 236, summary |
 | Prīamidēs | Priamides | Son of Priam (Hector and others) | v. 226, commentary 226–235, summary |
 | Prōtesilāus | Protesilaus | Hero who was the first to die when the Greeks landed at Troy | v. 215, commentary 215–216, commentary 217, summary |
-| Prothoēnōr | Prothoenor | Leader of the Boeotians | v. 168, summary |
+| Prothoēnor | Prothoenor | Leader of the Boeotians | v. 168, summary |
 | Prothous | Prothous | Leader of the Magnetes; son of Tenthredon | v. 199, commentary 199, commentary 200, summary |
 | Pylaeus | Pylaeus | Leader of the Pelasgians; son of Lethus | v. 240, commentary 240, commentary 245, summary |
 | — | Pylos | City ruled by Nestor | commentary 132–135, commentary 176–178 |
@@ -856,7 +856,7 @@ Latin verses 779–789.
 | Priamus | Priam | Aged king of Troy | commentary 789 |
 | Priamēius | the youth of Priam | Epithet describing young Trojans; not restricted to the king's biological sons | v. 789, commentary 789, summary |
 | Promachus | Promachus | Son of Alectryon; Boeotian warrior | v. 788, commentary 788, commentary 789, summary |
-| Prothoēnōr | Prothoenor | Leader of the Boeotians; struck by Polydamas | v. 786, commentary 786, commentary 787, summary |
+| Prothoēnor | Prothoenor | Leader of the Boeotians; struck by Polydamas | v. 786, commentary 786, commentary 787, summary |
 | Telamōn | Telamon | Father of the greater Ajax | commentary 780–781, commentary 787 |
 | Telamōnius | Telamonian | Epithet referring to the greater Ajax, son of Telamon | v. 787, commentary 787, summary |
 | Trōēs | Trojans / Trojan | Collective name for the Trojan forces | v. 782, commentary 779, commentary 780–781, commentary 782, commentary 783–785, commentary 786, commentary 788, summary |
