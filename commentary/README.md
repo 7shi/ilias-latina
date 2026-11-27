@@ -15,7 +15,7 @@ records of completed work and proofreading. Each book was committed first
 as generated and then with the corrections, so that the history keeps
 the two apart.
 
-Its [proper-name table](en/proper_noun.md) records Latin names and
+Its [proper-name table](en/PROPER_NOUN.md) records Latin names and
 expressions, their English renderings, categories and descriptions, and
 locations by book.
 
@@ -25,9 +25,9 @@ in `ja/` (`ja/01`–`ja/24`).
 [ja/README.md](ja/README.md) describes its corresponding section
 files, summaries, proper-name table and records of completed work and
 proofreading. Proper names are recorded book by book in
-[ja/proper_noun.md](ja/proper_noun.md).
+[ja/PROPER_NOUN.md](ja/PROPER_NOUN.md).
 
-[proper_noun.tsv](proper_noun.tsv) brings the two tables together, a
+[PROPER_NOUN.tsv](PROPER_NOUN.tsv) brings the two tables together, a
 row per person, place or word: its Latin (`la`, `—` where it has none),
 English and Japanese names and descriptions, and the books it is found
 in (`refs`). The rows of the same name in different books were merged
@@ -216,7 +216,7 @@ by hand and are not rebuilt when those files change.
 
 ## Books
 
-[books.tsv](books.tsv) gives the summary of each book in a line, in
+[BOOKS.tsv](BOOKS.tsv) gives the summary of each book in a line, in
 English and Japanese (`book`, `en`, `ja`), for the contents of the poem
 on the website.  Each line was written by Claude Opus 5.5 from the
 summary of the book (`en/NN/README.md`, `ja/NN/README.md`), with the

@@ -26,7 +26,7 @@ translated from the Japanese readings.
   (same files, same verse groups), each with the Latin verses, the
   English translation in parentheses `> (...)`, and the commentary.
   The check of a quoted translation (`TRANS_RE`) already accepts `(`.
-- [commentary/en/proper_noun.md](../../commentary/en/proper_noun.md):
+- [commentary/en/PROPER_NOUN.md](../../commentary/en/PROPER_NOUN.md):
   the English forms of the names (for example *Pelides*, *Orcus*). The
   readings use the same forms as the English commentary.
 - The example `en/01/0001.md` and its construction `en/ONESHOT.md`,

@@ -3,7 +3,7 @@
 Latin names and expressions and their English renderings in the
 translation and commentary, organized by book. The English forms were
 checked in the corresponding English book while separating the Latin
-and English columns of the [Japanese table](../ja/proper_noun.md).
+and English columns of the [Japanese table](../ja/PROPER_NOUN.md).
 
 The Latin column gives the headword forms identified in the Latin
 poem, original edition notes and indexes, with spelling variants where

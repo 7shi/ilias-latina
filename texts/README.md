@@ -17,10 +17,10 @@ reference in its own directory:
 - [6-vollmer/](6-vollmer/README.md) — Vollmer's edition: preface, text
   with the *Iliad* lines in the margin and the apparatus, index of names.
 
-[overview.md](overview.md) gathers what the four editors thought of the
+[OVERVIEW.md](OVERVIEW.md) gathers what the four editors thought of the
 poem into one essay in Latin, with
-[English](../translations/en/overview.md) and
-[Japanese](../translations/ja/overview.md) translations: the title and
+[English](../translations/en/OVERVIEW.md) and
+[Japanese](../translations/ja/OVERVIEW.md) translations: the title and
 the author (the acrostic ITALICVS SCRIPSIT, the false name of Pindar),
 the date, the Latin translators of Homer before it, its sources and its
 departures from Homer, the book divisions, its worth and purpose, the
@@ -73,7 +73,7 @@ The Latin Library (see [Iliad](#iliad)).
 by verse, the lines of the *Iliad* that each verse renders, as context
 for translating (see [commentary/](../commentary/README.md#alignment)).
 
-[overview.md](overview.md) (above) draws on the prefaces,
+[OVERVIEW.md](OVERVIEW.md) (above) draws on the prefaces,
 introductions, testimonia, excursus and indexes of the four editions;
 its translations follow it section by section.  Since it is published on the website, it links only to the
 files of the editions.  Its verse numbers are those of The Latin

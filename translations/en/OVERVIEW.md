@@ -1,6 +1,6 @@
 # What the older editors thought of the *Ilias Latina*
 
-English translation of [../../texts/overview.md](../../texts/overview.md).
+English translation of [../../texts/OVERVIEW.md](../../texts/OVERVIEW.md).
 
 This essay is drawn from the prefaces, prooemia, testimonia, excursus
 and indexes of the four editions listed below.  The editors' words have

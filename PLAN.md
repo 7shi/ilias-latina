@@ -54,8 +54,8 @@ What is done:
   corrections book by book, and [HARNESS.md](HARNESS.md) how they were
   drafted in an agent harness.
 - **The proper names**: a table per book in
-  commentary/{en,ja}/proper_noun.md and all of them in
-  commentary/proper_noun.tsv (see [5. The proper names](#5-the-proper-names)).
+  commentary/{en,ja}/PROPER_NOUN.md and all of them in
+  commentary/PROPER_NOUN.tsv (see [5. The proper names](#5-the-proper-names)).
 - **The website**, described below.
 
 ## Website
@@ -85,7 +85,7 @@ in these steps:
    edition (`NNN-*.md` in translations/{en,ja}/EDITION/), each a page of
    its own beside the Latin (`NNN-*-en.html`, `NNN-*-ja.html`), linked
    by tabs above the text, with a line saying that the translation is a
-   draft.  overview.md is published on a page of its own.
+   draft.  OVERVIEW.md is published on a page of its own.
    COMMENTARY.md, INDEX.tsv and notes.md, which are not printed in the
    books, are the working material from which the commentary was made,
    and are not published; nor are links between the pages of the
@@ -97,10 +97,10 @@ in these steps:
    (`NN-en-reading.html`, `NN-ja-reading.html`), linked by tabs and
    section by section, with the contents in `ilias/index{,-ja}.html`.
 6. The proper names of each book
-   (`commentary/{en,ja}/proper_noun.md`) at the end of its commentary,
+   (`commentary/{en,ja}/PROPER_NOUN.md`) at the end of its commentary,
    each location linked to the verse, the section or the summary; and
    all of them, a row per person, place or word
-   (`commentary/proper_noun.tsv`), on `ilias/names.html` and
+   (`commentary/PROPER_NOUN.tsv`), on `ilias/names.html` and
    `ilias/names-ja.html`, "Proper names" (固有名詞) in the sidebar after
    "Commentary and reading", the numbers of the books linked to the
    name in the table of each book, and the Latin of each book's row
@@ -180,12 +180,12 @@ translation and checking workflow is recorded in
 
 ### 5. The proper names
 
-- commentary/en/proper_noun.md and commentary/ja/proper_noun.md: a
+- commentary/en/PROPER_NOUN.md and commentary/ja/PROPER_NOUN.md: a
   table per book (`## Book N`, `## 第N巻`) of the names in its
   commentary, with the Latin, the English (and the Japanese), a
   description and the locations in that book.  The two have the same
   rows in the same order, with the same Latin and English.
-- commentary/proper_noun.tsv: all the names, a row per person, place
+- commentary/PROPER_NOUN.tsv: all the names, a row per person, place
   or word, made once by a script from the two tables (the rows of the
   same name in different books grouped) and merged by hand: the
   descriptions combined, the English forms made consistent (Troes
@@ -223,8 +223,8 @@ translation and checking workflow is recorded in
   braces in INDEX*.tsv, and by hand in commentary/index-{en,ja}.tsv; then
   `make notes` in texts/.
 - A name corrected in the commentary is corrected in the tables of its
-  book in commentary/{en,ja}/proper_noun.md, in both languages, and in
-  its row of commentary/proper_noun.tsv (its forms, description and
+  book in commentary/{en,ja}/PROPER_NOUN.md, in both languages, and in
+  its row of commentary/PROPER_NOUN.tsv (its forms, description and
   `refs`).  Changing the Latin or English of a row changes its anchor,
   so the links to it in the descriptions of the TSV follow; `make
   build` reports any that no longer resolve.
@@ -253,6 +253,15 @@ translation and checking workflow is recorded in
   an existing file.  The exception is the derived files rebuilt by
   `make` in texts/ (notes.md, notes-en/ja.md, iliad.md), which are not
   corrected by hand.
+- File names: a file a reader or a model is meant to read is in
+  capitals (README.md, PLAN.md, COMMENTARY.md, INDEX.tsv, the
+  instructions such as ONESHOT.md), as is one the website publishes
+  (OVERVIEW.md, PROPER_NOUN.md, PROPER_NOUN.tsv, BOOKS.tsv).  A file
+  made or kept along the way, as input to a script or as context for a
+  model, is in lower case (ilias.txt, books.tsv, concordance.md,
+  iliad.md, notes.md, alignment.tsv, commentary-en.tsv, index-en.tsv),
+  even where it is corrected by hand; so are the numbered files of the
+  texts, the commentary and the readings.
 - The translations (`-en.md`, `-ja.md`) follow their originals one for
   one; a correction to an original is made in its translations too.
 - Notation: hands as each edition prints them; a literal `<` is `\<`,

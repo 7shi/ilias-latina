@@ -19,7 +19,7 @@ editions remains draft material outside this targeted review.
 The Japanese forms used in the translation and proofreading, moved
 from PLAN.md. The general naming policy remains in
 [Translating into Japanese](DONE.md#translating-into-japanese);
-[proper_noun.md](proper_noun.md) records occurrences by book.
+[PROPER_NOUN.md](PROPER_NOUN.md) records occurrences by book.
 
 - Gods, in the verses and wherever the commentary speaks of the Latin:
   Iuppiter ユピテル, Iuno ユノ, Venus ウェヌス, Mars マルス, Minerva

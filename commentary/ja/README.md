@@ -23,7 +23,7 @@ editorial policy and source data are described in
 GPT-6.1 Sol checked the Japanese translation, commentary and summaries
 in all 24 books against the English version, edition notes and
 proper-name indexes. It investigated inconsistent name mappings in
-[proper_noun.md](proper_noun.md), checked their occurrences and Japanese
+[PROPER_NOUN.md](PROPER_NOUN.md), checked their occurrences and Japanese
 katakana conventions, and corrected the table and running text while
 preserving distinctions between Latin and Greek forms and namesakes.
 
@@ -47,7 +47,7 @@ kept pending work in `PLAN.md`, and wrote the directory guides.
 | `01/`–`24/` | One directory for each book. Read its numbered section files in order. |
 | `NN/VVVV.md` | A section with the same filename as its English counterpart: `NN` is the two-digit book number and `VVVV` the four-digit first Latin verse number. It contains a heading with Latin and Homeric references, the Latin verses with a Japanese translation under each, then commentary on the section. |
 | `NN/README.md` | The Japanese translation of the English book summary. It is distinct from this directory guide. |
-| [proper_noun.md](proper_noun.md) | Proper names recorded by book, with separate Latin, English and Japanese columns, explanations and verse references; it corresponds to the [English table](../en/proper_noun.md). |
+| [PROPER_NOUN.md](PROPER_NOUN.md) | Proper names recorded by book, with separate Latin, English and Japanese columns, explanations and verse references; it corresponds to the [English table](../en/PROPER_NOUN.md). |
 | [DONE.md](DONE.md) | Completed translation, checking, TSV preparation and propagation procedures and history. |
 | [PROOFREADING.md](PROOFREADING.md) | Settled Japanese forms, corrections by book, and source-based decisions on reported draft differences, including English errors found during that review. |
 

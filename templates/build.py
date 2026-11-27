@@ -7,7 +7,7 @@ README.md and INDEX.md, and generates:
 - dist/index.html                   landing page
 - dist/ilias/index{,-ja}.html       the contents of the poem: the books with
                                     their verses and a summary in a line
-                                    (commentary/books.tsv)
+                                    (commentary/BOOKS.tsv)
 - dist/ilias/NN{,-en,-ja}.html      the poem book by book: the Latin of The
                                     Latin Library (texts/ilias.txt), and the
                                     English and Japanese translation with
@@ -18,13 +18,13 @@ README.md and INDEX.md, and generates:
                                     (reading/{en,ja}/NN/), with the same
                                     anchors
 - dist/ilias/names{,-ja}.html       all the proper names, a row per person,
-                                    place or word (commentary/proper_noun.tsv),
+                                    place or word (commentary/PROPER_NOUN.tsv),
                                     each with the books it is found in,
                                     linked to its row in the table of the
-                                    book (commentary/{en,ja}/proper_noun.md)
+                                    book (commentary/{en,ja}/PROPER_NOUN.md)
                                     at the end of the commentary (#n-achilles)
 - dist/overview{,-en,-ja}.html       the overview of the editors' views
-                                    (texts/overview.md) and its
+                                    (texts/OVERVIEW.md) and its
                                     translations, with an anchor for each
                                     numbered section (#s1)
 - dist/texts/EDITION/index.html     per-edition page: the overview from the
@@ -217,12 +217,12 @@ class Edition:
         return self.out_ja if lang == "ja" else self.out
 
 
-# The overview of the editors' views (texts/overview.md), in Latin, and its
+# The overview of the editors' views (texts/OVERVIEW.md), in Latin, and its
 # translations: a page of each variant, like a section file.
 OVERVIEW_SRCS = {
-    "": TEXTS_DIR / "overview.md",
-    "en": TRANSLATIONS_DIR / "en" / "overview.md",
-    "ja": TRANSLATIONS_DIR / "ja" / "overview.md",
+    "": TEXTS_DIR / "OVERVIEW.md",
+    "en": TRANSLATIONS_DIR / "en" / "OVERVIEW.md",
+    "ja": TRANSLATIONS_DIR / "ja" / "OVERVIEW.md",
 }
 # The opening note of a translation of the overview, which names its
 # original; the tabs of the page do that on the site.
@@ -261,7 +261,7 @@ READING_README = f"{REPO_URL}/blob/main/reading/README.md"
 # with commentary and the reading.
 POEM_VARIANTS = ["", "en", "en-reading", "ja", "ja-reading"]
 # The summary of each book in a line, in English and Japanese.
-BOOKS_TSV = COMMENTARY_DIR / "books.tsv"
+BOOKS_TSV = COMMENTARY_DIR / "BOOKS.tsv"
 
 
 @dataclass
@@ -459,8 +459,8 @@ def render_reading(book: Book, lang: str) -> str:
 # The proper names of each book, a table per book (`## Book N`, `## 第N巻`)
 # in each language, shown at the end of the book's commentary; and all of
 # them, a row per person, place or word, on a page of their own.
-PROPER_NOUN_MD = {lang: COMMENTARY_DIR / lang / "proper_noun.md" for lang in ("en", "ja")}
-PROPER_NOUN_TSV = COMMENTARY_DIR / "proper_noun.tsv"
+PROPER_NOUN_MD = {lang: COMMENTARY_DIR / lang / "PROPER_NOUN.md" for lang in ("en", "ja")}
+PROPER_NOUN_TSV = COMMENTARY_DIR / "PROPER_NOUN.tsv"
 NAME_BOOK_RE = re.compile(r"^## (?:Book |第)(\d+)巻?$")
 # A location in the table of a book: a verse, a section of the commentary
 # (by its verses) or the summary.
@@ -556,7 +556,7 @@ def render_names(book: Book, lang: str) -> str:
 
 
 def load_all_names(books: list[Book]) -> list[dict]:
-    """The rows of commentary/proper_noun.tsv, each with its anchor and,
+    """The rows of commentary/PROPER_NOUN.tsv, each with its anchor and,
     for each book it is found in, the anchor of its row in that book's
     table: the row of the same name, of the same English where the book
     has more than one."""
@@ -624,9 +624,9 @@ def site_target(repo_path: str, variant: str = "") -> str | None:
     a page of a variant, a section file leads to the same variant and an
     edition to its Japanese page if the variant is
     Japanese; a translation leads to its own page."""
-    if repo_path == "texts/overview.md":
+    if repo_path == "texts/OVERVIEW.md":
         return overview_out("")  # the translations cite it as the Latin
-    m = re.fullmatch(r"translations/(en|ja)/overview\.md", repo_path)
+    m = re.fullmatch(r"translations/(en|ja)/OVERVIEW\.md", repo_path)
     if m:
         return overview_out(m.group(1))
     m = re.fullmatch(r"texts/([^/]+)/(?:README\.md)?", repo_path)
@@ -944,7 +944,7 @@ def edition_intro_ja(key: str) -> str:
 def landing_ja() -> list[tuple[str, str | None, str]]:
     """The sections of translations/ja/README.md, the text of the Japanese
     landing page, as (heading, link of the heading, Markdown); a heading
-    may be a link (`## [概説](overview.md)`)."""
+    may be a link (`## [概説](OVERVIEW.md)`)."""
     text = (TRANSLATIONS_DIR / "ja" / "README.md").read_text()
     sections = []
     for s in text.split("\n## ")[1:]:
@@ -1063,8 +1063,8 @@ def landing_intro() -> tuple[str, str, str, str]:
     refs = refs.replace("](#", "](README.md#")
     texts = (TEXTS_DIR / "README.md").read_text().split("\n", 1)[1]
     editions = texts.split("\n\nThe texts of the editions", 1)[0]
-    editions, overview = editions.split("\n\n[overview.md](overview.md)", 1)
-    overview = "[overview.md](overview.md)" + overview
+    editions, overview = editions.split("\n\n[OVERVIEW.md](OVERVIEW.md)", 1)
+    overview = "[OVERVIEW.md](OVERVIEW.md)" + overview
     editions = ITEM_NOTE_RE.sub("", editions)
     editions = EDITION_LINK_RE.sub(
         lambda m: f"[{load_edition(m.group(1)).name}](", editions
@@ -1072,11 +1072,11 @@ def landing_intro() -> tuple[str, str, str, str]:
     # The link that names the file is the subject of the paragraph; on the
     # site the heading links to the essay, and the paragraph describes it.
     overview = overview.replace(
-        "[overview.md](overview.md) gathers what the four editors thought of the\npoem into one essay in Latin",
+        "[OVERVIEW.md](OVERVIEW.md) gathers what the four editors thought of the\npoem into one essay in Latin",
         "What the four editors thought of the poem, gathered into one essay in\nLatin",
         1,
     )
-    assert "[overview.md]" not in overview, overview
+    assert "[OVERVIEW.md]" not in overview, overview
     return about.strip(), overview.strip(), editions.strip(), refs
 
 

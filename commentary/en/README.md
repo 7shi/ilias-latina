@@ -30,7 +30,7 @@ and scope of that review are recorded in
 
 GPT-6.1 Sol also separated the Latin and English columns of the Japanese
 proper-name table, checked the English forms in the corresponding books,
-and created [proper_noun.md](proper_noun.md). It translated the Japanese
+and created [PROPER_NOUN.md](PROPER_NOUN.md). It translated the Japanese
 categories and descriptions for all 24 books and 1,026 entries, removed
 the contents lists from both tables and placed verse ranges below the
 book headings. It organized completed work in `DONE.md` and
@@ -44,7 +44,7 @@ directory guides.
 | `01/`–`24/` | One directory for each book. Read its numbered section files in order. |
 | `NN/VVVV.md` | A section, named after its first Latin verse: `NN` is the two-digit book number and `VVVV` the four-digit verse number. It contains a heading with Latin and Homeric references, the Latin verses with an English translation under each, then commentary on the section. |
 | `NN/README.md` | A summary of the book, prepared as context for generating the next book. It is distinct from this directory guide. |
-| [proper_noun.md](proper_noun.md) | Latin names and expressions, their English renderings, categories and descriptions, and locations by book; the corresponding Japanese table also supplies Japanese forms. |
+| [PROPER_NOUN.md](PROPER_NOUN.md) | Latin names and expressions, their English renderings, categories and descriptions, and locations by book; the corresponding Japanese table also supplies Japanese forms. |
 | [DONE.md](DONE.md) | Completed generation, checking and propagation procedures, with the review status. |
 | [PROOFREADING.md](PROOFREADING.md) | Settled forms, differences between the editions, and specific proofreading observations and decisions. |
 

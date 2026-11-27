@@ -9,7 +9,7 @@ and the readings of [../reading/](../reading/README.md),
 the transcriptions of the four
 editions in [../texts/](../texts/README.md) and their English and
 Japanese translations in [../translations/](../translations/README.md),
-and the overview of the editors' views, [../texts/overview.md](../texts/overview.md), with its
+and the overview of the editors' views, [../texts/OVERVIEW.md](../texts/OVERVIEW.md), with its
 translations.
 
 file|description
@@ -17,13 +17,13 @@ file|description
 [base.html](base.html) | page skeleton shared by all pages: sidebar, main column and footer (with the link to the repository on GitHub)
 [_sidebar.html](_sidebar.html) | sidebar: the contents of the poem with the numbers of the books, always shown, then the proper names, then the overview (with its numbered sections on its own pages), then the editions and their files, with the printed pages of the current file; the files link to the variant of the current page (the transcription, or the English or Japanese translation)
 [_lang_tabs.html](_lang_tabs.html) | tabs under the title of a page in English and Japanese only (the landing pages, the edition pages, the contents of the poem, the proper names), from its `alternates`
-[index.html](index.html) | landing pages: `index.html`, "About the poem" from the root [README.md](../README.md), the poem, then the introduction of the overview and the list of editions from the top of [texts/README.md](../texts/README.md), then the Portuguese translation and the Greek *Iliad* (Monro and Allen, from Perseus) from the References of the root README (`LANDING_REFERENCES` in build.py; its links to its own sections lead to it on GitHub); `index-ja.html`, the same in Japanese from [translations/ja/README.md](../translations/ja/README.md); the headings of the poem and the overview link to their pages (in translations/ja/README.md the heading is the link, `## [概説](overview.md)`; in English the paragraph of texts/README.md, which begins with the link to overview.md, is reworded without it); both end with the license (CC0 1.0, from `UI` in build.py), which places no restriction on the transcriptions and translations
+[index.html](index.html) | landing pages: `index.html`, "About the poem" from the root [README.md](../README.md), the poem, then the introduction of the overview and the list of editions from the top of [texts/README.md](../texts/README.md), then the Portuguese translation and the Greek *Iliad* (Monro and Allen, from Perseus) from the References of the root README (`LANDING_REFERENCES` in build.py; its links to its own sections lead to it on GitHub); `index-ja.html`, the same in Japanese from [translations/ja/README.md](../translations/ja/README.md); the headings of the poem and the overview link to their pages (in translations/ja/README.md the heading is the link, `## [概説](OVERVIEW.md)`; in English the paragraph of texts/README.md, which begins with the link to OVERVIEW.md, is reworded without it); both end with the license (CC0 1.0, from `UI` in build.py), which places no restriction on the transcriptions and translations
 [edition.html](edition.html) | per-edition pages (`texts/NAME/index.html` and its Japanese `index-ja.html`, the name of the edition without the number of the Internet Archive list: `texts/lemaire/`): the edition's README up to its Files section, and the full contents of its scan
 [text.html](text.html) | per-file pages (`texts/NAME/NNN-SECTION.html`; the number keeps the order of the files in the book): one section file of an edition, with its translations in `NNN-SECTION-en.html` and `NNN-SECTION-ja.html`
-[names.html](names.html) | all the proper names (`ilias/names.html`, `ilias/names-ja.html`) from [../commentary/proper_noun.tsv](../commentary/proper_noun.tsv), each with the books it is found in
-[poem.html](poem.html) | the contents of the poem (`ilias/index.html`, `ilias/index-ja.html`): a table of the books with their verses and the summary in a line from [../commentary/books.tsv](../commentary/books.tsv)
+[names.html](names.html) | all the proper names (`ilias/names.html`, `ilias/names-ja.html`) from [../commentary/PROPER_NOUN.tsv](../commentary/PROPER_NOUN.tsv), each with the books it is found in
+[poem.html](poem.html) | the contents of the poem (`ilias/index.html`, `ilias/index-ja.html`): a table of the books with their verses and the summary in a line from [../commentary/BOOKS.tsv](../commentary/BOOKS.tsv)
 [ilias.html](ilias.html) | the poem, a book per page (`ilias/01.html`), with its English and Japanese translations and commentary in `ilias/01-en.html` and `ilias/01-ja.html`, and the readings in `ilias/01-en-reading.html` and `ilias/01-ja-reading.html`
-[overview.html](overview.html) | the overview of the editors' views (`overview.html`) from [texts/overview.md](../texts/overview.md), with its translations in `overview-en.html` and `overview-ja.html`
+[overview.html](overview.html) | the overview of the editors' views (`overview.html`) from [texts/OVERVIEW.md](../texts/OVERVIEW.md), with its translations in `overview-en.html` and `overview-ja.html`
 [static/](static/) | CSS copied as-is into `dist/assets/`
 [deploy.sh](deploy.sh) | publishes `dist/` to the `gh-pages` branch
 
@@ -73,7 +73,7 @@ file|description
   numbers of the books, shown on every page; the heading links to the
   contents of the poem
   (`ilias/index.html`, `ilias/index-ja.html`): a table of the books,
-  their verses and their summaries in a line (commentary/books.tsv).  The Latin page is a table of the verses with their numbers;
+  their verses and their summaries in a line (commentary/BOOKS.tsv).  The Latin page is a table of the verses with their numbers;
   a translation has the summary of the book (its README.md), then each
   section file (`NNNN.md`): its heading (`### 1–8 (*Iliad* 1.1–7)`,
   with the anchor `#s1`), its verses as a table with the Latin from
@@ -103,7 +103,7 @@ file|description
   reading/README.md on GitHub.  The row of tabs scrolls on its own
   when it is too wide for the screen.
 - **Proper names**: the table of each book in
-  commentary/{en,ja}/proper_noun.md (`## Book N`, `## 第N巻`) ends the
+  commentary/{en,ja}/PROPER_NOUN.md (`## Book N`, `## 第N巻`) ends the
   page of the commentary of that book, under the heading "Proper
   names" (固有名詞, `#names`), each row
   with an anchor from its Latin, or its English where it has none
@@ -114,21 +114,21 @@ file|description
   below.  Its locations link to the verse
   (`#v`), the section (`#s`) or the summary (`#summary`) on the same
   page.  All the names, a row per person, place or word
-  (commentary/proper_noun.tsv), are a page of their own in each
+  (commentary/PROPER_NOUN.tsv), are a page of their own in each
   language (`ilias/names.html`, `ilias/names-ja.html`), "Proper names"
   (固有名詞) in the sidebar after "Commentary and reading": each row
   has an anchor from its Latin (`#achilles`, `#acamas-2`), which the
   links of the descriptions to other rows use, and the numbers of the
   books where it is found link to its row in the table of each book.
   On a phone each row of these tables becomes a block.
-- **Overview**: texts/overview.md, in Latin, and its translations in
-  translations/{en,ja}/overview.md are pages like the three of a
+- **Overview**: texts/OVERVIEW.md, in Latin, and its translations in
+  translations/{en,ja}/OVERVIEW.md are pages like the three of a
   section file (`overview.html`, `overview-en.html`,
   `overview-ja.html`), with the same tabs, listed in
   the sidebar ("Overview", 概説).  Its numbered sections have the same
   anchors in the three (`## 1. …` is `#s1`), listed in the sidebar on
   its pages and carried over by the tabs.  The opening note of a
-  translation is dropped, and a link to texts/overview.md leads to the
+  translation is dropped, and a link to texts/OVERVIEW.md leads to the
   Latin page; the overview links only to the files of the editions.
   There is no draft note.
 
