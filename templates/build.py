@@ -5,6 +5,10 @@ Reads the section files of the four editions in texts/EDITION/NNN-*.md
 README.md and INDEX.md, and generates:
 
 - dist/index.html                   landing page
+- dist/overview{,-en,-ja}.html       the overview of the editors' views
+                                    (texts/overview.md) and its
+                                    translations, with an anchor for each
+                                    numbered section (#s1)
 - dist/texts/EDITION/index.html     per-edition page: the overview from the
                                     edition's README.md and its files
 - dist/texts/EDITION/NNN-NAME.html  per-file page: the transcription, with
@@ -54,6 +58,7 @@ UI = {
         "site_title": "Ilias Latina",
         "home": "index.html",
         "editions": "Editions",
+        "overview": "Overview",
         "footer": "Transcriptions of public-domain scans on the Internet Archive, checked against the page images.",
         "source": "Source on GitHub",
         "edition": "Edition",
@@ -72,6 +77,7 @@ UI = {
         "site_title": "イリアス・ラティナ",
         "home": "index-ja.html",
         "editions": "校訂版",
+        "overview": "概説",
         "footer": "Internet Archive で公開されているパブリックドメインのスキャンの翻刻（ページ画像と照合済み）。",
         "source": "GitHub のソース",
         "edition": "校訂版",
@@ -160,6 +166,25 @@ class Edition:
         return self.out_ja if lang == "ja" else self.out
 
 
+# The overview of the editors' views (texts/overview.md), in Latin, and its
+# translations: a page of each variant, like a section file.
+OVERVIEW_SRCS = {
+    "": TEXTS_DIR / "overview.md",
+    "en": TRANSLATIONS_DIR / "en" / "overview.md",
+    "ja": TRANSLATIONS_DIR / "ja" / "overview.md",
+}
+# The opening note of a translation of the overview, which names its
+# original; the tabs of the page do that on the site.
+OVERVIEW_NOTE_RE = re.compile(r"(?:English translation of |\[[^\]]*\]\([^)]*\) の日本語訳).*?\n\n", re.S)
+# A numbered section of the overview ("## 1. De carmine"), with the anchor
+# #s1 on every variant.
+OVERVIEW_SECTION_RE = re.compile(r"^## (\d+)\. (.*)$", re.M)
+
+
+def overview_out(variant: str) -> str:
+    return f"overview{'-' + variant if variant else ''}.html"
+
+
 def slug(key: str) -> str:
     """The name of an edition on the site, without the number of the
     Internet Archive list that prefixes it in the repository."""
@@ -187,8 +212,13 @@ def variant_of(out: str) -> str:
 def site_target(repo_path: str, variant: str = "") -> str | None:
     """The page on the site that publishes a repository file, if any.  From
     a page of a variant, a section file leads to the same variant and an
-    edition to its Japanese page if the variant is Japanese; a translation
-    leads to its own page."""
+    edition to its Japanese page if the variant is
+    Japanese; a translation leads to its own page."""
+    if repo_path == "texts/overview.md":
+        return overview_out("")  # the translations cite it as the Latin
+    m = re.fullmatch(r"translations/(en|ja)/overview\.md", repo_path)
+    if m:
+        return overview_out(m.group(1))
     m = re.fullmatch(r"texts/([^/]+)/(?:README\.md)?", repo_path)
     if m and m.group(1) in EDITIONS:
         return f"texts/{slug(m.group(1))}/index{'-ja' if variant == 'ja' else ''}.html"
@@ -236,6 +266,12 @@ class SiteTreeprocessor(Treeprocessor):
                     del a.attrib["href"]
                 else:
                     a.set("href", new)
+        # The numbered sections of the overview have the same anchors in
+        # every variant (#s1).
+        for h2 in root.iter("h2"):
+            m = re.match(r"(\d+)\. ", h2.text or "")
+            if m:
+                h2.set("id", f"s{m.group(1)}")
         seen: set[str] = set()
         permalink = UI["ja" if variant_of(self.out) == "ja" else "en"]["permalink"]
         for table in root.iter("table"):
@@ -594,18 +630,23 @@ def edition_contents(key: str, out: str) -> dict:
     }
 
 
-def landing_intro() -> tuple[str, str]:
-    """The opening and 'About the poem' of the root README, and the list
-    of editions at the top of texts/README.md."""
+def landing_intro() -> tuple[str, str, str]:
+    """'About the poem' of the root README, and the list of editions at the
+    top of texts/README.md with the introduction of the overview after
+    it."""
     root = (ROOT / "README.md").read_text()
     about = re.search(r"\n## About the poem\n(.*?)\n## ", root, re.S).group(1)
     texts = (TEXTS_DIR / "README.md").read_text().split("\n", 1)[1]
     editions = texts.split("\n\nThe texts of the editions", 1)[0]
+    editions, overview = editions.split("\n\n[overview.md](overview.md)", 1)
+    overview = "[overview.md](overview.md)" + overview
     editions = ITEM_NOTE_RE.sub("", editions)
     editions = EDITION_LINK_RE.sub(
         lambda m: f"[{load_edition(m.group(1)).name}](", editions
     )
-    return about.strip(), editions.strip()
+    # The link text names the file; on the site it is the essay.
+    overview = overview.replace("[overview.md](overview.md)", "[The overview](overview.md)", 1)
+    return about.strip(), overview.strip(), editions.strip()
 
 
 # --- build --------------------------------------------------------------
@@ -639,13 +680,26 @@ def main() -> None:
                 body = preprocess(body, tf.pages[variant], ed.key, variant or "en")
                 rendered[out] = (render(header, src, out), render(body, src, out))
 
+    # The overview: its title, its sections for the sidebar and its body.
+    overview = {"outs": {v: overview_out(v) for v in VARIANTS}, "titles": {}, "sections": {}}
+    for variant, src in OVERVIEW_SRCS.items():
+        out = overview_out(variant)
+        title, body = src.read_text().split("\n", 1)
+        body = OVERVIEW_NOTE_RE.sub("", body.lstrip("\n"), count=1)
+        overview["titles"][variant] = inline(title.removeprefix("# "), src, out)
+        overview["sections"][variant] = [
+            {"id": f"s{m.group(1)}", "label": inline(m.group(2), src, out)}
+            for m in OVERVIEW_SECTION_RE.finditer(body)
+        ]
+        rendered[out] = ("", render(body, src, out))
+
     def write(out: str, template: str, **ctx) -> None:
         base = os.path.relpath(".", os.path.dirname(out) or ".")
         base = "" if base == "." else base + "/"
         lang = ctx.pop("lang", "en")
         ctx.setdefault("variant", "ja" if lang == "ja" else "")
         html = env.get_template(template).render(
-            base=base, editions=editions, lang=lang, ui=UI[lang], site_title=UI[lang]["site_title"],
+            base=base, editions=editions, overview=overview, lang=lang, ui=UI[lang], site_title=UI[lang]["site_title"],
             repo_url=REPO_URL, **ctx
         )
         path = DIST_DIR / out
@@ -657,13 +711,14 @@ def main() -> None:
         {"lang": "en", "href": "index.html", "label": "English"},
         {"lang": "ja", "href": "index-ja.html", "label": "日本語"},
     ]
-    about, editions_md = landing_intro()
+    about, overview_md, editions_md = landing_intro()
     write(
         "index.html",
         "index.html",
         alternates=alternates,
         sections=[
             ("", render(about, ROOT / "README.md", "index.html", github=True)),
+            ("Overview", render(overview_md, TEXTS_DIR / "README.md", "index.html", github=True)),
             ("The editions", render(editions_md, TEXTS_DIR / "README.md", "index.html", github=True)),
         ],
     )
@@ -679,6 +734,23 @@ def main() -> None:
             for i, (heading, text) in enumerate(sections)
         ],
     )
+
+    # The overview in Latin and its translations, like a section file.
+    for variant in VARIANTS:
+        write(
+            overview_out(variant),
+            "overview.html",
+            lang="ja" if variant == "ja" else "en",
+            variant=variant,
+            variants=VARIANTS,
+            alternates=[{"lang": v or "la", "href": overview_out(v)} for v in VARIANTS],
+            switch=[
+                {"lang": "en", "href": overview_out("en" if variant == "ja" else variant), "label": "English"},
+                {"lang": "ja", "href": overview_out("ja"), "label": "日本語"},
+            ],
+            body=rendered[overview_out(variant)][1],
+            current_overview=True,
+        )
 
     for ed in editions:
         src = TEXTS_DIR / ed.key / "README.md"

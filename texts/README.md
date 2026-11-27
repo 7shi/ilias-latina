@@ -17,6 +17,17 @@ reference in its own directory:
 - [6-vollmer/](6-vollmer/README.md) — Vollmer's edition: preface, text
   with the *Iliad* lines in the margin and the apparatus, index of names.
 
+[overview.md](overview.md) gathers what the four editors thought of the
+poem into one essay in Latin, with
+[English](../translations/en/overview.md) and
+[Japanese](../translations/ja/overview.md) translations: the title and
+the author (the acrostic ITALICVS SCRIPSIT, the false name of Pindar),
+the date, the Latin translators of Homer before it, its sources and its
+departures from Homer, the book divisions, its worth and purpose, the
+manuscripts and editions, and the scholars who worked on it.  It keeps
+the editors' words where possible and links each point to the page of
+the edition.
+
 The texts of the editions are built from the page files in
 [../ocr/](../ocr/README.md), which are corrected against the page images:
 `make join` in this directory ([scripts/join.py](scripts/join.py)) joins
@@ -62,12 +73,16 @@ The Latin Library (see [Iliad](#iliad)).
 by verse, the lines of the *Iliad* that each verse renders, as context
 for translating (see [commentary/](../commentary/README.md#alignment)).
 
-[overview.md](overview.md) draws the prefaces, introductions, testimonia,
-excursus and indexes of the four editions together into one essay in
-Latin, keeping the editors' words where possible and linking each point
-to the page; it is translated into English
-([../translations/en/overview.md](../translations/en/overview.md)) and Japanese
-([../translations/ja/overview.md](../translations/ja/overview.md)).
+[overview.md](overview.md) (above) draws on the prefaces,
+introductions, testimonia, excursus and indexes of the four editions;
+its translations follow it section by section.  Since it is published on the website, it links only to the
+files of the editions.  Its verse numbers are those of The Latin
+Library ([ilias.txt](ilias.txt)), with Wernsdorf's in square brackets
+where they differ, and the book divisions of the four editions are
+compared in [concordance.md](concordance.md#book-divisions); the
+misprint in Vollmer's list of the books 16–18 is discussed under
+[Book divisions](#book-divisions).  The passages it draws on were
+collected in full in an earlier commit of the file (a08b98f).
 
 [MEMO.md](MEMO.md) records findings from checking the texts against
 each other, e.g. that the text of The Latin Library is based on

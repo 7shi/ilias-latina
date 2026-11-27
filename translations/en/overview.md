@@ -3,16 +3,12 @@
 English translation of [../../texts/overview.md](../../texts/overview.md).
 
 This essay is drawn from the prefaces, prooemia, testimonia, excursus
-and indexes of the four editions organized in this directory.  The
-editors' words have been kept wherever possible, but brought into
-continuous prose; what is quoted word for word is set in quotation
-marks (translated here; the Latin is in [../../texts/overview.md](../../texts/overview.md)).
-Page references are to the editions and are linked to the passages
-themselves.  Verse numbers are those of The Latin Library
-([../../texts/ilias.txt](../../texts/ilias.txt)); Wernsdorf's, where they differ, are added in
-square brackets (see [../../texts/concordance.md](../../texts/concordance.md)).  The passages
-themselves are collected in full in an earlier commit of the Latin
-version (a08b98f).
+and indexes of the four editions listed below.  The editors' words have
+been kept wherever possible, but brought into continuous prose; what is
+quoted word for word is set in quotation marks (translated here from
+the Latin essay).  Page references are to the editions and are linked
+to the passages themselves.  Verse numbers are those of The Latin
+Library; Wernsdorf's, where they differ, are added in square brackets.
 
 | Editor | Edition | Sources |
 |---|---|---|
@@ -441,9 +437,9 @@ take into his apparatus the manuscripts' notes on the ends and
 beginnings of the books, added a list at the foot of the page, and
 "instead of this useless division, which does not always agree with
 Homer either" set the Greek verses in the margin
-([pp. VII–VIII](../../texts/6-vollmer/001-preface.md#p-vii)).  His list (for books
-16–18, whose numbers seem corrupted by a misprint, see
-[../../texts/README.md](../../texts/README.md#book-divisions)):
+([pp. VII–VIII](../../texts/6-vollmer/001-preface.md#p-vii)).  His list (the numbers of
+books 16–18 seem corrupted by a misprint, perhaps for 805–835, 836–838
+and 839–891):
 
 | Book | Verses | Book | Verses | Book | Verses |
 |---|---|---|---|---|---|
@@ -457,8 +453,7 @@ Homer either" set the Greek verses in the margin
 | 8 | 650–685 | 16 | 805–855 | 24 | 1015–1070 |
 
 Plessis and Wernsdorf join books 19 and 20 into one, as Plessis does in
-the table of proportions above.  The divisions of the four editions are
-compared in [../../texts/concordance.md](../../texts/concordance.md).
+the table of proportions above.
 
 ## 7. Talent, purpose and worth
 

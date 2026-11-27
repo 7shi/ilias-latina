@@ -1,16 +1,12 @@
 # De Iliade Latina quid veteres editores senserint
 
 Haec commentatio ex praefationibus, prooemiis, testimoniis, excursibus
-indicibusque quattuor editionum, quae in hoc indice digestae sunt,
-conflata est et eodem ordine procedit quo
-[../translations/en/overview.md](../translations/en/overview.md).  Editorum verba, ubi fieri potuit,
-retinuimus, sed in orationem continuam redegimus; quae ad verbum
-afferuntur, signis « » inclusa sunt et scripturam editorum servant.
-Paginae ad editiones referuntur et cum locis ipsis coniunctae sunt.
-Versuum numeri sunt Bibliothecae Latinae ([ilias.txt](ilias.txt));
-Wernsdorfiani, ubi differunt, uncis quadratis adduntur (vide
-[concordance.md](concordance.md)).  Loci ipsi integri in commissione
-praecedente huius documenti (a08b98f) collecti sunt.
+indicibusque quattuor editionum, quae infra enumerantur, conflata est.
+Editorum verba, ubi fieri potuit, retinuimus, sed in orationem
+continuam redegimus; quae ad verbum afferuntur, signis « » inclusa sunt
+et scripturam editorum servant.  Paginae ad editiones referuntur et cum
+locis ipsis coniunctae sunt.  Versuum numeri sunt Bibliothecae Latinae;
+Wernsdorfiani, ubi differunt, uncis quadratis adduntur.
 
 | Editor | Editio | Fontes |
 |---|---|---|
@@ -417,9 +413,9 @@ scholarum redegisse » concludat.  Itaque codicum de librorum finibus
 et initiis adnotationes in apparatum non recepit, indicem in margine
 imo addidit, et « pro hac inutili divisione quae nec cum Homero semper
 concinit » versus Graecos in margine apposuit
-([pp. VII–VIII](6-vollmer/001-preface.md#p-vii)).  Index eius (de libris
-XVI–XVIII, quorum numeri mendo typographico corrupti videntur, vide
-[README.md](README.md#book-divisions)):
+([pp. VII–VIII](6-vollmer/001-preface.md#p-vii)).  Index eius (librorum
+XVI–XVIII numeri mendo typographico corrupti videntur, fortasse pro
+805—835, 836—838, 839—891):
 
 | Liber | v. | Liber | v. | Liber | v. |
 |---|---|---|---|---|---|
@@ -433,8 +429,7 @@ XVI–XVIII, quorum numeri mendo typographico corrupti videntur, vide
 | VIII | 650—685 | XVI | 805—855 | XXIV | 1015—1070 |
 
 Plessis et Wernsdorf libros XIX et XX in unum coniungunt, sicut
-Plessis in proportione supra posita.  Divisiones quattuor editionum in
-[concordance.md](concordance.md) comparantur.
+Plessis in proportione supra posita.
 
 ## 7. De ingenio, consilio, pretio
 

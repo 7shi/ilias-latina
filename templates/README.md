@@ -4,15 +4,18 @@ Jinja2 templates and static assets used by [build.py](build.py) to
 generate the static site published to GitHub Pages.  The site is built
 in stages; at present it publishes the transcriptions of the four
 editions in [../texts/](../texts/README.md) and their English and
-Japanese translations in [../translations/](../translations/README.md).
+Japanese translations in [../translations/](../translations/README.md),
+and the overview of the editors' views, [../texts/overview.md](../texts/overview.md), with its
+translations.
 
 file|description
 ----|----
 [base.html](base.html) | page skeleton shared by all pages: sidebar, main column and footer (with the link to the repository on GitHub)
-[_sidebar.html](_sidebar.html) | sidebar: the editions and their files, with the printed pages of the current file; the files link to the variant of the current page (the transcription, or the English or Japanese translation)
-[index.html](index.html) | landing pages: `index.html`, "About the poem" from the root [README.md](../README.md) and the list of editions from [texts/README.md](../texts/README.md); `index-ja.html`, the same in Japanese from [translations/ja/README.md](../translations/ja/README.md); both end with the license (CC0 1.0, from `UI` in build.py), which places no restriction on the transcriptions and translations
+[_sidebar.html](_sidebar.html) | sidebar: the overview (with its numbered sections on its own pages), then the editions and their files, with the printed pages of the current file; the files link to the variant of the current page (the transcription, or the English or Japanese translation)
+[index.html](index.html) | landing pages: `index.html`, "About the poem" from the root [README.md](../README.md), then the introduction of the overview and the list of editions from the top of [texts/README.md](../texts/README.md); `index-ja.html`, the same in Japanese from [translations/ja/README.md](../translations/ja/README.md); both end with the license (CC0 1.0, from `UI` in build.py), which places no restriction on the transcriptions and translations
 [edition.html](edition.html) | per-edition pages (`texts/NAME/index.html` and its Japanese `index-ja.html`, the name of the edition without the number of the Internet Archive list: `texts/lemaire/`): the edition's README up to its Files section, and the full contents of its scan
 [text.html](text.html) | per-file pages (`texts/NAME/NNN-SECTION.html`; the number keeps the order of the files in the book): one section file of an edition, with its translations in `NNN-SECTION-en.html` and `NNN-SECTION-ja.html`
+[overview.html](overview.html) | the overview of the editors' views (`overview.html`) from [texts/overview.md](../texts/overview.md), with its translations in `overview-en.html` and `overview-ja.html`
 [static/](static/) | CSS copied as-is into `dist/assets/`
 [deploy.sh](deploy.sh) | publishes `dist/` to the `gh-pages` branch
 
@@ -48,11 +51,21 @@ file|description
   the translations keep in Latin with a column Translation after the
   Text, shown after the verse, and under it on a narrow screen; page
   marks, misprints, and the notes
-  of the transcriber and "(続き)" in Japanese); its opening note, which
+  of the transcriber); its opening note, which
   names its original in the repository ("English translation of …;
   see …", "… の日本語訳。… を参照。"), is dropped, and a line says that
   the translation is a draft checked only in its names and the items of
   the proofreading logs.
+- **Overview**: texts/overview.md, in Latin, and its translations in
+  translations/{en,ja}/overview.md are pages like the three of a
+  section file (`overview.html`, `overview-en.html`,
+  `overview-ja.html`), with the same tabs and switch, listed first in
+  the sidebar ("Overview", 概説).  Its numbered sections have the same
+  anchors in the three (`## 1. …` is `#s1`), listed in the sidebar on
+  its pages and carried over by the tabs.  The opening note of a
+  translation is dropped, and a link to texts/overview.md leads to the
+  Latin page; the overview links only to the files of the editions.
+  There is no draft note.
 
 - **Editions**: the four directories of texts/; each edition's name is
   the heading of its README.md, and its files, with their sections and

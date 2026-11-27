@@ -8,6 +8,17 @@
         {% endfor %}
     </ul>
     {% endif %}
+    {% set in_overview = current_overview is defined %}
+    <section class="sidebar-edition sidebar-overview{% if in_overview %} current{% endif %}">
+        <h2><a href="{{ base }}{{ overview.outs[variant] }}"{% if in_overview %} class="active" aria-current="page"{% endif %}>{{ ui.overview }}</a></h2>
+        {% if in_overview %}
+        <ul class="sidebar-files">
+            {% for s in overview.sections[variant] %}
+            <li><a href="#{{ s.id }}">{{ s.label|safe }}</a></li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+    </section>
     <p class="sidebar-group">{{ ui.editions }}</p>
     {% for ed in editions %}
     <section class="sidebar-edition{% if current_edition is defined and current_edition == ed.key %} current{% endif %}">

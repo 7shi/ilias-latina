@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}{{ overview.titles[variant]|striptags }} — {{ site_title }}{% endblock %}
+{% block content %}
+<header class="page-header">
+    <h1>{{ overview.titles[variant]|safe }}</h1>
+    <nav class="variant-tabs" aria-label="{{ 'Text' if lang == 'en' else '本文' }}">
+        {% for v in variants %}
+        {% if v == variant %}<span aria-current="page">{{ ui.variants[v] }}</span>{% else %}<a href="{{ base }}{{ overview.outs[v] }}" hreflang="{{ v or 'la' }}">{{ ui.variants[v] }}</a>{% endif %}
+        {% endfor %}
+    </nav>
+</header>
+<article class="transcription overview" lang="{{ variant or 'la' }}">
+    {{ body|safe }}
+</article>
+<script>
+// Carry the section in view over to the other variants: they share the
+// anchors of the sections (#s1).
+document.querySelectorAll(".variant-tabs a").forEach(function (a) {
+    a.addEventListener("click", function () {
+        var heads = document.querySelectorAll("h2[id^='s']"), id = "";
+        for (var i = 0; i < heads.length; i++) {
+            if (heads[i].getBoundingClientRect().top > 80) break;
+            id = heads[i].id;
+        }
+        if (id) a.href = a.href.split("#")[0] + "#" + id;
+    });
+});
+</script>
+{% endblock %}
