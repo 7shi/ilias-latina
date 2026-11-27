@@ -5,62 +5,66 @@ commentary/README.md, texts/README.md and src/README.md first.
 
 ## Current state and next work
 
-The English and Japanese translations with commentary are complete
-and checked in all 24 books. Reviewed names and notes have been carried
-over to the corresponding edition files (the Latin in ocr/, from which
-texts/ is built, the translations in translations/), and the derived
-notes and local Greek context have been rebuilt.
+The work is complete in content.  What remains is to publish it:
+`make deploy` (the first run creates the `gh-pages` branch), the
+setting of GitHub Pages, and pushing `main`, which is ahead of
+`origin/main`.  These wait for the user's instruction.
 
-Completed checks and decisions are recorded in
-[English proofreading](commentary/en/PROOFREADING.md) and
-[Japanese proofreading](commentary/ja/PROOFREADING.md).
-The editions' other translated material remains draft material outside
-the names and individual items reviewed.
+What is done:
 
-## Review of the reported draft differences
+- **The texts**: the four editions (Lemaire, Baehrens, Plessis,
+  Vollmer) transcribed in ocr/ and texts/ and proofread against the
+  page images, with their English and Japanese translations in
+  translations/, which remain drafts outside the names and the items
+  reviewed.
+- **The commentary**: the English and Japanese translations with
+  commentary in commentary/, complete and checked in all 24 books.
+  Reviewed names and notes have been carried over to the edition files
+  (the Latin in ocr/, from which texts/ is built, the translations in
+  translations/), and the derived notes and local Greek context have
+  been rebuilt.  The checks and decisions, including the review of the
+  reported draft differences, are in
+  [English proofreading](commentary/en/PROOFREADING.md) and
+  [Japanese proofreading](commentary/ja/PROOFREADING.md#reviewing-the-reported-draft-differences).
+- **The known-to-unknown method**
+  ([commentary/METHOD.md](commentary/METHOD.md)): the commentary has
+  been checked with it in all 24 books, in English and Japanese; and
+  the Latin is read in the order of the verse in [reading/](reading/),
+  apart from the commentary, in the
+  [Japanese readings](reading/ja/README.md) and the
+  [English readings](reading/en/README.md) of all 24 books, drafted by
+  models and corrected by hand.  Their READMEs record the models and the
+  corrections book by book, and [HARNESS.md](HARNESS.md) how they were
+  drafted in an agent harness.
+- **The proper names**: a table per book in
+  commentary/{en,ja}/proper_noun.md and all of them in
+  commentary/proper_noun.tsv (see [5. The proper names](#5-the-proper-names)).
+- **The website**, described below.
 
-The reported draft differences have been resolved; the decisions are in
-[Japanese proofreading](commentary/ja/PROOFREADING.md#reviewing-the-reported-draft-differences).
+## Website
 
-## Next
-
-### Known-to-unknown method
-
-The work follows [commentary/METHOD.md](commentary/METHOD.md); both
-parts are complete:
-
-1. The existing commentary has been checked with the method in all 24
-   books, in English and Japanese.
-2. The Latin is read in the order of the verse in [reading/](reading/),
-   apart from the commentary: the
-   [Japanese readings](reading/ja/README.md) and the
-   [English readings](reading/en/README.md) cover all 24 books, drafted
-   by models and corrected by hand. Their READMEs record the models and
-   the corrections book by book, and [HARNESS.md](HARNESS.md) how they
-   were drafted in an agent harness.
-
-### Website
-
-Built step by step in [templates/](templates/README.md), deployed like
+Built in [templates/](templates/README.md), deployed like
 dante-commentary (`make build`, `make serve`, `make deploy` in the
 root; Jinja2 into `dist/`, pushed to the `gh-pages` branch), with a new
 design and the index in a sidebar on the left.  The page bodies are
-static HTML, so that they can be found by search engines.
+static HTML, so that they can be found by search engines.  It was built
+in these steps:
 
-1. Done: the transcriptions of the four editions (texts/*/NNN-*.md),
+1. The transcriptions of the four editions (texts/*/NNN-*.md),
    each edition with the overview from its README and the contents of
    its volume from src/INDEX.md.  The site shows only what the books
    print: the numbers of the Internet Archive list are left out of the
    URLs and names, the verse tables give each edition's own verse
    numbers instead of The Latin Library's (see templates/README.md),
    and GitHub is linked only as the repository.
-2. Done: a Japanese landing page, index-ja.html, beside index.html,
+2. A Japanese landing page, index-ja.html, beside index.html,
    from translations/ja/README.md, with the sidebar and the footer in
-   Japanese.
-3. Done: a Japanese page of each edition, texts/NAME/index-ja.html,
+   Japanese.  Both landing pages end with the references (the
+   Portuguese translation and the Greek *Iliad*) and the license.
+3. A Japanese page of each edition, texts/NAME/index-ja.html,
    with the overview from translations/ja/EDITION/README.md and the
    contents of the volume under Japanese headings.
-4. Done: the English and Japanese translations of the files of each
+4. The English and Japanese translations of the files of each
    edition (`NNN-*.md` in translations/{en,ja}/EDITION/), each a page of
    its own beside the Latin (`NNN-*-en.html`, `NNN-*-ja.html`), linked
    by tabs above the text, with a line saying that the translation is a
@@ -70,21 +74,20 @@ static HTML, so that they can be found by search engines.
    and are not published; nor are links between the pages of the
    editions and those of the poem, since the concordance of the verses
    was made only to relate the notes.  They are in the repository.
-5. Done: the poem book by book (`ilias/NN.html`), the Latin of The
+5. The poem book by book (`ilias/NN.html`), the Latin of The
    Latin Library with the English and Japanese translations and
    commentary (`NN-en.html`, `NN-ja.html`) and the readings
    (`NN-en-reading.html`, `NN-ja-reading.html`), linked by tabs and
    section by section, with the contents in `ilias/index{,-ja}.html`.
-6. Done: the proper names of each book
+6. The proper names of each book
    (`commentary/{en,ja}/proper_noun.md`) at the end of its commentary,
    each location linked to the verse, the section or the summary; and
    all of them, a row per person, place or word
    (`commentary/proper_noun.tsv`), on `ilias/names.html` and
    `ilias/names-ja.html`, "Proper names" (固有名詞) in the sidebar after
    "Commentary and reading", the numbers of the books linked to the
-   name in the table of each book.
-7. Deploy only when the design has settled: `make deploy` and the
-   setting of GitHub Pages wait for the user's instruction.
+   name in the table of each book, and the Latin of each book's row
+   linked back to it.
 
 ## Completed workflows
 
