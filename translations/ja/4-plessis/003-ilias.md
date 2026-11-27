@@ -1663,7 +1663,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 
 - **586** durum — amorem クーテン。diros — amores デュッセン。duros — amores ファーノ刊本。
 - **591** apertas シュラーダーとヒヒトが校訂。
-- **596** fremunt クーテン。ruunt ミュラー。――mox 筆者校訂。ベーレンスがすでに推測していた（同校訂注記を見よ）。
+- **596** fremunt クーテン。ruunt ミュラー。――mox 筆者校訂。ベーレンスがすでに推測していた（同校訂注を見よ）。
 - **598** premunt クーテン、ミュラー。tremunt ベーレンス。――fera ora ベーレンス。
 
 <!-- p. 45 (111) -->
@@ -2556,7 +2556,7 @@ II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略�
 - **869 bis** ミュラーは1行の脱落を想定した。ベーレンスの提案に従えばほぼ次のように補われる：Phoebus ut inferius fraterno curreret igni.
 - **870** Luna cava et nitida] Quantum et cornuta G || nitida] liquida A || caelum] terras S.
 - **871** nec] et I.
-- **873** 863行の校訂注記を参照。
+- **873** 863行の校訂注を参照。
 - **874** ferox S（E では ferox から feros に訂正）
 - **876** cumque altis moenibus urbes 行上加筆 Y.
 - **877** annosaque M aniosaque B、L については未詳。

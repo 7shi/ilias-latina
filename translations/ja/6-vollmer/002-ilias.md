@@ -1,6 +1,6 @@
-# Vollmer: 本文と校訂装置
+# Vollmer: 本文と校訂注
 
-[../../../texts/6-vollmer/002-ilias.md](../../../texts/6-vollmer/002-ilias.md) の証言と校訂装置の日本語訳。[../../../texts/6-vollmer/README.md](../../../texts/6-vollmer/README.md) を参照。
+[../../../texts/6-vollmer/002-ilias.md](../../../texts/6-vollmer/002-ilias.md) の証言と校訂注の日本語訳。[../../../texts/6-vollmer/README.md](../../../texts/6-vollmer/README.md) を参照。
 
 <!-- p. 1 (159) -->
 
@@ -25,7 +25,7 @@
 
 - **7** エルメンリクス『グリマルドゥス宛書簡』(850–55年頃)、*Mon. Germ. hist. Epist.* V 545, 24: 「ホメロスの『イリアス』において E が詩的に短音化されている: *Pertulĕrunt ex quo discordia pectora turmas*」
 
-### 校訂装置
+### 校訂注
 
 - **TIT.** Bebii Italici poetae clarissimi epithome in quatuor viginti libros homeri iliados ウィーン写本 lat. 3509 (15世紀); Homeri liber または Homerus Ω; ς はピンダロスまたはテーバイのピンダロスに帰する
 - **2** qu(a)e フーゴー・フォン・トリンベルクおよび B²M²βδλ, quis PW¹, qui Ωαφ
@@ -65,7 +65,7 @@
 | 38 | — | aut si qua, ut luerem sub acerbo crimine poenas, | あるいは、もし私が苦々しい咎によって罪を償わねばならぬようなことを、 |  |
 | 39 | — | inscius admisi, cur o tua dextera cessat? | 知らずに犯したというのなら、なぜ、おお、あなたの右の手は止まったままなのか？ |  |
 
-### 校訂装置
+### 校訂注
 
 - **17** leuabat Ω, leuauit PWB
 - **22** praefert Ω, profert Mαβδ
@@ -110,7 +110,7 @@
 | 65 | 430 | multaque dona super; quam cunctis notus Vlixes | その上多くの贈り物をも添えて。彼女を、万人に知られたウリクセスが | 65 |
 | 66 |  | impositam puppi patrias devexit ad arces | 船に乗せ、その故郷の町へと送り届けた、 |  |
 
-### 校訂装置
+### 校訂注
 
 - **40** Posco スーザン・ファウラー, Posce Ω | dirige Ω
 - **44** motus prece uatis B, uatis pr. motus Ω, pr. uatis motus N
@@ -152,7 +152,7 @@
 | 87 |  | tunc genibus regis sparsis affusa capillis | そのとき、髪を振り乱して王の膝元へと身を投げ出し、 |  |
 | 88 | 503 | 'pro nato veni genetrix en ad tua supplex | 「我が子のために、その母である私がここに参りました、嘆願者としてあなたの |  |
 
-### 校訂装置
+### 校訂注
 
 - **67** danaum classes CDEFGLMN, classes danaum PWBV
 - **69** PWBrux. 2718 Paris. 14909 Mon. 5594 Vind. はこの行を載せ、他の諸本および αβδ は省略
@@ -195,7 +195,7 @@
 | 108 | 605 | interea sol emenso decedit Olympo: | その間に太陽は、オリュンポスを渡り終えて沈み、 | 108 |
 | 110 |  | inde petunt thalamos iucundaque dona quietis. | それから自らの寝所と、休息の快い贈り物を求める。 | 110 |
 
-### 校訂装置
+### 校訂注
 
 - **89** meque meumque Ω, P¹ は省略、同様に meumque は W¹ が省略
 - **90** Pignus ヒヒト, Corpus Ω
@@ -244,7 +244,7 @@
 - **111** 『ベレンガリウスの事績』(*Gesta Berengarii*, PMA IV) 1, 127 を参照
 - **128** 『ベレンガリウスの事績』3, 37 を参照
 
-### 校訂装置
+### 校訂注
 
 - **111** mundo CDFGMN¹, mundo または celo L, c(a)elo PWBEVN² | E では toto の上に恐らく cęlo
 - **112** requies (-em E) diuumque BCDEFGLMNVP²W², diuum requiesque P¹ および恐らく W¹ | tenebat Ω, -ant E, manebat M
@@ -285,7 +285,7 @@
 | — |  | . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . |  |
 | 154 | 335 | assensere omnes, laudatur Nestoris aetas | 皆が同意し、ネストルの老年の知慮が称賛される、 |  |
 
-### 校訂装置
+### 校訂注
 
 - **134** ducem Ω: 彼らはアガメムノンをも駆り立てる
 - **135** collaudat (-ans BW²L²) grates (gratesque E) agit (ait M) Ω
@@ -329,7 +329,7 @@
 | 176 | 601 | quos iuxta fidus sollerti pectore Nestor | 彼らの傍らには、機知に富む心を持つ忠実なネストルが、 |  |
 | 177 |  | consilioque potens gemina cum prole suorum | 献策に長け、二人の息子を伴って、 |  |
 
-### 校訂装置
+### 校訂注
 
 - **155** Conciliumque WDEG, Cons- 他の諸本
 - **156** aptare Ω, -ri G | corpora ヒヒト, pectora Ω
@@ -367,7 +367,7 @@
 | 192 |  | cum quinquaginta materna per aequora vectus | 五十隻の船とともに母の海を渡ってやって来る。 |  |
 | — |  | . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . |  |
 
-### 校訂装置
+### 校訂注
 
 - **178** It ter L², Est ter (Ester C および恐らく L¹) Ω, Est cum B, Ter cum E, It cum E²
 - **179** At Schedius φ, Ascedius PWB¹EGL¹, Assedius CFL², Archesius D, Archedius M, Ascredius N, Tascedius V | epistropus (-phus E) Ω
@@ -407,7 +407,7 @@
 | 210 | 552 | et totidem puppes clara de gente Menestheus | そして名高き民から同数の船を、メネステウス、 | 210 |
 | 211 |  | duxit Athenaeus, quot viribus ambit Achilles. | アテナイ人である彼が率いた、アキレウスがその軍勢において擁するのと同じだけの船を。 |  |
 
-### 校訂装置
+### 校訂注
 
 - **193** Phidippus φ, pedip(p)us (pedibus N) ほぼ Ω | antiphus BD, -pus または -bus 他の諸本, antimus E¹, amphius M
 - **195** assumptis Ω, ex Syme (Σύμηθεν) ヴェルンスドルフ | Nireus ボンダム, teucer (th- D, -ter P) Ω
@@ -452,7 +452,7 @@
 | 232 | — | crura tegunt ocreae, quales decet Hectoris esse. | 脚を覆う、脛当てが、ヘクトルにふさわしいものが。 |  |
 | 233 | — | hunc sequitur forma melior, tunc fortis in armis, | 彼に続くのは容姿により優れ、そのときは戦いに勇敢な、 |  |
 
-### 校訂装置
+### 校訂注
 
 - **212** et Ω, CDE は省略, atque L² | Thalpius ボンダム (Talphius φ), alpius M, alpinus PWCDEFLV, alipinus B¹, alpinor N
 - **214** Hi(i) Ω, His P¹ と思われる, Et M | (h)onerarunt Ω, ornarunt M; 183行の注を参照 | pup(p)es Ω, naues DE¹L
@@ -484,7 +484,7 @@
 | 245 | 840. 844 | Hippothous † atque Acamas † venere Pirous una, | ヒッポトオス † とアカマス † がやって来た、そしてペイロオスがともに、 | 245 |
 | 246 | 858 | Arsinooque sati Chromiusque atque Ennomus, ambo | そしてアルシノオスの子らクロミオスとエンノモス、ともに |  |
 
-### 校訂装置
+### 校訂注
 
 - **235** Deiphobus (que を省略) C¹, Deiphe- または Deifebusque (W¹CDFMNV は que を省略) Ω
 - **237** Archil- Ω | 前の que を EMNL² は載せ、他の諸本は省略 | creti CLVE²F², nati および上に書かれた creti M¹, creati DF¹ および恐らく E¹, nati PWBN
@@ -526,7 +526,7 @@
 | 269 |  | depositis populus telis, vos foedere iuncto | 軍勢は、武器を置いて。お前たち二人は、盟約を結び、 |  |
 | 270 |  | adversas conferte manus, decernite ferro.' | 戦いを交え、剣によって決着をつけよ。」 | 270 |
 
-### 校訂装置
+### 校訂注
 
 - **247** forcus (ph- E¹M) Ω, fortis DE²V²
 - **248** Ascanius Ω, Ascalaphus M | simul et iouis (iocas D) Ω, iouisque simul V
@@ -576,7 +576,7 @@
 
 - **277** 『ベレンガリウスの事績』2, 3 を参照
 
-### 校訂装置
+### 校訂注
 
 - **271** quem Ω, que L¹λ
 - **274** Pravaque ヴァン・コーテン, Paruaque Ω, Pronaque λ, Priuaque ワッケル
@@ -618,7 +618,7 @@
 | 314 | 379 | et magnam validis contorsit viribus hastam | そしてその強大な力をもって大いなる槍を投げつけた、 |  |
 | 315 |  | in cladem Phrygii, sua quem Venus eripit hosti | プリュギア人の破滅のために。だがその男を彼自身のウェヌスが敵から奪い去り、 | 315 |
 
-### 校訂装置
+### 校訂注
 
 - **294** tum (cum または tum P) aduersus Ω, tunc uersus VE²
 - **295** galeam galea terit WCFLV, galea galeam terit PBDE, galeam terit galea MN
@@ -663,7 +663,7 @@
 | 334 |  | mox illum nostris succumbere turpiter armis | やがてあの男が我が武器に不面目にも屈するのを、 |  |
 | 335 |  | aspicies aderitque meo Cytherea labori.' | お前は目にするであろう、そしてキュテレアが我が奮闘を助けてくれるであろう。」 | 335 |
 
-### 校訂装置
+### 校訂注
 
 - **316** Et Ω, At C, Ad F, Ac V | cultos Guelf. 76, 3 Extr. 2°, custos PW¹CDFV, cũptos W², comptos MNαβδ, tutos E¹, ///tus L¹, cinctos L², tectos E²B³ (B¹ は判読不能); オウィディウス『変身物語』2, 737 を参照
 - **317** accersit PWVB², arccersit (sic) E¹, arcessit CDFLMNE²
@@ -709,7 +709,7 @@
 
 - **355/6** = 『ベレンガリウスの事績』2, 180/1 (*multum hinc illincque*)
 
-### 校訂装置
+### 校訂注
 
 - **336** h(a)ec Ω, hoc B¹F | amplexus Ω, -xu BLW²E² Helmstad. iunctis または uinctis (-tus C¹) Ω, iuncti L², iuncto E² Helmstad., iungens V
 - **337** Incubuit Ω, Incumbunt W¹, Incumbit MN | cigneidos E¹, cineidos BMNV, cyneidos DW², cycnegos L¹ と思われる, cyn W¹, cynoidus P, cyneidus CF
@@ -752,7 +752,7 @@
 
 - **371** ほぼ = 『ベレンガリウスの事績』2, 213
 
-### 校訂装置
+### 校訂注
 
 - **357** troumque c. danaumque Ω, danaumque c. troumque MN
 - **358** mauors Ω, bellum E²
@@ -796,7 +796,7 @@
 | 390 |  | agmina Tydides tumidumque increscere Martem, | その隊列と、膨れ上がったマルスが猛威を増すのを、テュディデスは、 | 390 |
 | 391 |  | in medias acies, qua plurimus imminet hostis, | 敵が最も密集して迫る、戦列の真っ只中へと、 |  |
 
-### 校訂装置
+### 校訂注
 
 - **373** Democoonta ボンダム, demof- または demoph- Ω | teloque Ω, telo tum V
 - **374** Timpora Ω | transadigit L および恐らく N¹, transadiit P (W¹?) B¹C(E¹?)F¹V, transegit MW³E²B³N², transfigit F²; 409行を参照 | uaginaque Ω, -que et C¹F, -na et V
@@ -842,7 +842,7 @@
 | 411 |  | hunc ubi fundentem calidum de pectore flumen | この男が胸から熱い流れを注ぎ出し、 |  |
 | 412 |  | versantemque oculos animamque per ora vomentem | 目をぐるりと動かし、口から命を吐き出しているのを、 |  |
 
-### 校訂装置
+### 校訂注
 
 - **392** phalanges (fal- B) Ω
 - **393** Huc illuc (P は que を追加) ensemque ferox (h)astamque (E¹ は que を省略) c(h)oruscat (cruentat または choruscat P) Ω, Huc illuc (M² は que を追加) ferox tunc ense (ferox enseque N) cor(r)uscat et asta MN
@@ -884,7 +884,7 @@
 | 432 | 59 | Meriones Phereclum librata percutit hasta, | メリオネスは狙い定めた槍をもってペレクロスを討ち、 |  |
 | 433 | 69 | Pedaeumque Meges; tum vastis horridus armis | そしてメゲスがペダイオスを。そのとき、巨大な武具を帯びて恐るべき、 |  |
 
-### 校訂装置
+### 校訂注
 
 - **414** uindex Ω, uictor CF
 - **416** Tytid(a)e または Tit- Ω, -dē E, -dis BL | que Ω, F¹L¹ は省略
@@ -924,7 +924,7 @@
 | 449 | 290 | tu quoque Tydidae prostratus, Pandare, dextra | 汝もまたテュディデスの右手に薙ぎ倒され、パンダロスよ、 |  |
 | 450 |  | occidis, infelix, accepto vulnere tristi, | 命を落とす、不幸な男よ、悲惨な傷を受け、 | 450 |
 
-### 校訂装置
+### 校訂注
 
 - **434** Euripilus (-phil- MN, -rupil- L) CEFLMNVW², Eripides (Eur- B) PW¹B | uenientem BLE³W²αβδ, uehementem PW¹CE¹FV, uetuentem MN; 288行を参照 | Hypsenora ボンダム, (h)erpedona Ω | fundit (-at W¹) PWCFLV, fudit BEMN
 - **435** uita iuuenem PWELMN, iu. uita (-ã V) BCFV
@@ -963,7 +963,7 @@
 | 469 | 336 | caelestemque manum mortali vulnerat hasta. | そしてその天の御手を、死すべき人間の槍をもって傷つける。 |  |
 | 470 |  | icta petit caelum terris Cytherea relictis | 撃たれたキュテレアは、地上を去り、天を目指し、 | 470 |
 
-### 校訂装置
+### 校訂注
 
 - **451** Dextera PWCEB²L², Dextra FMNV, Dexter B¹, Dexta L¹
 - **452** Dissipat Ω, Dissecat P
@@ -1014,7 +1014,7 @@
 - **482** = 『ベレンガリウスの事績』1, 204 以下
 - **488—490** *canum* = 『ベレンガリウスの事績』2, 163–5
 
-### 校訂装置
+### 校訂注
 
 - **471** sidereae q. s. v. matri ファン・ドルプ, sidereo q. s. u. marti Ω
 - **472** Dardanium の後に FL¹MNVB³ は que を追加、PWB¹CEL² は省略
@@ -1062,7 +1062,7 @@
 
 - **500—508** ほぼ = 『ベレンガリウスの事績』1, 208–10 (500 *cernit*, 502 *Attollens*)
 
-### 校訂装置
+### 校訂注
 
 - **493** Deficiunt Ω, Diffugiunt MN
 - **494** que Ω, B¹E¹M は省略 | marte Ω, marti W²αβδ
@@ -1098,7 +1098,7 @@
 | 528 | 677 | et septem iuvenum pulcherrima corpora fundit. | そして七人の非常に美しい若者たちの身体を薙ぎ倒す。 |  |
 | 529 | 680 | hinc pugnat patriae columen Mavortius Hector, | こちらでは祖国の支柱、マウォルスのヘクトルが戦い、 |  |
 
-### 校訂装置
+### 校訂注
 
 - **513** alto (-ter V) Ω, alte ヴァン・コーテン, だがウェルギリウス『アエネーイス』9, 699 を参照
 - **514** ictu Ω, ictus PW¹
@@ -1146,7 +1146,7 @@
 
 - **540** *manibus — revinctis* = 『ベレンガリウスの事績』3, 115
 
-### 校訂装置
+### 校訂注
 
 - **530** Illinc Ω, -ic L¹E², -uc F | utrimque Ω, -umq; W¹F¹L¹V, -iq; B
 - **532** casta cum Ω, cum casta PMN
@@ -1193,7 +1193,7 @@
 | 574 |  | virtutes patrias primis imitetur ab annis'. | 幼い年頃から父の徳を倣うことができるようにと」。 |  |
 | 575 | Η 1 | haec ait et portis acies petit acer apertis; | こう語ると、開かれた門を通って戦列を勇んで目指し、 | 575 |
 
-### 校訂装置
+### 校訂注
 
 - **552** genitrix Ω
 - **554** L¹M¹N は前の que を省略
@@ -1236,7 +1236,7 @@
 | 595 | 257 | non sic saetigeri exacuunt fervoribus iras | 剛毛の野猪も、これほど熱狂して怒りを研ぎ澄ましはしない、 | 595 |
 | 596 | — | pectoribusque petunt vastis, modo dentibus uncis | そして巨大な胸をもって突進し、ある時は鉤状の牙をもって | 596 |
 
-### 校訂装置
+### 校訂注
 
 - **576** Vna Ω, Vnam PW | in certamina Ω, in (M は in を省略) -ine PWMN² | procedit Ω, -ssit MN
 - **580** Et Ω, Aut C, Ac から At に訂正 F¹, At V, Ic B¹ | iunctus ウェイティン, notus Ω
@@ -1269,7 +1269,7 @@
 | 609 |  | acrius impugnans rursus consurgit in hostem | より激しく攻め立て、再び敵に向かって立ち上がる、 |  |
 | 610 |  | Priamides nec iam ferro Telamone creatum, | プリアミデスは。そしてもはや鋼をもってではなく、テラモンの子を、 | 610 |
 
-### 校訂装置
+### 校訂注
 
 - **597** Ω は 596行の後に載せ、W² は文字を付して 601行の後に移し、ヘルムシュタット写本は 594行の後に載せる
 - **598** premunt Ω, petunt MN | MN¹ は que を省略
@@ -1312,7 +1312,7 @@
 | 629 |  | inque vicem, quo se bellator cinxerat Aiax, | 返礼として、戦士アイアスが自らに帯びていたものを、 |  |
 | 630 |  | accipit insignem vario caelamine balteum. | 多彩な彫刻によって際立つ帯を受け取る。 | 630 |
 
-### 校訂装置
+### 校訂注
 
 - **611** 上のとおり Ω; Sed magni sasi (N, M は sasi を省略) ictu (iactu M) petit hector (N は hector を省略, M² は削除) at ferus aiax MN
 - **612** Ingentem clipeo Ω, Ingentis clipei (-eo L²) L¹ Helmstad.
@@ -1356,7 +1356,7 @@
 
 - **635** = 『ベレンガリウスの事績』3, 90 (*fugaret*)
 
-### 校訂装置
+### 校訂注
 
 - **631** h(a)ec Ω, hoc CF, G² は省略, q; c B¹ | troum danaumque BCEFG²LMNVW², graium troumque P および恐らく W¹
 - **634** sua corpora somno Ω, suo opa m̃bro B¹
@@ -1402,7 +1402,7 @@
 | 670 |  | hinc Phrygas Aiacis vastis protectus in armis | 次いでプリュギア人を、アイアスの巨大な武具に守られ、 | 670 |
 | 671 | 266 | Teucer agit spargitque leves in terga sagittas. | テウクロスが追い立て、彼らの背中へと軽い矢を撒き散らす。 |  |
 
-### 校訂装置
+### 校訂注
 
 - **650** Vt Ω, At M, Aut N, Et E¹L, t R | nitidum (-is N) titan radiis Ω, nitidum (-is M) radiis titan LM
 - **651** iouis et Ω, iuppiter N² | armis (L¹ 削り取り) Ω, omnes L², orbem G² (G¹ は判読不能)
@@ -1446,7 +1446,7 @@
 | 689 | 174 | legatos mittunt dextramque hortantur Achillis, | 彼らは使節を送り、アキレウスの右手に懇請する、 |  |
 | 690 |  | ut ferat auxilium miseris. Thetideius heros | 惨めな境遇にある彼らに助けをもたらすようにと。テティスの子なる英雄は、 | 690 |
 
-### 校訂装置
+### 校訂注
 
 - **672** Gorgythiona ボンダム, Corit(h)iona ほぼ Ω, Cretheona E³ | ferum Ω, ferumq; MN | uulnere fundit (fudit MN) Ω, f. u. B¹
 - **674** troius Ω, troicus E³M² | heros Ω, hector B
@@ -1486,7 +1486,7 @@
 | 706 |  | perspiceret sensusque ducum plebisque referret. | 見極め、指導者たちと民衆の意向を報告するようにと。 |  |
 | 707 | 340 | quem procul ut vidit socius Diomedis Vlixes, | ディオメデスの道連れウリクセスが彼を遠くから見ると、 |  |
 
-### 校訂装置
+### 校訂注
 
 - **692** referre cupit (capit B¹C¹) Ω, fere (ferre L) cepit LR, fere accepit E¹, ferus cepit Helmstad. | non Ω, nec enim G
 - **693** corpore Ω, in c. MN
@@ -1528,7 +1528,7 @@
 | 727 |  | expediam Phrygiae'. postquam quid Troia pararet | プリュギアの――解き明かしましょう」。その後、トロイアが何を準備しているかを |  |
 | 728 | 455 | cognovere viri, fauces mucrone recluso | 男たちは知ると、刃を抜き放ち、喉を、 |  |
 
-### 校訂装置
+### 校訂注
 
 - **708** Abdiderant (BE³ は se を追加) Ω, -runt ハインシウス
 - **709** Post Ω, Per G, In λ | percussus Ω, perculsus E¹G, confixus B¹
@@ -1575,7 +1575,7 @@
 
 - **744** *ferrum* — 746 *acies* = 『ベレンガリウスの事績』2, 272–4 (745 *stridunt*)
 
-### 校訂装置
+### 校訂注
 
 - **729** Detrudunt (-ant B) Ω, Detrudunt ベーレンス, Detruncant デ・ローイ; あるいは Dirumpunt か? Discindunt か? | iuuenis PWCFGVE³, -ni E¹LMNR Helmstad. | r(h)esi Ω, regis M, regi N², B¹ は省略
 - **731** uirum ザンテン写本, uiros Ω, B¹ は省略 | herbam Ω, -as BE
@@ -1617,7 +1617,7 @@
 | 765 |  | et iaciunt ignes: auget victoria vires. | 燃えさしを投げつける。勝利が彼らの力を増大させる。 | 765 |
 | 766 |  | de muris pugnant Danai † puppesque per altas: | ダナオイは城壁の上から、† 高き船を通じて戦う。 |  |
 
-### 校訂装置
+### 校訂注
 
 - **749** Pisandrumque βδ, T(h)es(s)andrumque (-anumq; MN) Ω
 - **750** 以下は上のとおり PW Helmstad. B³E³G² および諸刊本 αβδφλ が載せる。ただし Hypolitum (β は Hippolochum) およびほぼ amphidamanta (Iph- はハインシウス) を示す。Hic fratris (PW) の代わりに βδ は真の読み Hic frater を載せるが、Hinc fratris は Helmstad.¹ B³E³φ, Hic regis は G² Helmstad.²; 2行の代わりに B¹CE¹FG¹LMNRV は次の1行を載せる: (H)yp(p)olitum post hos gladio ferit ille dolore (-em L)
@@ -1662,7 +1662,7 @@
 | 785 |  | amborum et manat tellus infecta cruore. | 双方に、そして大地は血糊に染まって流れる。 | 785 |
 | 786 | 450 | Polydamas valido Prothoënora percutit ictu, | ポリュダマスが強力な一撃でプロトエノルを打ち、 |  |
 
-### 校訂装置
+### 校訂注
 
 - **767** acta G (ウェルギリウス『アエネーイス』2, 441; 9, 505 より), facta Ω
 - **768** et portis (-tas L, postis フォルマー) uiribus instant (intrant はヴァン・コーテンにおける誤謬) Ω
@@ -1703,7 +1703,7 @@
 | 802 |  | hinc iaciunt Danai robustae cuspidis hastas, | こちらからはダナオイが頑丈な穂先の槍を投げ、 |  |
 | 803 | 743 | illinc ardentes taedas Phryges undique iactant: | あちらからはプリュギア人があらゆる方角から燃える松明を投げつける。 |  |
 
-### 校訂装置
+### 校訂注
 
 - **787** Archilocum (que を省略) αβδ, Amphiloc(h)umque Ω | antenoriden Eφ, -dem Pβ, -dē (annor- M) Ω
 - **788** Boeotumque ボンダム, B(o)et(h)eumque ほぼ Ω | Promachum quem sternit ヴェルンスドルフ, promac(h)umque sternit CFLRV, -chumq: quoq; st. E, -chumq; // st. G, promacē prosternit (sternit P) PW, promac̃ (B³ は quoque を追加) st. B, machumque prosternit MN | atrocis PWLN¹R (E¹G¹ は読めない), atrocem BCFMVE²G²N²
@@ -1747,7 +1747,7 @@
 | 825 | — | tunc prior intorquet collectis viribus hastam | その時、力を込めてまず槍を投げつけるのは | 825 |
 | 826 | — | Dardanides, quam prolapsam celeri excipit ictu | ダルダニデス。その滑り飛ぶ槍を素早い一撃で受け止める、 |  |
 
-### 校訂装置
+### 校訂注
 
 - **804** Per (In R) uastos sudor Ω, Sudor per fessos E
 - **805** cladem Ω, c(a)edem M¹R
@@ -1790,7 +1790,7 @@
 | 842 |  | palluit infelix iuvenis, calor ossa reliquit. | 不運な若者は青ざめ、温もりがその骨を去った。 |  |
 | 843 | — | membra simul lacrimans materno † nectit amictu, | 涙を流しながら同時に、母から与えられた衣で手足を † 包む、 |  |
 
-### 校訂装置
+### 校訂注
 
 - **827** 827行の後に本文中で MN および Monac. 5594, λ 刊本が Obicit et saxum ingenti (λ は multo) cum (N は cum ing.) pondere missum (N は magnum) を追加。余白または行間に(諸刊本は本文中に): W² は Atque ferox iaculum toto cum robore mittit、E³ および諸刊本 αβδφ は Viribus extortis (αβδφ は et totis) telum contorsit (αβδφ は -quet) in hostem. Obicit et saxum multo cum pondere missum; Helmstad.² は Obicet et saxum multo cum pondere misit, L³ は Nan mittitq; (?) man pundre at m̃s (文字はほぼ消失している)
 - **828** R は省略 | Quod cl. excussum Ω, Quam cl. excussam B¹
@@ -1828,7 +1828,7 @@
 | 859 | Τ 3 | mox effecta refert divinis artibus arma, | まもなく彼は神の技によって仕上げられた武具を持ち帰る。 |  |
 | 860 |  | evolat et Thetis. . . . . . . . . . . . . | そしてテティスは飛び去る . . . . . . . . . . . . . | 860 |
 
-### 校訂装置
+### 校訂注
 
 - **844** Deflens Ω, Flens R | eacides Ω, -de L | tristis PWBCEFG, tristi LMNRVφλ, iusti αβδ
 - **845** com(p)tosque (MVλ は que を省略) in Ω, cultosque in フィリップ詞華集, captosque in αβδφ; ウェルギリウス『アエネーイス』12, 99 を参照 | scindit (-ens φ) firmas de Ω, scindit frn̄as (de なし) M, scinditque suas de βδ (1018行より); あるいは maternas か?
@@ -1870,7 +1870,7 @@
 
 - **865—867** = 『ベレンガリウスの事績』1, 108–110
 
-### 校訂装置
+### 校訂注
 
 - **861** atroces Ω, -cem CF¹
 - **862** Illic Ω, Illinc B¹N¹ | ignipotens (igne- W¹) Ω, omnipotens P (L¹) R; 106行を参照 | arcem Ω, orbem または arcem P, axem λ, artem R, arte φ
@@ -1911,7 +1911,7 @@
 - **885** = 『ベレンガリウスの事績』1, 68
 - **888** = 『ベレンガリウスの事績』1, 69 (*pendentque*)
 
-### 校訂装置
+### 校訂注
 
 - **874** PWEGLRαβδ はこの箇所に載せ、BCFMNV Helmstad. φλ は省略した; 863行の注を参照 | mira EGLR, mir(a)e PW | nereidas EGLR, -dos PW | arte EG, artes LR, arces PW
 - **874. 873** ベーレンスがこの順にした
@@ -1947,7 +1947,7 @@
 | 901 | — | Augustumque genus claris submitteret astris, | そして輝く星のもとでアウグストゥスの血統を生み出すように、 |  |
 | 902 | — | non clarae gentis nobis mansisset origo. | 名高き一族の祖が我らのために生き残ることはなかったであろう。 |  |
 
-### 校訂装置
+### 校訂注
 
 - **889** H(a)ec (Nec E) Ω, Hic λ | mediis (-ius WVαβδφλ) stabat mars Ω, stabat medius mars P | armis Ω すなわち盾の上に
 - **890** Quem diua (削り取りの上に -a W², diuina V) poesis (possis L) reliqu(a)e circaque sedebant (-at M) PWCFLMNVαβδφ, Post quem diua potens poesis (E³ は上に書く) reliquę circa (E³ は q; を追加) sedebant E, Diua potens atropos circa reliqueque sedebant G, llum uiua atropos reliq; circaq; sedebant R, hunc āpos circum diue reliquaeque sedebant Helmstad., Atropos hinc circumstabat reliqueq; sorores ウィーン写本 および λ 刊本; 私は推測した: Diva potens bellique; Atropos c. q. s.
@@ -1987,7 +1987,7 @@
 | 920 | 328 | propellit fluctus. quem longe provida Iuno | 波を押し返す。彼を、遠くから深慮あるユノーが | 920 |
 | 921 | 330 | asseruit, rapidae quia cederet, ignibus, undae, | 押し寄せる波に屈しかけていたため、火をもって彼を支えた、 |  |
 
-### 校訂装置
+### 校訂注
 
 - **903** agit (ait M) Ω, adit E² (E¹ は失われた)
 - **905** Sanguinis Ω, Sanguis C | sitiens Ω, sedens R, cedens C | at Ω, sed PW
@@ -2033,7 +2033,7 @@
 | 941 |  | festinantque ambo, gressum labor ipse moratur: | 双方が急ぐものの、その骨折りそのものが歩みを遅らせ、 |  |
 | — |  | . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . |  |
 
-### 校訂装置
+### 校訂注
 
 - **924** (H)orridus Ω, To- P
 - **926** fatigant Ω, -at ウェルギリウスの写本
@@ -2074,7 +2074,7 @@
 | 959 | 274 | quam praeterlapsam vitavit callidus Hector. | 通り過ぎるその槍を、抜け目のないヘクトルは躱した。 |  |
 | 960 | 289 | exclamant Danai. contra Priameius heros | ダナオイが叫び声をあげる。これに応えてプリアモスの息子なる英雄は、 | 960 |
 
-### 校訂装置
+### 校訂注
 
 - **942** Alternis (-rius E¹M, -rus L) Ω | poterant Ω, properant ヒヒト | 私は次のように解する: ヘクトルもアキレウスも命の危機に瀕していた
 - **943** Nec Ω, Hec PW¹ | undique concitat iras Ω, hinc, hinc c. ira ベーレンス | 943行の後に W³ が Ambo festinant, unum sed fata vocabant を追加
@@ -2116,7 +2116,7 @@
 | 981 |  | quos pater infelix multo mercabitur auro: | 不運な父が多くの黄金でそれを買い戻すであろう。 |  |
 | 982 |  | dona feres victor. Priami nunc filius orat | お前は勝者として贈り物を持ち去るであろう。いまプリアモスの息子が懇願している、 |  |
 
-### 校訂装置
+### 校訂注
 
 - **961** Vibratum Ω, Librauit E¹
 - **962** nam Ω, iam M
@@ -2161,7 +2161,7 @@
 | 1002 | 405 | laetantur Danai, plangunt sua funera Troes | ダナオイは歓喜し、トロイア勢はみずからの死者を打ち嘆き、 |  |
 | 1003 |  | et pariter captos deflent cum funere muros. | その死とともに、城壁までも奪われたかのように等しく嘆き悲しむ。 |  |
 
-### 校訂装置
+### 校訂注
 
 - **983** primum フォルマー, priamus Ω | solum Ω, sola L
 - **984** Pertimuit (-nuit M) Ω, Pret- W | munere uictus PWCFG¹VE³, uulnere uicti ELMN ヘルムシュテット本 G²
@@ -2205,7 +2205,7 @@
 | 1017 | 430 | infelix Hecabe saevisque arat unguibus ora | 不運なヘカベが。そして獰猛な爪で顔を耕すように掻きむしる。 |  |
 | 1018 | 466 | Andromacheque suas scindit de pectore vestes, | そしてアンドロマケは胸からみずからの衣服を引き裂く、 |  |
 
-### 校訂装置
+### 校訂注
 
 - **1004** defleti Ω, -tum λ
 - **1005** ad funera Ω, ウェルギリウス『農耕詩』3, 22 を参照
@@ -2247,7 +2247,7 @@
 | 1037 | — | nec vitam mihi nec magnos concedere honores | 私に生命も大いなる栄誉も与えてくれるな、 |  |
 | — |  | . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . |  |
 
-### 校訂装置
+### 校訂注
 
 - **1019** Heu Ω, Ceu L
 - **1020** Hectore Ω, Pectore L | ruit hoc defensa フォルマー, fuit hoc defensa PV (W¹ では完全に削り取られている), ruit et defensa CF, cecidit defessa (defecta NW²) EGLMN ヘルムシュテット本 W²αβδφ, cecidit funesta λ
@@ -2290,7 +2290,7 @@
 
 - **1048/50** この事柄についてラクタンティウスがスタティウス『テーバイデ』6, 121 の註解で引用 (1 = ミュンヘン写本 19482, 2 = パリ写本 8063, 3 = パリ写本 8064, 4 = パリ写本 10317, 5 = パリ写本 13046, 6 = バンベルク写本 M IV 11, 7 = ミュンヘン写本 6396)
 
-### 校訂装置
+### 校訂注
 
 - **1038** meum Ω, mei G, peto ヘルムシュテット本 フォッス写本 | miserere (-are C) Ω, miseriq; M, miserere N
 - **1039** corpore Ω, pectore N, funere λ, vulnere L. ミュラー
@@ -2327,7 +2327,7 @@
 | 1069 | — | Ipsa tuas depone lyras. ades, inclita Pallas, | 汝みずから竪琴を置け。臨在せよ、栄光あるパラスよ、 |  |
 | 1070 | — | Tuque fave cursu vatis iam, Phoebe, peracto. | そしてポエブスよ、詩人の航路が今や完了したところで、加護を与えよ。 | 1070 |
 
-### 校訂装置
+### 校訂注
 
 - **1055** murmure Ω, uulnere L
 - **1057** pectore PWαβδφ, corpore CEFGLMNVλ, ꝑ corpore A
