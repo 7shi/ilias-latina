@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}{{ ui.poem }} — {{ site_title }}{% endblock %}
+{% block content %}
+<header class="page-header">
+    <h1>{{ ui.poem }}</h1>
+    {% include "_lang_tabs.html" %}
+    <div class="source-note"><p>{{ ui.poem_intro|safe }}</p></div>
+</header>
+<table class="book-table">
+    <thead><tr>{% for h in ui.poem_heads %}<th class="col-{{ ["book", "verses", "summary"][loop.index0] }}">{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>
+        {% for b in books %}
+        <tr>
+            <td class="col-book"><a href="{{ base }}{{ b.outs(variant) }}" title="{{ ui.book.format(n=b.number) }}">{{ b.number }}</a></td>
+            <td class="col-verses">{{ b.span }}</td>
+            <td class="col-summary">{{ b.lines[lang] }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

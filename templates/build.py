@@ -5,6 +5,14 @@ Reads the section files of the four editions in texts/EDITION/NNN-*.md
 README.md and INDEX.md, and generates:
 
 - dist/index.html                   landing page
+- dist/ilias/index{,-ja}.html       the contents of the poem: the books with
+                                    their verses and a summary in a line
+                                    (commentary/books.tsv)
+- dist/ilias/NN{,-en,-ja}.html      the poem book by book: the Latin of The
+                                    Latin Library (texts/ilias.txt), and the
+                                    English and Japanese translation with
+                                    commentary (commentary/{en,ja}/NN/), with
+                                    an anchor for each verse (#v123)
 - dist/overview{,-en,-ja}.html       the overview of the editors' views
                                     (texts/overview.md) and its
                                     translations, with an anchor for each
@@ -70,8 +78,17 @@ UI = {
         "sic_added": "Missing in the original edition",
         "sic_footer": '<span class="sic">Highlighted</span> words correct a misprint in the original edition; the printed form is shown on hover.',
         "permalink": "Permalink to this verse",
+        "poem": "Text and commentary",
+        "poem_heads": ["Book", "Verses", "Summary"],
+        "poem_intro": 'The Latin text of <a href="https://www.thelatinlibrary.com/ilias.html">The Latin Library</a> in 24 books, with an English translation and commentary and its Japanese translation.',
+        "book": "Book {n}",
+        "summary": "Summary",
+        "ll_source": 'The Latin text of <a href="https://www.thelatinlibrary.com/ilias.html">The Latin Library</a>, with its numbering of the verses.',
+        "commentary_note": 'The translation and commentary were made with LLMs from the Latin, the notes of the editions and the Greek of the <i>Iliad</i>, and proofread; see the <a href="{url}">record of their production</a>.',
+        "ll_signs": {"supplied": "Supplied by the editor", "missing": "Missing verse", "doubtful": "Doubtful reading"},
+        "ll_footer": '<span class="ll-sign">Highlighted</span> signs are those of The Latin Library: &lt;que&gt; a word supplied, &lt;&gt; a missing verse, * a doubtful reading; their meaning is shown on hover.',
         "license_heading": "License",
-        "license": 'The editions are in the public domain.  The transcriptions and translations on this site, like the rest of the repository, are dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: they may be copied, changed and used for any purpose without asking permission.',
+        "license": 'The editions are in the public domain.  The transcriptions and translations on this site, like the rest of the repository, are dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: they may be used, including copying and changing them, without asking permission.',
     },
     "ja": {
         "site_title": "イリアス・ラティナ",
@@ -83,14 +100,23 @@ UI = {
         "edition": "校訂版",
         "contents": "巻の目次",
         "contents_note": "スキャンは{total}ページ。ここに収録した部分にはリンクを付した。",
-        "variants": {"": "原文", "en": "英訳", "ja": "日本語訳"},
+        "variants": {"": "ラテン語", "en": "英語", "ja": "日本語"},
         "draft_note": "下訳です。人名と校正記録に挙げた項目のほかは未確認です。",
         "sic_title": "原著の表記: {printed}",
         "sic_added": "原著で欠落",
         "sic_footer": '<span class="sic">網掛け</span>の語は原著の誤植を正したもの。カーソルを載せると原著の表記を示す。',
         "permalink": "この詩行へのリンク",
+        "poem": "本文と訳注",
+        "poem_heads": ["巻", "行", "あらすじ"],
+        "poem_intro": '<a href="https://www.thelatinlibrary.com/ilias.html">The Latin Library</a> のラテン語本文を 24 巻に分けて掲げ、英語の訳と注釈、およびその日本語訳を付す。',
+        "book": "第{n}巻",
+        "summary": "あらすじ",
+        "ll_source": '<a href="https://www.thelatinlibrary.com/ilias.html">The Latin Library</a> のラテン語本文。行番号も同サイトに従う。',
+        "commentary_note": '訳と注釈は、LLM がラテン語本文と校訂版の注、『イリアス』のギリシア語をもとに英語で作成し、日本語に訳して校正したものです（<a href="{url}">制作の記録</a>）。',
+        "ll_signs": {"supplied": "校訂者による補い", "missing": "欠行", "doubtful": "疑わしい読み"},
+        "ll_footer": '<span class="ll-sign">網掛け</span>は The Latin Library の記号：&lt;que&gt; は補った語、&lt;&gt; は欠けた行、* は疑わしい読み。カーソルを載せると意味を示す。',
         "license_heading": "ライセンス",
-        "license": '底本の校訂版はパブリックドメインです。このサイトの翻刻と翻訳は、リポジトリのほかの内容と同じく <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.ja">CC0 1.0</a>（パブリックドメイン提供）のもとで公開しており、許可を求めることなく、複製・改変を含めどのような目的にも利用できます。',
+        "license": '底本の校訂版はパブリックドメインです。このサイトの翻刻と翻訳は、リポジトリのほかの内容と同じく <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.ja">CC0 1.0</a>（パブリックドメイン提供）のもとで公開しており、許可を求めることなく、複製・改変を含め利用できます。',
     },
 }
 
@@ -193,6 +219,143 @@ def slug(key: str) -> str:
 
 def page_id(label: str) -> str:
     return "p-" + label.strip("[]").lower()
+
+
+# The poem: the Latin of The Latin Library, in 24 books (`## N`, `N TEXT`),
+# and its translations with commentary, a directory per book with the
+# summary (README.md) and a file per section (NNNN.md: a heading, the
+# verses with their translations in parentheses, then the commentary).
+LL_TEXT = TEXTS_DIR / "ilias.txt"
+COMMENTARY_DIR = ROOT / "commentary"
+COMMENTARY_README = f"{REPO_URL}/blob/main/commentary/README.md"
+# The summary of each book in a line, in English and Japanese.
+BOOKS_TSV = COMMENTARY_DIR / "books.tsv"
+
+
+@dataclass
+class Book:
+    number: int
+    verses: list[tuple[int, str]]  # (number, Latin)
+    # Each translation: the summary and the sections, each with its
+    # heading, its first verse, its verses ({number: translation}) and
+    # its commentary.
+    summaries: dict[str, str] = field(default_factory=dict)
+    lines: dict[str, str] = field(default_factory=dict)  # the summary in a line
+    sections: dict[str, list[dict]] = field(default_factory=dict)
+
+    def outs(self, variant: str) -> str:
+        return f"ilias/{self.number:02d}{'-' + variant if variant else ''}.html"
+
+    @property
+    def span(self) -> str:
+        return f"{self.verses[0][0]}–{self.verses[-1][0]}"
+
+
+def poem_out(lang: str) -> str:
+    """The contents of the poem, in English or Japanese."""
+    return f"ilias/index{'-ja' if lang == 'ja' else ''}.html"
+
+
+def load_books() -> list[Book]:
+    books: list[Book] = []
+    for line in LL_TEXT.read_text().splitlines():
+        if line.startswith("## "):
+            books.append(Book(int(line[3:]), []))
+        elif m := re.match(r"(\d+) (.*)", line):
+            books[-1].verses.append((int(m.group(1)), m.group(2)))
+    lines = [line.split("\t") for line in BOOKS_TSV.read_text().splitlines()[1:]]
+    lines = {int(n): {"en": en, "ja": ja} for n, en, ja in lines}
+    for book in books:
+        book.lines = lines[book.number]
+        for lang in ("en", "ja"):
+            d = COMMENTARY_DIR / lang / f"{book.number:02d}"
+            book.summaries[lang] = (d / "README.md").read_text()
+            book.sections[lang] = [parse_section(f) for f in sorted(d.glob("[0-9]*.md"))]
+    return books
+
+
+def parse_section(path: Path) -> dict:
+    """A section file of the commentary: its heading ("1–8 (*Iliad*
+    1.1–7)"), the translations of its verses, and the commentary after
+    them."""
+    heading, quote, body = path.read_text().split("\n\n", 2)
+    lines = [re.sub(r"^> ?", "", line) for line in quote.split("\n")]
+    verses = {}
+    for i, line in enumerate(lines):
+        if m := re.match(r"(\d+) ", line):
+            verses[int(m.group(1))] = lines[i + 1].strip()[1:-1]  # without ( ) or （ ）
+    heading = heading.removeprefix("### ")
+    return {
+        "heading": heading,
+        "first": min(verses),
+        "verses": verses,
+        "body": body.strip(),
+    }
+
+
+def ll_signs(text: str, lang: str) -> str:
+    """The Latin of a verse as HTML, with the editorial signs of The Latin
+    Library highlighted and explained in their title: <que> a word
+    supplied, <> a missing verse, *…* or a final * a doubtful reading."""
+    titles = UI[lang]["ll_signs"]
+
+    def sign(s: str, kind: str) -> str:
+        return f'<span class="ll-sign" title="{titles[kind]}">{s}</span>'
+
+    def repl(m: re.Match) -> str:
+        kind = "missing" if m.group(0) == "<>" else "supplied" if m.group(1) else "doubtful"
+        return sign(html.escape(m.group(0), quote=False), kind)
+
+    text = text.replace("\\<", "<")
+    pieces = re.split(r"(<(\w*)>|\*[^*\s][^*]*\*|(?<=\w)\*)", text)
+    # re.split gives the text, then the sign and its group, in turn.
+    out = []
+    for i in range(0, len(pieces), 3):
+        out.append(html.escape(pieces[i], quote=False))
+        if i + 1 < len(pieces):
+            out.append(repl(re.match(r"<(\w*)>|.*", pieces[i + 1], re.S)))
+    return "".join(out)
+
+
+def verse_table(rows: list[tuple[int, str, str | None]], lang: str) -> str:
+    """A table of verses like those of the editions: the number (the
+    permalink of its verse, #v123), the Latin and, in a translation, the
+    translation of the verse (already HTML)."""
+    ui = UI[lang]
+    translated = any(tr is not None for _, _, tr in rows)
+    heads = ["Verse", "Text"] + (["Translation"] if translated else [])
+    out = [f'<table class="verses{" translated" if translated else ""}">', "<thead><tr>"]
+    out += [f'<th class="col-{h.lower()}">{h}</th>' for h in heads]
+    out += ["</tr></thead>", "<tbody>"]
+    for n, latin, tr in rows:
+        cells = [
+            f'<td class="col-verse"><a href="#v{n}" title="{ui["permalink"]}">{n}</a></td>',
+            f'<td class="col-text" lang="la">{ll_signs(latin, lang)}</td>',
+        ]
+        if translated:
+            cells.append(f'<td class="col-translation">{tr}</td>')
+        out.append(f'<tr id="v{n}">' + "".join(cells) + "</tr>")
+    out += ["</tbody>", "</table>"]
+    return "\n".join(out)
+
+
+def render_book(book: Book, variant: str) -> str:
+    """The body of a page of the poem: the Latin of the book, or its
+    summary and its sections, each with its verses and its commentary."""
+    out = book.outs(variant)
+    if not variant:
+        return verse_table([(n, latin, None) for n, latin in book.verses], "en")
+    latin = dict(book.verses)
+    src = COMMENTARY_DIR / variant / f"{book.number:02d}" / "README.md"
+    parts = [f'<h2 class="summary">{UI[variant]["summary"]}</h2>', render(book.summaries[variant], src, out)]
+    for s in book.sections[variant]:
+        rows = [(n, latin[n], inline(tr, src, out)) for n, tr in s["verses"].items()]
+        parts += [
+            f'<h2 id="s{s["first"]}">{inline(s["heading"], src, out)}</h2>',
+            verse_table(rows, variant),
+            render(s["body"], src, out),
+        ]
+    return "\n".join(parts)
 
 
 # --- links --------------------------------------------------------------
@@ -531,14 +694,17 @@ def edition_intro_ja(key: str) -> str:
     return "\n\n".join([bib] + ["## " + s.strip() for s in sections[1:]])
 
 
-def landing_ja() -> list[tuple[str, str]]:
+def landing_ja() -> list[tuple[str, str | None, str]]:
     """The sections of translations/ja/README.md, the text of the Japanese
-    landing page, as (heading, Markdown)."""
+    landing page, as (heading, link of the heading, Markdown); a heading
+    may be a link (`## [概説](overview.md)`)."""
     text = (TRANSLATIONS_DIR / "ja" / "README.md").read_text()
-    return [
-        (s.split("\n", 1)[0].strip(), s.split("\n", 1)[1].strip())
-        for s in text.split("\n## ")[1:]
-    ]
+    sections = []
+    for s in text.split("\n## ")[1:]:
+        heading, body = (part.strip() for part in s.split("\n", 1))
+        m = TABLE_LINK_RE.fullmatch(heading)
+        sections.append((m.group(1), m.group(2), body) if m else (heading, None, body))
+    return sections
 
 
 def edition_intro(key: str) -> str:
@@ -644,8 +810,14 @@ def landing_intro() -> tuple[str, str, str]:
     editions = EDITION_LINK_RE.sub(
         lambda m: f"[{load_edition(m.group(1)).name}](", editions
     )
-    # The link text names the file; on the site it is the essay.
-    overview = overview.replace("[overview.md](overview.md)", "[The overview](overview.md)", 1)
+    # The link that names the file is the subject of the paragraph; on the
+    # site the heading links to the essay, and the paragraph describes it.
+    overview = overview.replace(
+        "[overview.md](overview.md) gathers what the four editors thought of the\npoem into one essay in Latin",
+        "What the four editors thought of the poem, gathered into one essay in\nLatin",
+        1,
+    )
+    assert "[overview.md]" not in overview, overview
     return about.strip(), overview.strip(), editions.strip()
 
 
@@ -660,6 +832,7 @@ def main() -> None:
         lstrip_blocks=True,
     )
     editions = [load_edition(key) for key in EDITIONS]
+    books = load_books()
 
     if DIST_DIR.exists():
         shutil.rmtree(DIST_DIR)
@@ -699,7 +872,7 @@ def main() -> None:
         lang = ctx.pop("lang", "en")
         ctx.setdefault("variant", "ja" if lang == "ja" else "")
         html = env.get_template(template).render(
-            base=base, editions=editions, overview=overview, lang=lang, ui=UI[lang], site_title=UI[lang]["site_title"],
+            base=base, editions=editions, books=books, poem_out=poem_out, overview=overview, lang=lang, ui=UI[lang], site_title=UI[lang]["site_title"],
             repo_url=REPO_URL, **ctx
         )
         path = DIST_DIR / out
@@ -716,10 +889,11 @@ def main() -> None:
         "index.html",
         "index.html",
         alternates=alternates,
+        # (heading, link of the heading, HTML)
         sections=[
-            ("", render(about, ROOT / "README.md", "index.html", github=True)),
-            ("Overview", render(overview_md, TEXTS_DIR / "README.md", "index.html", github=True)),
-            ("The editions", render(editions_md, TEXTS_DIR / "README.md", "index.html", github=True)),
+            ("", None, render(about, ROOT / "README.md", "index.html", github=True)),
+            ("Overview", overview_out(""), render(overview_md, TEXTS_DIR / "README.md", "index.html", github=True)),
+            ("The editions", None, render(editions_md, TEXTS_DIR / "README.md", "index.html", github=True)),
         ],
     )
     src = TRANSLATIONS_DIR / "ja" / "README.md"
@@ -730,10 +904,44 @@ def main() -> None:
         lang="ja",
         alternates=alternates,
         sections=[
-            ("" if i == 0 else heading, render(text, src, "index-ja.html", github=True))
-            for i, (heading, text) in enumerate(sections)
+            (
+                "" if i == 0 else heading,
+                href and rewrite_href(href, src, "index-ja.html", github=False),
+                render(text, src, "index-ja.html", github=True),
+            )
+            for i, (heading, href, text) in enumerate(sections)
         ],
     )
+
+    # The contents of the poem in each language, linked to each other.
+    for lang in ("en", "ja"):
+        write(
+            poem_out(lang),
+            "poem.html",
+            lang=lang,
+            alternates=[{"lang": l, "href": poem_out(l)} for l in ("en", "ja")],
+            current_poem=True,
+        )
+
+    # The poem, book by book: the Latin and its translations with
+    # commentary, linked like the variants of a section file.
+    for i, book in enumerate(books):
+        alternates = [{"lang": v or "la", "href": book.outs(v)} for v in VARIANTS]
+        for variant in VARIANTS:
+            write(
+                book.outs(variant),
+                "ilias.html",
+                lang="ja" if variant == "ja" else "en",
+                variant=variant,
+                variants=VARIANTS,
+                alternates=alternates,
+                book=book,
+                body=render_book(book, variant),
+                commentary_note=UI["ja" if variant == "ja" else "en"]["commentary_note"].format(url=COMMENTARY_README),
+                prev=books[i - 1] if i > 0 else None,
+                next=books[i + 1] if i + 1 < len(books) else None,
+                current_book=book.number,
+            )
 
     # The overview in Latin and its translations, like a section file.
     for variant in VARIANTS:
@@ -744,10 +952,6 @@ def main() -> None:
             variant=variant,
             variants=VARIANTS,
             alternates=[{"lang": v or "la", "href": overview_out(v)} for v in VARIANTS],
-            switch=[
-                {"lang": "en", "href": overview_out("en" if variant == "ja" else variant), "label": "English"},
-                {"lang": "ja", "href": overview_out("ja"), "label": "日本語"},
-            ],
             body=rendered[overview_out(variant)][1],
             current_overview=True,
         )
@@ -781,19 +985,14 @@ def main() -> None:
             current_edition=ed.key,
         )
         for i, tf in enumerate(ed.files):
-            # The transcription and its translations, each a page: the
-            # alternates for search engines name the language of the text,
-            # the switch of the sidebar the language of the site.
+            # The transcription and its translations, each a page, linked
+            # by the tabs; the alternates name the language of the text.
             alternates = [
                 {"lang": "la" if not v else v, "href": tf.outs(v)} for v in VARIANTS
             ]
             for variant in VARIANTS:
                 out = tf.outs(variant)
                 header, body = rendered[out]
-                switch = [
-                    {"lang": "en", "href": tf.outs("en" if variant == "ja" else variant), "label": "English"},
-                    {"lang": "ja", "href": tf.outs("ja"), "label": "日本語"},
-                ]
                 write(
                     out,
                     "text.html",
@@ -801,7 +1000,6 @@ def main() -> None:
                     variant=variant,
                     variants=VARIANTS,
                     alternates=alternates,
-                    switch=switch,
                     edition=ed,
                     text=tf,
                     header=header,

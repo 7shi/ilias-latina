@@ -1,13 +1,14 @@
 <nav class="sidebar" aria-label="Contents">
     <div class="sidebar-title"><a href="{{ base }}{{ ui.home }}">{{ site_title }}</a></div>
-    {% set langs = switch if switch is defined else (alternates if alternates is defined else none) %}
-    {% if langs %}
-    <ul class="lang-switch" aria-label="Language">
-        {% for alt in langs %}
-        <li>{% if alt.lang == lang %}<span aria-current="true">{{ alt.label }}</span>{% else %}<a href="{{ base }}{{ alt.href }}" hreflang="{{ alt.lang }}" lang="{{ alt.lang }}">{{ alt.label }}</a>{% endif %}</li>
-        {% endfor %}
-    </ul>
-    {% endif %}
+    {% set in_poem = current_poem is defined or current_book is defined %}
+    <section class="sidebar-edition sidebar-poem{% if in_poem %} current{% endif %}">
+        <h2><a href="{{ base }}{{ poem_out(lang) }}"{% if current_poem is defined %} class="active" aria-current="page"{% endif %}>{{ ui.poem }}</a></h2>
+        <ul class="sidebar-pages sidebar-books" aria-label="Books">
+            {% for b in books %}
+            <li><a href="{{ base }}{{ b.outs(variant) }}" title="{{ ui.book.format(n=b.number) }}"{% if current_book is defined and current_book == b.number %} class="active" aria-current="page"{% endif %}>{{ b.number }}</a></li>
+            {% endfor %}
+        </ul>
+    </section>
     {% set in_overview = current_overview is defined %}
     <section class="sidebar-edition sidebar-overview{% if in_overview %} current{% endif %}">
         <h2><a href="{{ base }}{{ overview.outs[variant] }}"{% if in_overview %} class="active" aria-current="page"{% endif %}>{{ ui.overview }}</a></h2>

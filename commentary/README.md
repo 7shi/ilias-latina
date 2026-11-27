@@ -204,3 +204,11 @@ by hand and are not rebuilt when those files change.
   (151 *Pelasgi* for *Achiui*, 195
   *Nireus* for *Teucer*): the forms are the editions', and whether a
   row applies is judged in checking.
+
+## Books
+
+[books.tsv](books.tsv) gives the summary of each book in a line, in
+English and Japanese (`book`, `en`, `ja`), for the contents of the poem
+on the website.  Each line was written by Claude Opus 5.5 from the
+summary of the book (`en/NN/README.md`, `ja/NN/README.md`), with the
+names as the commentary spells them.

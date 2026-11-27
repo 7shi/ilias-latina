@@ -4,6 +4,7 @@
 <header class="page-header">
     <p class="eyebrow">{{ ui.edition }}</p>
     <h1>{{ edition.names[lang] }}</h1>
+    {% include "_lang_tabs.html" %}
 </header>
 <section class="prose">
     {{ intro|safe }}

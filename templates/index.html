@@ -10,12 +10,19 @@
 <header class="page-header">
     <p class="eyebrow">{{ "バエビウス・イタリクス" if lang == "ja" else "Baebius Italicus" }}</p>
     <h1>{{ site_title }}</h1>
+    {% include "_lang_tabs.html" %}
 </header>
-{% for heading, html in sections %}
+{% for heading, href, html in sections %}
 <section class="prose">
-    {% if heading %}<h2>{{ heading }}</h2>{% endif %}
+    {% if heading %}<h2>{% if href %}<a href="{{ href }}">{{ heading }}</a>{% else %}{{ heading }}{% endif %}</h2>{% endif %}
     {{ html|safe }}
 </section>
+{% if loop.first %}
+<section class="prose">
+    <h2><a href="{{ poem_out(lang) }}">{{ ui.poem }}</a></h2>
+    <p>{{ ui.poem_intro|safe }}</p>
+</section>
+{% endif %}
 {% endfor %}
 <section class="prose">
     <h2>{{ ui.license_heading }}</h2>

@@ -2,7 +2,10 @@
 
 Jinja2 templates and static assets used by [build.py](build.py) to
 generate the static site published to GitHub Pages.  The site is built
-in stages; at present it publishes the transcriptions of the four
+in stages; at present it publishes the poem book by book, the Latin
+of The Latin Library ([../texts/ilias.txt](../texts/ilias.txt)) with
+the translations and commentary of [../commentary/](../commentary/README.md),
+the transcriptions of the four
 editions in [../texts/](../texts/README.md) and their English and
 Japanese translations in [../translations/](../translations/README.md),
 and the overview of the editors' views, [../texts/overview.md](../texts/overview.md), with its
@@ -11,10 +14,13 @@ translations.
 file|description
 ----|----
 [base.html](base.html) | page skeleton shared by all pages: sidebar, main column and footer (with the link to the repository on GitHub)
-[_sidebar.html](_sidebar.html) | sidebar: the overview (with its numbered sections on its own pages), then the editions and their files, with the printed pages of the current file; the files link to the variant of the current page (the transcription, or the English or Japanese translation)
-[index.html](index.html) | landing pages: `index.html`, "About the poem" from the root [README.md](../README.md), then the introduction of the overview and the list of editions from the top of [texts/README.md](../texts/README.md); `index-ja.html`, the same in Japanese from [translations/ja/README.md](../translations/ja/README.md); both end with the license (CC0 1.0, from `UI` in build.py), which places no restriction on the transcriptions and translations
+[_sidebar.html](_sidebar.html) | sidebar: the contents of the poem with the numbers of the books, always shown, then the overview (with its numbered sections on its own pages), then the editions and their files, with the printed pages of the current file; the files link to the variant of the current page (the transcription, or the English or Japanese translation)
+[_lang_tabs.html](_lang_tabs.html) | tabs under the title of a page in English and Japanese only (the landing pages, the edition pages, the contents of the poem), from its `alternates`
+[index.html](index.html) | landing pages: `index.html`, "About the poem" from the root [README.md](../README.md), the poem, then the introduction of the overview and the list of editions from the top of [texts/README.md](../texts/README.md); `index-ja.html`, the same in Japanese from [translations/ja/README.md](../translations/ja/README.md); the headings of the poem and the overview link to their pages (in translations/ja/README.md the heading is the link, `## [概説](overview.md)`; in English the paragraph of texts/README.md, which begins with the link to overview.md, is reworded without it); both end with the license (CC0 1.0, from `UI` in build.py), which places no restriction on the transcriptions and translations
 [edition.html](edition.html) | per-edition pages (`texts/NAME/index.html` and its Japanese `index-ja.html`, the name of the edition without the number of the Internet Archive list: `texts/lemaire/`): the edition's README up to its Files section, and the full contents of its scan
 [text.html](text.html) | per-file pages (`texts/NAME/NNN-SECTION.html`; the number keeps the order of the files in the book): one section file of an edition, with its translations in `NNN-SECTION-en.html` and `NNN-SECTION-ja.html`
+[poem.html](poem.html) | the contents of the poem (`ilias/index.html`, `ilias/index-ja.html`): a table of the books with their verses and the summary in a line from [../commentary/books.tsv](../commentary/books.tsv)
+[ilias.html](ilias.html) | the poem, a book per page (`ilias/01.html`), with its English and Japanese translations and commentary in `ilias/01-en.html` and `ilias/01-ja.html`
 [overview.html](overview.html) | the overview of the editors' views (`overview.html`) from [texts/overview.md](../texts/overview.md), with its translations in `overview-en.html` and `overview-ja.html`
 [static/](static/) | CSS copied as-is into `dist/assets/`
 [deploy.sh](deploy.sh) | publishes `dist/` to the `gh-pages` branch
@@ -23,13 +29,14 @@ file|description
 
 - **Languages**: the site is English, with a Japanese landing page,
   `index-ja.html`; the two landing pages link to each other (`hreflang`
-  and a switch in the sidebar).  The words of the site itself are in
+  and tabs under the title: English, Japanese; 英語, 日本語).  The words of the site itself are in
   `UI` in build.py.  On a Japanese page the sidebar and the footer are in
   Japanese: the names of the editions are the link texts of the list in
   translations/ja/README.md, and the sections of their files the
   headings of the Japanese translations (`# Lemaire: 本文と注釈`).
   Each edition also has a Japanese page, `texts/NAME/index-ja.html`,
-  linked with its English page in the same way: the overview from
+  linked with its English page in the same way (the tabs are in
+  [_lang_tabs.html](_lang_tabs.html)): the overview from
   translations/ja/EDITION/README.md (its bibliographic section without
   the heading, then the overview), and the same contents of the volume
   as the English page, whose titles stay in Latin and English (marked
@@ -39,11 +46,10 @@ file|description
   and Japanese translations from translations/{en,ja}/EDITION/
   (`003-ilias-en.html`, `003-ilias-ja.html`), with the sidebar and the
   footer in the language of the translation.  Tabs above the text link
-  the three pages (Latin, English, Japanese; 原文, 英訳, 日本語訳), and a
+  the three pages (Latin, English, Japanese; ラテン語, 英語, 日本語), and a
   small script carries the printed page in view over as the anchor
   (`#p-5`), since the three share the page marks; the `hreflang`
-  alternates name the Latin, English and Japanese pages, and the switch
-  in the sidebar the English and Japanese ones.  The sidebar, the pager
+  alternates name the Latin, English and Japanese pages.  The sidebar, the pager
   and the contents of a Japanese edition page link to the files in the
   same variant: the Latin from an English page of the site, the
   translation from a translation or from a Japanese page.  A
@@ -56,10 +62,34 @@ file|description
   see …", "… の日本語訳。… を参照。"), is dropped, and a line says that
   the translation is a draft checked only in its names and the items of
   the proofreading logs.
+- **The poem**: texts/ilias.txt, the Latin of The Latin Library
+  divided into 24 books (`## N`), and the translations with
+  commentary in commentary/{en,ja}/NN/ are pages like the three of a
+  section file, a book each (`ilias/01.html`, `ilias/01-en.html`,
+  `ilias/01-ja.html`), with the same tabs, listed first in
+  the sidebar under "Text and commentary" (本文と訳注) as the
+  numbers of the books, shown on every page; the heading links to the
+  contents of the poem
+  (`ilias/index.html`, `ilias/index-ja.html`): a table of the books,
+  their verses and their summaries in a line (commentary/books.tsv).  The Latin page is a table of the verses with their numbers;
+  a translation has the summary of the book (its README.md), then each
+  section file (`NNNN.md`): its heading (`### 1–8 (*Iliad* 1.1–7)`,
+  with the anchor `#s1`), its verses as a table with the Latin from
+  ilias.txt and the translation without its parentheses, and the
+  commentary.  Every verse has the anchor `#v` and its number on the
+  three pages, its number links to it, and the tabs carry the verse in
+  view over.  The editorial signs of The Latin Library (`<que>` a word
+  supplied, `<>` the missing verse 791, `*…*` and a final `*` a doubtful
+  reading) are kept and highlighted, with their meaning in their title
+  and in the footer.  A line above a translation says how the
+  translation and commentary were made and links to
+  commentary/README.md on GitHub; it replaces the draft note of the
+  editions.  The other files of commentary/ (proper-name tables, the
+  records of the work) are not published.
 - **Overview**: texts/overview.md, in Latin, and its translations in
   translations/{en,ja}/overview.md are pages like the three of a
   section file (`overview.html`, `overview-en.html`,
-  `overview-ja.html`), with the same tabs and switch, listed first in
+  `overview-ja.html`), with the same tabs, listed in
   the sidebar ("Overview", 概説).  Its numbered sections have the same
   anchors in the three (`## 1. …` is `#s1`), listed in the sidebar on
   its pages and carried over by the tabs.  The opening note of a
