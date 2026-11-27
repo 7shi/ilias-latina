@@ -11,7 +11,10 @@ language is drawn on for identifications and for what each word does.
 
 The readings are kept apart from the commentary under the same names,
 section by section, so that the commentary and the reading of a passage
-can be shown side by side.
+can be shown side by side.  On the website each book has its reading
+in each language on a page of its own, beside the translation with
+commentary, and each section links to the same section of the other
+([../templates/README.md](../templates/README.md)).
 
 | Directory | Contents |
 |---|---|

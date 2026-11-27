@@ -4,7 +4,8 @@ Jinja2 templates and static assets used by [build.py](build.py) to
 generate the static site published to GitHub Pages.  The site is built
 in stages; at present it publishes the poem book by book, the Latin
 of The Latin Library ([../texts/ilias.txt](../texts/ilias.txt)) with
-the translations and commentary of [../commentary/](../commentary/README.md),
+the translations and commentary of [../commentary/](../commentary/README.md)
+and the readings of [../reading/](../reading/README.md),
 the transcriptions of the four
 editions in [../texts/](../texts/README.md) and their English and
 Japanese translations in [../translations/](../translations/README.md),
@@ -20,7 +21,7 @@ file|description
 [edition.html](edition.html) | per-edition pages (`texts/NAME/index.html` and its Japanese `index-ja.html`, the name of the edition without the number of the Internet Archive list: `texts/lemaire/`): the edition's README up to its Files section, and the full contents of its scan
 [text.html](text.html) | per-file pages (`texts/NAME/NNN-SECTION.html`; the number keeps the order of the files in the book): one section file of an edition, with its translations in `NNN-SECTION-en.html` and `NNN-SECTION-ja.html`
 [poem.html](poem.html) | the contents of the poem (`ilias/index.html`, `ilias/index-ja.html`): a table of the books with their verses and the summary in a line from [../commentary/books.tsv](../commentary/books.tsv)
-[ilias.html](ilias.html) | the poem, a book per page (`ilias/01.html`), with its English and Japanese translations and commentary in `ilias/01-en.html` and `ilias/01-ja.html`
+[ilias.html](ilias.html) | the poem, a book per page (`ilias/01.html`), with its English and Japanese translations and commentary in `ilias/01-en.html` and `ilias/01-ja.html`, and the readings in `ilias/01-en-reading.html` and `ilias/01-ja-reading.html`
 [overview.html](overview.html) | the overview of the editors' views (`overview.html`) from [texts/overview.md](../texts/overview.md), with its translations in `overview-en.html` and `overview-ja.html`
 [static/](static/) | CSS copied as-is into `dist/assets/`
 [deploy.sh](deploy.sh) | publishes `dist/` to the `gh-pages` branch
@@ -67,7 +68,7 @@ file|description
   commentary in commentary/{en,ja}/NN/ are pages like the three of a
   section file, a book each (`ilias/01.html`, `ilias/01-en.html`,
   `ilias/01-ja.html`), with the same tabs, listed first in
-  the sidebar under "Text and commentary" (本文と訳注) as the
+  the sidebar under "Commentary and reading" (解説・読解) as the
   numbers of the books, shown on every page; the heading links to the
   contents of the poem
   (`ilias/index.html`, `ilias/index-ja.html`): a table of the books,
@@ -86,6 +87,20 @@ file|description
   commentary/README.md on GitHub; it replaces the draft note of the
   editions.  The other files of commentary/ (proper-name tables, the
   records of the work) are not published.
+- **The readings**: the readings of the Latin in reading/{en,ja}/NN/,
+  with the same section files as the commentary, are two more pages of
+  each book (`ilias/01-en-reading.html`, `ilias/01-ja-reading.html`),
+  so that the tabs are five: Latin, English (commentary), English
+  (reading), Japanese (commentary), Japanese (reading) (ラテン語,
+  英語（解説）, 英語（読解）, 日本語（解説）, 日本語（読解）).  Each section has the same heading and anchor (`#s1`)
+  as in the commentary, and beside the heading a link to the same
+  section of the commentary ("Commentary →", 解説 →), which links back
+  in the same way ("Reading →", 読解 →).  Each group of verses
+  (`#### Lines 4–5`) becomes a table of its Latin without a head, with
+  the anchors of the verses, then its reading; the subheading is left
+  out.  A line above says how the readings were made and links to
+  reading/README.md on GitHub.  The row of tabs scrolls on its own
+  when it is too wide for the screen.
 - **Overview**: texts/overview.md, in Latin, and its translations in
   translations/{en,ja}/overview.md are pages like the three of a
   section file (`overview.html`, `overview-en.html`,

@@ -66,7 +66,12 @@ static HTML, so that they can be found by search engines.
    by tabs above the text, with a line saying that the translation is a
    draft.  COMMENTARY.md, INDEX.tsv, notes.md and overview.md, which
    are not printed in the books, are left for later.
-5. Deploy only when the design has settled: `make deploy` and the
+5. Done: the poem book by book (`ilias/NN.html`), the Latin of The
+   Latin Library with the English and Japanese translations and
+   commentary (`NN-en.html`, `NN-ja.html`) and the readings
+   (`NN-en-reading.html`, `NN-ja-reading.html`), linked by tabs and
+   section by section, with the contents in `ilias/index{,-ja}.html`.
+6. Deploy only when the design has settled: `make deploy` and the
    setting of GitHub Pages wait for the user's instruction.
 
 ## Completed workflows

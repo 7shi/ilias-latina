@@ -5,7 +5,7 @@
         <h2><a href="{{ base }}{{ poem_out(lang) }}"{% if current_poem is defined %} class="active" aria-current="page"{% endif %}>{{ ui.poem }}</a></h2>
         <ul class="sidebar-pages sidebar-books" aria-label="Books">
             {% for b in books %}
-            <li><a href="{{ base }}{{ b.outs(variant) }}" title="{{ ui.book.format(n=b.number) }}"{% if current_book is defined and current_book == b.number %} class="active" aria-current="page"{% endif %}>{{ b.number }}</a></li>
+            <li><a href="{{ base }}{{ b.outs(poem_variant if poem_variant is defined else variant) }}" title="{{ ui.book.format(n=b.number) }}"{% if current_book is defined and current_book == b.number %} class="active" aria-current="page"{% endif %}>{{ b.number }}</a></li>
             {% endfor %}
         </ul>
     </section>

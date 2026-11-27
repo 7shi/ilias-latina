@@ -7,17 +7,17 @@
     <h1>{{ title }}</h1>
     <nav class="variant-tabs" aria-label="{{ 'Text' if lang == 'en' else '本文' }}">
         {% for v in variants %}
-        {% if v == variant %}<span aria-current="page">{{ ui.variants[v] }}</span>{% else %}<a href="{{ base }}{{ book.outs(v) }}" hreflang="{{ v or 'la' }}">{{ ui.variants[v] }}</a>{% endif %}
+        {% if v == poem_variant %}<span aria-current="page">{{ ui.poem_variants[v] }}</span>{% else %}<a href="{{ base }}{{ book.outs(v) }}" hreflang="{{ v.split('-')[0] or 'la' }}">{{ ui.poem_variants[v] }}</a>{% endif %}
         {% endfor %}
     </nav>
-    {% if variant %}<p class="draft-note">{{ commentary_note|safe }}</p>{% else %}<div class="source-note"><p>{{ ui.ll_source|safe }}</p></div>{% endif %}
+    {% if variant %}<p class="draft-note">{{ note|safe }}</p>{% else %}<div class="source-note"><p>{{ ui.ll_source|safe }}</p></div>{% endif %}
 </header>
 <article class="transcription poem" lang="{{ variant or 'la' }}">
     {{ body|safe }}
 </article>
 <nav class="pager">
-    {% if prev %}<a class="prev" href="{{ base }}{{ prev.outs(variant) }}">&larr; {{ ui.book.format(n=prev.number) }}</a>{% else %}<span></span>{% endif %}
-    {% if next %}<a class="next" href="{{ base }}{{ next.outs(variant) }}">{{ ui.book.format(n=next.number) }} &rarr;</a>{% else %}<span></span>{% endif %}
+    {% if prev %}<a class="prev" href="{{ base }}{{ prev.outs(poem_variant) }}">&larr; {{ ui.book.format(n=prev.number) }}</a>{% else %}<span></span>{% endif %}
+    {% if next %}<a class="next" href="{{ base }}{{ next.outs(poem_variant) }}">{{ ui.book.format(n=next.number) }} &rarr;</a>{% else %}<span></span>{% endif %}
 </nav>
 <script>
 // Carry the verse in view over to the other variants: they share the
