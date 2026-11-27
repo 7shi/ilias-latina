@@ -29,6 +29,11 @@ translations are in [../translations/](../translations/), as
 `../translations/LANG/EDITION/` with the same file names (see
 [Translations](#translations)).
 
+The section files (and the page files they are built from) give the
+text of the books, but not only the text: they also hold information
+added in this repository, for reading the editions against each other
+and against The Latin Library (see [Added information](#added-information)).
+
 [PROOFREADING.md](PROOFREADING.md) records the OCR each edition was
 taken from and how the texts were proofread against the page images.
 
@@ -67,6 +72,41 @@ to the page; it is translated into English
 [MEMO.md](MEMO.md) records findings from checking the texts against
 each other, e.g. that the text of The Latin Library is based on
 Vollmer's edition.
+
+## Added information
+
+The texts of the editions are transcriptions of the books, but the
+following are not printed in them and were added in this repository,
+mostly by the extraction scripts in [src/](../src/README.md), then
+checked by hand.  They are kept in the page files and the section files,
+since the scripts, notes and translations depend on them; a reader of
+the books should not take them for the editors' own.
+
+- **Verse** column of the verse tables: the verse in the numbering of
+  The Latin Library ([ilias.txt](ilias.txt)), found by matching the
+  text ("—" for a verse it does not have).  The editions do not print
+  it; their own numbers are in the Printed column (every fifth verse)
+  and in [concordance.md](concordance.md).
+- **Wernsdorf** (Lemaire) and **Baehrens** columns: the edition's own
+  number of every verse, counted from the rows; the book prints it only
+  every fifth verse (the Printed column).
+- **(LL n)** after the labels of Lemaire's notes ("1002 (LL 997)"): the
+  verse of The Latin Library where it differs from Wernsdorf's.
+- **(cont.)**: the beginning of a page that continues a note or an item
+  of the apparatus from the page before.
+- **Headings** that the books do not print, which name the parts of a
+  page: `### Notes`, `### Apparatus`, `### Testimonia`, `### Codices`,
+  `### Below the text`.
+- **Notes of the transcriber**: "Title: …" before the text of Lemaire
+  (p. 515), the remark that Plessis's list of manuscripts was
+  transcribed from the page image (p. 2), and the description of
+  Vollmer's stemma (p. X).
+- **{{…}}**: a misprint of the book, marked in double braces (corrected
+  inside them in the indexes; see the READMEs of the editions).
+- The **form** of the text: Markdown tables for the verses, lists for
+  the notes and the apparatus, and `<!-- p. N (NNN) -->` for the pages.
+  The page headers (running heads and page numbers) are left out, and
+  the ligatures *æ* and *œ* are written "ae" and "oe".
 
 ## Translations
 
