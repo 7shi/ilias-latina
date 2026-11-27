@@ -200,6 +200,15 @@ be read side by side. Both cover all 24 books; they were drafted by
 models, partly in an agent harness ([HARNESS.md](HARNESS.md)), and
 corrected by hand.
 
+[macron/](macron/README.md) holds the Latin text of The Latin Library
+with its long vowels marked and consonantal u written v (*Dīva* for
+*Diua*), for the Latin of the translations and the readings; the Latin
+text itself stays as The Latin Library gives it.  The vowels were
+marked by Johan Winge's [Latin Macronizer](https://alatius.com/macronizer/),
+and its output is checked against the metre and the grammar, with every
+correction recorded in [macron/REVIEW.tsv](macron/REVIEW.tsv); the
+review is under way.
+
 [ocr/](ocr/README.md) holds the transcriptions of the four editions
 page by page, restricted to the 440 pages of the *Ilias Latina*, with
 independent OCR readings (GLM-OCR and Tesseract) and scripts for
