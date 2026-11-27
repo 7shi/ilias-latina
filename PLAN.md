@@ -8,9 +8,29 @@ commentary/README.md, texts/README.md and src/README.md first.
 The work is complete in content.  Two more steps come before it is
 published; how each is done is to be settled with the user first:
 
-1. Macrons in the Latin, marking the long vowels.  The Latin Library's
-   text stays the base text (see [Rules](#rules)), so where the marked
-   Latin is kept and shown is part of what is to be settled.
+1. Macrons in the Latin, marking the long vowels, with consonantal u
+   written v.  This is done only in the Latin of the translations and
+   the readings, English and Japanese (commentary/{en,ja}/NN/ and
+   reading/{en,ja}/NN/): the verses quoted in their section files and
+   the words cited from them, and the Latin of the proper names
+   (commentary/{en,ja}/PROPER_NOUN.md and commentary/PROPER_NOUN.tsv).
+   The Latin page of each book shows the text of The Latin Library as
+   it is, which stays the base text (see [Rules](#rules)); only the
+   spelling changes, never a word.  English names keep their English
+   forms (Jupiter, Ajax, Ulysses).  The anchors of the proper names
+   (`#vlixes`, `#n-achiui`) stay as they are: the build takes them from
+   the Latin brought back to the spelling of The Latin Library, without
+   macrons and with U written V and v written u, which is mechanical
+   where the other way is not.
+
+   The marked text is made in [macron/](macron/README.md), which gives
+   the spelling (that of the *Oxford Latin Dictionary*, Ørberg and
+   Wheelock).  Done: the output of the Latin Macronizer
+   (macron/ilias-auto.txt), and the review recorded in
+   macron/REVIEW.tsv of the verses it could not scan, the forms it did
+   not know and book 1.  Next: books 2–24 read through in the same
+   way, then the Latin of the commentary, the readings and the proper
+   names replaced from macron/ilias.txt.
 2. A review of the Japanese translation by other models, for wording
    that is correct but hard to follow.  The reading of book 1 found
    such places: in its summary, "笏を執るアトリデス、アガメムノン" read
