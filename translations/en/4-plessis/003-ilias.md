@@ -564,7 +564,7 @@ Wernsdorf considers that verse 198 should be rejected.
 | 204 | Et bis sex Ithaci naves sollertia duxit; |  |
 | 205 | Quem sequitur totidem ratibus Telamonius Ajax, | 205 |
 | 206 | Egregia virtute potens; simul horrida Gunei |  |
-| 207 | Ira his undenis tendebat in arma carinis. |  |
+| 207 | Ira bis undenis tendebat in arma carinis. |  |
 | 208 | Idomeneus et Meriones, Cretaeus uterque, |  |
 | 209 | Bis quadragenis muniti navibus ibant. |  |
 | 210 | Et totidem puppes clara de gente Menestheus | 210 |
@@ -1382,7 +1382,7 @@ Book heading: V.
 | 503 | In mediam erecto contendit pectore turbam : |  |
 | 504 | Sic ferus Atrides adversos fertur in hostes |  |
 | 505 | Infestasque Phrygum proturbat cuspide turmas. | 505 |
-| 506 | Virtus clara ducis vires ascendit Achivum, |  |
+| 506 | Virtus clara ducis vires {{accendit}} Achivum, |  |
 | 507 | Et spes exacuit languentia militis arma : |  |
 | 508 | Funduntur Teucri, Danai laetantur ovantes. |  |
 | 509 | Tandem hic Aenean immisso tendere curru |  |
@@ -2156,7 +2156,7 @@ Book heading: XII.
 | 761 | Perfringit portas ferrataque robora laxat. |  |
 | 762 | Irrumpunt aditus Phryges atque in limine primo |  |
 | 763 | Restantes sternunt Grajos valloque catervas |  |
-| 764 | Deturbant, alti scalas in moenia poscunt |  |
+| 764 | Deturbant, {{alii}} scalas in moenia poscunt |  |
 | 765 | Et jaciunt ignes : praebet victoria vires. | 765 |
 | 766 | De muris pugnant Danai turresque per altas |  |
 | 767 | Saxa volant, subeunt acta testudine Troes |  |

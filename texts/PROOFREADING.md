@@ -254,6 +254,17 @@ their included quotations were checked with those source pages.
 Translations and derived tables are not OCR sources and were not
 independently rechecked as translations.
 
+### 11. Plessis's verses found by translating them (Claude Opus 5.5, 2026-11-27)
+
+Three words of Plessis's verses that the translation of the verses
+could not render were compared with the page images (400 dpi).  At
+207 the page prints *bis undenis*, misread as "his"; it is corrected.
+At 506 *ascendit* and at 764 *alti* are printed, but neither is
+reported in his Codices or Notes, and the sense needs *accendit* and
+*alii* (The Latin Library's readings): they are misprints, corrected
+as {{accendit}} and {{alii}}.  The corrections are carried into the
+translations of `003-ilias.md`, and `make notes` rebuilt the notes.
+
 ## Prompts
 
 The prompts were given in Japanese; they are translated here.

@@ -1733,7 +1733,7 @@ Translations: [en](../translations/en/notes.md), [ja](../translations/ja/notes.m
 207 ire bis undenis temptabat in arma carinis.
 - [2] 206 Ire bis undenis tentabat in arma carinis.
 - [3] 207 Ire bis undenis tendebat in arma carinis.
-- [4] 207 Ira his undenis tendebat in arma carinis.
+- [4] 207 Ira bis undenis tendebat in arma carinis.
 - [6] 207 ire bis undenis temptabat in arma carinis.
 
 208 Idomeneus et Meriones, Cretaeus uterque,
@@ -4169,7 +4169,7 @@ Translations: [en](../translations/en/notes.md), [ja](../translations/ja/notes.m
 506 Virtus clara ducis uires accendit Achiuum
 - [2] 506 Virtus clara ducis vires accendit Achivum,
 - [3] 506 Uirtus clara ducis uires accendit Achiuum,
-- [4] 506 Virtus clara ducis vires ascendit Achivum,
+- [4] 506 Virtus clara ducis vires {{accendit}} Achivum,
   - Achivum (GRAI): Achivum vires accendit Agamemnonis virtus
 - [6] 506 virtus clara ducis vires accendit Achivum
   - Achivum (Achivi): -um 506. 657
@@ -6233,7 +6233,7 @@ Translations: [en](../translations/en/notes.md), [ja](../translations/ja/notes.m
 764 deturbant, alii scalas in moenia poscunt
 - [2] 767 Deturbant, alii scalas in moenia ponunt,
 - [3] 764 Deturbant, alii scalas in moenia poscunt
-- [4] 764 Deturbant, alti scalas in moenia poscunt
+- [4] 764 Deturbant, {{alii}} scalas in moenia poscunt
 - [6] 764 deturbant, alii scalas in moenia poscunt
 
 765 et iaciunt ignes: auget uictoria uires.
