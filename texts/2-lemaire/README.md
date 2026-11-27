@@ -9,6 +9,33 @@ Archive scan
 (item 2 of the [Internet Archive](../../README.md#internet-archive) list).
 The scan is in the public domain.
 
+## The edition
+
+Wernsdorf's edition is the oldest of the four and the only one with a
+running commentary.  He gathered the studies of his predecessors and
+added his own (Vollmer, preface, p. VIII).  His text rests on the Basel edition
+of 1541 and on four late manuscripts (prooemium, pp. 499–501), and he
+numbers 1075 verses.  The notes on each passage, keyed to his numbers,
+discuss the readings and give parallels from Virgil, Ovid, Statius,
+Valerius Flaccus and others; those that end with "ED." are additions
+of the Paris editor, N. E. Lemaire.  He marked off the books after
+those of Homer and numbered them at their beginnings (p. 498).
+
+The long prooemium (pp. 455–507) argues for Avienus as the author,
+giving up his earlier Pentadius (p. 468), and against the name
+Pindarus Thebanus; it surveys the earlier Latin translators of Homer
+with their fragments, and the manuscripts and editions of the poem.
+The testimonia and judgements of ancient and later authors on the poem
+and four excursus on difficult passages follow.  His dating to the
+fourth century and his Avienus were given up by the later editors,
+who place the poem before the death of Nero, but the prooemium remains
+useful for the history of the question.  Plessis judged that, though
+he used poor manuscripts and did some things with a hasty hand, he
+"deserved far better of our poet than those who preceded him"
+(introduction, p. XLVI).
+
+## Files
+
 The files were extracted once by `make lemaire` in
 [src/](../../src/README.md) (`scripts/lemaire.py`) and corrected by hand;
 they were then split into the page files of

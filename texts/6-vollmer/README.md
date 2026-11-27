@@ -6,6 +6,30 @@ Internet Archive scan [p1poetaelatinimi02baeh](https://archive.org/details/p1poe
 (item 6 of the [Internet Archive](../../README.md#internet-archive) list).
 The scan is in the public domain.
 
+## The edition
+
+Vollmer's edition revises Baehrens's and is the latest of the four.
+He collated fourteen manuscripts himself or checked them against
+photographs, among them the oldest witnesses of the poem, of the tenth
+or tenth to eleventh century (A W P R), and five early printed
+editions (preface, pp. IV–VII, X).  He distinguishes two families,
+PW(A) and the rest, from which MN, ELR and CFV were derived in turn,
+with B, G and the later manuscripts of a mixed kind (p. VII).  From
+the title of a Vienna manuscript, together with the acrostic ITALICVS
+SCRIPSIT, he calls the poet Baebius Italicus (p. IV, note 1; p. VI).
+
+He takes the division into 24 books for the work of a late
+schoolmaster, lists it only in a footnote to the preface
+(pp. VII–VIII), and prints
+instead in the left margin of the text the lines of the *Iliad* that
+the poet follows, which also shows where he departs from Homer.  The
+testimonia, quotations and borrowings of later authors, are printed
+above the apparatus, which also gives short explanatory glosses.  The
+index of names quotes the words of the poem, identifies the persons
+and marks the places emended.
+
+## Files
+
 The files were extracted once by `make vollmer` in
 [src/](../../src/README.md) (`scripts/vollmer.py`) and corrected by hand;
 they were then split into the page files of

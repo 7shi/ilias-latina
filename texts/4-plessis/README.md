@@ -6,6 +6,30 @@ The *Ilias Latina* in F. Plessis's edition, *Italici Ilias Latina*
 (item 4 of the [Internet Archive](../../README.md#internet-archive) list).
 The scan is in the public domain.
 
+## The edition
+
+Plessis's edition, a Latin thesis made with the help of Louis Havet,
+has the fullest introduction of the four (pp. V–LI): the name of the
+author, Italicus, whom he takes for a schoolmaster and not for Silius
+Italicus; the date, before 68 and perhaps before 37; the Latin
+translations of Homer at Rome; the method, talent and purpose of the
+poem, which he thinks was written for schools, with its imitation of
+Virgil and Ovid and the way it abridges the *Iliad*; the manuscripts
+and editions; and the false name Pindarus.
+
+He saw no manuscript himself and took much of his apparatus from
+Baehrens, adding further manuscripts and the readings of three more
+collated for him (introduction, pp. XLI–XLV): the readings of thirteen manuscripts are given
+throughout and those of three more (T C D) in part (p. XLIII).  The
+verses he holds to be spurious are printed below the text with a short
+remark, and separate notes give the conjectures of earlier editors and
+parallels in the *Iliad*.  Books 19 and 20 are joined into one.  The
+index of names and subjects tells, for each name, the scene at each of
+its verses.  Vollmer judged that Plessis "achieved almost nothing"
+(preface, p. VIII).
+
+## Files
+
 The files were extracted once by `make plessis` in
 [src/](../../src/README.md) (`scripts/plessis.py`) and corrected by hand;
 they were then split into the page files of

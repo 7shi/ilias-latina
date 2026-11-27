@@ -6,6 +6,29 @@ Internet Archive scan [poetaelatinimino34baeh](https://archive.org/details/poeta
 (item 3 of the [Internet Archive](../../README.md#internet-archive) list).
 The scan is in the public domain.
 
+## The edition
+
+Baehrens was the first to drive out the vulgate reading and to put the
+testimony of the manuscripts in its place (Vollmer, preface,
+p. VIII).  He chose eight manuscripts, B E F G L M N V, which he took
+to descend in groups from three exemplars, EL, MN and FV, with BG
+mixed, and of which he valued E and L above the rest (preface,
+pp. 5–7).  His short Latin preface (pp. 3–7) also treats the author,
+whom he calls Italicus and does not take for Silius Italicus, the
+date, before the death of Nero, the medieval reception of the poem
+(Ermenricus, the *Gesta Berengarii*, Benzo, Hugo von Trimberg,
+Eberhard of Béthune), the name Pindarus and the earlier editions.
+
+The text gives the book numbers in the right margin and prints in
+square brackets the verses held to be interpolated.  The apparatus is
+mostly the readings of the manuscripts, with the verses borrowed by
+the *Gesta Berengarii* and the conjectures of earlier editors; there
+is no commentary and no index.  Plessis judged that he resorted too
+much to conjecture, and Vollmer that he collated carelessly; Vollmer's
+edition largely supersedes his.
+
+## Files
+
 The files were extracted once by `make baehrens` in
 [src/](../../src/README.md) (`scripts/baehrens.py`) and corrected by hand;
 they were then split into the page files of
