@@ -221,7 +221,7 @@ legitur in D el, man. rec. in marg. addit., in G; deest in ceteris; Baehrens jur
 
 ### Codices
 
-- **(cont.)** **67** classes Danaum VBCD || retorquet T.
+- **67** classes Danaum VBCD || retorquet T.
 - **68** Phoebi] diui T.
 - **70** Nec R S || atridi F G M R D || exiit ignis T.
 - **71** admissos R decomptus vel decōptus LF VM N (deꝯptus C) detētus (tē ex corr.) B || luget] plangit T. || 75 et ni] quod ni G q' ni T et nisi D. || 76 militiae] leticie T.
@@ -339,7 +339,8 @@ Book heading: II.
 
 ### Codices
 
-- **(cont.)** II marg. rubr. E Explicit lib. I Incipit lib. II fere F V N B omis. G M spatium in L D; N initial. rubr. C.
+II marg. rubr. E Explicit lib. I Incipit lib. II fere F V N B omis. G M spatium in L D; N initial. rubr. C.
+
 - **111** toto — celo B V R C celo — toto E toto — mundo I L (in hoc uel celo suprascr. m 2) et ceteri Baehrensiani.
 - **113** Tum plerique Tunc L B.
 - **114** lenissime N B (L n m 2 supra ras.) leuissime ceteri Baehrensiani.
@@ -726,7 +727,8 @@ Book heading: III.
 
 ### Codices
 
-- **(cont.)** Lib. III (omis. MN).
+Lib. III (omis. MN).
+
 - **253** Cum EL Tunc A Dum ceteri.
 - **254** Aduerso postquam menelaum examine uidit R.
 - **260** diffugis AI difugis R.
@@ -963,7 +965,8 @@ Book heading: IV.
 
 ### Codices
 
-- **(cont.)** Lib. IV fere omnes (omis. MN).
+Lib. IV fere omnes (omis. MN).
+
 - **344** Cumque LMN (et R in marg. ex alt. vet. cod.) Dumque ceteri. || 346 aerato S || pindarus MN.
 - **347** telum L (E m 2 suprascr). ferrum ceteri Baehrensiani A Y.
 - **348** flammis S (e scamis quod legitur in R).
@@ -1103,7 +1106,8 @@ Book heading: V.
 
 ### Codices
 
-- **(cont.)** Lib. V fere omnes (omis. M).
+Lib. V fere omnes (omis. M).
+
 - **389** Sic L (sed h m 2 suprascr.) NRS Sed Y.
 - **392** prosternat R.
 - **393** ferox tunc ense coruscat et asta M f. ense o cor. et asta N enseq; f. astaque F ex corr. erasis virgulis, et A || cruentat E m 2 retorsit Y. || 394 fulgentia A.
@@ -1503,7 +1507,8 @@ Book heading: VI.
 
 ### Codices
 
-- **(cont.)** Lib. VI (omis. L M).
+Lib. VI (omis. L M).
+
 - **540** posterga B p. t. g. R.
 - **541** uiuo ducat Y uiuo ducant ES uiuo deducant R ui deducant LNV (E m 2) ui dedecunt A (qui Et, non Ut habet) inde ducant B ducant auidi F.
 - **543** tegit] premit A.
@@ -1604,7 +1609,8 @@ Book heading: VII.
 
 ### Codices
 
-- **(cont.)** Lib. VII omis. omnes; cf. ad v. 563.
+Lib. VII omis. omnes; cf. ad v. 563.
+
 - **575** acies] bellum E.
 - **576** in certamina omnes Baehrensiani quod cermina R || est m 2 add. L, non agnoscit R.
 - **577** processit MN.
@@ -1840,7 +1846,8 @@ Book heading: VIII.
 
 ### Codices
 
-- **(cont.)** Lib. VIII fere omnes; omis. G M N.
+Lib. VIII fere omnes; omis. G M N.
+
 - **650** Et E corr. m 2 L || nitidis radiis titan MN.
 - **651** omnes L ex corr. orbem G armis ceteri.
 - **652** dicta] iura S.
@@ -1948,7 +1955,8 @@ Book heading: IX.
 
 ### Codices
 
-- **(cont.)** Lib. IX EL omis. cet.
+Lib. IX EL omis. cet.
+
 - **688** tamen hoste E sic hoste N atque hoste B hosteque LF hostique S mox hoste ceteri (et ita CDT, in hoc autem hoste ex hosti rubr. lineam. corr.) || repulsi I repulso ceteri.
 - **690** miseris] Danais Y || thetideius A at thidideius G at thetidis M at thetius S attecius B tetidius (at teciius m 2 corr.) E t(h)etideus fere ceteri.
 - **691-732** in I desunt.
@@ -1985,7 +1993,8 @@ Book heading: X.
 
 ### Codices
 
-- **(cont.)** Lib. X E Lib. IX F V B omis. cet.
+Lib. X E Lib. IX F V B omis. cet.
+
 - **696** Alterius Y S B E m 2 tenebrae] noctis E m2 || tardis ELBVYS (F?).
 - **698** Tum Y Cum iussu danaum S.
 - **699** Aggreditur E.
@@ -2105,7 +2114,8 @@ Book heading: XI.
 
 ### Codices
 
-- **(cont.)** Lib. XI EL X BFV omis. ceteri (liber octavus Edit. Fan.).
+Lib. XI EL X BFV omis. ceteri (liber octavus Edit. Fan.).
+
 - **741** Luxit terra L Nox exorta S || remittit S coegit T.
 - **743** Dardanium omnes (i in E m 1 suprascr.).
 - **744** Telorum ELBG Telorumque MN Telorum et ceteri || ferrum ferro A ferrum de ferro S (verba et ferro — 746 acies habent gesta Bereng II, 272-274).
@@ -2169,7 +2179,8 @@ Book heading: XII.
 
 ### Codices
 
-- **(cont.)** Lib. XII EL XI FV omis. cet.
+Lib. XII EL XI FV omis. cet.
+
 - **760** cum ELGS || martius vel maximus Y.
 - **762** limine et lumine Y.
 - **763** Perstantes Y graias S.
@@ -2203,7 +2214,8 @@ Book heading: XIII.
 
 ### Codices
 
-- **(cont.)** Lib. XIII EL XII FV omis. cet.
+Lib. XIII EL XII FV omis. cet.
+
 - **773** Pugnant ignes L.
 - **774** Idomenei dextra FVG Y Idonei dextra M Dumenei dextra A Dextra idomenei ceteri (idum., idom., ydom.).
 - **777** omis. L || ret(h)eus fere omnes tideus A || hastis A ira S.
@@ -2234,7 +2246,8 @@ Book heading: XIV.
 
 ### Codices
 
-- **(cont.)** Lib. XIV EL XIII FV om. cet.
+Lib. XIV EL XIII FV om. cet.
+
 - **779** ubique] ubi L || corpore A || v. 780-797 in I desunt.
 - **781** Repulit ELN Depulit ceteri || prostrato E || fundit AI.
 - **782** Occurrit (Concurrit m 2) E || v. 783-785 abscissi in G.
@@ -2275,7 +2288,8 @@ Book heading: XV.
 
 ### Codices
 
-- **(cont.)** Lib. XV L (E?) om. cet.
+Lib. XV L (E?) om. cet.
+
 - **790** adsurgunt L insurgunt MNY || at V ad FBY et EMN (et ita L si recte vidit Baehrens) || achaica LF dorica Y achaia ceteri || turba] bella omnes.
 - **791** add. mg. m 2 E omis. fere ceteri omnes || pelopeia E.
 - **793** fossas — ipsas MN fossis — ipsis A fossa ≡ — ipsa F fossa — ipsa ceteri.
@@ -2329,7 +2343,8 @@ Book heading: XVI.
 
 ### Codices
 
-- **(cont.)** Lib. XVI EL XV FV om. cet.
+Lib. XVI EL XV FV om. cet.
+
 - **806** munitus] immitis I protectus Y.
 - **807** Prouolat BI (— et aduolat Y) Preuolat S Prouocat EL Auolat F Aduolat ceteri || consternit L || troias E.
 - **808** animisque MN animosque LI animoque ceteri || v. 810-812 abscissi in G ; 810-814 desunt in I.
@@ -2417,7 +2432,8 @@ Book heading: XVII.
 
 ### Codices
 
-- **(cont.)** Lib. XVII EL XVI F omis. ceteri || v. 836-838 abscissi in G.
+Lib. XVII EL XVI F omis. ceteri || v. 836-838 abscissi in G.
+
 - **836** extinctum AI.
 - **837** priamea L.
 - **838** uulnera MNB || deflent A || plangunt S.
@@ -2448,7 +2464,8 @@ Book heading: XVIII.
 
 ### Codices
 
-- **(cont.)** Lib. XVIII EL XVII F XVI V omis. ceteri.
+Lib. XVIII EL XVII F XVI V omis. ceteri.
+
 - **839** iuuenes S (L si Kootenio cred.) || tristis I.
 - **840** ferunt] refert FG tulit M.
 - **841** Hic ENB Tunc IFVMG Nunc L || ut] et I || pelidis A || diuerberat horror ad aures I aures diuerberat horror fere ceteri.
@@ -2496,7 +2513,7 @@ Book heading: XVIII.
 
 ### Codices
 
-- **(cont.)** 847 properatus L.
+- **847** properatus L.
 - **849** deposuit F depulsi (vel depositi mg.) G.
 - **851** magnasque MN magnoque ceteri || dolore GMNAY (E corr. m 2).
 - **855** thetis LV thetis F theti I.
@@ -2535,7 +2552,7 @@ Book heading: XVIII.
 
 ### Codices
 
-- **(cont.)** 865 Astrorum EG Annorum ceteri, et ita Gesta Bereng. quae 865-867 habent.
+- **865** Astrorum EG Annorum ceteri, et ita Gesta Bereng. quae 865-867 habent.
 - **866** arctus E (o supra u m 2) G, Gesta Bereng. arctous S artos B arcton V artus ceteri (aquilo I).
 - **867** omisit L m 1 || distaret] consistat Gesta Bereng.
 - **869** Exoriatur EL (in hoc corr. m 1) Exornatur A Exoriretur ceteri (Exoreretur Y, si Kootenio cred.) || aquis BAYS || et quantus G et quantus E quantumque S quantum quoque V et quantum ceteri || in ore L || micaret A.
@@ -2575,7 +2592,8 @@ Book heading: XVIII.
 
 ### Codices
 
-- **(cont.)** 880-883, 885, 888 habent Gesta Bereng. (I, 64-69), 880 immutatum.
+880-883, 885, 888 habent Gesta Bereng. (I, 64-69), 880 immutatum.
+
 - **881** dextra Y dextera fere ceteri, Gesta Bereng. || pulsant MNS pulsant V.
 - **882** Ille S Atque Gesta Bereng. || extenta I in hoc versu desinit B.
 - **883** modis L nodis S modos ceteri || modulantur E || am(o)enis AI auenis ceteri, Gesta Bereng.
@@ -2612,7 +2630,8 @@ Book heading: XIX-XX.
 
 ### Codices
 
-- **(cont.)** Lib. XIX EL XVIII F omis. ceteri.
+Lib. XIX EL XVIII F omis. ceteri.
+
 - **892** donis] armis E.
 - **894** praebent AY praestant S || casta cum transp. m. 2 E cum casta ceteri.
 - **895** que omis. LFVG || contra EV huic contra LMNE m 2 huic F huic (in hunc corr.) tunc G uidet hunc ceteri.
@@ -2676,7 +2695,8 @@ Book heading: XXI.
 
 ### Codices
 
-- **(cont.)** XX EL XVIII F XIIII (sic) V omis. ceteri.
+XX EL XVIII F XIIII (sic) V omis. ceteri.
+
 - **911** Et L.
 - **912** conuertere A.
 - **913** Tunc f. t. miscentur pr. d. I in quo desunt v. 914-925.
@@ -2709,7 +2729,7 @@ Book heading: XXI.
 
 ### Codices
 
-- **(cont.)** Admonuit E Seruauit V || rapidae omnes || ne G que S quia FV quo MN tandem (del. m 2) quod E qua fere ceteri || ignibus plerique (omis. E, add. m 2) ictibus G imbribus, ignibus, fluctibus Y.
+- **921** Admonuit E Seruauit V || rapidae omnes || ne G que S quia FV quo MN tandem (del. m 2) quod E qua fere ceteri || ignibus plerique (omis. E, add. m 2) ictibus G imbribus, ignibus, fluctibus Y.
 - **926** mouit L tenet E m 2 || fatigat I fatigant ceteri.
 - **927** pugnando L bellando ceteri (bellantum E).
 - **929** Aut ELFV Quare I Atque ceteri, E m 2 || inter FVMNS.
@@ -2747,7 +2767,8 @@ ex v. 947 interpolatum ejecerunt Barth, Kooten, Baehrens.
 
 ### Codices
 
-- **(cont.)** Lib. XXI EL XX F omis. ceteri.
+Lib. XXI EL XX F omis. ceteri.
+
 - **931** tanta E.
 - **932** nec V || duri G durum F || mortis I martis G matris ceteri (o supra a m 2 E) || Hi duo versus ita leguntur in S : Hector adest unus in quo troiana manebat | Tota salus Quem non diri timor undique martis.
 - **933** patris S. || contendere uellet omnes
@@ -2962,7 +2983,8 @@ Book heading: XXIII.
 
 ### Codices
 
-- **(cont.)** Lib. XXIII EL XXII F XIII V omis. ceteri.
+Lib. XXIII EL XXII F XIII V omis. ceteri.
+
 - **1005** Sepelit A || ad funera omnes || ducit] dura I.
 - **1006** Ter MN || Tum vel Tunc ceteri (Nunc A).
 - **1007** varios] rapidos LS uapido ≡ F uapido V || cineri] queri T inducit AYC inuidet D ducit T.
@@ -3018,7 +3040,8 @@ Book heading: XXIV.
 
 ### Codices
 
-- **(cont.)** Lib. XXIV EL XXIII F XXI V omis. ceteri (Flent prima littera depicta C; ad eund. vers. T in mg. hoc signum habet ζ).
+Lib. XXIV EL XXIII F XXI V omis. ceteri (Flent prima littera depicta C; ad eund. vers. T in mg. hoc signum habet ζ).
+
 - **1017** hecubę E hecuba, eccuba, ecuba ceteri Baehrensiani ecuba CD || seuitque arat ED seuis secat AC seuū parat S.
 - **1018** scindens FVM de EGC a ceteri.
 - **1019** Heu] E I.

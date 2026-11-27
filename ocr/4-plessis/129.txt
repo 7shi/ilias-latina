@@ -16,7 +16,8 @@ Book heading: XVI.
 
 ### Codices
 
-- **(cont.)** Lib. XVI EL XV FV om. cet.
+Lib. XVI EL XV FV om. cet.
+
 - **806** munitus] immitis I protectus Y.
 - **807** Prouolat BI (— et aduolat Y) Preuolat S Prouocat EL Auolat F Aduolat ceteri || consternit L || troias E.
 - **808** animisque MN animosque LI animoque ceteri || v. 810-812 abscissi in G ; 810-814 desunt in I.

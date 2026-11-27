@@ -218,7 +218,7 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** **67** classes Danaum VBCD || retorquet T.
+- **67** classes Danaum VBCD || retorquet T.
 - **68** Phoebi] diui T.
 - **70** Nec RS || atridi FGMRD || exiit ignis T.
 - **71** admissos R decomptus または decoptus LFVMN (deptus C) deletus (le 訂正による) B || luget] plangit T. || **75** et ni] quod ni G et ni T et nisi D. || **76** militiae] leticie T.
@@ -336,7 +336,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略、LD に空白、N、C では頭文字が赤字。
+II 赤字欄外 E。Explicit lib. I Incipit lib. II ほぼ FVMI、GM は省略、LD に空白、N、C では頭文字が赤字。
+
 - **111** toto — celo BVRC celo — toto E toto — mundo IL（これにおいて、あるいは第2筆で行上に celo と加筆）および他のベーレンス使用諸本。
 - **113** Tum 大半 Tunc LB.
 - **114** lenissime NB（L では削去の上に第2筆で n）leuissime 他のベーレンス使用諸本。
@@ -723,7 +724,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第3巻（MN は省略）。
+第3巻（MN は省略）。
+
 - **253** Cum EL Tunc A Dum 他の諸本
 - **254** Aduerso postquam menelaum examine uidit R.
 - **260** diffugis AI difugis R.
@@ -960,7 +962,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第4巻 ほぼ全写本（MN は省略）。
+第4巻 ほぼ全写本（MN は省略）。
+
 - **344** Cumque LMN（N は別の古写本より欄外にも）Dumque 他の諸本 || **346** aerato S || pindarus MN.
 - **347** telum L（E 第2筆で行上加筆）ferrum 他のベーレンス使用諸本、AY.
 - **348** flammis S（R に見られる scamis より）
@@ -1100,7 +1103,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第5巻 ほぼ全写本（M は省略）。
+第5巻 ほぼ全写本（M は省略）。
+
 - **389** Sic L（ただし第2筆で行上に h）i NRS Sed Y.
 - **392** prosternat R.
 - **393** ferox tunc ense coruscat et asta M f. ense o cor. et asta N enseq; f. astaque F 訂正によりコンマ削去、および A || cruentat E 第2筆 retorsit Y. || **394** fulgentia A
@@ -1500,7 +1504,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第6巻（L M は省略）。
+第6巻（L M は省略）。
+
 - **540** posterga B p. t. g. R.
 - **541** uiuo ducat Y uiuo ducant ES uiuo deducant R ui deducant LNV (E 第2筆) ui dedecunt A（Ut ではなく Et）inde ducant B ducant auidi F.
 - **543** tegit] premit A.
@@ -1601,7 +1606,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第7巻 すべて省略。563行の注を参照。
+第7巻 すべて省略。563行の注を参照。
+
 - **575** acies] bellum E.
 - **576** in certamina すべてのベーレンス使用諸本 quod cermina R || est 第2筆加筆 L、R は認めず
 - **577** processit MN.
@@ -1837,7 +1843,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第8巻 ほぼ全写本；GMN は省略。
+第8巻 ほぼ全写本；GMN は省略。
+
 - **650** Et E 第2筆訂正 L || nitidis radiis titan MN.
 - **651** omnes L 訂正による orbem G armis 他の諸本
 - **652** dicta] iura S.
@@ -1945,7 +1952,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第9巻 EL、他は省略。
+第9巻 EL、他は省略。
+
 - **688** tamen hoste E sic hoste N atque hoste B hosteque LF hostique S mox hoste 他の諸本 (CDT も同様、ただし T では赤線により hosti から hoste に訂正) || repulsi I repulso 他の諸本
 - **690** miseris] Danais Y || thetideius A at thidideius G at thetidis M at thetius S attecius B tetidius (第2筆で at teciius に訂正) E t(h)etideus 他のほぼすべての諸本
 - **691-732** I では欠けている。
@@ -1982,7 +1990,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第10巻 E 第9巻 FVB 他は省略。
+第10巻 E 第9巻 FVB 他は省略。
+
 - **696** Alterius YSBE 第2筆 tenebrae] noctis E 第2筆 || tardis ELBVYS (F?)
 - **698** Tum Y Cum iussu danaum S.
 - **699** Aggreditur E.
@@ -2102,7 +2111,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第11巻 EL 第10巻 BFV 他は省略（ファーノ刊本では第8巻）。
+第11巻 EL 第10巻 BFV 他は省略（ファーノ刊本では第8巻）。
+
 - **741** Luxit terra L Nox exorta S || remittit S coegit T.
 - **743** Dardanium すべて（E では第1筆で行上に i）
 - **744** Telorum ELBG Telorumque MN Telorum et 他の諸本 || ferrum ferro A ferrum de ferro S（et ferro — 746 acies の語は『ベレンガリウス帝事跡』II, 272–274 にある）
@@ -2166,7 +2176,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第12巻 EL 第11巻 FV 他は省略。
+第12巻 EL 第11巻 FV 他は省略。
+
 - **760** cum ELGS || martius または maximus Y.
 - **762** limine et lumine Y.
 - **763** Perstantes Y graias S.
@@ -2200,7 +2211,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第13巻 EL 第12巻 FV 他は省略。
+第13巻 EL 第12巻 FV 他は省略。
+
 - **773** Pugnant ignes L.
 - **774** Idomenei dextra FVGY Idonei dextra M Dumenei dextra A Dextra idomenei 他の諸本 (idum., idom., ydom.)
 - **777** L は省略 || ret(h)eus 他のほぼすべての諸本 tideus A || hastis A ira S.
@@ -2231,7 +2243,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第14巻 EL 第13巻 FV 他は省略。
+第14巻 EL 第13巻 FV 他は省略。
+
 - **779** ubique] ubi L || corpore A || 780–797行は I で欠けている。
 - **781** Repulit ELN Depulit 他の諸本 || prostrato E || fundit AI.
 - **782** Occurrit (第2筆で Concurrit) E || 783–785行は G で切除されている。
@@ -2272,7 +2285,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第15巻 L (E?) 他は省略。
+第15巻 L (E?) 他は省略。
+
 - **790** adsurgunt L insurgunt MNY || at V ad FBY および EMN（ベーレンスが正しく見たなら L も同様）|| achaica LF dorica Y achaia 他の諸本 || turba] bella すべて
 - **791** 第2筆で欄外加筆 E、他のほぼすべての諸本で省略 || pelopeia E.
 - **793** fossas — ipsas MN fossis — ipsis A fossa ≡ — ipsa F fossa — ipsa 他の諸本
@@ -2326,7 +2340,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第16巻 EL 第15巻 FV 他は省略。
+第16巻 EL 第15巻 FV 他は省略。
+
 - **806** munitus] immitis I protectus Y.
 - **807** Prouolat BI (— et aduolat Y) Preuolat S Prouocat EL Auolat F Aduolat 他の諸本 || consternit L || troias E.
 - **808** animisque MN animosque LI animoque 他の諸本 || 810–812行は G で切除；810–814行は I で欠けている。
@@ -2414,7 +2429,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第17巻 EL 第16巻 F 他は省略 || 836–838行は G で切除。
+第17巻 EL 第16巻 F 他は省略 || 836–838行は G で切除。
+
 - **836** extinctum AI.
 - **837** priamea L.
 - **838** uulnera MNB || deflent A || plangunt S.
@@ -2445,7 +2461,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第18巻 EL 第17巻 F 第16巻 V 他は省略。
+第18巻 EL 第17巻 F 第16巻 V 他は省略。
+
 - **839** iuuenes S（クーテンを信じるなら L も）|| tristis I.
 - **840** ferunt] refert FG tulit M.
 - **841** Hic ENB Tunc IFVMG Nunc L || ut] et I || pelidis A || diuerberat horror ad aures I aures diuerberat horror 他のほぼすべての諸本
@@ -2493,7 +2510,7 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 847 properatus L.
+- **847** properatus L.
 - **849** deposuit F depulsi［または欄外に depositi］G.
 - **851** magnasque MN magnoque 他の諸本 || dolore GMNAY (E 第2筆訂正)
 - **855** thetis LV thetis F theti I.
@@ -2532,7 +2549,7 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 865 Astrorum EG Annorum 他の諸本、865–867行を持つ『ベレンガリウス帝事跡』も同様。
+- **865** Astrorum EG Annorum 他の諸本、865–867行を持つ『ベレンガリウス帝事跡』も同様。
 - **866** arctus E（第2筆で u の上に o）G、『ベレンガリウス帝事跡』arctous S artos B arcton V artus 他の諸本 (aquilo I)
 - **867** L 第1筆省略 || distaret] consistat 『ベレンガリウス帝事跡』
 - **869** Exoriatur EL（L では第1筆訂正）Exornatur A Exoriretur 他の諸本（クーテンを信じるなら Y は Exoreretur）|| aquis BAYS || et quantus G et quantus E quantumque S quantum quoque V et quantum 他の諸本 || in ore L || micaret A.
@@ -2572,7 +2589,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 880–883, 885, 888行は『ベレンガリウス帝事跡』（I, 64–69）にあり、880行は変更なし。
+880–883, 885, 888行は『ベレンガリウス帝事跡』（I, 64–69）にあり、880行は変更なし。
+
 - **881** dextra Y dextera 他のほぼすべての諸本、『ベレンガリウス帝事跡』|| pulsant MNS pulsant V.
 - **882** Ille S Atque 『ベレンガリウス帝事跡』|| extenta I；この行で B が終わる。
 - **883** modis L nodis S modos 他の諸本 || modulantur E || am(o)enis AI auenis 他の諸本、『ベレンガリウス帝事跡』
@@ -2609,7 +2627,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第19巻 EL 第18巻 F 他は省略。
+第19巻 EL 第18巻 F 他は省略。
+
 - **892** donis] armis E.
 - **894** praebent AY praestant S || casta cum は E 第2筆で語順入替 cum casta 他の諸本
 - **895** que は LFVG 省略 || contra EV huic contra LMNE 第2筆 huic F huic（hunc に訂正）tunc G uidet hunc 他の諸本
@@ -2673,7 +2692,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第20巻 EL 第18巻 F 第14巻（ママ）V 他は省略。
+第20巻 EL 第18巻 F 第14巻（ママ）V 他は省略。
+
 - **911** Et L.
 - **912** conuertere A.
 - **913** Tunc f. t. miscentur pr. d. I（I では 914–925行を欠く）。
@@ -2706,7 +2726,7 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** Admonuit E Seruauit V || rapidae すべて || ne G que S quia FV quo MN tandem（第2筆で削除）quod E qua 他のほぼすべての諸本 || ignibus 大半（E は省略、第2筆加筆）ictibus G imbribus, ignibus, fluctibus Y.
+- **921** Admonuit E Seruauit V || rapidae すべて || ne G que S quia FV quo MN tandem（第2筆で削除）quod E qua 他のほぼすべての諸本 || ignibus 大半（E は省略、第2筆加筆）ictibus G imbribus, ignibus, fluctibus Y.
 - **926** mouit L tenet E 第2筆 || fatigat I fatigant 他の諸本
 - **927** pugnando L bellando 他の諸本 (bellantum E)
 - **929** Aut ELFV Quare I Atque 他の諸本、E 第2筆 || inter FVMNS.
@@ -2744,7 +2764,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第21巻 EL 第20巻 F 他は省略。
+第21巻 EL 第20巻 F 他は省略。
+
 - **931** tanta E.
 - **932** nec V || duri G durum F || mortis I martis G matris 他の諸本（E では第2筆で a の上に o）|| S ではこれら2行を次のように読む：Hector adest unus in quo troiana manebat | Tota salus Quem non diri timor undique martis.
 - **933** patris S || contendere uellet すべて
@@ -2959,7 +2980,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第23巻 EL 第22巻 F 第13巻 V 他は省略。
+第23巻 EL 第22巻 F 第13巻 V 他は省略。
+
 - **1005** Sepelit A || ad funera すべて || ducit] dura I.
 - **1006** Ter MN || Tum または Tunc 他の諸本 (Nunc A)
 - **1007** varios] rapidos LS uapido ≡ F uapido V || cineri] queri T inducit AYC inuidet D ducit T.
@@ -3015,7 +3037,8 @@ D、および欄外に後筆で加筆されて G に見られる。他の諸本�
 
 ### 写本異読
 
-- **(続き)** 第24巻 EL 第23巻 F 第21巻 V 他は省略（C では Flent の頭文字が装飾彩色；同じ行に T は欄外にこの記号 ζ を持つ）。
+第24巻 EL 第23巻 F 第21巻 V 他は省略（C では Flent の頭文字が装飾彩色；同じ行に T は欄外にこの記号 ζ を持つ）。
+
 - **1017** hecubę E hecuba, eccuba, ecuba 他のベーレンス使用諸本 ecuba CD || seuitque arat ED seuis secat AC seuū parat S.
 - **1018** scindens FVM de EGC a 他の諸本
 - **1019** Heu] E I.

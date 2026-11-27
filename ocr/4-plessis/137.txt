@@ -14,7 +14,8 @@ Book heading: XIX-XX.
 
 ### Codices
 
-- **(cont.)** Lib. XIX EL XVIII F omis. ceteri.
+Lib. XIX EL XVIII F omis. ceteri.
+
 - **892** donis] armis E.
 - **894** praebent AY praestant S || casta cum transp. m. 2 E cum casta ceteri.
 - **895** que omis. LFVG || contra EV huic contra LMNE m 2 huic F huic (in hunc corr.) tunc G uidet hunc ceteri.

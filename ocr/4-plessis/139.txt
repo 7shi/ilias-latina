@@ -15,7 +15,8 @@ Book heading: XXI.
 
 ### Codices
 
-- **(cont.)** XX EL XVIII F XIIII (sic) V omis. ceteri.
+XX EL XVIII F XIIII (sic) V omis. ceteri.
+
 - **911** Et L.
 - **912** conuertere A.
 - **913** Tunc f. t. miscentur pr. d. I in quo desunt v. 914-925.

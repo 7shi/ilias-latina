@@ -16,7 +16,8 @@ Book heading: VI.
 
 ### Codices
 
-- **(cont.)** Lib. VI (omis. L M).
+Lib. VI (omis. L M).
+
 - **540** posterga B p. t. g. R.
 - **541** uiuo ducat Y uiuo ducant ES uiuo deducant R ui deducant LNV (E m 2) ui dedecunt A (qui Et, non Ut habet) inde ducant B ducant auidi F.
 - **543** tegit] premit A.

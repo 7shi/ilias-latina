@@ -93,7 +93,8 @@ the books should not take them for the editors' own.
 - **(LL n)** after the labels of Lemaire's notes ("1002 (LL 997)"): the
   verse of The Latin Library where it differs from Wernsdorf's.
 - **(cont.)**: the beginning of a page that continues a note or an item
-  of the apparatus from the page before.
+  of the apparatus from the page before (Lemaire, Baehrens and Vollmer;
+  none in Plessis).
 - **Headings** that the books do not print, which name the parts of a
   page: `### Notes`, `### Apparatus`, `### Testimonia`, `### Codices`,
   `### Below the text`.

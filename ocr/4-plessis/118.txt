@@ -20,7 +20,8 @@ Book heading: IX.
 
 ### Codices
 
-- **(cont.)** Lib. IX EL omis. cet.
+Lib. IX EL omis. cet.
+
 - **688** tamen hoste E sic hoste N atque hoste B hosteque LF hostique S mox hoste ceteri (et ita CDT, in hoc autem hoste ex hosti rubr. lineam. corr.) || repulsi I repulso ceteri.
 - **690** miseris] Danais Y || thetideius A at thidideius G at thetidis M at thetius S attecius B tetidius (at teciius m 2 corr.) E t(h)etideus fere ceteri.
 - **691-732** in I desunt.

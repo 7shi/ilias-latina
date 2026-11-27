@@ -12,7 +12,8 @@ Book heading: XXIII.
 
 ### Codices
 
-- **(cont.)** Lib. XXIII EL XXII F XIII V omis. ceteri.
+Lib. XXIII EL XXII F XIII V omis. ceteri.
+
 - **1005** Sepelit A || ad funera omnes || ducit] dura I.
 - **1006** Ter MN || Tum vel Tunc ceteri (Nunc A).
 - **1007** varios] rapidos LS uapido ≡ F uapido V || cineri] queri T inducit AYC inuidet D ducit T.

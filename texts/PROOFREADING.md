@@ -293,6 +293,19 @@ removed: "loca per non nota pauentes".  The texts were rebuilt with
 `make join` and `make notes`, and the verse tables of the translations
 are corrected the same way.
 
+### 14. Plessis's verse numbers at the head of a page (Claude Opus 5.5, 2026-11-27)
+
+Found while joining the items continued from the previous page on the
+website: none of Plessis's 27 "(cont.)" items in the Codices continues
+an item.  Four begin with a verse number printed in the margin, which
+the extraction did not take as a label (pp. 7, 68, 69, 74: 67, 847,
+865, 921); checked against the page images and given their labels.
+The other 23 have no verse number: the book divisions in the
+manuscripts after "Codices —" at the head of each book (22) and a
+remark on 880–888 in the *Gesta Berengarii* (p. 70).  They are now
+paragraphs after `### Codices`, before the items.  The translations
+are corrected the same way.
+
 ## Prompts
 
 The prompts were given in Japanese; they are translated here.

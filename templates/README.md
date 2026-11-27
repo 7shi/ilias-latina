@@ -102,12 +102,10 @@ file|description
   - An item continued from the previous page ("(cont.)") is joined to
     the last item of that page, as befits an electronic edition, so
     the joined text comes before the mark of its page; a word broken
-    by a hyphen across them is joined.  In the translations a second
-    "(cont.)" or a Japanese note that it continues is dropped with
-    it.  Plessis's "(cont.)" is not joined, since it is mostly the
-    book division in the manuscripts, not a continuation.
+    by a hyphen across them is joined.  The translations have no
+    "(cont.)": they put such an item whole on its first page.
   - The other additions: "(LL n)" in Lemaire's note labels is dropped;
-    Plessis's "(cont.)", the title before Lemaire's text ("Title: …", set as a
+    the title before Lemaire's text ("Title: …", set as a
     title) and the two notes of the transcriber (Plessis p. 2, Vollmer
     p. X) are set apart from the text of the book.
   - `{{printed|fixed}}` (`{{printed\|fixed}}` in a table row), a

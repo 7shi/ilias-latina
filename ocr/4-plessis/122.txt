@@ -15,7 +15,8 @@ Book heading: XI.
 
 ### Codices
 
-- **(cont.)** Lib. XI EL X BFV omis. ceteri (liber octavus Edit. Fan.).
+Lib. XI EL X BFV omis. ceteri (liber octavus Edit. Fan.).
+
 - **741** Luxit terra L Nox exorta S || remittit S coegit T.
 - **743** Dardanium omnes (i in E m 1 suprascr.).
 - **744** Telorum ELBG Telorumque MN Telorum et ceteri || ferrum ferro A ferrum de ferro S (verba et ferro — 746 acies habent gesta Bereng II, 272-274).

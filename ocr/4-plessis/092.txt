@@ -16,7 +16,8 @@ Book heading: IV.
 
 ### Codices
 
-- **(cont.)** Lib. IV fere omnes (omis. MN).
+Lib. IV fere omnes (omis. MN).
+
 - **344** Cumque LMN (et R in marg. ex alt. vet. cod.) Dumque ceteri. || 346 aerato S || pindarus MN.
 - **347** telum L (E m 2 suprascr). ferrum ceteri Baehrensiani A Y.
 - **348** flammis S (e scamis quod legitur in R).

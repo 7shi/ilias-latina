@@ -219,7 +219,7 @@ is read in D and, added by a later hand in the margin, in G; is missing in the o
 
 ### Codices
 
-- **(cont.)** **67** classes Danaum VBCD || retorquet T.
+- **67** classes Danaum VBCD || retorquet T.
 - **68** Phoebi] diui T.
 - **70** Nec RS || atridi FGMRD || exiit ignis T.
 - **71** admissos R decomptus or decoptus LFVMN (deptus C) deletus (le from corr.) B || luget] plangit T. || **75** et ni] quod ni G et ni T et nisi D. || **76** militiae] leticie T.
@@ -337,7 +337,8 @@ Book heading: II.
 
 ### Codices
 
-- **(cont.)** II in red margin E; Explicit lib. I Incipit lib. II nearly FVMI omitted GM, space in LD; N initial in red C.
+II in red margin E; Explicit lib. I Incipit lib. II nearly FVMI omitted GM, space in LD; N initial in red C.
+
 - **111** toto — celo BVRC celo — toto E toto — mundo IL (in this or celo superscript m. 2) and the other Baehrensian MSS.
 - **113** Tum most Tunc LB.
 - **114** lenissime NB (L n m. 2 over erasure) leuissime the other Baehrensian MSS.
@@ -724,7 +725,8 @@ Book heading: III.
 
 ### Codices
 
-- **(cont.)** Lib. III (omitted MN).
+Lib. III (omitted MN).
+
 - **253** Cum EL Tunc A Dum the others.
 - **254** Aduerso postquam menelaum examine uidit R.
 - **260** diffugis AI difugis R.
@@ -961,7 +963,8 @@ Book heading: IV.
 
 ### Codices
 
-- **(cont.)** Lib. IV nearly all (omitted MN).
+Lib. IV nearly all (omitted MN).
+
 - **344** Cumque LMN (and N in margin from another old MS) Dumque the others. || **346** aerato S || pindarus MN.
 - **347** telum L (E m. 2 superscript); ferrum the other Baehrensian MSS, AY.
 - **348** flammis S (from scamis which is read in R).
@@ -1101,7 +1104,8 @@ Book heading: V.
 
 ### Codices
 
-- **(cont.)** Lib. V nearly all (omitted M).
+Lib. V nearly all (omitted M).
+
 - **389** Sic L (but h m. 2 superscript) i NRS Sed Y.
 - **392** prosternat R.
 - **393** ferox tunc ense coruscat et asta M f. ense o cor. et asta N enseq; f. astaque F from corr., commas erased, and A || cruentat E m. 2 retorsit Y. || **394** fulgentia A
@@ -1501,7 +1505,8 @@ Book heading: VI.
 
 ### Codices
 
-- **(cont.)** Lib. VI (omitted L M).
+Lib. VI (omitted L M).
+
 - **540** posterga B p. t. g. R.
 - **541** uiuo ducat Y uiuo ducant ES uiuo deducant R ui deducant LNV (E m. 2) ui dedecunt A (which has Et, not Ut) inde ducant B ducant auidi F.
 - **543** tegit] premit A.
@@ -1602,7 +1607,8 @@ Book heading: VII.
 
 ### Codices
 
-- **(cont.)** Lib. VII omitted by all; cf. at v. 563.
+Lib. VII omitted by all; cf. at v. 563.
+
 - **575** acies] bellum E.
 - **576** in certamina all Baehrensian MSS quod cermina R || est m. 2 added L, not acknowledged by R.
 - **577** processit MN.
@@ -1838,7 +1844,8 @@ Book heading: VIII.
 
 ### Codices
 
-- **(cont.)** Lib. VIII nearly all; omitted GMN.
+Lib. VIII nearly all; omitted GMN.
+
 - **650** Et E corr. m. 2 L || nitidis radiis titan MN.
 - **651** omnes L from corr. orbem G armis the others.
 - **652** dicta] iura S.
@@ -1946,7 +1953,8 @@ Book heading: IX.
 
 ### Codices
 
-- **(cont.)** Lib. IX EL omitted the others.
+Lib. IX EL omitted the others.
+
 - **688** tamen hoste E sic hoste N atque hoste B hosteque LF hostique S mox hoste the others (and so CDT, in this however hoste from hosti with a red line corrected) || repulsi I repulso the others.
 - **690** miseris] Danais Y || thetideius A at thidideius G at thetidis M at thetius S attecius B tetidius (at teciius m. 2 corr.) E t(h)etideus nearly all others.
 - **691-732** in I are missing.
@@ -1983,7 +1991,8 @@ Book heading: X.
 
 ### Codices
 
-- **(cont.)** Lib. X E Lib. IX FVB omitted the others.
+Lib. X E Lib. IX FVB omitted the others.
+
 - **696** Alterius YSBE m. 2 tenebrae] noctis E m. 2 || tardis ELBVYS (F?).
 - **698** Tum Y Cum iussu danaum S.
 - **699** Aggreditur E.
@@ -2103,7 +2112,8 @@ Book heading: XI.
 
 ### Codices
 
-- **(cont.)** Lib. XI EL X BFV omitted the others (the eighth book Edit. Fan.).
+Lib. XI EL X BFV omitted the others (the eighth book Edit. Fan.).
+
 - **741** Luxit terra L Nox exorta S || remittit S coegit T.
 - **743** Dardanium all (i in E m. 1 superscript).
 - **744** Telorum ELBG Telorumque MN Telorum et the others || ferrum ferro A ferrum de ferro S (the words et ferro — 746 acies have Gesta Bereng. II, 272-274).
@@ -2167,7 +2177,8 @@ Book heading: XII.
 
 ### Codices
 
-- **(cont.)** Lib. XII EL XI FV omitted the others.
+Lib. XII EL XI FV omitted the others.
+
 - **760** cum ELGS || martius or maximus Y.
 - **762** limine et lumine Y.
 - **763** Perstantes Y graias S.
@@ -2201,7 +2212,8 @@ Book heading: XIII.
 
 ### Codices
 
-- **(cont.)** Lib. XIII EL XII FV omitted the others.
+Lib. XIII EL XII FV omitted the others.
+
 - **773** Pugnant ignes L.
 - **774** Idomenei dextra FVGY Idonei dextra M Dumenei dextra A Dextra idomenei the others (idum., idom., ydom.).
 - **777** omitted L || ret(h)eus nearly all tideus A || hastis A ira S.
@@ -2232,7 +2244,8 @@ Book heading: XIV.
 
 ### Codices
 
-- **(cont.)** Lib. XIV EL XIII FV omitted the others.
+Lib. XIV EL XIII FV omitted the others.
+
 - **779** ubique] ubi L || corpore A || vv. 780-797 in I are missing.
 - **781** Repulit ELN Depulit the others || prostrato E || fundit AI.
 - **782** Occurrit (Concurrit m. 2) E || vv. 783-785 cut off in G.
@@ -2273,7 +2286,8 @@ Book heading: XV.
 
 ### Codices
 
-- **(cont.)** Lib. XV L (E?) omitted the others.
+Lib. XV L (E?) omitted the others.
+
 - **790** adsurgunt L insurgunt MNY || at V ad FBY and EMN (and so L if Baehrens rightly saw) || achaica LF dorica Y achaia the others || turba] bella all.
 - **791** added in margin m. 2 E omitted nearly all others || pelopeia E.
 - **793** fossas — ipsas MN fossis — ipsis A fossa ≡ — ipsa F fossa — ipsa the others.
@@ -2327,7 +2341,8 @@ Book heading: XVI.
 
 ### Codices
 
-- **(cont.)** Lib. XVI EL XV FV omitted the others.
+Lib. XVI EL XV FV omitted the others.
+
 - **806** munitus] immitis I protectus Y.
 - **807** Prouolat BI (— et aduolat Y) Preuolat S Prouocat EL Auolat F Aduolat the others || consternit L || troias E.
 - **808** animisque MN animosque LI animoque the others || vv. 810-812 cut off in G; 810-814 are missing in I.
@@ -2415,7 +2430,8 @@ Book heading: XVII.
 
 ### Codices
 
-- **(cont.)** Lib. XVII EL XVI F omitted the others || vv. 836-838 cut off in G.
+Lib. XVII EL XVI F omitted the others || vv. 836-838 cut off in G.
+
 - **836** extinctum AI.
 - **837** priamea L.
 - **838** uulnera MNB || deflent A || plangunt S.
@@ -2446,7 +2462,8 @@ Book heading: XVIII.
 
 ### Codices
 
-- **(cont.)** Lib. XVIII EL XVII F XVI V omitted the others.
+Lib. XVIII EL XVII F XVI V omitted the others.
+
 - **839** iuuenes S (L if Kooten is believed) || tristis I.
 - **840** ferunt] refert FG tulit M.
 - **841** Hic ENB Tunc IFVMG Nunc L || ut] et I || pelidis A || diuerberat horror ad aures I aures diuerberat horror nearly all others.
@@ -2494,7 +2511,7 @@ Book heading: XVIII.
 
 ### Codices
 
-- **(cont.)** 847 properatus L.
+- **847** properatus L.
 - **849** deposuit F depulsi [or depositi margin] G.
 - **851** magnasque MN magnoque the others || dolore GMNAY (E corr. m. 2).
 - **855** thetis LV thetis F theti I.
@@ -2533,7 +2550,7 @@ Book heading: XVIII.
 
 ### Codices
 
-- **(cont.)** 865 Astrorum EG Annorum the others, and so Gesta Bereng. which have 865-867.
+- **865** Astrorum EG Annorum the others, and so Gesta Bereng. which have 865-867.
 - **866** arctus E (o above u m. 2) G, Gesta Bereng. arctous S artos B arcton V artus the others (aquilo I).
 - **867** omitted L m. 1 || distaret] consistat Gesta Bereng.
 - **869** Exoriatur EL (in this corr. m. 1) Exornatur A Exoriretur the others (Exoreretur Y, if Kooten is believed) || aquis BAYS || et quantus G et quantus E quantumque S quantum quoque V et quantum the others || in ore L || micaret A.
@@ -2573,7 +2590,8 @@ Book heading: XVIII.
 
 ### Codices
 
-- **(cont.)** 880-883, 885, 888 have Gesta Bereng. (I, 64-69), 880 unchanged.
+880-883, 885, 888 have Gesta Bereng. (I, 64-69), 880 unchanged.
+
 - **881** dextra Y dextera nearly all others, Gesta Bereng. || pulsant MNS pulsant V.
 - **882** Ille S Atque Gesta Bereng. || extenta I; in this verse B ends.
 - **883** modis L nodis S modos the others || modulantur E || am(o)enis AI auenis the others, Gesta Bereng.
@@ -2610,7 +2628,8 @@ Book heading: XIX-XX.
 
 ### Codices
 
-- **(cont.)** Lib. XIX EL XVIII F omitted the others.
+Lib. XIX EL XVIII F omitted the others.
+
 - **892** donis] armis E.
 - **894** praebent AY praestant S || casta cum transposed m. 2 E cum casta the others.
 - **895** que omitted LFVG || contra EV huic contra LMNE m. 2 huic F huic (corr. to hunc) tunc G uidet hunc the others.
@@ -2674,7 +2693,8 @@ Book heading: XXI.
 
 ### Codices
 
-- **(cont.)** XX EL XVIII F XIIII (sic) V omitted the others.
+XX EL XVIII F XIIII (sic) V omitted the others.
+
 - **911** Et L.
 - **912** conuertere A.
 - **913** Tunc f. t. miscentur pr. d. I in which vv. 914-925 are missing.
@@ -2707,7 +2727,7 @@ Book heading: XXI.
 
 ### Codices
 
-- **(cont.)** Admonuit E Seruauit V || rapidae all || ne G que S quia FV quo MN tandem (del. m. 2) quod E qua nearly all others || ignibus most (omitted E, added m. 2) ictibus G imbribus, ignibus, fluctibus Y.
+- **921** Admonuit E Seruauit V || rapidae all || ne G que S quia FV quo MN tandem (del. m. 2) quod E qua nearly all others || ignibus most (omitted E, added m. 2) ictibus G imbribus, ignibus, fluctibus Y.
 - **926** mouit L tenet E m. 2 || fatigat I fatigant the others.
 - **927** pugnando L bellando the others (bellantum E).
 - **929** Aut ELFV Quare I Atque the others, E m. 2 || inter FVMNS.
@@ -2745,7 +2765,8 @@ Barth, Kooten, and Baehrens rejected it as interpolated from verse 947.
 
 ### Codices
 
-- **(cont.)** Lib. XXI EL XX F omitted the others.
+Lib. XXI EL XX F omitted the others.
+
 - **931** tanta E.
 - **932** nec V || duri G durum F || mortis I martis G matris the others (o above a m. 2 E) || These two verses are read in S thus: Hector adest unus in quo troiana manebat | Tota salus Quem non diri timor undique martis.
 - **933** patris S || contendere uellet all.
@@ -2960,7 +2981,8 @@ Book heading: XXIII.
 
 ### Codices
 
-- **(cont.)** Lib. XXIII EL XXII F XIII V omitted the others.
+Lib. XXIII EL XXII F XIII V omitted the others.
+
 - **1005** Sepelit A || ad funera all || ducit] dura I.
 - **1006** Ter MN || Tum or Tunc the others (Nunc A).
 - **1007** varios] rapidos LS uapido ≡ F uapido V || cineri] queri T inducit AYC inuidet D ducit T.
@@ -3016,7 +3038,8 @@ Book heading: XXIV.
 
 ### Codices
 
-- **(cont.)** Lib. XXIV EL XXIII F XXI V omitted the others (Flent with initial letter illuminated C; at the same verse T has in the margin this sign: ζ).
+Lib. XXIV EL XXIII F XXI V omitted the others (Flent with initial letter illuminated C; at the same verse T has in the margin this sign: ζ).
+
 - **1017** hecubę E hecuba, eccuba, ecuba the other Baehrensian MSS ecuba CD || seuitque arat ED seuis secat AC seuū parat S.
 - **1018** scindens FVM de EGC a the others.
 - **1019** Heu] E I.

@@ -295,7 +295,6 @@ table.verses td.col-verse a:hover, table.verses tr:target td.col-verse a { color
 table.verses td.col-verse a:hover strong, table.verses tr:target td.col-verse a strong { color: inherit; }
 
 /* Added in the transcription, not printed in the book. */
-.cont { font-family: var(--font-ui); font-size: 0.75rem; color: var(--ink-faint); }
 .transcriber-note {
     margin: 0 0 1rem;
     padding: 0.5rem 0.75rem;

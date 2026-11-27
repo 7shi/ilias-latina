@@ -16,7 +16,8 @@ Book heading: X.
 
 ### Codices
 
-- **(cont.)** Lib. X E Lib. IX F V B omis. cet.
+Lib. X E Lib. IX F V B omis. cet.
+
 - **696** Alterius Y S B E m 2 tenebrae] noctis E m2 || tardis ELBVYS (F?).
 - **698** Tum Y Cum iussu danaum S.
 - **699** Aggreditur E.

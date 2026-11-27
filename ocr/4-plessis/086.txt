@@ -17,7 +17,8 @@ Book heading: III.
 
 ### Codices
 
-- **(cont.)** Lib. III (omis. MN).
+Lib. III (omis. MN).
+
 - **253** Cum EL Tunc A Dum ceteri.
 - **254** Aduerso postquam menelaum examine uidit R.
 - **260** diffugis AI difugis R.

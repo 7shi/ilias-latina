@@ -16,7 +16,8 @@ Book heading: XIV.
 
 ### Codices
 
-- **(cont.)** Lib. XIV EL XIII FV om. cet.
+Lib. XIV EL XIII FV om. cet.
+
 - **779** ubique] ubi L || corpore A || v. 780-797 in I desunt.
 - **781** Repulit ELN Depulit ceteri || prostrato E || fundit AI.
 - **782** Occurrit (Concurrit m 2) E || v. 783-785 abscissi in G.

@@ -22,7 +22,8 @@ ex v. 947 interpolatum ejecerunt Barth, Kooten, Baehrens.
 
 ### Codices
 
-- **(cont.)** Lib. XXI EL XX F omis. ceteri.
+Lib. XXI EL XX F omis. ceteri.
+
 - **931** tanta E.
 - **932** nec V || duri G durum F || mortis I martis G matris ceteri (o supra a m 2 E) || Hi duo versus ita leguntur in S : Hector adest unus in quo troiana manebat | Tota salus Quem non diri timor undique martis.
 - **933** patris S. || contendere uellet omnes

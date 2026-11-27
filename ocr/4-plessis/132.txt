@@ -8,7 +8,8 @@ Book heading: XVII.
 
 ### Codices
 
-- **(cont.)** Lib. XVII EL XVI F omis. ceteri || v. 836-838 abscissi in G.
+Lib. XVII EL XVI F omis. ceteri || v. 836-838 abscissi in G.
+
 - **836** extinctum AI.
 - **837** priamea L.
 - **838** uulnera MNB || deflent A || plangunt S.

@@ -368,7 +368,6 @@ TRANSCRIBER_RE = re.compile(
     re.M | re.S,
 )
 LL_LABEL_RE = re.compile(r" \(LL (?:\d+|—)\)")
-CONT_RE = re.compile(r"^- (\*\*|)(\((?:cont\.|続き)\))\1", re.M)
 
 
 def sic(printed: str, fixed: str, lang: str) -> str:
@@ -379,14 +378,9 @@ def sic(printed: str, fixed: str, lang: str) -> str:
     return f'<span class="sic" title="{html.escape(title)}">{fixed}</span>'
 
 
-# An item continued from the previous page: "(cont.)" and, in some
-# translations, a second "(cont.)" or a note that it continues.
-CONT_ITEM_RE = re.compile(
-    r"- (\*\*|)\(cont\.\)\1 ?(?:\(cont\.\) |（前頁からの続き）|［前頁の[^］]*からの続き］)?")
-# Plessis's "(cont.)" is mostly not a continuation (the book divisions in
-# the manuscripts), so it is kept as printed.
-CONT_JOINED = {"2-lemaire", "3-baehrens", "6-vollmer"}
-WIDE_RE = re.compile(r"[　-鿿＀-￯]")
+# An item continued from the previous page.  The translations put such an
+# item whole on its first page, so only the transcriptions have them.
+CONT_ITEM_RE = re.compile(r"- (\*\*|)\(cont\.\)\1 ")
 
 
 def join_continued(body: str) -> str:
@@ -406,8 +400,6 @@ def join_continued(body: str) -> str:
                 prev = out[k]
                 if re.search(r"[^\W\d_]-$", prev) and re.match(r"[a-z]", rest):
                     out[k] = prev[:-1] + rest
-                elif WIDE_RE.match(rest[:1]) or WIDE_RE.match(prev[-1:]):
-                    out[k] = prev + rest
                 else:
                     out[k] = f"{prev} {rest}"
                 continue
@@ -418,14 +410,12 @@ def join_continued(body: str) -> str:
 
 
 def preprocess(body: str, pages: list[dict], edition: str, lang: str = "en") -> str:
-    if edition in CONT_JOINED:
-        body = join_continued(body)
+    body = join_continued(body)
     body = verse_tables(body, edition)
     # Other additions of the repository: Lemaire's "(LL n)" is dropped;
-    # Plessis's "(cont.)", the title of Lemaire's text and the notes of the
-    # transcriber are set apart from the text of the book.
+    # the title of Lemaire's text and the notes of the transcriber are set
+    # apart from the text of the book.
     body = LL_LABEL_RE.sub("", body)
-    body = CONT_RE.sub(lambda m: f'- <span class="cont">{m.group(2)}</span>', body)
     body = TITLE_RE.sub(
         lambda m: '<div class="book-title">' + m.group(1).replace(" / ", "<br>") + "</div>", body
     )

@@ -16,7 +16,8 @@ Book heading: VIII.
 
 ### Codices
 
-- **(cont.)** Lib. VIII fere omnes; omis. G M N.
+Lib. VIII fere omnes; omis. G M N.
+
 - **650** Et E corr. m 2 L || nitidis radiis titan MN.
 - **651** omnes L ex corr. orbem G armis ceteri.
 - **652** dicta] iura S.

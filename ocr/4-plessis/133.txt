@@ -18,7 +18,8 @@ Book heading: XVIII.
 
 ### Codices
 
-- **(cont.)** Lib. XVIII EL XVII F XVI V omis. ceteri.
+Lib. XVIII EL XVII F XVI V omis. ceteri.
+
 - **839** iuuenes S (L si Kootenio cred.) || tristis I.
 - **840** ferunt] refert FG tulit M.
 - **841** Hic ENB Tunc IFVMG Nunc L || ut] et I || pelidis A || diuerberat horror ad aures I aures diuerberat horror fere ceteri.

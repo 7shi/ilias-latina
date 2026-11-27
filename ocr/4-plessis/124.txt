@@ -19,7 +19,8 @@ Book heading: XII.
 
 ### Codices
 
-- **(cont.)** Lib. XII EL XI FV omis. cet.
+Lib. XII EL XI FV omis. cet.
+
 - **760** cum ELGS || martius vel maximus Y.
 - **762** limine et lumine Y.
 - **763** Perstantes Y graias S.

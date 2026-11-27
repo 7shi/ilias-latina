@@ -17,7 +17,8 @@ Book heading: XXIV.
 
 ### Codices
 
-- **(cont.)** Lib. XXIV EL XXIII F XXI V omis. ceteri (Flent prima littera depicta C; ad eund. vers. T in mg. hoc signum habet ζ).
+Lib. XXIV EL XXIII F XXI V omis. ceteri (Flent prima littera depicta C; ad eund. vers. T in mg. hoc signum habet ζ).
+
 - **1017** hecubę E hecuba, eccuba, ecuba ceteri Baehrensiani ecuba CD || seuitque arat ED seuis secat AC seuū parat S.
 - **1018** scindens FVM de EGC a ceteri.
 - **1019** Heu] E I.

@@ -97,10 +97,12 @@ sections below it.
   verse numbers after a double bar (‖) or after the end of an item.
   Dropped bars and OCR misreadings (such as "II", "j|") have been
   corrected against the page images.
-  "(cont.)" is text before the first item of the page, usually an item
-  continued from the previous page; the first page of a book begins
-  with "Codices —", the book division in the manuscripts ("Lib. XV
-  L …") and on p. 3 the title ("Titul.").
+  The first page of a book begins with "Codices —" (the heading
+  `### Codices`) and the book division in the manuscripts, set as a
+  paragraph before the items ("Lib. XV L (E?) om. cet."); on p. 3 it is
+  the title ("Titul."), and on p. 70 a remark without a verse number on
+  880–888 in the *Gesta Berengarii*.  No item continues from the
+  previous page.
 - **Notes**: in smaller type, the conjectures of Plessis and earlier
   editors and the parallels in the *Iliad* (e.g. "cf. Iliad. I, 4"),
   one item per verse.  The labels misread by the OCR have been

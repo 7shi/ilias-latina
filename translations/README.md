@@ -19,10 +19,10 @@ The sections follow the originals one for one: the page markers
 paragraphs, footnotes and index entries, so that a passage can be found
 in both.  An item that runs on to the next page, where the original
 continues it as "(cont.)", is translated whole on its first page, so
-that it is not cut in the middle of a word or a sentence (except in
-Plessis, whose "(cont.)" is not a continuation).  In the texts (`NNN-ilias.md`) the Latin of the verse tables
-is kept verbatim, with a translation of each verse added (below), and
-the apparatus and notes are translated.  The originals of
+that it is not cut in the middle of a word or a sentence.  In the texts
+(`NNN-ilias.md`) the Latin of the verse tables is kept verbatim, with a
+translation of each verse added (below), and the apparatus and notes
+are translated.  The originals of
 the sections are rebuilt from the page files in [../ocr/](../ocr/README.md);
 the translations are not, so a correction there is carried into them by
 hand (`ocr/scripts/txtsync.py` lists the places).  See

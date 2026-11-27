@@ -20,7 +20,8 @@ Book heading: XV.
 
 ### Codices
 
-- **(cont.)** Lib. XV L (E?) om. cet.
+Lib. XV L (E?) om. cet.
+
 - **790** adsurgunt L insurgunt MNY || at V ad FBY et EMN (et ita L si recte vidit Baehrens) || achaica LF dorica Y achaia ceteri || turba] bella omnes.
 - **791** add. mg. m 2 E omis. fere ceteri omnes || pelopeia E.
 - **793** fossas — ipsas MN fossis — ipsis A fossa ≡ — ipsa F fossa — ipsa ceteri.
