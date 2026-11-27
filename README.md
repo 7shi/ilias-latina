@@ -242,6 +242,10 @@ Public-domain books on archive.org, in order of publication.  The
 editions [2], [3], [4] and [6] are the sources of the commentary: they
 are organized for reference in [texts/](texts/README.md) and used
 throughout.  [1] and [5] are cited only for the background above.
+The numbers also prefix the names of the editions and their scans in
+the repository (`2-lemaire`, `3-baehrens`, `4-plessis`, `6-vollmer` in
+[texts/](texts/README.md), [ocr/](ocr/README.md) and `translations/LANG/`;
+`tmp/6-p1poetaelatinimi02baeh.pdf`); [1] and [5] have no directory.
 
 1. Jean de Sponde (Spondanus) (ed.), [*Homeri quae extant omnia*](https://archive.org/details/homeriquextant00home).
    Basel: Henricpetri, 1606.  Homer with Latin translation and
