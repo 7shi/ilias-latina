@@ -79,7 +79,7 @@
 75 tendit in Atrīdēn et, nī sibi reddat honestae
 76 mūnera mīlitiae, lētum crūdēle minātur,
 77 nec minus ille parat contrā dēfendere sē ēnse.
-78 Quod nisi casta manū Pallās tenuisset Achillem,
+78 Quod nisi casta manū Pallas tenuisset Achillem,
 79 turpem caecus amor fāmam līquisset in aevum
 80 gentibus Argolicīs. Contemptā vōce minīsque
 81 invocat aequoreae Pēlīdēs nūmina mātris
@@ -119,13 +119,13 @@
 112 hūmānumque genus requiēs dīvumque tenēbat,
 113 cum pater omnipotēns Somnum vocat atque ita fātur:
 114 "Vāde age per tenuēs aurās, lēnissime dīvum,
-115 Argolicīque ducīs celerī pete castra volātū
+115 Argolicīque ducis celerī pete castra volātū
 116 dumque tuō premitur sōpītus pondere dulcī,
 117 haec illī mandāta refer: cum crāstina prīmum
 118 extulerit Tītāna diēs noctemque fugārit,
 119 cōgat in arma virōs incautumque occupet hostem."
 120 Nec mora: Somnus abit levibusque per āera pennīs
-121 dēvolat in thalamōs Agamemnonis: ille sopōrē
+121 dēvolat in thalamōs Agamemnonis: ille sopōre
 122 corpus inundātum lēnī prōstrātus habēbat.
 123 Ad quem sīc loquitur cūrārum operumque levātor:
 124 "Rēx Danaum, Atrīdā, vigilā et mandāta Tonantis
@@ -254,7 +254,7 @@
 247 flōrentēs aetāte virī, quōs Phorcus et ingēns
 248 Ascanius sequitur, simul et Iovis inclita prōlēs
 249 Sarpēdōn clārāque satus tellūre Coroebus.
-250 Hīs sē dēfendit ducibus Neptūnia Troiā
+250 Hīs sē dēfendit ducibus Neptūnia Troia
 251 vīcissetque dolōs Danaum, nī fāta fuissent.
 
 ## 3
@@ -377,7 +377,7 @@
 364 et praedūrātō trānsfīxit pectora tēlō:
 365 purpuream vomit ille animam cum sanguine mixtam,
 366 ōra rigat moriēns. Tum magnīs Antiphus hastam
-367 vīribus adversum cōnātūs corpore tōtō
+367 vīribus adversum cōnātus corpore tōtō
 368 torquet in Aeacidēn; tēlumque errāvit ab hoste
 369 inque hostem cecidit, trānsfīxit et inguina Leucōn:
 370 concidit īnfēlīx prōstrātus vulnere fortī
@@ -402,10 +402,10 @@
 
 ## 5
 
-389 Hic postquam Danaum longē cēdentia vīdit
+389 Hīc postquam Danaum longē cēdentia vīdit
 390 agmina Tȳdīdēs tumidumque incrēscere Mārtem,
 391 in mediās aciēs, quā plūrimus imminet hostis,
-392 irruit et versās prōsternit caede phalangās;
+392 irruit et versās prōsternit caede phalangas;
 393 hūc illūc ēnsemque ferōx hastamque coruscat.
 394 Bellica Pallas adest flagrantiaque ignibus arma
 395 adiuvat atque animōs iuvenī vīrēsque ministrat.
@@ -445,7 +445,7 @@
 429 Hinc petit Īdomeneus adversā parte ruentem
 430 Maeonidēn Phaestum, cuius post fūnera laetus
 431 et Strophiō genitum Stygiās dēmittit ad umbrās.
-432 Mērionēs Phereclum lībrātā percutit hasta
+432 Mērionēs Phereclum lībrātā percutit hastā
 433 Pēdaeumque Megēs. Tum vastīs horridus armīs
 434 Eurypylus gladiō venientem Hypsēnora fundit
 435 et pariter vītā iuvenem spoliāvit et armīs.
@@ -454,7 +454,7 @@
 438 quem postquam Trōum sternentem corpora vīdit,
 439 horrida contentō dērēxit spīcula cornū
 440 et summās umerī dēstringit acūmine partēs.
-441 Tum vērō ārdēscit iuvenis Calydōnius īra
+441 Tum vērō ārdēscit iuvenis Calydōnius īrā
 442 in mediāsque aciēs animōsī mōre leōnis
 443 fertur et Astynoum, magnum quoque Hypīrona fundit,
 444 comminus hunc gladiō, iaculō ferit ēminus illum;
@@ -466,7 +466,7 @@
 450 occidis, īnfēlīx, acceptō vulnere trīstī,
 451 dextera quā nāris frontī coniungitur īmae;
 452 dissipat et cerebrum galeae cum parte revulsum
-453 ossaque cōnfossa spargit Tȳdīdeus ēnsīs.
+453 ossaque cōnfossa spargit Tȳdīdeus ēnsis.
 454 Iamque manum Aenēās simul et Calydōnius hērōs
 455 contulerant, iactīs inter sē comminus hastīs;
 456 undique rīmābant inimīcō corpora ferrō,
@@ -491,10 +491,10 @@
 475 conditur horrendīsque sonat clāmōribus aether.
 476 Hīc alius rapidō dēiectus in aequora currū
 477 prōteritur pedibusque simul calcātur equōrum
-478 atque alius volucrī trāiectūs corpora tēlō
-479 quadrupedīs tergō prōnus ruit; illius ēnse
+478 atque alius volucrī trāiectus corpora tēlō
+479 quadrupedis tergō prōnus ruit; illius ēnse
 480 dēiectum longē caput ā cervīce cucurrit;
-481 hic iacet exanimīs fūsō super arma cerebrō:
+481 hic iacet exanimis fūsō super arma cerebrō:
 482 sanguine mānat humus, campī sūdōre madēscunt.
 483 Ēmicat intereā Veneris pulcherrima prōlēs
 484 dēnsaque Grāiōrum premit agmina nūdaque lātē
@@ -519,7 +519,7 @@
 503 in mediam ērēctō contendit pectore turbam,
 504 sīc ferus Atrīdēs adversōs fertur in hostēs
 505 īnfēstāsque Phrygum prōturbat cuspide turmās.
-506 Virtūs clāra ducīs vīrēs accendit Achīvum
+506 Virtūs clāra ducis vīrēs accendit Achīvum
 507 et spēs exacuit languentia mīlitis arma:
 508 funduntur Teucrī, Danaī laetantur ovantēs.
 509 Tandem hīc Aenēān immissō tendere currū
@@ -531,7 +531,7 @@
 515 volvitur et vītam calidō cum sanguine fundit.
 516 Ingemit Aenēās currūque animōsus ab altō
 517 dēsilit et validō Crēthōna<que> comminus ictū
-518 Orsilochumque ferit, quōrum post fūnera vīctūs
+518 Orsilochumque ferit, quōrum post fūnera victus
 519 Paphlagonum ductor Menelāī concidit armīs,
 520 Antilochīque Mydōn. Post hōs Iovis inclita prōlēs
 521 Sarpēdōn bellum fūnestaque proelia miscet.
@@ -592,14 +592,14 @@
 570 Utque caput iuvenis positō dētēxerat aere,
 571 prōtinus īnfantem geminīs amplectitur ulnīs
 572 attollēnsque manūs: "Precor, ō pater optime" - dīxit -
-573 "ut meus hīc, prō quō tua nūmina, nātus, adōrō,
+573 "ut meus hic, prō quō tua nūmina, nātus, adōrō,
 574 virtūtēs patriās prīmīs imitētur ab annīs."
 575 Haec ait et portīs aciēs petit ācer apertīs,
 576 ūna deinde Paris. Postquam in certāmina ventumst,
 577 prōtinus in medium prōcēdit maximus Hector
 578 Grāiōrumque ducēs invictīs prōvocat armīs.
 579 Nec mora: continuō fraudis commentor Ulixēs
-580 et ferus Īdomeneus et nōtus gente paterna
+580 et ferus Īdomeneus et nōtus gente paternā
 581 Mērionēs Grāiumque simul dux ācer Atrīdēs
 582 Aiācēsque duo <et> clārīs speciōsus in armīs
 583 Eurypylus magnōque Thoās Andraemone nātus
@@ -614,7 +614,7 @@
 592 et modo terga petunt, dūrōs modo fortibus ictūs
 593 dēpellunt clipeīs; ingēns ad sīdera clāmor
 594 tollitur et vastīs implētur vōcibus āēr.
-595 Nōn sīc saetigeri exacuunt fervōribus īrās
+595 Nōn sīc saetigerī exacuunt fervōribus īrās
 596 pectoribusque petunt vastīs, modo dentibus uncīs
 597 alternī lībrant gladiōs et vulnera miscent.
 598 fortia terga premunt spūmantque per ōra vicissim;
@@ -692,7 +692,7 @@
 667 Hīc illī occurrit fātīs Agelāus inīquīs,
 668 tēlum immāne manū quatiēns, quem maximus hērōs
 669 occupat et dūrō medium trānsverberat ēnse.
-670 Hinc Phrygas Aiācīs vastīs prōtēctus in armīs
+670 Hinc Phrygas Aiācis vastīs prōtēctus in armīs
 671 Teucer agit spargitque levēs in terga sagittās.
 672 Gorgythiōna ferum lētālī vulnere fundit;
 673 mox aliās aciēs petit aurīgamque superbī
@@ -714,7 +714,7 @@
 686 Attonitī Danaum procerēs discrīmine tantō
 687 nec dapibus relevant animōs nec corpora cūrant,
 688 sed miserī sua fāta gemunt. Mox Nestore pulsī
-689 lēgātōs mittunt dextramque hortantur Achillīs,
+689 lēgātōs mittunt dextramque hortantur Achillis,
 690 ut ferat auxilium miserīs. Thetidēius hērōs
 691 nec Danaum capit aure precēs nec mūnera rēgis
 692 ūlla referre cupit; nōn illum redditus ignis
@@ -747,7 +747,7 @@
 716 "hoc ūnum satis est; quodsī perstātis in īrā,
 717 quanta ex morte meā capiētis praemia laudis?
 718 At sī cūr veniam tacitīs exquīritis umbrīs:
-719 maxima Troia mihī currum prōmīsit Achillīs
+719 maxima Troia mihī currum prōmīsit Achillis
 720 sī vestrās cēpisset opēs. Haec dōna secūtus
 721 in dubiōs cāsūs, cōram quod cernitis ipsī,
 722 īnfēlīx cecidī. Nunc vōs per nūmina dīvum,
@@ -761,9 +761,9 @@
 730 intrant atque ipsum somnō vīnōque sepultum
 731 obtruncant spoliantque virum fūsōsque per herbam
 732 exanimant sociōs. Tum trīstī caede perāctā
-733 praeda umerōs onerant, multō et candōre nitentēs
+733 praedā umerōs onerant, multō et candōre nitentēs
 734 Thrācas equōs rapiunt, quōs nec praecēderet Eurus
-735 nec posset volucrī cursū superāre sagittā.
+735 nec posset volucrī cursū superāre sagitta.
 736 Inde iterum Argolicās prīmae sub tempore lūcīs
 737 ad classēs redeunt, quōs Nestoris accipit aetās
 738 ac recipit portīs. Postquam sua castra tenēbant,
@@ -778,7 +778,7 @@
 744 tēlōrum et ferrō ferrum sonat, undique mixtīs
 745 inter sē strīdent mucrōnibus: īnstat utrimque
 746 dēnsa aciēs mixtusque fluit cum sanguine sūdor.
-747 Tandem ferventī Danaum rēx concitus īra
+747 Tandem ferventī Danaum rēx concitus īrā
 748 Antiphon ingentī prōstrātum vulnere fundit
 749 Pīsandrumque simul frātremque ad bella ruentem
 750 Hippolochum; post hōs gladiō petit Īphidamanta.
@@ -797,7 +797,7 @@
 760 obicibus mūrōs. Tum saxō Mārtius Hector
 761 perfringit portās ferrātaque rōbora laxat.
 762 Irrumpunt aditūs Phryges atque in līmine prīmō
-763 restantēs sternunt Grāiōs vāllōque catervās
+763 restantēs sternunt Grāiōs vallōque catervās
 764 dēturbant, aliī scālās in moenia poscunt
 765 et iaciunt ignēs: auget victōria vīrēs.
 766 Dē mūrīs pugnant Danaī turrēsque per altās.
@@ -811,7 +811,7 @@
 
 772 Neptūnus vīrēs Danaīs animumque ministrat:
 773 pugna ingēns oritur, furit istinc hostis et illinc.
-774 Īdomeneī dextra cadit Āsius; Hector atrōcem
+774 Īdomeneī dextrā cadit Āsius; Hector atrōcem
 775 Amphimachum obtruncat nec nōn occumbit in armīs
 776 Anchīsae gener Alcathous, quem fūderat ēnse
 777 magnanimus ductor Rhytieus. Tunc fervidus hastā
@@ -843,7 +843,7 @@
 797 Fit pugna ante ratēs, saevit Māvortius Hector
 798 et poscit flammās tōtamque incendere classem
 799 apparat. Huic validīs obsistit vīribus Aiāx,
-800 stāns prīma in puppī, clipeōque incendia saeva
+800 stāns prīmā in puppī, clipeōque incendia saeva
 801 sustinet et sōlus dēfendit mīlle carīnās.
 802 Hinc iaciunt Danaī rōbustae cuspidis hastās,
 803 illinc ārdentēs taedās Phryges undique iactant;
@@ -859,7 +859,7 @@
 810 perturbatque ferōx aciēs vastumque per agmen
 811 sternit et ingentī Sarpēdona vulnere fundit
 812 et nunc hōs cursū nunc illōs praeterit ārdēns
-813 proeliaque horrendī sub imāgine versat Achillīs.
+813 proeliaque horrendī sub imāgine versat Achillis.
 814 Quem postquam sociās miscentem caede catervās
 815 turbantemque aciēs respexit fervidus Hector,
 816 tollit atrōx animōs vastīsque immānis in armīs
@@ -877,7 +877,7 @@
 828 quod clipeō excussum viridī tellūre resēdit.
 829 Tunc rigidōs stringunt ēnsēs et comminus armīs
 830 inter sē miscent, dōnec Troiānus Apollō
-831 mentītōs vultūs simulātī pandit Achillīs
+831 mentītōs vultūs simulātī pandit Achillis
 832 dēnūdatque virum, quem bellō maximus Hector
 833 pugnantem falsīs postquam dēprēndit in armīs,
 834 irruit et iuvenem nūdātō pectore ferrō
@@ -899,21 +899,21 @@
 844 dēflēns Aeacidēs trīstī dē caede sodālis;
 845 unguibus ōra secat cōmptōsque in pulvere crīnēs
 846 dēfōrmat, scindit firmō dē pectore vestēs
-847 et super exstīnctī prōstrātus membra sodālīs
+847 et super exstīnctī prōstrātus membra sodālis
 848 crūdēlēs fundit questūs atque ōscula fīgit.
-849 Mox ubi dēpositī gemitus lacrimaeque quiērunt:
+849 Mox ubi dēpositī gemitūs lacrimaeque quiērunt:
 850 "Nōn impūne meī laetābere caede sodālis,
 851 Hector" - ait - "magnōque meō, violente, dolōrī
 852 persolvēs poenās atque istīs victor in armīs,
 853 in quibus exsultās, fūsō moriēre cruōre."
-854 Post haec accēnsūs furiīs dēcurrit ad aequor
+854 Post haec accēnsus furiīs dēcurrit ad aequor
 855 fortiaque arma Thetin supplex rogat: illa relictīs
 856 flūctibus auxilium Vulcānī prōtinus ōrat.
 857 Excitat Aetnaeōs calidīs fornācibus ignēs
 858 Mulciber et validīs fulvum domat ictibus aurum.
 859 Mox effecta refert dīvīnīs artibus arma.
 860 Ēvolat inde Thetis; quae postquam magnus Achillēs
-861 induit, in clipeum vultus convertit atrōcēs.
+861 induit, in clipeum vultūs convertit atrōcēs.
 862 Illīc Ignipotēns mundī caelāverat arcem
 863 sīderaque et liquidīs redimītās undique nymphīs
 864 Ōceanī terrās et cīnctum Nērea circum
@@ -1014,11 +1014,11 @@
 947 Huic subitō ante oculōs similis Trītōnia frātrī
 948 occurrēns iuvenem simulātō dēcipit ōre;
 949 nam cum Dēiphobī tūtum sē crēdidit armīs,
-950 trānstulit ad Danaōs iterum sua nūmina Pallās.
+950 trānstulit ad Danaōs iterum sua nūmina Pallas.
 951 Concurrunt iactīs inter sē comminus hastīs
 952 invictī iuvenēs: hic vastīs intonat armīs,
 953 ille hostem validum nēquīquam umbōne repellit
-954 alternīsque ferōx mūtat congressibus ictus.
+954 alternīsque ferōx mūtat congressibus ictūs.
 955 Sūdor agit rīvōs, ēnsem terit horridus ēnsis
 956 collātusque haeret pede pēs et dextera dextrae.
 957 Hastam iam manibus saevus lībrābat Achillēs
@@ -1048,7 +1048,7 @@
 981 quōs pater īnfēlīx multō mercābitur aurō:
 982 dōna ferēs victor. Priamī nunc fīlius ōrat,
 983 tē Priamus, dux ille ducum, quem Graecia sōlum
-984 pertimuit: sī, nec precibus nec mūnere vīctus,
+984 pertimuit: sī, nec precibus nec mūnere victus,
 985 nec lacrimīs miserī nec clārā gente movēris,
 986 afflīctī miserēre patris: moveat tua Pēleus
 987 pectora prō Priamō, prō nostrō corpore Pyrrhus."
@@ -1057,7 +1057,7 @@
 990 pectora, quem possem dīreptum mōre ferārum,
 991 sī sineret nātūra, meīs absūmere mālīs?
 992 Tē vērō trīstēsque ferae cūnctaeque volucrēs
-993 dīripient, avidōsque canēs tua vīscera pāscent.
+993 dīripient, avidōsque canēs tua viscera pāscent.
 994 Haec ex tē capient Patroclī gaudia mānēs,
 995 sī sapiunt umbrae." Dum tālia magnus Achillēs
 996 ōre trucī iactat, vītam miserābilis Hector
@@ -1090,11 +1090,11 @@
 1017 īnfēlīx Hecubē saevīsque arat unguibus ōra
 1018 Andromachēque suās scindit dē pectore vestēs,
 1019 heu tantō spoliāta virō. Ruit omnis in ūnō
-1020 Hectore causa Phrygum, ruit hoc dēfēnsa senectus
+1020 Hectore causa Phrygum, ruit hoc dēfēnsa senectūs
 1021 afflīctī miseranda patris, quem nec sua coniūnx
 1022 turbaque nātōrum nec magnī glōria rēgnī
-1023 oblītum tenuit vītae, quīn īret inermīs
-1024 et sōlum invictī castrīs sē redderet hostīs.
+1023 oblītum tenuit vītae, quīn īret inermis
+1024 et sōlum invictī castrīs sē redderet hostis.
 1025 Mīrantur Danaum procerēs, mīrātur et ipse
 1026 Aeacidēs animum miserī senis; ille trementēs
 1027 affūsus genibus tendēns ad sīdera palmās
@@ -1108,7 +1108,7 @@
 1035 in senis extrēmīs tua dextera saeviat annīs:
 1036 saltem saeva pater comitābor fūnera nātī!
 1037 Nec vītam mihi nec magnōs *concēdere* honōrēs,
-1038 sed fūnus crūdēle meum! Miserēre parentīs
+1038 sed fūnus crūdēle meum! Miserēre parentis
 1039 et pater esse meō mītis dē corpore disce.
 1040 Hectoris interitū vīcistī Dardana rēgna,
 1041 vīcistī Priamum: sortis reminīscere victor
@@ -1127,7 +1127,7 @@
 1054 illō namque rogō nātōrum fūnera cernunt.
 1055 Tollitur et iuvenum magnō cum murmure clāmor
 1056 flēbilis: ārdēbat flammā namque Īlion illa.
-1057 Inter quōs gemitus laniātō pectore coniūnx
+1057 Inter quōs gemitūs laniātō pectore coniūnx
 1058 prōvolat Andromachē mediōsque immittere in ignēs
 1059 sē cupit Astyanacta tenēns, quam iussa suārum
 1060 turba rapit. Contrā tamen omnibus usque resistit,
