@@ -11,7 +11,7 @@
     <tbody>
         {% for b in books %}
         <tr>
-            <td class="col-book"><a href="{{ base }}{{ b.outs(variant) }}" title="{{ ui.book.format(n=b.number) }}">{{ b.number }}</a></td>
+            <td class="col-book"><a href="{{ base }}{{ b.outs(variant) }}">{{ ui.book.format(n=b.number) }}</a></td>
             <td class="col-verses">{{ b.span }}</td>
             <td class="col-summary">{{ b.lines[lang] }}</td>
         </tr>

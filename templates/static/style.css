@@ -406,7 +406,6 @@ html[lang="ja"] .variant-tabs, html[lang="ja"] .draft-note { font-family: var(--
 .book-table th { font-family: var(--font-ui); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-faint); }
 .book-table td.col-book, .book-table td.col-verses { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .book-table td.col-verses { color: var(--ink-soft); }
-.book-table .col-book, .book-table .col-verses { text-align: right; }
 .book-table .col-verses { padding-right: 1.25rem; }
 /* The link from a section to the same section in the commentary or the
    reading, and the groups of verses of a reading. */

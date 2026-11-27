@@ -18,3 +18,8 @@
 - [ベーレンス（1881）](../../texts/3-baehrens/README.md) — ベーレンスの校訂版：序文、余白に巻番号を付した本文と校訂注。
 - [プレシス（1885）](../../texts/4-plessis/README.md) — プレシスの校訂版：序文、序論、写本の読みと注を付した本文、名と事項の索引。
 - [フォルマー（1913）](../../texts/6-vollmer/README.md) — フォルマーの校訂版：序文、余白に『イリアス』の行を示した本文と校訂注、人名索引。
+
+## 参考文献
+
+- Bébio Itálico, *A Ilíada Latina*, Priscilla Adriane Ferreira Almeida 訳・序論・注、コインブラ大学出版局、2021年。[doi:10.14195/978-989-26-2205-7](https://doi.org/10.14195/978-989-26-2205-7)。スカッファイの校訂版（1997年）にもとづくポルトガル語訳です。[巻の区分](../../README.md#structure)の参考にし、内容を確かめる補助として用いました。The Latin Library の本文と一行ずつ照合した結果は、該当する行の引用とともに [src/PORTUGUESE.md](../../src/PORTUGUESE.md) にあります。
+- D. B. モンロー、T. W. アレン編 *Homeri Opera* 第1–2巻（『イリアス』）第3版、オックスフォード、クラレンドン・プレス、1908–1920年。[Perseus Digital Library](https://github.com/PerseusDL/canonical-greekLit) の TEI 版（CC BY-SA 4.0）による『イリアス』のギリシア語本文です。その行番号を [commentary/alignment.tsv](../../commentary/alignment.tsv) で用いています。ギリシア語本文そのものはこのリポジトリに含みません。

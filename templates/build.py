@@ -534,7 +534,9 @@ def render_names(book: Book, lang: str) -> str:
             href = f"#s{m.group('section')}"
         else:
             href = "#summary"
-        return f'<a href="{href}">{html.escape(loc)}</a>'
+        # "commentary 1–8" is shortened to "c. 1–8", like "v. 5".
+        label = re.sub(r"^commentary ", "c. ", loc)
+        return f'<a href="{href}">{html.escape(label)}</a>'
 
     classes = ["la", "en", "ja", "desc", "loc"] if lang == "ja" else ["la", "en", "desc", "loc"]
     out_html = ['<table class="names">', "<thead><tr>"]
@@ -1041,12 +1043,24 @@ def edition_contents(key: str, out: str) -> dict:
     }
 
 
-def landing_intro() -> tuple[str, str, str]:
-    """'About the poem' of the root README, and the list of editions at the
+# The works of the References of the root README cited on the landing
+# page, by the beginning of their entries.
+LANDING_REFERENCES = ["- Bébio Itálico,", "- D. B. Monro and T. W. Allen"]
+
+
+def landing_intro() -> tuple[str, str, str, str]:
+    """'About the poem' of the root README, the list of editions at the
     top of texts/README.md with the introduction of the overview after
-    it."""
+    it, and the entries of the References of the root README in
+    LANDING_REFERENCES."""
     root = (ROOT / "README.md").read_text()
     about = re.search(r"\n## About the poem\n(.*?)\n## ", root, re.S).group(1)
+    refs = re.search(r"\n## References\n(.*?)\n### ", root, re.S).group(1)
+    entries = re.split(r"\n(?=- )", refs.strip())
+    refs = "\n".join(e for e in entries if e.startswith(tuple(LANDING_REFERENCES)))
+    assert refs.count("\n- ") == len(LANDING_REFERENCES) - 1, refs
+    # Links to the sections of the README lead to it on GitHub.
+    refs = refs.replace("](#", "](README.md#")
     texts = (TEXTS_DIR / "README.md").read_text().split("\n", 1)[1]
     editions = texts.split("\n\nThe texts of the editions", 1)[0]
     editions, overview = editions.split("\n\n[overview.md](overview.md)", 1)
@@ -1063,7 +1077,7 @@ def landing_intro() -> tuple[str, str, str]:
         1,
     )
     assert "[overview.md]" not in overview, overview
-    return about.strip(), overview.strip(), editions.strip()
+    return about.strip(), overview.strip(), editions.strip(), refs
 
 
 # --- build --------------------------------------------------------------
@@ -1131,7 +1145,7 @@ def main() -> None:
         {"lang": "en", "href": "index.html", "label": "English"},
         {"lang": "ja", "href": "index-ja.html", "label": "日本語"},
     ]
-    about, overview_md, editions_md = landing_intro()
+    about, overview_md, editions_md, refs_md = landing_intro()
     write(
         "index.html",
         "index.html",
@@ -1141,6 +1155,7 @@ def main() -> None:
             ("", None, render(about, ROOT / "README.md", "index.html", github=True)),
             ("Overview", overview_out(""), render(overview_md, TEXTS_DIR / "README.md", "index.html", github=True)),
             ("The editions", None, render(editions_md, TEXTS_DIR / "README.md", "index.html", github=True)),
+            ("References", None, render(refs_md, ROOT / "README.md", "index.html", github=True)),
         ],
     )
     src = TRANSLATIONS_DIR / "ja" / "README.md"

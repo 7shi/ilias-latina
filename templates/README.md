@@ -17,7 +17,7 @@ file|description
 [base.html](base.html) | page skeleton shared by all pages: sidebar, main column and footer (with the link to the repository on GitHub)
 [_sidebar.html](_sidebar.html) | sidebar: the contents of the poem with the numbers of the books, always shown, then the proper names, then the overview (with its numbered sections on its own pages), then the editions and their files, with the printed pages of the current file; the files link to the variant of the current page (the transcription, or the English or Japanese translation)
 [_lang_tabs.html](_lang_tabs.html) | tabs under the title of a page in English and Japanese only (the landing pages, the edition pages, the contents of the poem, the proper names), from its `alternates`
-[index.html](index.html) | landing pages: `index.html`, "About the poem" from the root [README.md](../README.md), the poem, then the introduction of the overview and the list of editions from the top of [texts/README.md](../texts/README.md); `index-ja.html`, the same in Japanese from [translations/ja/README.md](../translations/ja/README.md); the headings of the poem and the overview link to their pages (in translations/ja/README.md the heading is the link, `## [概説](overview.md)`; in English the paragraph of texts/README.md, which begins with the link to overview.md, is reworded without it); both end with the license (CC0 1.0, from `UI` in build.py), which places no restriction on the transcriptions and translations
+[index.html](index.html) | landing pages: `index.html`, "About the poem" from the root [README.md](../README.md), the poem, then the introduction of the overview and the list of editions from the top of [texts/README.md](../texts/README.md), then the Portuguese translation and the Greek *Iliad* (Monro and Allen, from Perseus) from the References of the root README (`LANDING_REFERENCES` in build.py; its links to its own sections lead to it on GitHub); `index-ja.html`, the same in Japanese from [translations/ja/README.md](../translations/ja/README.md); the headings of the poem and the overview link to their pages (in translations/ja/README.md the heading is the link, `## [概説](overview.md)`; in English the paragraph of texts/README.md, which begins with the link to overview.md, is reworded without it); both end with the license (CC0 1.0, from `UI` in build.py), which places no restriction on the transcriptions and translations
 [edition.html](edition.html) | per-edition pages (`texts/NAME/index.html` and its Japanese `index-ja.html`, the name of the edition without the number of the Internet Archive list: `texts/lemaire/`): the edition's README up to its Files section, and the full contents of its scan
 [text.html](text.html) | per-file pages (`texts/NAME/NNN-SECTION.html`; the number keeps the order of the files in the book): one section file of an edition, with its translations in `NNN-SECTION-en.html` and `NNN-SECTION-ja.html`
 [names.html](names.html) | all the proper names (`ilias/names.html`, `ilias/names-ja.html`) from [../commentary/proper_noun.tsv](../commentary/proper_noun.tsv), each with the books it is found in
@@ -108,7 +108,8 @@ file|description
   names" (固有名詞, `#names`), each row
   with an anchor from its Latin, or its English where it has none
   (`#n-achilles`, numbered `#n-acamas-2` for a namesake in the same
-  book), the same in both languages.  The Latin of each row, or the
+  book), the same in both languages; in English "commentary 1–8" is
+  shown as "c. 1–8", like "v. 5".  The Latin of each row, or the
   English where it has none, links to its row among all the names
   below.  Its locations link to the verse
   (`#v`), the section (`#s`) or the summary (`#summary`) on the same
