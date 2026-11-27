@@ -51,6 +51,7 @@ import html
 import os
 import re
 import shutil
+import unicodedata
 import xml.etree.ElementTree as etree
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -477,8 +478,10 @@ def names_out(lang: str) -> str:
 
 def name_id(head: str, used: set[str]) -> str:
     """The anchor of a name, from its Latin form (or its English form where
-    it has none), numbered where the same name is another person."""
-    base = re.sub(r"[^a-z0-9]+", "-", head.casefold()).strip("-")
+    it has none) without the macrons, numbered where the same name is
+    another person."""
+    bare = "".join(c for c in unicodedata.normalize("NFD", head) if not unicodedata.combining(c))
+    base = re.sub(r"[^a-z0-9]+", "-", bare.casefold()).strip("-")
     assert base, head
     name, n = base, 1
     while name in used:
