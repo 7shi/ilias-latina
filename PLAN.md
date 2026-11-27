@@ -60,11 +60,12 @@ static HTML, so that they can be found by search engines.
 3. Done: a Japanese page of each edition, texts/NAME/index-ja.html,
    with the overview from translations/ja/EDITION/README.md and the
    contents of the volume under Japanese headings.
-4. Next: the English and Japanese versions of the pages of the files of
-   each edition, from its translations in translations/{en,ja}/EDITION/.
-   The languages are switched as in bou-thakuranir_haat, keeping the
-   page bodies static; how the pages of each language are laid out and
-   linked is to be settled with the user.
+4. Done: the English and Japanese translations of the files of each
+   edition (`NNN-*.md` in translations/{en,ja}/EDITION/), each a page of
+   its own beside the Latin (`NNN-*-en.html`, `NNN-*-ja.html`), linked
+   by tabs above the text, with a line saying that the translation is a
+   draft.  COMMENTARY.md, INDEX.tsv, notes.md and overview.md, which
+   are not printed in the books, are left for later.
 5. Deploy only when the design has settled: `make deploy` and the
    setting of GitHub Pages wait for the user's instruction.
 

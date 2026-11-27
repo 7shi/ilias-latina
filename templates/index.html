@@ -17,4 +17,8 @@
     {{ html|safe }}
 </section>
 {% endfor %}
+<section class="prose">
+    <h2>{{ ui.license_heading }}</h2>
+    <p>{{ ui.license|safe }}</p>
+</section>
 {% endblock %}

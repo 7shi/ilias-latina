@@ -7,15 +7,20 @@ README.md and INDEX.md, and generates:
 - dist/index.html                   landing page
 - dist/texts/EDITION/index.html     per-edition page: the overview from the
                                     edition's README.md and its files
-- dist/texts/EDITION/NNN-NAME.html  per-file page: the transcription as it
-                                    stands, with an anchor for each printed
-                                    page (#p-515, #p-xli) and each verse of
-                                    The Latin Library numbering (#v123)
+- dist/texts/EDITION/NNN-NAME.html  per-file page: the transcription, with
+                                    an anchor for each printed page (#p-515,
+                                    #p-xli) and each verse of the edition's
+                                    own numbering (#v123)
+- dist/texts/EDITION/NNN-NAME-{en,ja}.html
+                                    its English and Japanese translations,
+                                    from translations/{en,ja}/EDITION/, with
+                                    the same anchors
 - dist/assets/                      static assets (style.css)
 
 Links in the Markdown that point to a file published on the site are
 rewritten to its page; links to any other file of the repository point to
-it on GitHub.
+it on GitHub on the landing pages and are dropped elsewhere.  See
+README.md.
 """
 
 from __future__ import annotations
@@ -53,6 +58,13 @@ UI = {
         "edition": "Edition",
         "contents": "Contents of the volume",
         "contents_note": "{total} pages in the scan; the parts published here are linked.",
+        "variants": {"": "Latin", "en": "English", "ja": "Japanese"},
+        "draft_note": "Draft translation; only the names and the items listed in the proofreading logs have been checked.",
+        "sic_title": "A misprint in the original edition",
+        "sic_footer": '<span class="sic">Highlighted</span> words mark a misprint in the original edition.',
+        "permalink": "Permalink to this verse",
+        "license_heading": "License",
+        "license": 'The editions are in the public domain.  The transcriptions and translations on this site, like the rest of the repository, are dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>: they may be copied, changed and used for any purpose without asking permission.',
     },
     "ja": {
         "site_title": "イリアス・ラティナ",
@@ -63,10 +75,19 @@ UI = {
         "edition": "校訂版",
         "contents": "巻の目次",
         "contents_note": "スキャンは{total}ページ。ここに収録した部分にはリンクを付した。",
+        "variants": {"": "原文", "en": "英訳", "ja": "日本語訳"},
+        "draft_note": "下訳です。人名と校正記録に挙げた項目のほかは未確認です。",
+        "sic_title": "原著の誤植",
+        "sic_footer": '<span class="sic">網掛け</span>の語は原著の誤植を示す。',
+        "permalink": "この詩行へのリンク",
+        "license_heading": "ライセンス",
+        "license": '底本の校訂版はパブリックドメインです。このサイトの翻刻と翻訳は、リポジトリのほかの内容と同じく <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.ja">CC0 1.0</a>（パブリックドメイン提供）のもとで公開しており、許可を求めることなく、複製・改変を含めどのような目的にも利用できます。',
     },
 }
 
 EDITIONS = ["2-lemaire", "3-baehrens", "4-plessis", "6-vollmer"]
+# The variants of a text page: the transcription and its translations.
+VARIANTS = ["", "en", "ja"]
 ITEM_NOTE_RE = re.compile(r"\s*\(item \d+ of the \[Internet Archive\]\([^)]*\) list\)")
 EDITION_LINK_RE = re.compile(r"\[(\d-([a-z]+))/\]\(")
 
@@ -89,18 +110,29 @@ class TextFile:
     section: str  # from INDEX.md, e.g. "text and notes"
     printed: str  # printed pages, e.g. "515–610"
     title: str = ""
-    pages: list[dict] = field(default_factory=list)
+    # The printed pages of each variant: "" the transcription, "en" and
+    # "ja" its translations.
+    pages: dict[str, list[dict]] = field(default_factory=dict)
     # The section in each language of the site: "en" from INDEX.md, "ja"
     # from the heading of the Japanese translation.
     sections: dict[str, str] = field(default_factory=dict)
 
+    def srcs(self, variant: str) -> Path:
+        if variant:
+            return TRANSLATIONS_DIR / variant / self.edition / f"{self.name}.md"
+        return TEXTS_DIR / self.edition / f"{self.name}.md"
+
+    def outs(self, variant: str) -> str:
+        suffix = f"-{variant}" if variant else ""
+        return f"texts/{slug(self.edition)}/{self.name}{suffix}.html"
+
     @property
     def src(self) -> Path:
-        return TEXTS_DIR / self.edition / f"{self.name}.md"
+        return self.srcs("")
 
     @property
     def out(self) -> str:
-        return f"texts/{slug(self.edition)}/{self.name}.html"
+        return self.outs("")
 
 
 @dataclass
@@ -137,15 +169,29 @@ def page_id(label: str) -> str:
 # --- links --------------------------------------------------------------
 
 
-def site_target(repo_path: str, ja: bool = False) -> str | None:
-    """The page on the site that publishes a repository file, if any; from
-    a Japanese page (`ja`), the Japanese page of an edition."""
+# The variant of a page from its name: "" the transcription (or a page of
+# the English site), "en" or "ja" a translation (or a page of the Japanese
+# site).
+VARIANT_RE = re.compile(r"-(en|ja)\.html$")
+
+
+def variant_of(out: str) -> str:
+    m = VARIANT_RE.search(out)
+    return m.group(1) if m else ""
+
+
+def site_target(repo_path: str, variant: str = "") -> str | None:
+    """The page on the site that publishes a repository file, if any.  From
+    a page of a variant, a section file leads to the same variant and an
+    edition to its Japanese page if the variant is Japanese; a translation
+    leads to its own page."""
     m = re.fullmatch(r"texts/([^/]+)/(?:README\.md)?", repo_path)
     if m and m.group(1) in EDITIONS:
-        return f"texts/{slug(m.group(1))}/index{'-ja' if ja else ''}.html"
-    m = re.fullmatch(r"texts/([^/]+)/(\d{3}-[^/]+)\.md", repo_path)
-    if m and m.group(1) in EDITIONS:
-        return f"texts/{slug(m.group(1))}/{m.group(2)}.html"
+        return f"texts/{slug(m.group(1))}/index{'-ja' if variant == 'ja' else ''}.html"
+    m = re.fullmatch(r"(?:texts|translations/(en|ja))/([^/]+)/(\d{3}-[^/]+)\.md", repo_path)
+    if m and m.group(2) in EDITIONS:
+        v = m.group(1) or variant
+        return f"texts/{slug(m.group(2))}/{m.group(3)}{'-' + v if v else ''}.html"
     return None
 
 
@@ -159,7 +205,7 @@ def rewrite_href(href: str, src: Path, out: str, github: bool) -> str | None:
     repo_path = os.path.relpath(os.path.normpath(src.parent / path), ROOT)
     if path.endswith("/"):
         repo_path += "/"
-    target = site_target(repo_path, out.endswith("-ja.html"))
+    target = site_target(repo_path, variant_of(out))
     if target is None:
         if not github:
             return None
@@ -187,6 +233,7 @@ class SiteTreeprocessor(Treeprocessor):
                 else:
                     a.set("href", new)
         seen: set[str] = set()
+        permalink = UI["ja" if variant_of(self.out) == "ja" else "en"]["permalink"]
         for table in root.iter("table"):
             heads = [(th.text or "").strip() for th in table.iter("th")]
             classes = ["col-" + re.sub(r"\W+", "-", h.lower()).strip("-") for h in heads]
@@ -206,7 +253,7 @@ class SiteTreeprocessor(Treeprocessor):
                     row.set("id", f"v{verse}")
                     # The number is the permalink of its verse.
                     cell = row[col]
-                    a = etree.Element("a", {"href": f"#v{verse}", "title": "Permalink to this verse"})
+                    a = etree.Element("a", {"href": f"#v{verse}", "title": permalink})
                     a.text, cell.text = cell.text, None
                     for child in list(cell):
                         cell.remove(child)
@@ -310,20 +357,21 @@ def verse_tables(body: str, edition: str) -> str:
 
 TITLE_RE = re.compile(r"^Title: (.*)$", re.M)
 TRANSCRIBER_RE = re.compile(
-    r"^((?:List of manuscripts \(not in the text layer|Stemma \(a diagram, described here\)).*?)(?:\n\n|\n*\Z)",
+    r"^((?:List of manuscripts \(not in the text layer|Stemma \(a diagram, described here\)"
+    r"|写本一覧（テキスト層にはなく|系統図（原著の図を文で記述）).*?)(?:\n\n|\n*\Z)",
     re.M | re.S,
 )
 LL_LABEL_RE = re.compile(r" \(LL (?:\d+|—)\)")
-CONT_RE = re.compile(r"^- (\*\*)?\(cont\.\)\1", re.M)
+CONT_RE = re.compile(r"^- (\*\*)?(\((?:cont\.|続き)\))\1", re.M)
 
 
-def preprocess(body: str, pages: list[dict], edition: str) -> str:
+def preprocess(body: str, pages: list[dict], edition: str, lang: str = "en") -> str:
     body = verse_tables(body, edition)
     # Other additions of the repository: Lemaire's "(LL n)" is dropped;
     # "(cont.)", the title of Lemaire's text and the notes of the
     # transcriber are set apart from the text of the book.
     body = LL_LABEL_RE.sub("", body)
-    body = CONT_RE.sub('- <span class="cont">(cont.)</span>', body)
+    body = CONT_RE.sub(lambda m: f'- <span class="cont">{m.group(2)}</span>', body)
     body = TITLE_RE.sub(
         lambda m: '<div class="book-title">' + m.group(1).replace(" / ", "<br>") + "</div>", body
     )
@@ -332,9 +380,7 @@ def preprocess(body: str, pages: list[dict], edition: str) -> str:
         body,
     )
     body = body.replace("\\<", "&lt;")
-    body = SIC_RE.sub(
-        r'<span class="sic" title="A misprint in the original edition">\1</span>', body
-    )
+    body = SIC_RE.sub(rf'<span class="sic" title="{UI[lang]["sic_title"]}">\1</span>', body)
 
     def page_mark(m: re.Match) -> str:
         label, pdf = m.group(1), m.group(2)
@@ -353,8 +399,22 @@ def split_header(text: str) -> tuple[str, str, str]:
     title = lines[0][2:].strip()
     rest = "\n".join(lines[1:]).lstrip("\n")
     header, _, body = rest.partition("\n\n")
-    header = GENERATED_RE.sub("", header).strip()
+    header = GENERATED_RE.sub("", header)
+    header = TRANSLATION_NOTE_RE.sub("", header).strip()
+    # In some translations the note follows the bibliographic paragraph.
+    m = TRANSLATION_NOTE_RE.match(body)
+    if m:
+        body = body[m.end():].lstrip("\n")
     return title, header, body
+
+
+# The opening note of a translation, which names its original in the
+# repository: "English translation of [...](...); see [...](...)." or
+# "[...](...) の日本語訳。[...](...) を参照。"
+TRANSLATION_NOTE_RE = re.compile(
+    r"English translation of [^\[]*?\[[^\]]*\]\([^)]*\);\s+see\s+\[[^\]]*\]\([^)]*\)\.?"
+    r"|\[[^\]]*\]\([^)]*\) の[^。\[]*日本語訳。\[[^\]]*\]\([^)]*\) を参照。"
+)
 
 
 def table_rows(text: str) -> list[list[str]]:
@@ -526,15 +586,20 @@ def main() -> None:
     rendered: dict[str, tuple[str, str]] = {}
     for ed in editions:
         for tf in ed.files:
-            title, header, body = split_header(tf.src.read_text())
-            tf.title = title
-            body = preprocess(body, tf.pages, ed.key)
-            rendered[tf.out] = (render(header, tf.src, tf.out), render(body, tf.src, tf.out))
+            for variant in VARIANTS:
+                src, out = tf.srcs(variant), tf.outs(variant)
+                title, header, body = split_header(src.read_text())
+                if not variant:
+                    tf.title = title
+                tf.pages[variant] = []
+                body = preprocess(body, tf.pages[variant], ed.key, variant or "en")
+                rendered[out] = (render(header, src, out), render(body, src, out))
 
     def write(out: str, template: str, **ctx) -> None:
         base = os.path.relpath(".", os.path.dirname(out) or ".")
         base = "" if base == "." else base + "/"
         lang = ctx.pop("lang", "en")
+        ctx.setdefault("variant", "ja" if lang == "ja" else "")
         html = env.get_template(template).render(
             base=base, editions=editions, lang=lang, ui=UI[lang], site_title=UI[lang]["site_title"],
             repo_url=REPO_URL, **ctx
@@ -600,19 +665,36 @@ def main() -> None:
             current_edition=ed.key,
         )
         for i, tf in enumerate(ed.files):
-            header, body = rendered[tf.out]
-            write(
-                tf.out,
-                "text.html",
-                edition=ed,
-                text=tf,
-                header=header,
-                body=body,
-                prev=ed.files[i - 1] if i > 0 else None,
-                next=ed.files[i + 1] if i + 1 < len(ed.files) else None,
-                current_edition=ed.key,
-                current_file=tf.name,
-            )
+            # The transcription and its translations, each a page: the
+            # alternates for search engines name the language of the text,
+            # the switch of the sidebar the language of the site.
+            alternates = [
+                {"lang": "la" if not v else v, "href": tf.outs(v)} for v in VARIANTS
+            ]
+            for variant in VARIANTS:
+                out = tf.outs(variant)
+                header, body = rendered[out]
+                switch = [
+                    {"lang": "en", "href": tf.outs("en" if variant == "ja" else variant), "label": "English"},
+                    {"lang": "ja", "href": tf.outs("ja"), "label": "日本語"},
+                ]
+                write(
+                    out,
+                    "text.html",
+                    lang="ja" if variant == "ja" else "en",
+                    variant=variant,
+                    variants=VARIANTS,
+                    alternates=alternates,
+                    switch=switch,
+                    edition=ed,
+                    text=tf,
+                    header=header,
+                    body=body,
+                    prev=ed.files[i - 1] if i > 0 else None,
+                    next=ed.files[i + 1] if i + 1 < len(ed.files) else None,
+                    current_edition=ed.key,
+                    current_file=tf.name,
+                )
     print(f"Built {DIST_DIR.relative_to(ROOT)}/")
 
 

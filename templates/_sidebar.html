@@ -1,8 +1,9 @@
 <nav class="sidebar" aria-label="Contents">
     <div class="sidebar-title"><a href="{{ base }}{{ ui.home }}">{{ site_title }}</a></div>
-    {% if alternates is defined %}
+    {% set langs = switch if switch is defined else (alternates if alternates is defined else none) %}
+    {% if langs %}
     <ul class="lang-switch" aria-label="Language">
-        {% for alt in alternates %}
+        {% for alt in langs %}
         <li>{% if alt.lang == lang %}<span aria-current="true">{{ alt.label }}</span>{% else %}<a href="{{ base }}{{ alt.href }}" hreflang="{{ alt.lang }}" lang="{{ alt.lang }}">{{ alt.label }}</a>{% endif %}</li>
         {% endfor %}
     </ul>
@@ -15,10 +16,10 @@
             {% for tf in ed.files %}
             {% set active = current_file is defined and current_edition == ed.key and current_file == tf.name %}
             <li>
-                <a href="{{ base }}{{ tf.out }}"{% if active %} class="active" aria-current="page"{% endif %}>{{ tf.sections[lang] }}</a>
-                {% if active and tf.pages %}
+                <a href="{{ base }}{{ tf.outs(variant) }}"{% if active %} class="active" aria-current="page"{% endif %}>{{ tf.sections[lang] }}</a>
+                {% if active and tf.pages[variant] %}
                 <ul class="sidebar-pages" aria-label="Pages">
-                    {% for p in tf.pages %}
+                    {% for p in tf.pages[variant] %}
                     <li><a href="#{{ p.id }}">{{ p.label }}</a></li>
                     {% endfor %}
                 </ul>

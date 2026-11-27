@@ -3,15 +3,16 @@
 Jinja2 templates and static assets used by [build.py](build.py) to
 generate the static site published to GitHub Pages.  The site is built
 in stages; at present it publishes the transcriptions of the four
-editions in [../texts/](../texts/README.md).
+editions in [../texts/](../texts/README.md) and their English and
+Japanese translations in [../translations/](../translations/README.md).
 
 file|description
 ----|----
 [base.html](base.html) | page skeleton shared by all pages: sidebar, main column and footer (with the link to the repository on GitHub)
-[_sidebar.html](_sidebar.html) | sidebar: the editions and their files, with the printed pages of the current file
-[index.html](index.html) | landing pages: `index.html`, "About the poem" from the root [README.md](../README.md) and the list of editions from [texts/README.md](../texts/README.md); `index-ja.html`, the same in Japanese from [translations/ja/README.md](../translations/ja/README.md)
+[_sidebar.html](_sidebar.html) | sidebar: the editions and their files, with the printed pages of the current file; the files link to the variant of the current page (the transcription, or the English or Japanese translation)
+[index.html](index.html) | landing pages: `index.html`, "About the poem" from the root [README.md](../README.md) and the list of editions from [texts/README.md](../texts/README.md); `index-ja.html`, the same in Japanese from [translations/ja/README.md](../translations/ja/README.md); both end with the license (CC0 1.0, from `UI` in build.py), which places no restriction on the transcriptions and translations
 [edition.html](edition.html) | per-edition pages (`texts/NAME/index.html` and its Japanese `index-ja.html`, the name of the edition without the number of the Internet Archive list: `texts/lemaire/`): the edition's README up to its Files section, and the full contents of its scan
-[text.html](text.html) | per-file page (`texts/NAME/NNN-SECTION.html`; the number keeps the order of the files in the book): one section file of an edition
+[text.html](text.html) | per-file pages (`texts/NAME/NNN-SECTION.html`; the number keeps the order of the files in the book): one section file of an edition, with its translations in `NNN-SECTION-en.html` and `NNN-SECTION-ja.html`
 [static/](static/) | CSS copied as-is into `dist/assets/`
 [deploy.sh](deploy.sh) | publishes `dist/` to the `gh-pages` branch
 
@@ -30,8 +31,26 @@ file|description
   the heading, then the overview), and the same contents of the volume
   as the English page, whose titles stay in Latin and English (marked
   `lang="en"`), under Japanese headings.  From a Japanese page, links
-  to an edition lead to its Japanese page.  The pages of the files are
-  in English only for now.
+  to an edition lead to its Japanese page.
+- **Translations**: each section file has two more pages, its English
+  and Japanese translations from translations/{en,ja}/EDITION/
+  (`003-ilias-en.html`, `003-ilias-ja.html`), with the sidebar and the
+  footer in the language of the translation.  Tabs above the text link
+  the three pages (Latin, English, Japanese; 原文, 英訳, 日本語訳), and a
+  small script carries the printed page in view over as the anchor
+  (`#p-5`), since the three share the page marks; the `hreflang`
+  alternates name the Latin, English and Japanese pages, and the switch
+  in the sidebar the English and Japanese ones.  The sidebar, the pager
+  and the contents of a Japanese edition page link to the files in the
+  same variant: the Latin from an English page of the site, the
+  translation from a translation or from a Japanese page.  A
+  translation is processed like its original (the verse tables, which
+  the translations keep in Latin, page marks, misprints, and the notes
+  of the transcriber and "(続き)" in Japanese); its opening note, which
+  names its original in the repository ("English translation of …;
+  see …", "… の日本語訳。… を参照。"), is dropped, and a line says that
+  the translation is a draft checked only in its names and the items of
+  the proofreading logs.
 
 - **Editions**: the four directories of texts/; each edition's name is
   the heading of its README.md, and its files, with their sections and
