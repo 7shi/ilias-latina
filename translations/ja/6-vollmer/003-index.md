@@ -138,11 +138,10 @@
 - *Gorgythiona ferum 672:プリアモスの子
 - bellatrix . . . Graecia 172. -a 983. patrias . . . ad oras 138 を参照
 - (Graeci) Achaicus. Achivi. Argolicus. Danai. Doricus. Graius. Myrmidones. Pelasgi. [Pelopeus] を参照
-- Graiae gentis 1028. -ae . . . puppes 220. 名詞として:Graiorum terga 362. -orum . . . agmina 484. -orum acies 493. -orum . . . duces 578. vulgus . . . Graium 46. agmina -um 305. 487. -um . . . dux 581. -um clades 658. corpora -um
+- Graiae gentis 1028. -ae . . . puppes 220. 名詞として:Graiorum terga 362. -orum . . . agmina 484. -orum acies 493. -orum . . . duces 578. vulgus . . . Graium 46. agmina -um 305. 487. -um . . . dux 581. -um clades 658. corpora -um 1048. Grais 2. 277. 614. Graios 682. 755. 763
 
 <!-- p. 60 (218) -->
 
-- (cont.) 1048. Grais 2. 277. 614. Graios 682. 755. 763
 - *Guneus 206:アカルナーニア人の将
 - Hecabē (-cuba trad.) . . . genetrix 551. infelix -be (-cuba trad.) 1017. Hecubam 546. parentes 944. miseris genitoribus 980. coniunx 1021 を参照
 - Hector 256. 277. 491. 626. 677. 774. 959. 967. 979. 996. 1051. Priamides -or 226. -or . . . Priamides 754. fortissimus -or 486. 820. patriae columen Mavortius -or 529. Mavortius -or 543. 797. Martius -or 760. maximus -or 577. 636. bello maximus -or 620. 832. -or . . . ferox 779. Danaum metus, impiger -or 794. fervidus -or 815. unus tota salus in quo Troiana manebat -or 932. 呼格:-or . . . violente 851. -oris 232. 565. 1006. 1040. superbi -oris 674. -oră 1015. insignem bello . . . -ora 603. ruit omnis in uno -ore causa Phrygum 1020. unum . . . decus Phrygiae 661. Dardanides. Priameius. Priamides. Priamus. Troius を参照。o patriae, germane, decus 273. frater 341. maximus heros 566. iuvenis 570. natum 945. 1033. 1036. Priami . . . filius . . . dux ille ducum, quem Graecia solum pertimuit 982. corpus 1001. funus 1038. tantus dux 1062

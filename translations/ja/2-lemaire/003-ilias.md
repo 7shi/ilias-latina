@@ -20,7 +20,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **2** *Injecit funera*（死をもたらした）。より古い詩人たちは *immittere* または *dare funera* と言う。Virg. Aen. X, 13: « Quum fera Carthago Romanis arcibus olim Exitium magnum atque Alpes immittet apertas »；Val. Flaccus, III, 681: « nec enim solis dare funera Colchis Sit satis »。――もっともプラウトゥスは Amphitr. I, 1, 35 で *objicere funera* と言っている: « Qui multa Thebano populo objecit funera »。パリ編者。
 - **4** *Volucrumque trahendos*（鳥たちに引き裂かれるべき）。P・ボンダムは『異読考』(*Var. Lect.*) II, 4 で、作者がここで Ovid. Ib. 171 を模倣したと指摘している: « Unguibus et rostro tardus trahet ilia vultur, Et scindent avidae perfida corda canes »。
 - **5** *Exsangues inhumatis ossibus*（血の気のない、埋葬されぬ骨のままの）。Virgil. Aen. XI, 22: « socios inhumataque corpora terrae Mandemus »。Ovid. Her. XI, 123: « Ossa superstabunt volucres inhumata marinae »。
-- **6** 実際、すべての手書きおよび印刷された諸本は *Conficiebat enim* を有しているが、言葉に完全な意味が含まれておらず、ユピテルの思し召しが何を成し遂げたのかが明らかでないため、誤りがあることは疑いようがない。バルトは『雑考』(*Adv.*) LVIII, 14 でこれに気づき、誤りは *enim* に潜んでいると考えたが、写本の助けを欠いていたため、あえて何も改めなかった。しかしファン・デル・デュッセンが『新テーバイのピンダルス版序説』(*Prodr. novae Pind. Theb. ed.*) 2 頁において幸運な推測によって *Confiebat enim* と校訂し、私は彼のこの校訂に従っている。写本書-
+- **6** 実際、すべての手書きおよび印刷された諸本は *Conficiebat enim* を有しているが、言葉に完全な意味が含まれておらず、ユピテルの思し召しが何を成し遂げたのかが明らかでないため、誤りがあることは疑いようがない。バルトは『雑考』(*Adv.*) LVIII, 14 でこれに気づき、誤りは *enim* に潜んでいると考えたが、写本の助けを欠いていたため、あえて何も改めなかった。しかしファン・デル・デュッセンが『新テーバイのピンダルス版序説』(*Prodr. novae Pind. Theb. ed.*) 2 頁において幸運な推測によって *Confiebat enim* と校訂し、私は彼のこの校訂に従っている。写本書記生たちは他の箇所でも動詞 *confieri* と *conficere* をしばしば混同している。動詞 *confiebat* はホメロスのギリシア語 Διὸς δ᾽ ἐτελείετο βουλή を最も見事に表現しており、同様に Virg. Aeneid. IV, 116 でもその動詞が用いられている: « nunc qua ratione, quod instat, Confieri possit, paucis, adverte, docebo »。ルクレーティウスもこれを用いており、III, 413: « Id quoque enim sine pernicie confiet eorum »、同 IV, 292: « quoniam res confit utroque »。
 
 <!-- p. 516 (526) -->
 
@@ -39,14 +39,13 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）-記生たちは他の箇所でも動詞 *confieri* と *conficere* をしばしば混同している。動詞 *confiebat* はホメロスのギリシア語 Διὸς δ᾽ ἐτελείετο βουλή を最も見事に表現しており、同様に Virg. Aeneid. IV, 116 でもその動詞が用いられている: « nunc qua ratione, quod instat, Confieri possit, paucis, adverte, docebo »。ルクレーティウスもこれを用いており、III, 413: « Id quoque enim sine pernicie confiet eorum »、同 IV, 292: « quoniam res confit utroque »。
 - **7** ヴォルフェンビュッテル第1写本（G. 1）は *Pertulerant ex quo discordia pectora pugnas* と読み、同第2写本（G. 2）は *Ex quo pertulerant* と読む。しかし他の諸本が持つ *Ex quo contulerant pugnas* のほうが間違いなくより正しい。同様に Virg. Aen. X, 146: « Illi inter sese duri certamina belli Contulerant »。
 - **9** ヴォルフェンビュッテル第1写本および第2写本は *Quis Deus hos ira tristi* と読み、私はこれを他の諸本の読異 *fato tristi* よりも当然のこととして優先する。なぜなら、もし作者がここで運命（*fatum*）に言及しようとしたのであれば、いかなる神が（*quis Deus*）と問うはずがないからである。作者はすでに上にユピテルの思し召しを述べており、それこそが運命そのものである。さらにホメロスの言葉 ἔριδι ξυνέηκε μάχεσθαι もこの読みを要求している。
 - **10** G. 1 および G. 2 は *Ille Pelasgum* を掲げ、古いライプツィヒ版およびトリヌスのバーゼル版は *iste Pelasgum* とする。
 - **11** G. 1 は *Infestam regi*。アナベルク版、トリヌス版、その他は *Infestam regis*。しかしファン・デル・デュッセンが前掲書 4 頁で正しく見抜いたように、断然 *Infestus regi pestem in praecordia misit* と読むべきである。というのも、ホメーロスの言葉、9 行の ὃ γὰρ βασιλῆϊ χολωθείς がそれを意味しており、作者自身も下の 55 行で « Haec ait: Infesti placemus numina Phoebi » と確証しているからである。与格 *regi* を置くヴォルフェンビュッテル第1写本（G. 1）もこれを支持する。――*Pestem in praecordia misit*（胸のうちに破滅を送り込んだ）：すなわち、彼らにとって破滅的なものとなる怒りのことである。オウィディウスの Metam. VIII, 791 で、ケーレースがエリュシクトーンに送り込まれた飢餓について次のように述べるのと同様である: « ea se in praecordia condat Sacrilegi scelerata jube »。
 - **12** *Implicuit morbo*（病に巻き込んだ）。実に不作法な言い回しであり、ほとんど直後の 14 行で *implicitus* が再び現れるため、なおさら耳障りである。パリ編者。
 - **13** *Solenni tempora vitta Implicitus*（厳かな鉢巻にこめかみを巻かれて）。彼は鉢巻（*vitta*）を頭に結ばれた祭司の印と呼んでおり、これはアポロの犠牲式や奉仕において厳かに用いられるべきものであった。オウィディウスの Met. V, 110 でケーレースの祭司が « albenti velatus tempora vitta » と言われているのと同様である。ここから、G. 1 が *solenni tempore* と記しているのは誤りであることが明らかである。
-- **15** *Invisosque dies invisaque*（忌まわしい昼と、忌まわしい…）。G. 2 は誤って *Infestosque dies* としている。クリュセスが日夜嘆いていたことを
+- **15** *Invisosque dies invisaque*（忌まわしい昼と、忌まわしい…）。G. 2 は誤って *Infestosque dies* としている。作者はここでクリュセスが日夜嘆いていたことを述べており、おそらくウェルギリウスがオルペウスについて Georg. IV, v. 464 で次のように歌ったのを模倣したのであろう: « Ipse cava solans aegrum testudine amorem, Te dulcis conjux, te solo in litore secum, Te veniente die, te decedente canebat »。ホメロスは嘆きの時間や永続性には触れず、それに対してクリュセスをただ一人浜辺を歩む者としている。ウェルギリウスがオルペウスにおいて表現したそのことを、われらの作者は省いている。悲嘆に暮れる者にとって光や生命が忌まわしい（*invisam*）と言うのは詩人たち、とりわけウェルギリウスの常である（Aen. IV, 631, XII, 177 など）。
 
 <!-- p. 517 (527) -->
 
@@ -67,14 +66,13 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）作者はここでクリュセスについて述べており、おそらくウェルギリウスがオルペウスについて Georg. IV, v. 464 で次のように歌ったのを模倣したのであろう: « Ipse cava solans aegrum testudine amorem, Te dulcis conjux, te solo in litore secum, Te veniente die, te decedente canebat »。ホメロスは嘆きの時間や永続性には触れず、それに対してクリュセスをただ一人浜辺を歩む者としている。ウェルギリウスがオルペウスにおいて表現したそのことを、われらの作者は省いている。悲嘆に暮れる者にとって光や生命が忌まわしい（*invisam*）と言うのは詩人たち、とりわけウェルギリウスの常である（Aen. IV, 631, XII, 177 など）。
 - **17** *Postquam nulla dies*（いかなる日も…ののち）。バルトは『雑考』(*Advers.*) LVIII, 14 で、続くこの 5 行は際立った才知と判断力をもって書かれていると断言し、その甘美さを称賛している。――流布本は *levavit* を持つが、G. 1 および G. 2 は *levabat* であり、後に続く *lenibant* のゆえに私はこれを優先する。前者の写本では、後代の手が欄外に「別読 *replevit*」と書き添えているが、これは不合理である。
 - **19** G. 1 は *Genibus profusus Atridis* と読む。
 - **21** *Ut sibi caussa suae*（みずからの…の原因として彼に）。Ovid. Met. VI, 499 で、パンディオーンが娘について次のように述べている: « Per Superos oro ..... Et mihi sollicitae lenimen dulce senectae Quamprimum (omnis erit nobis mora longa) remittas »。
 - **23** *Myrmidones*（ミュルミドン）。バルトは前掲箇所で、十分な慎重さを欠いて、この作者によって「ミュルミドン」が全ギリシア人の換称として用いられていると述べ、ウェルギリウス（マロー）は同じ意味でダナオイ、アルゴス人、ペラスゴイを用いているが、この用法は新しいがゆえに賛同できない、その上ミュルミドンは事情が異なり、その名においてまったく固有の民族的起源を示しており、それを他の者たちにまで拡張することは歴史を知らぬ者のような印象を与える、と論じている。
 - **26** *Haeret amor, spernitque*（愛がこびりつき、そして退ける）：G. 1 および G. 2 はこのように読む。アナベルク版は *Sprevitque*。ライプツィヒ版、トリヌス版は *Haesit amor sprevitque*。高名な P・ボンダムには、これが Ovid. Heroid. IV, 70: « Acer in extremis ossibus haesit amor » から写されたものと思われ、オウィディウスは Metam. III, 395 でも « Sed tamen haeret amor » と言っている。――*Damnosa libido*（身を滅ぼす情欲）は Horat. Epist. II, 1, 107 に由来する。
 - **27** G. 2 は *Contempto repetit* と読む。
-- **28** *Secat unguibus ora*（爪で顔を引き裂く）。ボンダムはこれが Ovid. Her. V, 72: « Et secui madidas ungue rigente genas » に負うていると考え、オウィディウスはまた *squalida ora*（汚れやつれた顔）という表現を
+- **28** *Secat unguibus ora*（爪で顔を引き裂く）。ボンダムはこれが Ovid. Her. V, 72: « Et secui madidas ungue rigente genas » に負うていると考え、オウィディウスはまた *squalida ora*（汚れやつれた顔）という表現をTrist. IV, 2, 34 で用いている。以下、1012 行でも « arat unguibus ora » とある。
 
 <!-- p. 518 (528) -->
 
@@ -91,7 +89,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）Trist. IV, 2, 34 で用いている。以下、1012 行でも « arat unguibus ora » とある。
 - **29** *Annosaque tempora*（そして年老いたこめかみを）：実にすべての書物がこう読んでいる。しかしブルマンは『ラテン詩選』(*Anthol. Lat.*) IV, 224 の注で、正しくも *annosaque pectora*（年老いた胸）と読むべきだと考えている。なぜならこめかみを打ち叩く（*tempora plangere*）というのは確かに異例だからである。そして Ovid. Metam. VI, 248: « laniataque pectora plangens »（ライデン写本では誤って *tangens* とある）、また Amor. III, 9, 10: « Pectoraque infesta tundat aperta manu » とあるとおりである。写字生によって *tempora* と *pectora* がきわめてしばしば混同されることは、ブルマンが Val. Flacc. II, 324 の注で指摘している。
 - **31** G. 2 は誤って *Compellit vocibus* と読んでいる。さらにすべての諸本が *Vatidicis vocibus* を示しているが、これは良くない。クリューセースの祈りが予言的（*vatidicae*）と呼ばれるのは適切でなく、ここでは間違いなくアポッローンの名が求められるからである。したがって私はファン・デル・デュッセンに従い、喜んでここで *Fatidici*（予言者の、すなわちアポッローンの）と校訂した。われらの作者は神々をその職能の名だけで呼ぶのが常であり、ユピテルを *rex*（王）、ウルカヌスを *ignipotens*（火を支配する者）、ミネルウァを *armigera*（武具を帯びる者）と呼ぶごときである。アポロが神託を下し、未来のことをあらかじめ予言して告げる（*fatur*）がゆえに *Fatidicus* の名が帰せられることは周知の通りである。オウィディウスは Fast. II, 262 および V, 626 でポエブスを明白にそう呼んでいる。またホラーティウスが Carm. I, 2, 32 でアポロに帰している *augur*（占い師）の名も同じことを意味している。さらに、流布本が持つ *sacras aras*（聖なる祭壇）の代わりに、同じくファン・デル・デュッセンの（いささか遠慮がちではあるが）勧めによって、私はむしろ *sacras aures*（聖なる耳）を置きたい。なぜなら君主や神々の「聖なる耳」に祈りを届けるというのは、とりわけラテン語の後代において一般的な言い回しだからである。カルプルニウス第 1 詩最終行に対するわれわれの注を参照のこと。またアポロには、祈る者たちに傾けられやすい耳が特に帰せられる。それゆえアポロに捧げられる祈りにおいては叫び声がとりわけ頻繁に現れ、ここホメロスの Κλῦθί μευ と同様に、ラテン人たちの間では *Audi Apollo*（聞きたまえ、アポロ）となる。Horat. Carm. Saec. v. 34 を見よ。それどころかスパルタ人たちの間ではアポロンが τετράωτος（四つの耳をもつ者）と呼ばれ、その神像が四つの耳を備えて作られていたことを、ジラルドゥスが『諸神の歴史論纂』(*Histor. Deor. Syntagm.*) VII の冒頭近くで注記している。
 - **36** ファン・デル・デュッセンは疑問符をつけて *An haec?* と読むことを勧めているが、私自身は流布本の *En* よりも優れているとは考えない。それよりも必要なのは、刊本の流布読異 *defectae* の代わりに、G. 1、G. 2、アナベルク版が示すように *desertae senectae*（見捨てられた老境）と読むことである。なぜならこの語は老境にとってほぼ固有かつ最も慣用される語であり、娘の喪失が語られているこの箇所にきわめて適切だからである。――本叢書第 2 巻 263 頁のルケイウスの墓碑銘（*Epitaph. Luceii*）でも同様である: « Me desolatum, me desertum ac spoliatum Clamarem »。この箇所およびペトローニウス『内乱』(*Bellum civile*) 286 行に対するわれわれの注を参照のこと。パリ編者。
@@ -146,7 +143,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **51** *Caussas hortatur*。G. 1 は *casus hortatur* と記すが、欄外には *causas* と読まれる。
 - **52** G. 1 は *Thestoriden*。G. 2 は *Tum Calchas*。アナベルク版（A.）は *Thestoridam, tunc Calchas*。トリヌス版（T.）は *Testoridem*。
 - **54** G. 1 は *Invenit farique verens*。アナベルク版（A.）は *Effari verens*。
-- **57** *Portus intrare salutis*（救いの港に入る）。これらの言葉についてバルトは言う：「疫病から解放されるという意味で *portum salutis intrare* と言ったのは、ある種の時代の退廃によるものであり、この箇所では主要な大詩人（*majorum gentium vates*）であれば確かに別の書き方をしたであろう」。「しかし私は、作者がその
+- **57** *Portus intrare salutis*（救いの港に入る）。これらの言葉についてバルトは言う：「疫病から解放されるという意味で *portum salutis intrare* と言ったのは、ある種の時代の退廃によるものであり、この箇所では主要な大詩人（*majorum gentium vates*）であれば確かに別の書き方をしたであろう」。「しかし私は、作者がその語句を適切に用いたか否かについては論争しないが、この語句自体は擁護することができる。*intrare portum*（港に入る）が十分に優れており一般的であることは誰も否定しないであろうし、ウェルギリウスもオウィディウスもこれを用いている。また *portus salutis*（救いの港）も同じオウィディウスに由来し、彼は Rem. amoris, v. 610 でこう述べている: « Inque suae portu paene salutis erat »」。
 
 <!-- p. 521 (531) -->
 
@@ -165,7 +162,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）語句を適切に用いたか否かについては論争しないが、この語句自体は擁護することができる。*intrare portum*（港に入る）が十分に優れており一般的であることは誰も否定しないであろうし、ウェルギリウスもオウィディウスもこれを用いている。また *portus salutis*（救いの港）も同じオウィディウスに由来し、彼は Rem. amoris, v. 610 でこう述べている: « Inque suae portu paene salutis erat »」。
 - **59** *Primum compellat*（彼がまず呼びかける）。G. 2 は *primo compellit* と持つ。
 - **60** *Magnumque incusat*（そして大いなる…を非難する）：流布本はこのようである。G. 1 はより良く *te magnum incusat Achillem*（大いなるアキレウスよ、そなたを非難する）と持つ。
 - **61** *Convicia suffert*（罵詈雑言に耐える）。下の 104 行および 537 行と比較せよ。
@@ -228,7 +224,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **87 (LL 88)** *Genitrix en ad tua*（母よ、見よ、あなたの…に）。私は *en* の代わりに *ait*（と言った）が置かれるべきだと推測する。実際、談話はこれ（*ait*）か *inquit* を求めており、われらの作者が模倣した箇所でオウィディウスも同様にしているからである。
 - **89 (LL 90)** G. 2 は *Corpus ab Atrida* と持つ。バルトが前掲箇所で指摘するように、テティスは息子アキレウスを自身の肉体（*corpus suum*）と呼んでおり、これは作者による斬新な表現であって、他の詩人には容易に見出せないものだと私は考える。子供たちが親の *viscera*（内臓／肉親）や *sanguis*（血）と呼ばれるのは一般的である。
 - **90 (LL 91)** 流布本にある *violaret* の代わりに、G. 2 は *violarit* と持ち、私はこちらの方がより正しいと考える。
-- **91 (LL 92)** *Turpiter occiderit*（恥ずべき形で倒れることになろうとは）。G. 2 は誤って *Turpiter occidet*。作者はこの趣旨を自らの創意から付け加えている。ホメロスではテティスはそのようなことは語らない。他方で彼は、テティスがユピテルに何よりも求めたこと、そしてそれに続くユノーの詰問が念頭に置いていること、すなわちギリシア勢が
+- **91 (LL 92)** *Turpiter occiderit*（恥ずべき形で倒れることになろうとは）。G. 2 は誤って *Turpiter occidet*。作者はこの趣旨を自らの創意から付け加えている。ホメロスではテティスはそのようなことは語らない。他方で彼は、テティスがユピテルに何よりも求めたこと、そしてそれに続くユノーの詰問が念頭に置いていること、すなわちギリシア勢が心を改め、彼女の息子に受けるべき名誉を回復するまで（許すよう求めたこと）。
 
 <!-- p. 524 (534) -->
 
@@ -246,7 +242,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）心を改め、彼女の息子に受けるべき名誉を回復するまで（許すよう求めたこと）。
 - **92 (LL 93)** ライプツィヒ版、トリヌス版、スポンダヌス版は *Jupiter huic dixit* と読む。写本 A. は *hinc dixit* と持つ。しかし G. 2 およびバーゼル版の欄外は *Jupiter huic contra* と持ち、こちらの方がより優雅であり、詩人たちにもきわめて一般的である。ファン・デル・デュッセンは 14 頁で次の箇所を引いてこれを論証している：Ovid. Met. V, 30: « Ille nihil contra, sed et hunc, etc. »；Phaedr. I, fab. 1, 6: « laniger contra timens, Qui, quaeso, possim facere, quod quereris, lupe? »。
 - **93 (LL 94)** *Mecum labor ipse manebit*（その務めは私にとどまるであろう）。G. 2 は *labor ille* と持つ。すなわち、私はこの事を丹念に、たゆまず配慮するであろう、の意。Homer. v. 523: ἐμοὶ δέ κε ταῦτα μελήσεται, ὄφρα τελέσσω。――われらの作者は Virg. Aeneid. IV, 115: « Mecum erit iste labor » を模倣しており、同時に Virg. Aen. I, 256 におけるユピテルのウェヌスへの言葉 « Parce metu, Cytherea: manent immota tuorum Fata tibi »、あるいは Aen. I, 76 でアイオロスがユノーに述べた言葉 « tuus, o regina, quid optes, Explorare labor, mihi jussa capessere fas est » を念頭に置いていたように思われる。われらの作者の言葉と反対なのは、Virg. Aen. II, 595 の « quonam nostri tibi cura recessit » である。
 - **95 (LL 96)** トリヌス版およびスポンダヌス版が持つ *et illa levis caeli* について、ファン・デル・デュッセンは 15 頁で *illa leves ..... per auras* と訂正すべきだと考えた。しかし古い諸本自身がまさにこれを提示している。G. 2 は *Dixerat, illa leves* と持ち、A. および L. は *Dixit, at illa leves ... dilapsa* と持つ。
@@ -311,7 +306,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **123 (LL 124)** G. 1 は *Rex Danaum, Atrides* と持つ。
 - **124 (LL 125)** G. 1 は *Quae tibi jussa* と持つ。
 - **125 (LL 126)** G. 2 は *Titan se emerserit*。A. は *undas* と持つ。
-- **126 (LL 127)** *Aptare lacertis*（腕に装着する）。Ovid. Am. I,
+- **126 (LL 127)** *Aptare lacertis*（腕に装着する）。Ovid. Am. I, 13, 14行: « Miles et armiferas aptat ad arma manus »。
 
 <!-- p. 527 (537) -->
 
@@ -337,7 +332,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** ［前頁の Ovid. Am. I, からの続き］13, 14行: « Miles et armiferas aptat ad arma manus »。
 - **127 (LL 128)** *Et petere Iliacos*（そしてイリオンの……を目指すことを）。作者は下の 159 行でこの詩行を繰り返しているが、彼が縮約している相手であるホメロス自身の前例にならって、こうしたことをしばしば行っている。
 - **128 (LL 129)** *Repetit, per quas descenderat, auras*（みずからが降ってきた大気を再び目指す）。刊本はこう読む。しかし G. 1 および G. 2 の *per quas modo venerat, auras*（みずからが先ほど通ってきた大気）のほうがより正しい。そしてこれは、ソムヌスのもとから帰るイリスについて述べるオウィディウスの Met. XI, 632 の明白な模倣である: « remeat, per quos modo venerat, arcus »。
 - **130 (LL 131)** *Attonitus jussis*（命じられたことに驚愕して）。A. および L. は *attonitos* と読む。
@@ -348,7 +342,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **138 (LL 139)** *Consiliis illustris Ulysses*（深慮に名高いウリクセス）。バルトは前掲箇所 2754 頁でこれを称賛し、それが πολύμητις（知謀に富む）、πολυμήχανος（機知縦横の）、δῖος（神のような）といったホメロスの複数の添え名を美しく表現していると述べている。
 - **140 (LL 141)** G. 1 は *Tum vero* と読む。――*Ardescit ira*（怒りに燃え上がる）。ウェルギリウスの Aen. IX, 66 に従っている: « Ignescunt irae, duris dolor ossibus haeret »。
 - **142 (LL 143)** *Pugnandi corripit ardor*（戦いの熱情が彼を捉える）。G. 2 は *suscipit ardor* とする。そこからおそらく、ウェルギリウスが Aen. V, 454 で用いている *suscitat*（« Acrior ad pugnam redit, ac vim suscitat ira »）を導き出せるかもしれない。
-- **143 (LL 144)** *Tandem solertis*（ついに老練なる者の……）。G. 1 は *solerti*。――*Prudentia Nestoris aevo*（年齢においてネストルの思慮分別）、すなわち年齢と経験により思慮深いネストルのこと。われらの詩人はしばしば抽象概念によって自身の英雄たちを
+- **143 (LL 144)** *Tandem solertis*（ついに老練なる者の……）。G. 1 は *solerti*。――*Prudentia Nestoris aevo*（年齢においてネストルの思慮分別）、すなわち年齢と経験により思慮深いネストルのこと。われらの詩人はしばしば抽象概念によって自身の英雄たちを指し示すのが常であり、これはホメロスやその他の前例にならったものである。別の箇所における、ネストル自身を表す *Nestoris aetas*（ネストルの年齢）、*Menelai ardor*（メネラオスの熱情）、*Ithaci solertia*（イタケ人の老練さ）、またホラーティウスにおける *virtus Catonis*（カトーの徳）などがそれである。
 
 <!-- p. 528 (538) -->
 
@@ -366,13 +360,12 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）指し示すのが常であり、これはホメロスやその他の前例にならったものである。別の箇所における、ネストル自身を表す *Nestoris aetas*（ネストルの年齢）、*Menelai ardor*（メネラオスの熱情）、*Ithaci solertia*（イタケ人の老練さ）、またホラーティウスにおける *virtus Catonis*（カトーの徳）などがそれである。
 - **144 (LL 145)** *Compressam miti sedavit*（穏やかに抑えつけ鎮めた）。おそらくウェルギリウスの Georg. IV, 86 の次の言葉から取られたものであろう: « Hi motus animorum atque haec certamina tanta Pulveris exigui jactu compressa quiescent »。またウェルギリウスは Aen. IX, 740 で *sedato pectore*（鎮まった胸で）と言っている。
 - **145 (LL 146)** *Responsa recordans Temporis illius*（あの時代の神託を思い起こし）。著名なボンダムは 144 頁で、これがオウィディウスの Met. [XIII,] 280 の次の言葉から模作されたと考えている: « quanto cogor meminisse dolore Temporis illius, quo Graium murus Achilles Procubuit »。
 - **147 (LL 148)** *Consumpsit volucrum*（鳥たちの……を貪り食った）。作者がここでオウィディウスの Met. XII, 15 を念頭に置いていたことはほぼ確実である: « Nidus erat volucrum bis quatuor arbore summa, Quas simul et matrem circum sua damna volantem Corripuit serpens »。ファン・デル・デュッセンは 18 頁で、これをもとに作者が « volucrum bis quatuor arbore nidum » または *nidos* と書いたのではないかと推測し、雛や鳥の子が詩人や他の著述家によって比喩的に *nidi*（巣）と呼ばれると指摘している。これは事実であるとしても、だからといってわれらの作者において *fetus* の代わりに *nidos* と読む必要はなく、またありそうにもない。というのも *nidum* は、すべての写本が保持している *fetus* という語の形からあまりにかけ離れており、作者はオウィディウスを念頭に置いていたとしても、そのまま丸写ししようとはしなかったからである。G. 2 は *bis quatuor in arbore* を持つ。
 - **148 (LL 149)** すべての流布本は *Atque ipsam valido* を有する。ファン・デル・デュッセンは 20 頁で *invalido* と書くべきであると感じ、私はまさにそれが « Atque ipsam invalido pugnantem corpore contra » を掲げる G. 1 写本によって裏付けられているのを見た。――*pectore* と *corpore* が写字生によってしばしば大いに混同されることは周知の通りである。しかしこの箇所においてどちらがより良いかを断定するのは困難である。
 - **150 (LL 151)** 流布本は *Inquit deinde* とする。これを不適切と考え、私は G. 1 写本から *Infit* を復元した。残りの語句には多くの異読がある。G. 1 は *Infit deinde senex, moneo remoneboque Achivi* を持つ。G. 2 は *Tum sic inde senex, moneo removete Achivi*。アナベルク版およびライプツィヒ版は *moneo remaneteque Achivi*。トリヌスおよびスポンダヌスの諸版は *maneo, remaneteque Achivi* を提示しており、私はこの読みが最善であり、ホメロスの『イリアス』II, 331 でオデュッセウスが Ἀλλ᾽ ἄγε, μίμνετε πάντες ἐϋκνήμιδες Ἀχαιοί と促していることによって裏付けられていると考える。むろんホメロスにおいてこれはオデュッセウスの演説であるが、われらの詩人はそれをネストルに帰しているのである。
-- **151 (LL 152)** *In decimo labor est*（十番目に労苦がある）、すなわち
+- **151 (LL 152)** *In decimo labor est*（十番目に労苦がある）、すなわちわれわれにあらかじめ予告され、定められていた労苦は、イリオンを攻略する十年目にこそあるということである。しかし私はむしろ *In decimum annum usque labor*、すなわち「われわれは労苦せねばならない」と読みたいところである。というのも、彼はイリオンが攻略されるまで戦争がその年へと引き延ばされることを意味しているからである。ウェルギリウスもこのように語るのが常であり、Aen. IX, 155: « decimum quos distulit Hector in annum »、また XI, 289: « Hectoris Aeneaeque manu victoria Graium Haesit, et in decimum vestigia rettulit annum »。
 
 <!-- p. 529 (539) -->
 
@@ -395,7 +388,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）われわれにあらかじめ予告され、定められていた労苦は、イリオンを攻略する十年目にこそあるということである。しかし私はむしろ *In decimum annum usque labor*、すなわち「われわれは労苦せねばならない」と読みたいところである。というのも、彼はイリオンが攻略されるまで戦争がその年へと引き延ばされることを意味しているからである。ウェルギリウスもこのように語るのが常であり、Aen. IX, 155: « decimum quos distulit Hector in annum »、また XI, 289: « Hectoris Aeneaeque manu victoria Graium Haesit, et in decimum vestigia rettulit annum »。
 - **153 (LL 154)** *Nestoris aetas*（ネストルの年齢）、すなわち老年の知慮、あるいは老ネストルのこと。
 - **155 (LL 156)** G. 2 は *Rex jubet* と読む。同写本は *aptare* ともする。Virg. Aen. X, 258: « sociis edicit, signa sequantur, Atque animos aptent armis: pugnaeque parent se »。
 - **156 (LL 157)** G. 2 は *Tacitas ubi primum* とする。
@@ -435,7 +427,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **177 (LL 178)** アナベルク版、バーゼル版、およびスポンダヌス版は誤って *It cum ter denis munitus* と読む。G. 1 は *Est ter tricenis* とする。G. 2 は *It ter tricenis* とし、これが正しい。なぜならホメロスは『イリアス』II, 602 で彼に 90 隻の船を割り当てているからである。
 - **178 (LL 179)** 流布本は *Ascadius virtute* を有する。G. 1 および A. は *Ascedius ... Epistropus*、G. 2 は *Ascanius*、L. は *Episgrofus ingens* とする。これらはすべて誤りである。ホメロスの『イリアス』II, 517 から *At Schedius virtute potens et Epistrophus* と読むべきである。
 - **180 (LL 181)** アナベルク版および流布本は *Grandia ter denis pulsarunt* を持つ。しかし G. 1 は *Longaque ter denis* を持ち、そこから私は *Longa quater denis* と読む。なぜならホメロスは前掲箇所で 40 隻の船を置いているからである。この詩行から、ヴォルフェンビュッテル第1写本（G. 1）は 628 行に至るまで欠落している。
-- **181 (LL 182)** 流布本は *At bis vigenas Polybetes atque Leontes* と読む。G. 2 は *bis vicenas*、L. は *atque Levittes*、A. は *Lenotes* とする。しかし *Polypoetes atque Leonteus* と
+- **181 (LL 182)** 流布本は *At bis vigenas Polybetes atque Leontes* と読む。G. 2 は *bis vicenas*、L. は *atque Levittes*、A. は *Lenotes* とする。しかし *Polypoetes atque Leonteus* と読むべきであることは、ホメロスの『イリアス』II, 740 および 745 から明らかである。そしてこのことはすでにボンダムが『考察試論』(Specim. Animadv.) 13 章 73 頁で、またアドリアーン・ファン・ドルプが『観取録』(Observat.) 14 章 133 頁で示している。
 
 <!-- p. 531 (541) -->
 
@@ -453,7 +445,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）読むべきであることは、ホメロスの『イリアス』II, 740 および 745 から明らかである。そしてこのことはすでにボンダムが『考察試論』(Specim. Animadv.) 13 章 73 頁で、またアドリアーン・ファン・ドルプが『観取録』(Observat.) 14 章 133 頁で示している。
 - **182 (LL 183)** *Ornatas milite*（兵士で装備された）が流布本にある。G. 2 は *Armatas, ornatas, oneratas* を併記している。
 - **183 (LL 184)** 私が検分した手写本および刊本は一貫して *Eurypylus*（あるいは *Euripelus*, *Euripolus*）*Sthenelusque* と読んでいる。G. 2 は *Sthenelusque duces*、A. は *Stenedusque* とする。しかし、著名なボンダムが『考察試論』73 頁および『異読考』146 頁で証明したように、*Eurypylus* の代わりに *Euryalus* を置くべきであることはほぼ疑いがない。ホメロス自身が『イリアス』II, 565 で彼をステネロスやディオメデスと結びつけているからである。またプリュギアのダレース第 14 章にも、「アルゴスからのディオメデス、エウリュアロス、ステネロス」が 80 隻の船を率いたとある（« Diomedes, Euryalus, Sthenelus ex Argis », navibus LXXX）。これに対して、ホメロスが 736 行でギリシア勢の指揮官の一人として 40 隻の船とともに数え上げているものの、われらの駄作詩人（poetaster）は名を挙げていないように思われるエウリュピュロスについて、ボンダムは 189 行で導入されていると考えており、そのことはわれわれ自身もその詩行において注記することとする。
 - **184 (LL 185)** G. 2 は *Remige fluctus* とする。
@@ -462,7 +453,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **187 (LL 188)** G. 2 は *Complerunt remige naves* とする。
 - **188 (LL 189)** G. 2 は *Bis vicenas fortes fortissimus* とするが、まったくの誤りである。
 - **189 (LL 190)** L. 版およびトリヌス版は *Totidemque Abantore natus* を持つ。しかし私はホメロスの軍船表にアバントールの息子を見出さない。著名なボンダムは『異読考』146 頁で、ホメロスによって指揮官の中に名を挙げられているもののわれらの詩人には見出されないエウリュピュロスがこの詩行で示されていると考え、したがって次のように書かれていたと推測している: « Instruxit puppes, totidemque Evaemone natus »。なぜならエウリュピュロスはホメロスの 736 行で Εὐαίμονος ἀγλαὸς υἱός（エウアイモンの輝かしき息子）と呼ばれ、同じく 40 隻の船を率いたと述べられているからである。彼はヒュギーヌスの『神話集』(fab.) 94 でもエウアイモンとオーピスの息子と呼ばれている。実際、全軍船表を見渡しても、この箇所で言及されるのにより相応しい者を私は他に見出せない。そして、*totidemque inthenore*, *enthenore*, *anthenore* を併記するヴォルフェンビュッテル第2写本（G. 2）の綴りや、*ex tenore* を持つ A. 写本も、ある程度その名前に類似している。
-- **190 (LL 191)** バルトは『雑考』2754 頁で、*Graium ductor*（ギリシア勢の指揮官）を「戦いにおいて卓越し、武勇において至高である」と解釈している。しかし
+- **190 (LL 191)** バルトは『雑考』2754 頁で、*Graium ductor*（ギリシア勢の指揮官）を「戦いにおいて卓越し、武勇において至高である」と解釈している。しかしG. 2 は *Graium durus comitator Ach.* と読み、A. は *durus comitatur* と読んでいる。
 
 <!-- p. 532 (542) -->
 
@@ -477,12 +468,11 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）G. 2 は *Graium durus comitator Ach.* と読み、A. は *durus comitatur* と読んでいる。
 - **192 (LL 193)** 流布本が *Pedippus et Antipus* としていたところを、私はホメロスの『イリアス』II, 678 に基づいて *Phidippus et Antiphus* と記した。
 - **193 (LL 194)** G. 2 は *Pulsarunt aequora* とする。
 - **194 (LL 195)** *Ratibus secat aequora Teucer*（テウクロスが船で海原を切り進む）：流布本および写本はこう読んでいる。しかし博識なるボンダムは『異読考』147 頁で、テウクロスの代わりにニレウスを置くべきだと主張している。ホメロスは『イーリアス』II, 671 で彼がわずか 3 隻の船を率いてきたと伝えており、われらの詩人はこの箇所で名指ししていないとすれば、完全に割愛したと見なされねばならないからである。彼はさらに次のような論拠によって自説を補強している。すなわち、ホメロスが自らの軍船表においてこのテウクロスに全く言及していないだけでなく、その兄であるテラモンの子アイアスが 12 隻の船をトロイアへ率いたと語っており（これにはわれらの詩人も 204 行で一致している）、さらに他の著述家たち、例えばディクテュス（第 1 巻 13 章および 17 章）もアイアスを船団の指揮官とし、弟のテウクロスはその同行者にして盟友であったと述べているからである。プリュギアのダレース第 14 章は明快に「サラミスからのテラモンの子アイアスは弟テウクロスを伴った」（« Ajax Telamonius ex Salamine adduxit secum Teucrum fratrem »）と記している。ヒュギーヌスはたしかに『神話集』(fab.) 97 でテラモンの子アイアスが 12 隻の船を率い、弟テウクロスも同数を率いたと述べている。しかし、われらの詩人において流布本の読みがテウクロスに割り当てている船の数はこれとは異なり、彼がわずか 3 隻の船を率いたとされている。しかるにホメロスにおいて 3 隻の船が割り当てられているのはニレウスだけであり、この人物だけが、テウクロスの代わりに名指しされるのでない限り、梗概作者によって沈黙されているのである。そして私はこれらの論拠が非常に重きをなすものと認め、ためらうことなく次のように書くべきだと考える: « Et tribus adsumptis ratibus secat aequora Nireus »。私はまた *adsumptis* という語も誤りであり、*Et tribus ex Syme ratibus* と書くべきではないかと推測する。なぜならディクテュス I, 17 に「シュメからのニレウスが 3 隻、ピュラケからのポダルケスとプロテシラオスが 40 隻の船」（« Nireus ex Syme tres, Podarces et Protesilaus ex Phylaca naves XL »）とあるからである。
 - **195 (LL 196)** 実際、すべての書物は *Triptolemusque novem Rhodius* と伝えており、G. 2 は *novem ratibus quos* を持つ。しかし *Tlepolemus* と読むべきであることは、すでにバルトが前掲箇所 2754 頁で見抜いていた。ホメロスは『イリアス』II, 653 で、彼がロドスから 9 隻の船を率いてきたと述べている。ディクテュス前掲箇所: 「トレポレモスはロドスおよびその周囲の他の島々から 8 隻の船でやって来た」。プリュギアのダレース第 14 章: « Tlepolemus ex Rhodo navibus numero novem »（ロドスからのトレポレモスは 9 隻の船で）。
-- **196 (LL 197)** 刊本がきわめて誤って *Emenelus*, *Emeneleus*, *En marelus* と記し、A. 写本が *Eumarelus* と記しているエウメロスの名を、ここに復元すべきであるとボンダムは前掲箇所 149 頁で勧告した。それはホメロスの権威（『イリアス』II, 714）に基づくものであり、そこではアドメトスの息子 Εὔμηλος がペライからの 11 隻の船を指揮したと述べられている。ペライはテッサリアの都市である。ディクテュス前掲箇所: « Eumelus XI Pheris »（ペライからのエウメロスが 11 隻）。ここから、エウメロスがペライビア出身であると書くヒュギーヌスは訂正されるべきと思われる。われらの作者は *minus una nave*（1隻少ない船で）によって、11隻で出発した（profe-）と述べており――
+- **196 (LL 197)** 刊本がきわめて誤って *Emenelus*, *Emeneleus*, *En marelus* と記し、A. 写本が *Eumarelus* と記しているエウメロスの名を、ここに復元すべきであるとボンダムは前掲箇所 149 頁で勧告した。それはホメロスの権威（『イリアス』II, 714）に基づくものであり、そこではアドメトスの息子 Εὔμηλος がペライからの 11 隻の船を指揮したと述べられている。ペライはテッサリアの都市である。ディクテュス前掲箇所: « Eumelus XI Pheris »（ペライからのエウメロスが 11 隻）。ここから、エウメロスがペライビア出身であると書くヒュギーヌスは訂正されるべきと思われる。われらの作者は *minus una nave*（1隻少ない船で）によって、11隻で出発したと述べている。というのも、彼は先行する指導者たちの船、すなわちニレウスの3隻とトレポレモスの9隻を合算しているからである。
 
 <!-- p. 533 (543) -->
 
@@ -498,7 +488,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）[-profe-]ctum dicit（出航したと言う）。というのも、彼は先行する指導者たちの船、すなわちニレウスの3隻とトレポレモスの9隻を合算しているからである。
 - **197 (LL 198)** この行は排除されるべきであると考え、それゆえ角括弧で囲むこととした。学校でこの下手な詩人を講解していた学校教師による純然たる挿入句（emblema）である。彼は前行の *minus una nave*（1隻少なく）という言葉が何に帰せられるべきかわからず、またエウメーロスに11隻の船が割り当てられているのを知っていたため、12隻の船の指揮官を後に付け加えるべきだと考え、その指揮官と比べてエウメーロスが1隻少ない船で出航して11隻を有していたと理解させようとしたのである。この事柄を明らかにするために204行がここに移し置かれたことは明白であり、その行はさらに G. 2、A.、および古いライプツィヒ版において荒唐無稽にも次のように捏造されて現れている: Quam duxit Telamone satus Telamonius Ajax。
 - **198 (LL 199)** 刊本群はここで *Ascropus, et magno Thestoride natus* と読んでいる。G. 2 は *Astropus*、*Astrophus*、*Astraphius* を一括して掲げている。名高いボンダムは前掲書 149 頁においてこの行および続く諸行を校訂し、私も好んで彼に従うのであるが、ホメロス『イーリアス』II, 756 に基づいて *At Prothous magno Tenthredone natus* と読むべきだと考えている。しかし *magno* と *magnis* という語が2行にわたって現れることはすでにバルトの耳障りとなっていたし、ホメロスにおいてわれらの詩人から *magnus*（偉大な）と呼ばれるようなテントレードーンへの賛辞は見出されない。そのため、私は *At Prothous Magnes*（だがマグネシア人プロトオスは）と記す方を好んだ。なぜならホメロスはプロトオスをマグネシア人の首領と呼んでおり、ディクテュスもトロイアを包囲した英雄たちの目録（第1巻17章）で « Prothous, Magnes, XL naves » と記しているからである。
 - **199 (LL 200)** *Elephenor*：ホメーロス『イーリアス』II, 540 に基づいてこのように書くべきである。刊本では誤って *Eubocca ac magnis Helpenor* となっていた。G. 2 は *Euboias ac*、ライプツィヒ版は *magnis Delphonor finibus*、A. は *Delphenor* とする。他方ボンダムは *Euboeae ex magnis* と校訂したが、古い諸本の *ac* は *Euboeae* という語の最後の音節から生じたように思われるため、*ex* に改めるのではなく、むしろ除去すべきであると私は判断した。われらの詩人も上に同様に書いている、170行: *Mycenaeis Agamemnon finibus ortus*。バルトは『雑考』2754 頁において、ホメーロスがエレペーノールはアバース族の境から出たと伝えていることから、この行をかなり大胆にも次のように作り直している: Euboea, Elpenorque e finibus ortus Abantum。――オウィディウス『悲歌』(*Trist.*) 第3巻において、おそらく同じエルペーノール、すなわちキルケーによって豚に変えられ、その後に人間の姿に戻されて、軽率な逃走の熱意に駆られてウリクセスのもとへ急ぐあまり、高所から転落して死んだウリクセスの部下の一人が言及されている。パリ編者。
@@ -530,7 +519,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **211 (LL 212)** *Et Thalpius*（そしてタルピオス）は、ホメロス『イリアス』II, 620 に基づいて私が復元した。古い諸版は *Alpinus et Elide nati* としていた。アナベルク写本は *Amphimachusque ferox et Alpibus* とする。
 - **212 (LL 213)** 古い諸版は *Polixeus atque Diares* とする。G. 2 はより正しく *Et clara virtute Polyxenus atque Diores* とする。ホメロスは彼らをエリス出身のアムピマコスおよびタルピオスとともに結びつけており、ディクテュス（I, 17）も同様である。
 - **214 (LL 215)** ポダルケスとプロテシラオスはピュラケおよび支配下の他の地から40隻の船を率いてきた。ホメロス『イリアス』II, 704、およびディクテュス前掲書。古い諸版は誤って *Podartes* とする。
-- **215 (LL 216)** *Instructas*（艤装された）。この行もまた偽作であると思われる。というのも、すでに188行に登場していたオイーレウスの子アイアースが、なぜプローテシラーオスの船を率いたのであろうか。だがもし仮に *quas* の代わりに *quot duxit* と読みたいとすれば、そのときには確かにこの行はプローテシラーオスの船の数を明らかにすることになろう。その数はアイアースの数と同じほ-
+- **215 (LL 216)** *Instructas*（艤装された）。この行もまた偽作であると思われる。というのも、すでに188行に登場していたオイーレウスの子アイアースが、なぜプローテシラーオスの船を率いたのであろうか。だがもし仮に *quas* の代わりに *quot duxit* と読みたいとすれば、そのときには確かにこの行はプローテシラーオスの船の数を明らかにすることになろう。その数はアイアースの数と同じほど大きいものであったが、それでもなお余計なものとなろう。なぜなら214行の *totidem*（同数の）はそれ自体で前行の *bis vicenas*（40の）を指しているからであり、189行から繰り返された *Instructas puppes*（艤装された船々）という言葉が挿入者の手を暴露しているからである。なお G. 2 はここで *quas rexit Doricus Ajax* と記し、ライプツィヒ版は *Eolus Ajax*、A. は *duxit Eolius* とする。
 
 <!-- p. 535 (545) -->
 
@@ -554,7 +543,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）[-ど大 / -tus fuit] きいものであったが、それでもなお余計なものとなろう。なぜなら214行の *totidem*（同数の）はそれ自体で前行の *bis vicenas*（40の）を指しているからであり、189行から繰り返された *Instructas puppes*（艤装された船々）という言葉が挿入者の手を暴露しているからである。なお G. 2 はここで *quas rexit Doricus Ajax* と記し、ライプツィヒ版は *Eolus Ajax*、A. は *duxit Eolius* とする。
 - **216 (LL 217)** *At septem Poeante satus*（だがポイアースの子は7隻で）。ボンダムは『異読考』146 頁でこのように読むべきであると論じた。すなわちピロクテテスのことであり、ホメロス『イリアス』II, 719 は彼が7隻の船を指揮したと記している。そしてこの名前において諸本は大いに揺れている。バーゼル版は *Vetonte satus*。G. 2 は *Et septem Pheronte satus*。ライプツィヒ版は *Ac septem Blutone satus*。アナベルク本は *Plutone satus*。
 - **217 (LL 218)** G. 2 は *Polidarius atque Mathaon*。A. は *Polidonius atque Methaon*。――両者とも医者であり、ともにアエスクラピウスの子であった。そしてマカオンは Virg. Aen. II, 263 にも言及されている。パリ編者。
 - **218 (LL 219)** *Altaque ter denis*（そして深き海を30隻の）。上の193行と同じ行である。われらの詩人は、自身が編纂の拠り所としているホメロス自身の例に倣って、同じ事柄について同一または類似の行を作ることを好む。
@@ -639,7 +627,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **254 (LL 255)** *Seque velut viso perterritus angue*（蛇を見て恐れおののいたかの如く）。G. 2 は *Sicque velut* とする。ホメロスが『イリアス』III, 33 以下で行い、われらの詩人がここでごく簡潔に表現している比喩を、ウェルギリウスは『アエネーイス』II, 378 以下でアンドロゲオースについて用いた: « Obstupuit, retroque pedem cum voce repressit. Improvisum aspris veluti qui sentibus anguem Pressit humi nitens, trepidusque repente refugit »。オウィディウスはより簡潔に Fast. II, 341 で: « Attonitusque metu rediit: ceu saepe viator Turbatum viso rettulit angue pedem »。ユウェナーリス I, 43: « Palleat, ut nudis pressit qui calcibus anguem »。
 - **256 (LL 257)** G. 2 は *Perfusum terrore videt, o dedecus*（恐怖に覆われているのを認め、「ああ恥辱よ」）。
 - **257 (LL 258)** *Generisque infamia nostri*（そしてわれらの種族の汚辱）。Ovid. Metam. VIII, 97: « o nostri infamia saecli »。
-- **259 (LL 260)** *Hospitis expugnare toros*（主人の床を強奪する）、すなわち言い寄りによって妻を捕らえ堕落させること。これと同様に、
+- **259 (LL 260)** *Hospitis expugnare toros*（主人の床を強奪する）、すなわち言い寄りによって妻を捕らえ堕落させること。これと同様に、意に反して抵抗しながらも懇願によって屈服させられる者たちは、「攻め落とされる」（*expugnari*）と言われる。スエートーニウスもこのように用いている（Caes. 1, Tiber. 21）。オウィディウスの Her. XVII, 3 で、ヘレネはパリスに向かって次のように言う: « Ausus es, hospitii temeratis, advena, sacris, Legitimam nuptae sollicitare fidem »。プロペルティウス、III, 13, 9: « Haec etiam clausas expugnant arma pudicas »。――ルティリウス、Itin. I, 359: « Aurea legitimas expugnant munera taedas, Virgineosque sinus aureus imber emit »。パリ編者。――動詞 expugnare の用法については、バルトがスタティウスの Theb. IV, 187 への注でさらに多くを記している。
 
 <!-- p. 539 (549) -->
 
@@ -661,7 +649,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）意に反して抵抗しながらも懇願によって屈服させられる者たちは、「攻め落とされる」（*expugnari*）と言われる。スエートーニウスもこのように用いている（Caes. 1, Tiber. 21）。オウィディウスの Her. XVII, 3 で、ヘレネはパリスに向かって次のように言う: « Ausus es, hospitii temeratis, advena, sacris, Legitimam nuptae sollicitare fidem »。プロペルティウス、III, 13, 9: « Haec etiam clausas expugnant arma pudicas »。――ルティリウス、Itin. I, 359: « Aurea legitimas expugnant munera taedas, Virgineosque sinus aureus imber emit »。パリ編者。――動詞 expugnare の用法については、バルトがスタティウスの Theb. IV, 187 への注でさらに多くを記している。
 - **262 (LL 263)** *Hic animos ostende*（ここで勇気を示せ）。ウェルギリウス『アエネーイス』VI, 261: « Nunc animis opus, Aenea, nunc pectore firmo »。――G. 2 は *nil adjuvat armis* と読む。
 - **263 (LL 264)** *Duro Mars milite gaudet*（マルスは頑強な兵士を喜ぶ）。ヘレネがパリスに向かって言う前掲箇所（オウィディウス『求愛書簡』XVII）、253 行: « Apta magis Veneri, quam sint tua corpora Marti »。
 - **264 (LL 265)** *Dum jaceas in amore*（お前が愛の中に横たわっている間に）。すなわち、情欲に挫かれて倦怠し怠惰に過ごし、軍務に堪えられないこと。ウェルギリウス『カタレプトン』(Catal.) V, 1 にも同様の表現がある: « Jacere me, quod alta non possim, putas, Ut ante, vectari freta, Nec ferre durum frigus, aut aestum pati, Neque arma victoris sequi »。
@@ -702,7 +689,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **280** ヘルムシュテット写本（Helmst.）は *Depositis populus telis*（武器を置いて軍勢は）とする。オウィディウス『変身物語』(Met.) XII, 147 でも同様である: « positis pars utraque substitit armis »。ウェルギリウス『アエネーイス』XII, 707: « Armaque deposuere humeris »；および 710 行: « ut vacuo patuerunt aequore campi »。
 - **281** *Toto procedit ab agmine*（全軍の隊列から歩み出る）：H. および G. 2 に基づいてこのように校訂した。流布本の *discedit ab agmine* は誤りである。
 - **285** *Nec longum laetabere*（お前は長く喜ぶことはないだろう）。ウェルギリウス『アエネーイス』X, 740。しかしこの表現全体はオウィディウス『変身物語』(Metam.) V, 64 から採られたものである: « arcus Arripit, et, Mecum tibi sint certamina, dixit, Nec longum pueri fato laetabere »。
-- **286** *Quae te Mox rapuit regem*（お前を王としてただちに奪い去った彼女が）。
+- **286** *Quae te Mox rapuit regem*（お前を王としてただちに奪い去った彼女が）。「その *te rapuit regem* という表現は理解しがたい。原作者ホメロスでは、勝利者がすべてを手に入れることになっている。私は *quae me Mox rapiet regem*（彼女は、お前が彼女を奪い去ったように、今度は自ら進んで私をその腕へと奪い去る［迎え入れる］だろう）と読む。しかし、何か別のものが隠されていると見るのがより真実味があるし、この作者が常にホメロスに厳密に従っているわけでもなく、ホメロスにはそのようなことは何もない。むしろメネラオスは戦い、すなわち一騎打ちに入るにあたってユピテル自身に祈りかけているのである。」バルト『雑考』(Advers.) LIX, 1。私もまた、これらの語に内在しているはずの巧みな機知（*acumen*）が理解できない。またバルトの推測も十分に納得のいくものではない。おそらくは *quae me Mox capiet regem*（彼女はやがて私を王として受け入れるだろう）とするほうがよいのではないか。
 
 <!-- p. 541 (551) -->
 
@@ -718,7 +705,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）「その *te rapuit regem* という表現は理解しがたい。原作者ホメロスでは、勝利者がすべてを手に入れることになっている。私は *quae me Mox rapiet regem*（彼女は、お前が彼女を奪い去ったように、今度は自ら進んで私をその腕へと奪い去る［迎え入れる］だろう）と読む。しかし、何か別のものが隠されていると見るのがより真実味があるし、この作者が常にホメロスに厳密に従っているわけでもなく、ホメロスにはそのようなことは何もない。むしろメネラオスは戦い、すなわち一騎打ちに入るにあたってユピテル自身に祈りかけているのである。」バルト『雑考』(Advers.) LIX, 1。私もまた、これらの語に内在しているはずの巧みな機知（*acumen*）が理解できない。またバルトの推測も十分に納得のいくものではない。おそらくは *quae me Mox capiet regem*（彼女はやがて私を王として受け入れるだろう）とするほうがよいのではないか。
 - **289** *Frementem hastam*（唸る槍）。放たれて空気を切り裂きながら音を立てる槍のこと。ウェルギリウスは通常 *stridentem*（風を切る音を立てる）と言う（Aen. IX, 418; X, 645, 776）。しかしながら、ここでむしろ *trementem*（震える）と読むべきではないかとも思われる。ウェルギリウスも Aen. XII, 94 でこれを用いている。
 - **290** A. および L. は *Quamquam devitat* とする。ホメロス『イリアス』III, 360 によれば、アトレウスの子の槍をかわしたのはパリスであって、パリスの槍をアトレウスの子がかわしたのではない。われらの作者はこの戦いの多くの点をホメロスと異なって語っている。
 - **291** G. 2 は *Fixisset corpora ferro* とする。
@@ -775,7 +761,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **313** G. 2 は *Rursusque recurrit* とする。
 - **314** *Contorsit viribus hastam*（渾身の力で槍を投げつけた）は、ウェルギリウス『アエネーイス』II, 50 の言葉である。
 - **315** *Sua quem Venus*（彼自身のウェヌスが……彼を）。なぜならアレクサンドロス（パリス）は彼女の熱心な信奉者であり、それゆえ彼自身の神と呼んだのである。同様に 877 行でも、海自身の神々が海に加えられたとして次のように言っている: « Addideratque freto sua numina, Nerea magnum »。またホメロスにおいても、ウェヌス自身がパリスをメネラオスの手から救い出した後、自分に献身する彼をヘレネに推薦している。バルト『雑考』(Adv.) LIX, 1。代名詞 *suus* が「好意的な、都合のよい、有益な」を意味することがしばしばあるのは、ローマの作家の読書に親しんだ者なら誰もが知るところであり、これをより多くの例引で示すのは余計なことであろう。ホラーティウス『エポードス』9, 30: « Cretam ventis iturus non suis »。
-- **316** A. および古い諸刊本は筆写された読みとして *testudine structos* を持つ。バルトはこの箇所から、われらの作者は他の詩人たちのように後続する文字 *sc* や *st* のために先行する音節を長音化することを常としないと指摘し、われらの作者からの別の例として 791 行の *Promachum quoque sternit atrocem* を挙げている。しかし私としては、優れた詩人たちにおいてこれがなされるのは、語の途中にある場合を除けば極めて稀であると考える。ウェルギリウス『アエネーイス』VI, 687 に例があるが、そこでも異読がある。そしてわれらの作者においても、確かに流布本は *testudine structos* を有しているが、G. 2 は *cultos*, *tectos*, *comptos* という他の語を並べて提示している。このうち私は *cultos* こそが真の読みであると考える。なぜならわれらの作者が好んでオウィディウスを模倣しており、オウィディウスは Met. II, 737 で次のように述べているからである: « Pars secreta domus ebore et testudine cultos Tres habuit thalamos »。なお、われらの作者が鼈甲（べっこう）張りの寝室（*thalamos testudineos*）と述べたのは、ホメロスの趣旨や英雄時代の習俗に従ったのではなく、より新しい時代の贅沢によるものである。ホメロスのこの箇所（III, 390）でも寝室に言及されているが、何の素材も示されていない。しかしプリニウスは第 IX 巻第 13 節で、「亀の甲羅を薄板に切り、寝台や戸棚をこれで覆うこと」は、スッラの時代前後に生きたコルネリウス・ポッリオによってローマで最初に始められたと記している。この時代以前には、ユウェナーリス（XI, 93）の言葉を借りるなら、« Nemo inter curas et seria duxit habendum, Qualis in Oceani fluctu testudo na-
+- **316** A. および古い諸刊本は筆写された読みとして *testudine structos* を持つ。バルトはこの箇所から、われらの作者は他の詩人たちのように後続する文字 *sc* や *st* のために先行する音節を長音化することを常としないと指摘し、われらの作者からの別の例として 791 行の *Promachum quoque sternit atrocem* を挙げている。しかし私としては、優れた詩人たちにおいてこれがなされるのは、語の途中にある場合を除けば極めて稀であると考える。ウェルギリウス『アエネーイス』VI, 687 に例があるが、そこでも異読がある。そしてわれらの作者においても、確かに流布本は *testudine structos* を有しているが、G. 2 は *cultos*, *tectos*, *comptos* という他の語を並べて提示している。このうち私は *cultos* こそが真の読みであると考える。なぜならわれらの作者が好んでオウィディウスを模倣しており、オウィディウスは Met. II, 737 で次のように述べているからである: « Pars secreta domus ebore et testudine cultos Tres habuit thalamos »。なお、われらの作者が鼈甲（べっこう）張りの寝室（*thalamos testudineos*）と述べたのは、ホメロスの趣旨や英雄時代の習俗に従ったのではなく、より新しい時代の贅沢によるものである。ホメロスのこの箇所（III, 390）でも寝室に言及されているが、何の素材も示されていない。しかしプリニウスは第 IX 巻第 13 節で、「亀の甲羅を薄板に切り、寝台や戸棚をこれで覆うこと」は、スッラの時代前後に生きたコルネリウス・ポッリオによってローマで最初に始められたと記している。この時代以前には、ユウェナーリス（XI, 93）の言葉を借りるなら、« Nemo inter curas et seria duxit habendum, Qualis in Oceani fluctu testudo nataret, Clarum Trojugenis factura ac nobile fulcrum »。ウェルギリウスは『農耕詩』(Georg.) II, 463 で *varios pulchra testudine postes*（美しい鼈甲で彩られた扉の柱）と言っている。――鼈甲張りの寝台（*testudineum lectum*）については本書第 II 巻 460 頁で見たが、その箇所にマルティアリス XII, 66 [67] を補うことができる: « Gemmantes prima fulgent testudine lecti »。パリ編者。
 
 <!-- p. 544 (554) -->
 
@@ -800,14 +786,13 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）[-taret, Clarum Trojugenis factura ac nobile fulcrum »]。ウェルギリウスは『農耕詩』(Georg.) II, 463 で *varios pulchra testudine postes*（美しい鼈甲で彩られた扉の柱）と言っている。――鼈甲張りの寝台（*testudineum lectum*）については本書第 II 巻 460 頁で見たが、その箇所にマルティアリス XII, 66 [67] を補うことができる: « Gemmantes prima fulgent testudine lecti »。パリ編者。
 - **321** *Vidi puduitque videre*（私は見た、そして見るのを恥じた）。ボンダムは 154 頁で、この半行もオウィディウス『変身物語』XIII, 223 のものであると指摘している。そこではウリクセスがアイアスに向かって次のように言っている: « Vidi, puduitque videre, Quum tu terga dares »。そして、アキレウスの武具をめぐるウリクセスとアイアスの争論やトロイア戦争における主要な出来事が要約して述べられているこの第 XIII 巻を、われらの作者が『梗概』(*Epitome*) を著すにあたってとりわけ念頭に置き、そこからきわめて多くの詩句を借用したことは、これらをより注意深く検討し比較する者には容易に見て取れるであろう。
 - **323** *Pulvere crines*（髪を塵で［汚す］）。Virg. Aeneid. XII, 99; Ovid. Metam. VIII, 529。
 - **325** *Discuteret*（打ち砕く、追い払う）：フロンティーヌスが IV, 7, 31 で « consilia hostium discutere »（敵の計略を打ち破る）と言い、シリウス・イタリクス VII, 153（ドラケンボルヒの校訂による）で « discutere dolos »（奸策を打ち破る）と言っているのと同様である。――アントン・デ・ローイは前掲書 97 頁で *Mente relictae*（意識を失った）のほうを好む。というのも、*linqui animo*（気絶する）、*deseri viribus*（力を失う）、*defici annis*（高齢で衰える）などのように、*relinqui mente*（気を失う）と言われるからである。
 - **326** *Fugerat ore color*（顔から色が失われていた）。この半行もオウィディウス『求愛書簡』(Her.) XI, 27 のものである。G. 2 は *Ore calor*（顔から温もりが）と読む。オウィディウスの Her. XIV, 37: « Sanguis abit, mentemque calor corpusque relinquit » も参照。
 - **328** G. 2 は *An nondum* とする。L. は *An non vaga fama* とする。――*Pervenit ad aures*（耳に届いた）。オウィディウス『変身物語』V, 256: « Fama novi fontis nostras pervenit ad aures »；およびウェルギリウス『アエネーイス』II, 81: « Fando aliquid, si forte tuas pervenit ad aures »。パリ編者。
 - **331** G. 2 および A. は *Dixit, tum largis* とする。
-- **332** L. および T. は *Tristis Alexander* とする。
+- **332** L. および T. は *Tristis Alexander* とする。その代わりに A.（アナベルク版）は *Ad quam Priamides, non me* とする。
 
 <!-- p. 545 (555) -->
 
@@ -828,7 +813,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** その代わりに A.（アナベルク版）は *Ad quam Priamides, non me* とする。
 - **333** ヘルムシュテット写本（Helmst.）は *Cautae Palladis* と読んでおり、おそらくそのほうが優れている。
 - **336** *Post haec amplexu*（この後、抱擁において）。G. 2 は *Post hoc* を有し、A. は *per mutua corpora victis* とする。作者がこれらの詩行においてマロー（ウェルギリウス）のよく知られた箇所、Aeneid. VIII, 405: « Optatos dedit amplexus, placidumque petivit Conjugis infusus gremio per membra soporem » を念頭に置いていたことは疑いようがない。
 - **337** G. 2、A.、および L. は *Incubuit*（身を横たえた）としており、私はこれを流布本の *Incumbit* よりも優先した。*Cygneidos*（白鳥の娘）に対して、H. は誤って *Etneidos* と置く。ところでヘレネが *Cygneis* と呼ばれるのは、白鳥に変じたユピテルの娘と信じられていたからである。その名前を他の詩人が用いたかどうかは私は知らないが、もっともウェルギリウス（伝）の Eleg. ad Messal. 27 では「白鳥の卵から生まれたティンダレオス家の娘」« cygneo edita Tyndaris ovo » と言われており、オウィディウスの Her. XVII, 55 でもヘレネ自身が « Dat mihi Leda Jovem, cygno decepta, parentem » と述べている。
@@ -837,7 +821,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **341** *Frater*（兄弟）、すなわちアガメムノーンのこと。――H. は *Acuens in praelia dextras*（戦いに向けて右手を研ぎ澄ます）と読んでいるが、別の筆によって *in bella catervas*（いくさに向けて軍勢を）と書き添えられている。
 - **342** 手稿本 A. および印刷諸本は *Populos Phrygas* を有しており、バルトは『雑考』(Adv.) 2770 頁で、これは優雅な表現であるが軍勢あるいは兵士のみを意味していると主張している。しかしその点において彼は甚だしく誤っている。なぜなら疑いなくこの読みは誤りであり、写本 H. および G. 2 の権威に基づいて *pulsos Phrygas*（敗走させられたプリュギア勢）と読まれるべきだからである。
 - **343** *Servarique jubet*（そして守られるよう命じる）：H.、G. 2、および A. はこのようにする。L. は *servareque jubet* とし、その他の諸版は *Et servare jubet* とするが、これはあまり適切でない。
-- **344** *Certamen haberent*（勝負を行うように）。この言い回しは
+- **344** *Certamen haberent*（勝負を行うように）。この言い回しは詩的文体に十分ふさわしいとは思われず、次の詩行に現れる *concilium habuit*（集会を開いた）という表現も不快な重複である。そしてオウィディウスの Met. XIII, 159 の詩行 « Ergo operum quoniam nudum certamen habetur » によっても十分に弁護されるとは思われない。
 
 <!-- p. 546 (556) -->
 
@@ -860,7 +844,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）詩的文体に十分ふさわしいとは思われず、次の詩行に現れる *concilium habuit*（集会を開いた）という表現も不快な重複である。そしてオウィディウスの Met. XIII, 159 の詩行 « Ergo operum quoniam nudum certamen habetur » によっても十分に弁護されるとは思われない。
 - **346** *Foedera turbavit*（誓約を破った）。これに対して G. 2 は誤って *turpavit* を掲げている。ウェルギリウスは動詞 *confundere* を用いてホメロスの συγχέειν をより適切に表現している（Aen. V, 496: « Pandare, qui quondam jussus confundere foedus, In medios telum torsisti primus Achivos »）。
 - **347** *Volatile telum*（飛ぶ矢/飛び道具）は Virg. Aen. IV, 71 および Ovid. Metam. VII, 841 より。H. と G. 2 は *Volatile ferrum* を選んでいる。
 - **349** H. と G. 2 は *Dissecat*（切り裂く）としており、私はこれを流布本の *Desecat* より優先した。この事柄において *dissecare* という動詞は他の詩人にはあまり用いられず、彼らは通常 *rumpere* や *lacerare* を用いる。Virg. Aeneid. XII, 98；Ovid. Met. XII, 117 を参照。
@@ -934,7 +917,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **376** G. 2 は *Concidit* の代わりに *Conscidit* とする。流布本は *Occidit*。私はここでファン・デル・デュッセン（24 頁）とともに *moribundo vertice*（死にゆく頭で）と読みたい。オウィディウスを表現したと思われるからである。オウィディウスは Met. V, 84 で « Et resupinus humum moribundo vertice pulsat »、同書 XII, 118 で « Quo plangente gravem moribundo vertice terram » と述べている。
 - **377** 流布本ではこれらの箇所は甚だしく誤っている: *Post haec Aegaeum saxi dejecerat ictu Impiger Umbrasides*。Helmst. は *dejecit ab ictu* と置いており、悪くはない。しかしホメロス（IV, 517）の叙述の順序を比較すると、この箇所でインブラソスの子ペイロオスがアマリュンケウスの子ディオレスを投石で討っており、残存する名前 *Umbrasides* が真相に酷似していることから、われらの作者が彼について語っていることは明らかである。ところでホメロスが II, 615 でディオレスについて、アムピマコス、タルピオス、ポリュクセノスと同様に名高きエーリスに住んでいたと述べていることから、高名なボンダム（157 頁）は、われらの作者によってディオレスが *Eleus*（エーリス人）と呼ばれ得たと考え、ここから次のように訂正している: *Post haec Eleum saxi dejecerat ictu Impiger Imbrasides*。しかし私にはこの校訂法はいささか牽強付会に思われ、学識豊かなドルプ（『観察録』117 頁）が提出した治療法のほうが好ましく思われる。彼はホメロス自身の詩行（IV, 517 および 520）から次のような読みを打ち立てた: *Jamque Amaryncidem saxi dejecerat ictu Piros Imbrasides*。写本 G. 2 もこの校訂を支持しており、不条理な読みの中にも真の読みの痕跡を留めて、*Inque mare Egeum saxi* と記している。ドルプによれば他の二つの写本でも同様に読まれるという。さらに流布本の *Impiger* は、本来の *Piros* から容易に生じ得た。もっとも、ディオレスの場合と同様に、ここではペイロオスが父称のみで呼ばれるだけで十分であり、*Impiger* のままであり得ることを私は否定しないが。
 - **379** 流布本は *Tuncque avidus* と読む。G. 2 は *Dumque avidus*。A. は *Dumque avidus praedo*。しかし私は Helmst. とともに *Dum cupidus* と書くほうを選んだ。
-- **381** H. は誤って *Annosaque tempora* とする。A. および L. は *annosaque pectora*、Tor. および Sp. は *animosaque pectora*。*Scapulas*（肩甲骨/肩）という単語は、われらの作者がしばしば用いているが、私の知る限り、叙事詩人の中でこれを用いた者は誰もいない。卑俗で平民的な語とみなされていたからであろう。とりわけ喜劇作家たちに見出されるからである。われらの作者はその配慮を承知の上で無視したか、
+- **381** H. は誤って *Annosaque tempora* とする。A. および L. は *annosaque pectora*、Tor. および Sp. は *animosaque pectora*。*Scapulas*（肩甲骨/肩）という単語は、われらの作者がしばしば用いているが、私の知る限り、叙事詩人の中でこれを用いた者は誰もいない。卑俗で平民的な語とみなされていたからであろう。とりわけ喜劇作家たちに見出されるからである。われらの作者はその配慮を承知の上で無視したか、あるいは知らなかったのである。――もっともオウィディウスは軽い主題において、身体のその部分を固有に指すものとして用いている（Art. Am. III, 273: « Conveniunt tenues scapulis analectides altis »）。またクラウディアヌスもこの語を用いている。パリ編者。
 
 <!-- p. 550 (560) -->
 
@@ -958,7 +941,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）あるいは知らなかったのである。――もっともオウィディウスは軽い主題において、身体のその部分を固有に指すものとして用いている（Art. Am. III, 273: « Conveniunt tenues scapulis analectides altis »）。またクラウディアヌスもこの語を用いている。パリ編者。
 - **383** *Stratusque super sua palpitat arma*（そして己の武具の上に横たわり身もだえする）。Virg. Aen. X, 488: « Corruit in vulnus: sonitum super arma dedere » に似ている。
 - **385** *Pugnabat*（戦っていた）。これに対して L. は誤って *pugnatur* を掲げている。
 - **389** 流布本は *Hic postquam* とする。しかし H. と G. 2 は *Sed postquam* とし、私はこれを優先した。A. は *longe tendentia* とする。
@@ -967,7 +949,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **392** 諸版は *Adversas prosternit* を有する。私は *et versas* を代入した。これはより適切であり、ドルプが証言するようにライデン写本にも読まれるからである。
 - **393** トリヌス版およびスポンダヌス版は *Huc illuc volat ense ferox* を与えた。H. および G. 2 は *Huc illuc ensemque ferox*、A. および L. は *enseque ferox hastaque*、G. 2 は誤って *hastamque retorsit* とする。
 - **394** *Bellica Pallas adest*（戦のパラスが寄り添う）。これらはオウィディウスの Met. V, 47: « Bellica Pallas adest, et protegit aegide fratrem, Datque animos » から取られている。――ディオメデスに火と燃える武具（*flagrantia ignibus arma*）を与えるのは、パラスが彼の兜と楯から絶え間ない火を輝かせたとするホメロス（V, 4: Δαῖέ οἱ ἐκ κόρυθός τε καὶ ἀσπίδος ἀκάματον πῦρ）に基づいている。また下掲 467 行で、われらの詩人はディオメデスについて *flagrantibus irruit armis* と述べている。
-- **396** *Saeva leaena*（獰猛な雌獅子）。群れに襲いかかるライオンの比喩をウェルギリウスはしばしば用いている（Aen. IX, 339 以下、X, 723 以下など）。ホメロスは確かにディオメデスの突撃を激-
+- **396** *Saeva leaena*（獰猛な雌獅子）。群れに襲いかかるライオンの比喩をウェルギリウスはしばしば用いている（Aen. IX, 339 以下、X, 723 以下など）。ホメロスは確かにディオメデスの突撃を橋や垣根や作物を押し流す激流になぞらえているが、われらの詩人はホメロスの手本を捨てることのほうが多く、好機があればいつでもウェルギリウスやオウィディウスから提供された題材を用いるほうを好む。
 
 <!-- p. 551 (561) -->
 
@@ -989,7 +971,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）［-流に、橋や垣根や作物を押し流す激流に］なぞらえているが、われらの詩人はホメロスの手本を捨てることのほうが多く、好機があればいつでもウェルギリウスやオウィディウスから提供された題材を用いるほうを好む。
 - **397** ヘルムシュテット写本（H.）は *Agmina circum* を有する。
 - **400** *Virginis armigerae*（武具を帯びた乙女の）：パラスのこと。*armiferae*（武具を携えた）と読むべきではないかとも思う。実際、オウィディウスによってしばしばそう呼ばれており、例えば Met. XIV, 475、Fast. III, 681、Eleg. ad Liv. 22 である。ウェルギリウスにおいては Aen. II, 425 および XII, 483 で *armipotens*（武勇に秀でた）と呼ばれている。
 - **402** 流布本は *Et exstinctos*（そして絶命した者たちの）を有する。しかしファン・デル・デュッセンが 25 頁で *exstructos*（積み上げられた）と読むべきであると指摘し、ヘルムシュテット写本（H.）自身もまさにそれを提示している。そしてこれがナーソー（オウィディウス）から借用されたものであることは Met. V, 88 から明らかである: « Sternit, et exstructos morientum calcat acervos »。この箇所についても、ハインシウスは古い写本の多くが *exstinctos* と読んでいると注記しており、一方ブルマンは他のいくつかの写本から *adstructos* を置いた。
@@ -1091,7 +1072,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **445** 流布本：*Polydona Abanthaque*。G. 2：*Polydana Athamantaque*。
 - **446** G. 2 は *Et votum bello*。流布本は *Vastumque Thoantem*、G. 2 および L. は *Toantem*。
 - **447** G. 2 は *Infestos*。古い諸版は A. とともに *Croniumque et Scemona* とする。
-- **448** 名高いボンダムは 160 頁で、流布した *perturbat*（混乱させる）の代わりに *Proturbat*（突き崩す、打ち倒す）と書くべきであることを適切に指摘し、用例をもって証明した。実に *perturbat* は飛び道具に帰される力としては適切さを欠き弱すぎるが、*proturbat* は *propulsat*（撃退する）あるいは *prosternit*（倒す）と同じである。そしてウェルギリウスも Aen. X, 801 で飛び道具について同様に用いている: « Telaque conjiciunt, proturbantque eminus hostem Missilibus »。その箇所でもハイネは一部の写本に *perturbat* と読まれていることを注記した。同様にリーウィウスは V, 47 で飛び道具や投石によって敵を退散させる（*proturbare*）と言い、ルキリウスは『エトナ』62 行で次のように述べた: « validos tum Jupiter ignes Increpat, et jacto (sic ibi scripsi) proturbat fulmine montes »。そしてこの箇所で *perturbat* が誤って置かれていることを私自身も注記した。そして同じことは、
+- **448** 名高いボンダムは 160 頁で、流布した *perturbat*（混乱させる）の代わりに *Proturbat*（突き崩す、打ち倒す）と書くべきであることを適切に指摘し、用例をもって証明した。実に *perturbat* は飛び道具に帰される力としては適切さを欠き弱すぎるが、*proturbat* は *propulsat*（撃退する）あるいは *prosternit*（倒す）と同じである。そしてウェルギリウスも Aen. X, 801 で飛び道具について同様に用いている: « Telaque conjiciunt, proturbantque eminus hostem Missilibus »。その箇所でもハイネは一部の写本に *perturbat* と読まれていることを注記した。同様にリーウィウスは V, 47 で飛び道具や投石によって敵を退散させる（*proturbare*）と言い、ルキリウスは『エトナ』62 行で次のように述べた: « validos tum Jupiter ignes Increpat, et jacto (sic ibi scripsi) proturbat fulmine montes »。そしてこの箇所で *perturbat* が誤って置かれていることを私自身も注記した。そして同じことは、われらの作者の以下に現れるいくつかの箇所についても注記しなければならないだろう。――A. は *Ad Tartara ducit* とする。
 
 <!-- p. 555 (565) -->
 
@@ -1109,7 +1090,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）［われらの作者の］以下に現れるいくつかの箇所についても注記しなければならないだろう。――A. は *Ad Tartara ducit* とする。
 - **449** *Prostratus Pindare*。上と同様、ここでは G. 2 は *Pandare* とする。
 - **451** *Qua naris fronti conjungitur imae*（鼻が額の最下部に接するところ）。これはオウィディウス Met. XII, 315 から借用されたものと思われる: « inter duo lumina ferrum, Qua naris fronti committitur, accipit, imae »。
 - **453** 刊本は A. とともに *Ossaque confossa spargit*（そして刺し貫かれた骨をまき散らす）と読んでおり、バルトは『雑考』p. 2770 末で、作者が文字 *sp* の前で *confossa* の音節を長くしたことは学識の証であると注記している。しかしドルプとファン・デル・デュッセンは前掲箇所でむしろ *confossi*（刺し貫かれた男の）と読むべきであることを見抜き、ブルマンの写本にもそれがあることを証言しており、これに私はヘルムシュテット写本（H.）を加えることができる。しかしながら G. 2 は異なっており、*Ossaque cum galea spargit Thitydeius* または *Thitieus ensis* とする。
@@ -1147,7 +1127,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **467** *Flagrantibus armis*（燃え盛る武具で）。第 394 行への注を見よ。
 - **468** G. 2 は *Ferro petit*、A. は *Ferro secat*。疑いなく *petat* と読むべきである。
 - **469** 流布本の *ense*（剣で）の代わりに *Vulnerat hasta*（槍で傷つける）と記した。ホメロスが『イリアス』V, 337 でそう伝えており、私の 2 つの写本もそうであるからである（もっとも G. 2 は同時に異読として *ense* を置いているが）。ウェルギリウス『アエネーイス』XI, 276 でもディオメデスが自分自身について同様に告白している: « quum ferro caelestia corpora demens Adpetii, et Veneris violavi vulnere dextram »。またオウィディウス Met. XV, 769 でも、ウェヌスが自らについて次のように述べている: « Quam modo Tydidae Calydonia vulneret hasta »。
-- **471** 手写本および印刷本は *Sidereo queritur sua vulnera Marti*（星の軍神マルスに自らの傷を訴える）を提示しているが、名高いドルプの指摘（p. 122）により、私は喜んで *sidereae matri*（星の母に）へと戻した。ホメロスも同様のことを命じている。彼は実に、傷ついたウェヌスが
+- **471** 手写本および印刷本は *Sidereo queritur sua vulnera Marti*（星の軍神マルスに自らの傷を訴える）を提示しているが、名高いドルプの指摘（p. 122）により、私は喜んで *sidereae matri*（星の母に）へと戻した。ホメロスも同様のことを命じている。彼は実に、傷ついたウェヌスが兄弟神マルスに戦車と馬を求めて天へと運ばれ、そこで母ディオネーに訴え出たと語っている（Iliad. V, 370: Ἡ δ᾽ ἐν γούνασι πῖπτε Διώνης δῖ᾽ Ἀφροδίτη Μητρὸς ἑῆς）。写字生たちによって母（*mater*）とマルス（*Mars*）の名がしばしば混同される例として Virg. Aen. IX, 584 があり、そこでは流布版が *Martis luco*（マルスの森で）を掲げているが、マクロビウスは V, 18 で *matris* と読んでおり、この名によって私はそこで崇拝されていたパリーキー神の母タレイアが理解されるべきだと考える。おそらく写字生たちが誤りに陥ったのは、他の詩人たちにおいて、ウェヌスから呼びかけられたマルスへの言及はなされているものの、母ディオネーについては同様になされていないためであろう。例えば Ovid. Rem. Am. 5: « Non ego Tydides, a quo tua saucia mater In liquidum rediit aethera Martis equis »（余はテューデウスの子ならず、彼の手で傷ついた汝の母はマルスの馬にて澄んだ霊気へと還りき）にその例が見られる。
 
 <!-- p. 557 (567) -->
 
@@ -1170,14 +1150,13 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）兄弟神マルスに戦車と馬を求めて天へと運ばれ、そこで母ディオネーに訴え出たと語っている（Iliad. V, 370: Ἡ δ᾽ ἐν γούνασι πῖπτε Διώνης δῖ᾽ Ἀφροδίτη Μητρὸς ἑῆς）。写字生たちによって母（*mater*）とマルス（*Mars*）の名がしばしば混同される例として Virg. Aen. IX, 584 があり、そこでは流布版が *Martis luco*（マルスの森で）を掲げているが、マクロビウスは V, 18 で *matris* と読んでおり、この名によって私はそこで崇拝されていたパリーキー神の母タレイアが理解されるべきだと考える。おそらく写字生たちが誤りに陥ったのは、他の詩人たちにおいて、ウェヌスから呼びかけられたマルスへの言及はなされているものの、母ディオネーについては同様になされていないためであろう。例えば Ovid. Rem. Am. 5: « Non ego Tydides, a quo tua saucia mater In liquidum rediit aethera Martis equis »（余はテューデウスの子ならず、彼の手で傷ついた汝の母はマルスの馬にて澄んだ霊気へと還りき）にその例が見られる。
 - **473** 流布本が *reduxit* としているのに対し、ヘルムシュテット写本（H.）から *Reducit* を復元した。
 - **475** ヴォルフェンビュッテル第2写本（G. 2）は *Horrendumque sonat*。
 - **476** ヴォルフェンビュッテル第2写本（G. 2）は *Hinc alius*。
 - **477** 刊本では *Conteritur* であるが、H. および G. 2 が持つ *Proteritur* を採った。同様に Virgilii Aen. XII, 329: « Semineces volvit multos, aut agmina curru Proterit »。
 - **479** *Quadrupedis tergo*（四足獣の背から）。もし作者が、傷のために馬から転落する騎馬の兵士を意味しているのだとすれば、彼はホメロスの趣意に反し、また戦場における騎兵を知らず、英雄たちが戦車から戦うものと伝えるトロイア戦争の著述家たちの慣習に反して書いたことになる。同様の誤りは下の 496 行でも生じており、そこではアガメムノンが *sublimis equo volat agmina circum*（馬上に高く陣列の周りを馳せ巡る）とある。確かに騎乗を支持するものとしてホメロスの箇所 Il. X, 513 を引くことはできるが、ホメロスは ἵππων ἐπεβήσατο（馬に乗った）と言っているため、戦車に繋がれた馬と解するのが自然であろう。ウェルンスドルフ、補遺にて。
 - **481** ヴォルフェンビュッテル第2写本（G. 2）は *Hic jacet exsanguis*。同様に Virg. Aen. IX, 753: « Collapsos artus atque arma cruenta cerebro Sternit humi moriens »。
-- **485** *Terga metit gladio*（剣で背を薙ぎ払う）。ファン・デル・デュッセンは『序説』(*Prodr.*) 27 頁で *petit gladio*（剣で背を襲う）を好んでいる。そして実に、われらの詩人も下の 594 行で次のように書-
+- **485** *Terga metit gladio*（剣で背を薙ぎ払う）。ファン・デル・デュッセンは『序説』(*Prodr.*) 27 頁で *petit gladio*（剣で背を襲う）を好んでいる。そして実に、われらの詩人も下の 594 行で次のように書いているからには、こちらのほうが適切に思われる: *Et modo terga petunt*。とはいえ、われらの詩人においては語の適切な選択が常に一定しているわけではなく、またおそらくウェルギリウスの半行 Aen. X, 513: « Proxima quaeque metit gladio »（剣で手当たり次第に薙ぎ払う）が彼の念頭にあったのかもしれないので、断定は控えたい。
 
 <!-- p. 558 (568) -->
 
@@ -1196,7 +1175,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）-いているからには、こちらのほうが適切に思われる: *Et modo terga petunt*。とはいえ、われらの詩人においては語の適切な選択が常に一定しているわけではなく、またおそらくウェルギリウスの半行 Aen. X, 513: « Proxima quaeque metit gladio »（剣で手当たり次第に薙ぎ払う）が彼の念頭にあったのかもしれないので、断定は控えたい。
 - **486** *Spes una Phrygum*（プリュギア人たちの唯一の希望）。ヘクトルに対して頻出する賛辞である。ペンタディウスの「ヘクトルの墓碑銘」に *Occubuere simul spesque salusque Phrygum*（プリュギア人の希望と救いとが同時に倒れた）とあり、また以下の 944 行でわれらの詩人は « Unus, tota salus in quo Trojana manebat, Hector adest » と述べている。――とりわけ Virgil. Aen. II, 281: « O lux Dardaniae! spes o fidissima Teucrum! »。パリ編者。――なおバルトは Adv. p. 2771 で、これおよび後続の箇所が実に見事に書かれていると明言している。
 - **488** 流布刊本は *Pecudes quum cernit*；H. は *pecudes dum vidit*；G. 2 は *quum vidit* であり、私にはこれが最善と思われた。群れに襲いかかる狼のこの描写は、とりわけ結びの言葉によって、全体として引き締まり生き生きとした（ἐνεργὴς）ものである。しかし私としては、狼の代わりにライオンを置いてほしかった。狼の力は、ここで描写されているほど恐れを知らず番人を意に介さないものではなく、それはむしろライオンのものであって、ウェルギリウスも Aen. XI, 810 以下で狼を勇敢というよりは狡猾なものとして巧みに描いているからである。バルトの判定（2771 頁）によれば、作者はこの直喩を少なからず気に入り、少し後にライオンの同様の直喩を繰り返した。この点において作者は誤りを犯し、過度に筆を弄したように見えるかもしれないが、それはホメロス自身の模倣からなされたものであろう。ホメロスも近接した二箇所（Iliad. V, 136 および 161）でディオメデスを家畜に襲いかかるライオンになぞらえている。その比喩はホメロス自身と同様、ウェルギリウスにも頻出する（Aen. IX, 339 以下、X, 723 以下を参照）。Ovid. Metam. V, 164 以下の虎の比喩と比較せよ。
 - **490** ライプツィヒ図書館所蔵の冊本で、古い手によって *Premit esuries* と訂正された。しかしすべての本は *esuriens* を有しており、意味の上でもより良く適合する。――なお、Val. Flaccus, VI, 615 にこれと類似の表現がある: « nec caede moratur in una Turbidus, inque omnes pariter furit »。パリ編者。
@@ -1265,7 +1243,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **520** *Antilochique Mydon*。ホメロスに基づいてこのように読まれるべきであることをボンダムが示した。刊本は *Antilochumque Mison*；A. は *Amphilogumque*；H. および G. 2 は *Milon* を有する。
 - **521** *Sarpedon sequitur*。私は最も明快なものとしてヘルムシュテット写本（H.）の表記を採用した。他の諸本の読異は挿入（補筆）によって損なわれているように見える。トリヌス版は *Sarpedon bello funesto praelia miscet*；写本 G. 2 は *Sarpedon in bella subit funestaque miscet*；A. およびライプツィヒ版は *Sarpedon bella funestaque praelia miscet* とする。
 - **523** Hom. Il. V, 628 から *Tlepolemus*（トレポレモス）と読むべきであることは明らかであり、ボンダムもこれに気づいた。さもなければ写本および刊本は *Triptolemus*（トリプトレモス）としている。
-- **525** *Tenuemque daret de corpore vitam*（肉体から微かな命を差し出した）、すなわち息を引き取ったということ。彼が *tenuem vitam*（微かな命）と呼ぶのは、ウェルギリウスが Georg. IV, 223 で讃えている人々、すなわち生き物の個々の魂は世界霊魂（anima mundi）の微粒子であり、死を通じてそこへと還っていくと説いた人々の考えに即している。ウェルギリウスは前掲箇所で「ここから、生まれるときに各人が自分自身のために
+- **525** *Tenuemque daret de corpore vitam*（肉体から微かな命を差し出した）、すなわち息を引き取ったということ。彼が *tenuem vitam*（微かな命）と呼ぶのは、ウェルギリウスが Georg. IV, 223 で讃えている人々、すなわち生き物の個々の魂は世界霊魂（anima mundi）の微粒子であり、死を通じてそこへと還っていくと説いた人々の考えに即している。ウェルギリウスは前掲箇所で「ここから、生まれるときに各人が自分自身のためにかすかな命を引き寄せる［« Quemque sibi tenues nascentem arcessere vitas »］」と述べている。また Aen. IV, 705: « omnis et una Dilapsus calor, atque in ventos vita recessit »（熱気はことごとく去り、命は風の中へと退いた）。
 
 <!-- p. 561 (571) -->
 
@@ -1282,13 +1260,12 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）かすかな命を引き寄せる［« Quemque sibi tenues nascentem arcessere vitas »］」と述べている。また Aen. IV, 705: « omnis et una Dilapsus calor, atque in ventos vita recessit »（熱気はことごとく去り、命は風の中へと退いた）。
 - **527** ウリクセスは *fraudis commentor*（詐術の考案者）と呼ばれているが、それはあたかもこれが彼の特技であるかのようであり、ホメロスや他の古代人によって常に彼に帰せられている性質である、とバルトは Adv. LIX, 15 で述べている。Virgil. Aen. II, 164: « scelerumque inventor Ulysses »（悪謀の考案者ウリクセス）。われらの詩人も下の 579 行で同じ表現を繰り返している。同様にオウィディウスも彼について Met. XIII, 31 で « quid sanguine cretus Sisyphio, furtisque et fraude simillimus illi » と述べており、すぐ後の 38 行でもその偽り言（*commenta*）を指摘している。ここからまた、ファン・デル・デュッセンがわれらの詩人の 65 行への注で指摘しているように、ドーシアダースの第二の『祭壇』においてウリクセスは φὼρ（盗人）と呼ばれており、サルマシウス（Salmasius）が注釈 156 頁で詳述している通りである。
 - **528** *Et septem juvenum*（そして七人の若者の）。ホメロスが Il. V, 677 で列挙しているリュキア人たち、すなわちコイラノス、アラストル、クロミオス、アルカンドロス、ハリオス、ノエモン、プリュタニスのことである。
 - **529** ヴォルフェンビュッテル第2写本（G. 2）は語順を異にして *Hinc patriae culmen pugnat* とする。ファン・デル・デュッセンは 29 頁で *columen*（大黒柱／支柱）と読む方を好んでおり、それは実にヘクトルに極めて適しており、上にわれらの詩人が 486 行で彼に与えたもう一つの賛辞 *spes una Phrygum*（プリュギア人の唯一の希望）にも最もよく合致している。同様にセネカの Troad. 126 行で、ヘクトルについて次のようにある: « Columen patriae, mora fatorum, Tu praesidium Phrygibus fessis, Tu murus eras »。――« Graium murus Achilles »（ギリシア人の防壁アキレウス）、Ovid. Met. XIII, 281。スカーエワについて Lucan. VI, 201: « stat non fragilis pro Caesare murus, Pompeiumque tenet »。なおセネカが前掲箇所で付け加えている « Tecum cecidit, summusque dies Hectoris idem patriaeque fuit » を、われらの詩人は下の 1061 行で模倣したように思われる。本著作第2巻329頁のペンタディウスの「ヘクトルの墓碑銘」に対するわれわれの注を参照。パリ編者。――とはいえ、本文自体の語を変更したいとは思わない。なぜなら *culmen*（頂／頂点）もヘクトルに不適切ではなく、少なくとも彼の最高の尊厳を示しているからである。まさしく同様にコルネリウス・セウェルスはキケローを « Egregium semper patriae caput »（常に祖国の卓越した首領）と呼んでいる（本巻の上の211頁）。
 - **530** ヴォルフェンビュッテル第2写本（G. 2）は *Illic Thitides*。
 - **533** G. 2 は *Clypeo quem sacra virago* と読む。*Virago*（女傑／男勝りの乙女）はパラスに関して頻出する語であり、ほぼ彼女固有の呼称である。オウィディウスは Met. VI, 130 で *flava virago*（金髪の女傑）と呼び、バルトの判断（前掲書 2806 頁）によれば、*sancta virago*（聖なる女傑）は純潔であると同時にマルス的、すなわち好戦的であることを示唆している。
-- **534** 確かにすべての本はここで *Egit, et extrema* と読んでいる。しかしファン・デル・デュッセンは 29 頁で、先行する盾について理解して *Fregit*（打ち砕いた）と読むべきであると考え、われらの詩人が模倣したオウィディウスの箇所 Met. V, 172: « Non circumspectis exactum viribus ensem Fregit » によってそれが裏付けられるとする。しかし私には
+- **534** 確かにすべての本はここで *Egit, et extrema* と読んでいる。しかしファン・デル・デュッセンは 29 頁で、先行する盾について理解して *Fregit*（打ち砕いた）と読むべきであると考え、われらの詩人が模倣したオウィディウスの箇所 Met. V, 172: « Non circumspectis exactum viribus ensem Fregit » によってそれが裏付けられるとする。しかし私には*Aegide et extrema percussum cuspide caedit*（アイギスと槍の切っ先で打たれた彼を打ち倒す）と読むべきであることは疑いようがない。なぜなら、パッラスは作者が前に挙げたマールスの盾に対してアイギスを対置させたと見なされるべきであり、マールスを打ち負かすにあたっては、パッラスの最大の威力が宿ると信じられていたアイギスを用いることが不可欠であったからである。このため、ホメーロスの Iliad. XVII, 593 でもユピテル（ゼウス）がアイギスによってアカイア軍を敗走させたと語られている。写字生たちによって語句 *Aegide et* がいかに容易に *Egit et* へと誤写され得たかは、中世に慣用された筆記の習俗に通じた者なら知るところである。そしてこの出来事を語るホメーロス（Iliad. V, 841）はアイギスについて全く言及していないものの、ホメーロスに忠実に従うことは稀でラテン詩人たちに追随することの多いわれらの詩人は、おそらくこの箇所でホラーティウスを念頭に置いていたのであろう。ホラーティウスは Carm. I, 15, 11 で、パッラスがまさにこの戦いでアイギスを用いたと述べている: « Jam galeam Pallas et aegida Currusque et rabiem parat »。――またオウィディウスも Met. V, 47 で次のように述べている: « Bellica Pallas adest, et protegit aegide fratrem »。パリ編者。
 
 <!-- p. 562 (572) -->
 
@@ -1305,7 +1282,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）*Aegide et extrema percussum cuspide caedit*（アイギスと槍の切っ先で打たれた彼を打ち倒す）と読むべきであることは疑いようがない。なぜなら、パッラスは作者が前に挙げたマールスの盾に対してアイギスを対置させたと見なされるべきであり、マールスを打ち負かすにあたっては、パッラスの最大の威力が宿ると信じられていたアイギスを用いることが不可欠であったからである。このため、ホメーロスの Iliad. XVII, 593 でもユピテル（ゼウス）がアイギスによってアカイア軍を敗走させたと語られている。写字生たちによって語句 *Aegide et* がいかに容易に *Egit et* へと誤写され得たかは、中世に慣用された筆記の習俗に通じた者なら知るところである。そしてこの出来事を語るホメーロス（Iliad. V, 841）はアイギスについて全く言及していないものの、ホメーロスに忠実に従うことは稀でラテン詩人たちに追随することの多いわれらの詩人は、おそらくこの箇所でホラーティウスを念頭に置いていたのであろう。ホラーティウスは Carm. I, 15, 11 で、パッラスがまさにこの戦いでアイギスを用いたと述べている: « Jam galeam Pallas et aegida Currusque et rabiem parat »。――またオウィディウスも Met. V, 47 で次のように述べている: « Bellica Pallas adest, et protegit aegide fratrem »。パリ編者。
 - **536** ヴォルフェンビュッテル第2写本（G. 2）は *Illic aethereo*。詩人は同様の事柄について上で用いた 471 行を繰り返している。
 - **537** *Jurg. suffert*（叱責を甘受する）。61 行および 104 行を参照。
 - **538** ボンダムおよびファン・デル・デュッセンは前掲箇所で、ホメロスの VI, 8 に基づいて *Acamantem*（アカマスを）と読んでいる。流布本は *Atamantem*。
@@ -1345,7 +1321,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **553** ヴォルフェンビュッテル第2写本（G. 2）は *Decernere ferro*。
 - **555** *Et unde ferat*（そしてどこから携えてきたのか）、すなわち武器を。H. および G. 2 に基づきこのように校訂した。流布本は *Quis sit et unde foret*。
 - **557** *Te, scelerate*（汝、悪漢よ）: これはホメロスの Iliad. VI, 123 以下のディオメデスの穏やかな弁舌に比して確かに厳しすぎるが、写本 H の読異 *te celerare furentem*（汝が狂乱して急ぐのを）も何の助けにもならない。――しかしバルトは Adv. XXV, 15 で、*sceleratus* はしばしば「厄介な、過酷な（molestus）」や「不敬な」の意で用いられると注意を促している。実際ウェルギリウスも « sceleratum frigus »（酷い寒さ）と言い、ルティリウスも « Obruerint citius scelerata oblivia solem »（忌まわしき忘却のほうが早く太陽を覆い尽くそう）と述べている。パリ編者。
-- **559** *Veneris quae vulnere dex-*
+- **559** *Veneris quae vulnere dextram* をすべての本が与えている。バルトは Adv. p. 2807 で、*dextram*（右手）という語を次のように反復して解すべきであると説いている: *Vides dextram, quae Veneris dextram vulneravit*（汝は見ている、ウェヌスの右手を傷つけた右手を）。そして、ある語が同じ格配置で二つの事柄に適合し得るとき、それを一度だけ置き、しかも両方の箇所に適用されねばならないようにする、詩人たちに慣用の修辞法であるとする。このようにして彼は、われらの詩人が 964 行で、重ねるべきであった接尾・接続辞 *quam* を省略したと考えている: *Quam post elapsam*、すなわち *Quam postquam elapsam vitavit*。しかしこの箇所では、先行する *hospitis* により単純に関係づけられるよう、*qui vulnere* と読むほうが勝っている。
 
 <!-- p. 564 (574) -->
 
@@ -1367,7 +1343,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）-*tram* をすべての本が与えている。バルトは Adv. p. 2807 で、*dextram*（右手）という語を次のように反復して解すべきであると説いている: *Vides dextram, quae Veneris dextram vulneravit*（汝は見ている、ウェヌスの右手を傷つけた右手を）。そして、ある語が同じ格配置で二つの事柄に適合し得るとき、それを一度だけ置き、しかも両方の箇所に適用されねばならないようにする、詩人たちに慣用の修辞法であるとする。このようにして彼は、われらの詩人が 964 行で、重ねるべきであった接尾・接続辞 *quam* を省略したと考えている: *Quam post elapsam*、すなわち *Quam postquam elapsam vitavit*。しかしこの箇所では、先行する *hospitis* により単純に関係づけられるよう、*qui vulnere* と読むほうが勝っている。
 - **560** *Perculit* の代わりに、G. 2 は誤って *Protulit* と書く。さらに H. は *pupugit certamine* とするが、おそらく *retudit* のほうが適切であろう。――しかしこの語は、同様の複合語 *repulit*, *recidit* と同じく、優れた詩人たちにおいては第一音節を長くして用いられるのが通例である。そして J. シュラーダーは『校訂書序文』(*Praefat. ad lib. Emend.*) 42 頁で、より蓋然性高く « summo pepulit certamine Martem » と校訂している。パリ編者。
 - **562** G. 2 およびライプツィヒ版（ed. L.）は *Post hoc*。
 - **565** *Ad pectora natum tenet*（子を胸に抱き寄せる）。Virg. Aen. VII, 318: « Et trepidae matres pressere ad pectora natos »。
@@ -1426,7 +1401,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **590 (LL —)** *Concurrunt*（激突する）。この行も H. には欠けており、ここでもまったく必要とは見えない。
 - **593 (LL 591)** H. および G. 2 に基づき *Decernunt*（決戦する）を復元した。流布本は *Decertant* を持つ。行の残りの部分について刊本は *partesque oculis rimantur apertis*（開かれた眼で各所を探る）と読んでいる。バルトは Adv. p. 2807 で誤謬を嗅ぎつけ、*partesque oculis rimantur opertas*（眼で覆われた部位を探る）と書くよう命じ、こう付け加えている: 「開かれた（無防備な）部位を探ると書くのは正気の判断ではない。すでに露わになっているものは詮索・探査を要しないからである」。しかしファン・デル・デュッセンは 33 頁でより見事に *rimantur apertas* と校訂している。すなわち、眼に開かれている（露出している）部位を剣や槍で探る（突く）という意味である。われらの詩人自身がこの行の意味を下掲の 605 行で明らかにしている: « quaque patebat Nuda viri cervix, fulgentem dirigit ensem »（そして男のむき出しの首筋が露出していた箇所へ、輝く剣を向ける）。同様の趣旨で Virgil. Aeneid. XII, 920: « telum Aeneas fatale coruscat, Sortitus fortunam oculis »。――キケロは『ウェッレース弾劾演説』V (VII), 71 で、戦う者たちのこの習慣に言及している: « Si ullum locum aperuerimus suspicioni aut crimini, accipiendum est statim vulnus »（もし疑念や告発に少しでも隙を見せるなら、直ちに傷を受けねばならない）。パリ編者。
 - **596 (LL 594)** *Impletur vocibus aether*（天空は叫び声で満たされる）。続く 604 行に至るまでの詩句の箇所は、諸写本において驚くほど混乱し、改変され、補筆されており、ほぼ個々の写本が異なった形で示している。私としては最善と思われるように訂正・確定せざるを得なかった。より完全な治療は、より傷のない写本から期待されねばならない。そして、それを最も確実に入手し得たはずのヴォルフェンビュッテル第1写本（G. 1）は、ここで欠落している。
-- **597** *Alterni vibrant gladios*（交互に剣を振る）。ここでアナベルク版（A.）、ライプツィヒ版（L.）、トリヌス版（T.）は *Alternos fibrant gladios* と読んでいる。私はこの行を、ヘルムシュテット写本がそれを示している位置へと復帰させたが、同写本は *librant gladios* と読んでいる。刊本群は、ヴォルフェンビュッテル第2写本（G. 2）と同様、これを 599 行の *modo dentibus uncis* の句の後に置いている。そのためバルトは Adv. p. 2807 で、アプレイウスが「牙の槍」と言ったように、作者が野猪について「牙の剣」と言ったのだと考えている。しかしこの行が注記（グロッサー）であることは、
+- **597** *Alterni vibrant gladios*（交互に剣を振る）。ここでアナベルク版（A.）、ライプツィヒ版（L.）、トリヌス版（T.）は *Alternos fibrant gladios* と読んでいる。私はこの行を、ヘルムシュテット写本がそれを示している位置へと復帰させたが、同写本は *librant gladios* と読んでいる。刊本群は、ヴォルフェンビュッテル第2写本（G. 2）と同様、これを 599 行の *modo dentibus uncis* の句の後に置いている。そのためバルトは Adv. p. 2807 で、アプレイウスが「牙の槍」と言ったように、作者が野猪について「牙の剣」と言ったのだと考えている。しかしこの行が注記（グロッサー）であることは、その転置自体から明らかである。ヘルムシュテット写本が置いている位置においては、いまだ相討ち合うヘクトールとアイアースについて語られており、剣（*gladios*）を固有の意味で解することができるため、確かにより適切に見える。しかしそれでも、この行自体余剰であり挿入としても稚拙である。なぜなら、作者が後に置かれた直喩の後に初めて扱うつもりであったはずの「負わされた傷」に言及しているからである。それゆえ私はこれを疑わしいものとして分離し、角括弧で囲んだ。
 
 <!-- p. 567 (577) -->
 
@@ -1440,7 +1415,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）その転置自体から明らかである。ヘルムシュテット写本が置いている位置においては、いまだ相討ち合うヘクトールとアイアースについて語られており、剣（*gladios*）を固有の意味で解することができるため、確かにより適切に見える。しかしそれでも、この行自体余剰であり挿入としても稚拙である。なぜなら、作者が後に置かれた直喩の後に初めて扱うつもりであったはずの「負わされた傷」に言及しているからである。それゆえ私はこれを疑わしいものとして分離し、角括弧で囲んだ。
 - **598 (LL 595)** *Exacuunt fervoribus iras*（激情によって怒りを研ぎ澄ます）。流布刊本に従ってこのように校訂した。ヘルムシュテット写本（MS Helmst.）はこの行を改変し、さらにもう一行増やしている: « Non sic setigeri rapidis fervoribus iras Exacuunt, silvas complentes murmure vasto »（剛毛の猪もかくの如く猛き激情で怒りを研ぎ澄まし、巨きな唸り声で森を満たすことはない）。しかし私は後者の行を排除する。なぜなら同じことが、間もなく 602 行において、ほぼ言葉さえ変えずに述べられているからである。
 - **599 (LL 596)** 複数の写本は確かに *Pectoribusque petunt* と有しているが、私は次の行から *premunt* をここへ持ってくるべきだと考えた。その語は流布本において次の行に読まれているものの、あちらよりもこちらの *pectoribus*（胸）とともに用いるほうが適しているからである。
 - **600 (LL 598)** 刊本は *Fortia terga premunt* と有している。そこでは少し前に *fortes clypeos*（頑丈な盾）と言ったのと同様に *fortia terga*（強靭な背）と言ったのである。しかしヘルムシュテット写本は *duraque terga petunt* とする。ここで *dura*（硬い）も詩人たちの用例によって弁護できるが、余剰の接続辞 *-que* がそれが真正でないことを示唆していなければの話である。野猪の背がなぜ *dura* と呼ばれるのかは、Virg. Georg. III, 256 が説明している: « fricat arbore costas, Atque hinc atque illinc humeros ad vulnera durat »（木に肋骨をこすりつけ、傷口に対抗してあちこち肩を硬く鍛える）。これゆえオリュンピウス［ネメシアヌス］の Laud. Hercul. 110 において、猪は « duratus armos scopulis »（岩で肩を硬く鍛えた）と呼ばれている。
@@ -1477,7 +1451,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **611 (LL 609)** H. は *Acrius in pugnam*；G. 2 は *Acrior in pugnam*；A. は *Acrius in pugna*。これらからすると、おそらく « Acrius impugnans, rursus consurgit in hostem »（より激しく攻め立てつつ、再び敵へと立ち向かう）と書くべきであろう。
 - **614 (LL 612)** 写本 H は誤って *Ingentis clypei*；G. 2 は *depulit ictum*；流布本は *reppulit*。*Clypeo septemplice*（七重の盾で）はオウィディウスに倣ったものであり、彼は Met. XIII, 2 で « clypei dominus septemplicis Ajax »（七重の盾の主アイアス）といい、また同書 346 行で « frustra Telamone creatus Gestasset laeva taurorum tergora septem »（テラモンの子は無駄に左手に七重の牛革を帯びていたことになろう）と述べている。ウェルギリウスは Aen. XII, 925 でトゥルヌスについてこう述べている: « orasque recludit Loricae, et clypei extremos septemplicis orbes »（胸甲の縁を切り開き、七重の盾の最外周の輪を貫く）。
 - **616 (LL 614)** G. 2 およびアナベルク版（Annab.）は *Quem levat exceptum*。流布本は *exemptum*。
-- **617 (LL 615)** ヴォルフェンビュッテル第2写本（G. 2）は *Integrat ac animum*。
+- **617 (LL 615)** ヴォルフェンビュッテル第2写本（G. 2）は *Integrat ac animum*。*Integrare*（新たにする）は、バルトの指摘（*Adv.* p. 2807）によれば、元の完全な状態に戻すこと（*in integrum*）、更新することを実に見事に意味している。上の 101 行で彼が « Et Troum renovare velis in praelia vires »（そして戦いへ向けてトロイア勢の力を一新させようと欲する）と言ったのと同様である。Statius, *Theb.* VIII, 657: « bellum integrabat Enyo »。Seneca, *Medea*, v. 672: « semet dolor Accendit ipse, vimque praeteritam integrat »。
 
 <!-- p. 569 (579) -->
 
@@ -1501,7 +1475,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）*Integrare*（新たにする）は、バルトの指摘（*Adv.* p. 2807）によれば、元の完全な状態に戻すこと（*in integrum*）、更新することを実に見事に意味している。上の 101 行で彼が « Et Troum renovare velis in praelia vires »（そして戦いへ向けてトロイア勢の力を一新させようと欲する）と言ったのと同様である。Statius, *Theb.* VIII, 657: « bellum integrabat Enyo »。Seneca, *Medea*, v. 672: « semet dolor Accendit ipse, vimque praeteritam integrat »。
 - **618 (LL 616)** ヴォルフェンビュッテル第2写本（G. 2）は *In undis*。
 - **622 (LL 620)** G. 2 は *Tum bello*。A. および T. は *Tunc*。
 - **623 (LL 621)** A. は誤って *Quae te terra viris*。Virg. *Aen.* I, 606: « qui tanti talem genuere parentes »。
@@ -1510,7 +1483,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **628 (LL 626)** トリヌスおよびスポンダヌスの刊本は *Hector et Hesionae ... recordans* と読んでいた。ファン・デル・デュッセンは 34 頁で *Hector at Hesionae* と読むことを勧めている。しかしヘルムシュテット写本（H.）は *Hector ut Esionae nomen casusque recordat* としている。ヴォルフェンビュッテル第1写本（G. 1）も同様であり、この行では A. や旧ライプツィヒ版とともに *Hector ut Esione ... recordans* と続けている。これらの権威に基づき、私は *ut* と *recordat* を採用することを好む。前者は文脈の連続性をよく支えており、また *recordat*［能動態］は、古風な動詞の形式を時折用いることが多くの用例から知られているこの三流詩人にふさわしいからである。――上の 456 行の注、およびネメシアヌスの『鳥刺し考』(*De Aucupio*) 断片への注を参照されたい。パリ編者。――なお、ここで言及されているヘシオネは、トロイア王ラオメドンの娘であり、海獣に差し出されていたところをヘラクレスによって救出された。その後トロイアが陥落した際、ヘラクレスは最初に城壁をよじ登ったテラモンに彼女を妻として与えた。Ovid. *Metam.* XI, 216 以下。
 - **629 (LL 627)** G. 1 および 2 は *Sanguis communis utrique*。流布本は *est* を加える。
 - **630 (LL 628)** H.、G. 1、および L. は *Et prior Ajacem*。
-- **632 (LL 630)** *Accipit insignem*。これは写本 H. および G. 2 の読みであり、他の諸本における « Accepit balteum vario caelamine sculptum » よりも確かに優れている。
+- **632 (LL 630)** *Accipit insignem*。これは写本 H. および G. 2 の読みであり、他の諸本における « Accepit balteum vario caelamine sculptum » よりも確かに優れている。ヴォルフェンビュッテル第1写本（G. 1）は *Concipit insignem* を提示している。作者は Virg. *Aen.* X, 496: « rapiens immania pondera baltei » の例に倣って *balteum* を2音節とした。Ovid. *Met.* XIII, 291 は *caelamina clypei*（盾の彫刻）と言っている。
 
 <!-- p. 570 (580) -->
 
@@ -1533,7 +1506,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）ヴォルフェンビュッテル第1写本（G. 1）は *Concipit insignem* を提示している。作者は Virg. *Aen.* X, 496: « rapiens immania pondera baltei » の例に倣って *balteum* を2音節とした。Ovid. *Met.* XIII, 291 は *caelamina clypei*（盾の彫刻）と言っている。
 - **636 (LL 634)** トリヌス版が *avide* としていたのに対し、G. 1、2、A.、および L. から *Atque avidi* を復元した。
 - **637 (LL 635)** *Postera quum primum*（明くる朝が最初に……するや）。ボンダムは、作者がこの行で同様にオウィディウスに倣ったと考えている。*Met.* XV, 665: « Postera sidereos Aurora fugaverat ignes »、および *Met.* IV, 81: « Postera nocturnos Aurora removerat ignes »。――またウェルギリウスの箇所 *Aeneid* III, 521 も援用できよう: « Jamque rubescebat stellis Aurora fugatis »。パリ編者。――しかし私としては、むしろウェルギリウスの *Aen.* V, 42: « Postera quum primo stellas Oriente fugarat Clara dies, socios in coetum litore ab omni Advocat Aeneas » がここで採用されたと見る。旧ライプツィヒ版は *fugaret* としているが、あまり正しくない。
 - **638 (LL 636)** G. 1 および 2 は *Tum maximus*。他は *tunc*。
@@ -1569,7 +1541,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **653 (LL 651)** H.、A.、および L. は *Superos Jovis*。T. は *Superos pater* だが、*Jovis* は写本の権威によって十分に支持されていると思われる。――H. は *Et monet armis*；G. 1 は *et monet orbem*。
 - **654 (LL 652)** H.、G. 1、および 2 は *Sua dicta*。流布本は *Sua fata*。
 - **655 (LL 653)** G. 2、A.、および L. は *Dilabitur*。G. 2 は *horas*。
-- **656 (LL 654)** G. 1 および 2、A.、L. は *Consedit montibus*。トリヌスおよびスポンダヌスの版は *concedit*。――
+- **656 (LL 654)** G. 1 および 2、A.、L. は *Consedit montibus*。トリヌスおよびスポンダヌスの版は *concedit*。―― *simul* の代わりに *super* と読まれるべきであると思われる。上の 65 行でこれが *simul* と混同されていたのと同様である。パリ編者。
 
 <!-- p. 572 (582) -->
 
@@ -1594,7 +1566,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）*simul* の代わりに *super* と読まれるべきであると思われる。上の 65 行でこれが *simul* と混同されていたのと同様である。パリ編者。
 - **657 (LL 655)** H. は *Inde videns aciem Iliacam*。G. 2 は *Tum videt acies Iliacas*。
 - **659 (LL 657)** H. は *Fataque dira*。
 - **661 (LL 659)** G. 2 は誤って *Conditus ira*。
@@ -1664,7 +1635,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **694 (LL 692)** H. は *Ulla ferus cepit*。流布本が *non illum redditus* としているのに対し、G. 2 から *Nec enim illum redditus* を復元した。
 - **695 (LL 693)** L. は *Briseis de corpore movit*。
 - **697 (LL 695)** G. 2 に基づき *Hinc dapibus* を与えた。他は *Et dapibus curant* と読んでいる。この行に G. 2 は別の行を付加している: « Per conversa poli quum tertia pars superesset »。これが拙劣に生じた付加句であり注釈句（グロッサ）であることは、699 行から看取できる。
-- **698 (LL 696)** この行および後続の行は、諸本においてきわめて破損した状態で残されている。流布本は *Alterius noctis tarde labentibus astris* と読んでいる。ヴォルフェンビュッテル第1写本（G. 1）は *Ulterius tenebrae tarde*。ヘルムシュテット写本（H.）および G. 2 は *Alterius tenebrae*；同じく G. 2 および L. は *tardis labentibus*、そして A. は *astris* の代わりに *armis* としている。ここでは、ホメロスから明らかなように、別の夜ではなくまさに同じ夜に行われた新たな出来事の叙-
+- **698 (LL 696)** この行および後続の行は、諸本においてきわめて破損した状態で残されている。流布本は *Alterius noctis tarde labentibus astris* と読んでいる。ヴォルフェンビュッテル第1写本（G. 1）は *Ulterius tenebrae tarde*。ヘルムシュテット写本（H.）および G. 2 は *Alterius tenebrae*；同じく G. 2 および L. は *tardis labentibus*、そして A. は *astris* の代わりに *armis* としている。ここでは、ホメロスから明らかなように、別の夜ではなくまさに同じ夜に行われた新たな出来事の叙述が始まり、後続の行で *pars tertia noctis*（夜の第三の部分）が付け加えられているからには、流布本が直前の *lenique sopore* と結びつけているように見える *alterius noctis*（別の夜の）は、ここに位置を占めることができない。むしろ作者は、上に述べられた事柄が起きたその夜の、まもなく第三の部分を付け加えることになる第二の部分（もうひとつの部分）を意味しようとしたのである。したがって、私は次のように読むべきであると考える：*Altera transibat*、すなわち *pars noctis*（夜の別の部分が過ぎ去りつつあった）、あるいはこれを好むならば *Altera transierat*（過ぎ去っていた）。この読異は、写本群の筆跡の痕跡である *Alterius tenebrae* から難なく引き出すことができる。
 
 <!-- p. 575 (585) -->
 
@@ -1684,7 +1655,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）―が始まり、後続の行で *pars tertia noctis*（夜の第三の部分）が付け加えられているからには、流布本が直前の *lenique sopore* と結びつけているように見える *alterius noctis*（別の夜の）は、ここに位置を占めることができない。むしろ作者は、上に述べられた事柄が起きたその夜の、まもなく第三の部分を付け加えることになる第二の部分（もうひとつの部分）を意味しようとしたのである。したがって、私は次のように読むべきであると考える：*Altera transibat*、すなわち *pars noctis*（夜の別の部分が過ぎ去りつつあった）、あるいはこれを好むならば *Altera transierat*（過ぎ去っていた）。この読異は、写本群の筆跡の痕跡である *Alterius tenebrae* から難なく引き出すことができる。
 - **699 (LL 697)** 刊本は確かに *pars altera noctis* と読んでいるが、これは明白な改竄である。私の手稿（写本）はすべて *pars tertia noctis* としており、これが翻訳元のホメロスの詩行（*Iliad* X, 252: Ἄστρα δὲ δὴ προβέβηκε· παρῴχηκέν τε πλέων νὺξ Τῶν δύο μοιράων, τριτάτη δ᾽ ἔτι μοῖρα λέλειπται）によっても裏づけられている。
 - **700 (LL 698)** 刊本は *Tunc Danaum* を有し、G. 2 は *Tum Danaum* とするが、私はヘルムシュテット写本（H.）および G. 1 に基づき *Quum Danaum* を復元すべきであると判断した。なぜなら、これは先行する時の表示に関係づけられるべきであり、私が述べたようにそれが翻案された元のホメーロスの詩行は、ここで話題となっているまさにその遠征にディオメーデースとともに出発しようとするオデュッセウスによって語られているからである。*Aetolius* の代わりに、A. は *Idomeneius heros* を有する。
 - **702 (LL 700)** G. 1、2、A. および L. は *Secum tacite* とするが、*tacito* は後続の *studio* に係っている。Virg. Aen. IX, 373: « sublustri noctis in umbra »。
@@ -1746,7 +1716,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **728 (LL 726)** 大半の諸本は *Concilium Priami* と読むが、ライプツィヒ版は *Consilium* としており、後者のほうが好ましいと思われる。H. は *Priami pandam* とする。
 - **729 (LL 727)** *Quid Troja pararet*（トロイアが何を企てていたか）。バルトは『雑考』(*Adv.*) LVIII, 14, p. 2752 で、トロイアの首領たちの代わりに *Troja* と言うのはあまり美しくないと述べている。しかしながら、これらの語はオウィディウスの Met. XIII, 244 から借用されたものであり、そこではウリクセスが同じ出来事を次のように詳述している: « Ausum eadem, quae nos, Phrygia de gente Dolona Interimo; non ante tamen, quam cuncta coegi Prodere, et edidici, quid perfida Troja pararet. Omnia cognoram »。
 - **730 (LL 728)** *Fauces mucrone recluso*。トリヌスのバーゼル版はこの通りであるが、A. および L. は *revulso* の誤りと思われる *mucrone refulso* を持つ。アントニウス・デ・ローイ（前掲書 98 頁）は、*recluso* をそのまま維持すべきか、それとも *reclusas* に改めるべきかを迷っている。どちらの言い回しにも用例を挙げることができるからである。しかし私は *reclusas* を採ることに躊躇しないし、あるいはむしろ破損した *refulso* から *revulsas* を採ることも躊躇しない。なぜなら G. 1 が明白に *reclusas* を掲げており、作者の趣意もそれを要求していると思われるからである。というのも、私は *fauces mucrone reclusas*（あるいは *revulsas*）*detrudunt* という言い回しが、ドロンの首が喉を切り裂かれて胴体から切り落とされたことを意味すると考えるからである。ホメロスが彼が斬首された次第を伝えている通りである（Iliad. X, 455 以下）。――同様にユウェナリスは Sat. IV で *jugulos aperire*（喉を切り開く）と言った。また Horat. Epod. XVII, 71: « Modo ense pectus Norico recludere »。パリ編者。――したがって、動詞 *detrudunt*、すなわち *dejiciunt*（突き落とす／切り落とす）は保持することができる。他所ではあまり見られないこの語の代わりに、高名なデ・ローイは *detruncant* を、ファン・デル・デュッセン（37 頁）は *pertrudunt* を復元しようとしている。
-- **731 (LL 729)** A.、L.、T. にある *Detrudunt* に対して、ヘルムシュテット写本（H.）は *Recludunt* を持つ。そこからあるいは *fauces mucrone retruso*（深く突き刺された、隠された）*Recludunt* と読むべきであったかもしれない。――また動詞 *Detrudunt* は Virg. Aen. IX, 496 から繰り返されたものと思われる: « tuo-
+- **731 (LL 729)** A.、L.、T. にある *Detrudunt* に対して、ヘルムシュテット写本（H.）は *Recludunt* を持つ。そこからあるいは *fauces mucrone retruso*（深く突き刺された、隠された）*Recludunt* と読むべきであったかもしれない。――また動詞 *Detrudunt* は Virg. Aen. IX, 496 から繰り返されたものと思われる: « tuoque Invisum hoc detrude caput sub Tartara telo »。パリ編者。――H. および T. にある *juveni* の代わりに、G. 1、A.、L. は *juvenis* を持ち、こちらのほうがより正しいと私は考える。
 
 <!-- p. 578 (588) -->
 
@@ -1763,7 +1733,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）-que Invisum hoc detrude caput sub Tartara telo »。パリ編者。――H. および T. にある *juveni* の代わりに、G. 1、A.、L. は *juvenis* を持ち、こちらのほうがより正しいと私は考える。
 - **733 (LL 731)** G. 2 は *Per herbas*。
 - **734 (LL 732)** *Exanimant* が能動態の形で、刃物で切り殺す・殺害するという意味で用いられるのは、より優れた著述家たちの間では比較的稀であると私は考える。――流布本は *Tunc tristi* とするが、私は G. 2 にある *tum* を採った。
 - **735 (LL 733)** *Candore nitentes*（白さに輝く）。同様に Virg. Aen. XII, 84: « Qui candore nives anteirent, cursibus auras »。
@@ -1771,7 +1740,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **737 (LL 734)** 流布本は *Thraces equos* を持つ。ヴァルケナールは『エウリーピデース散逸劇断片研究』(*Diatr. in Eurip. perd. dram. reliq.*) 701 頁において *Thracis* を欲したと、前掲書のドルプが引用しているが、ドルプ自身はオウィディウスの Met. IX, 194: « Quid? quum Thracas equos humano sanguine pingues, Plenaque corporibus laceris praesepia vidi » に基づき *Thracas equos* を好んでいる。ファン・デル・デュッセン（37 頁）は、*Thracis* と校訂すべきか *Thracas* とすべきか迷っている。私は、真に最善の写本である G. 1 にそのように書かれているのを見たため、*Thracis* を選んだ。なお、その形 *Thraces* が他の詩人たちの写本においてしばしば現れることは、オウィディウスの前掲箇所に対するハインシウスが証言している。Statius, Theb. VI, 486: « sed Thraces equi ut videre jacentem Hippodamum; redit illa fames »。――トリヌス版およびスポンダヌス版は *Quos nec praecedere ventus* とする。ドルプもファン・デル・デュッセンもともに *quos nec praecederet Eurus* と校訂している。詩人たちは俊足をとりわけ東風（エウルス）に比べるのが常だからである。Virg. Aen. VIII, 223 および Horat. Carm. II, 16, 24 を見よ。また学者たちは Virg. I, 317 において *Hebrus* の代わりに *Eurus* を置くことを欲している。この箇所では推測の必要すらなく、私の手稿（写本）のすべて、そしてこれらとともに古いライプツィヒ版が *nec praecederet Eurus* を保持しており、ライデン写本にも同じ読異があることをドルプが証言している。
 - **738 (LL 735)** G. 2 は *Non posset volucris*。同様に Virgilius, Aen. V, 242: « illa Noto citius volucrique sagitta Ad terram fugit »。
 - **739 (LL 736)** G. 2 は *Tum quidam Argolicas*。
-- **740 (LL 737)** *Nestoris accipit aetas*（ネストルの齢が受け入れる）、すなわち、老いたネストルが彼らの到着を真っ先に察知し、喜んで迎えるということである。これはホメロス X, 532 から理解できる。別の箇所、131 行において、われらの詩人は助言を与えることが話題となっている文脈で抽象表現 *prudentia Nestoris*（ネストルの思慮）を用いているが、ここでは老齢そのもののみを考慮して *aetas Nestoris*（ネストルの齢）という言葉を用いている。なぜなら、若者たちの徳と善-
+- **740 (LL 737)** *Nestoris accipit aetas*（ネストルの齢が受け入れる）、すなわち、老いたネストルが彼らの到着を真っ先に察知し、喜んで迎えるということである。これはホメロス X, 532 から理解できる。別の箇所、131 行において、われらの詩人は助言を与えることが話題となっている文脈で抽象表現 *prudentia Nestoris*（ネストルの思慮）を用いているが、ここでは老齢そのもののみを考慮して *aetas Nestoris*（ネストルの齢）という言葉を用いている。なぜなら、若者たちの徳と善行を見守り、称賛することは、とりわけ老人たちに相応しいからである。
 
 <!-- p. 579 (589) -->
 
@@ -1794,7 +1763,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）-行を見守り、称賛することは、とりわけ老人たちに相応しいからである。
 - **745 (LL 742)** G. 1 は *Instauratque*。
 - **746 (LL 743)** 刊本は *Dardanium Danaumque* と読む。ファン・デル・デュッセン（38 頁）は *Dardanidum* に改めるべきと考える。しかしウェルギリウスも彼らを *Dardanii* と呼ぶのが常である。――*Nubem telorum*（飛び道具の雲）という表現は、私の記憶が正しければ、マロー（ウェルギリウス）は事前の直喩による場合（Aen. XI［正しくは X］, 808: « sic obrutus undique telis Aeneas nubem belli, dum detonet, omnem Sustinet »）を除いて用いていない。――しかしマリウス・ウィクトルは carm. ad Salmon. 16 行で *densam telorum nubem* と言っている。本著作集第2巻、163 頁を見よ。パリ編者。
 - **747 (LL 744)** *mixtis* の代わりに *strictis*（引き抜かれた）と読むよう勧めたい。わずか一行を挟んで *mixtusque* が続いているからである。
@@ -1802,7 +1770,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **751 (LL 748)** *Antiphonem*。ホメロス（Il. XI, 101）では、プリアモスの息子たちであるアンティポスとイソスがアガメムノンによって討ち取られたと私は読んでいる。われらのホメロスの模倣詩人が彼を指そうとしたのか、それとも別人なのか、私には依然として疑わしい。A. は *Amphionem* を有する。
 - **752 (LL 749)** 刊本は *Tessandrumque simul* と読み、後続の行では *Hippolytum* と読んでいるが、ホメロスの Iliad. XI, 122 行に基づき、これらに代えて *Pisandrum* および *Hippolochum* を置くべきであることは明白であり、高名なボンダムもすでに指摘している。
 - **753 (LL 750)** 一般には *petit Amphimodonta* と読まれる。G. 1 は *Aphidamantem* を有し、これは真の読異により近づいている。というのも、ホメロスの Iliad. XI, 221 に基づき、アンテノルの息子 *Iphidamanta* をここに復元すべきであることを、ボンダムが 169 頁で正しく教示しているからである。
-- **754 (LL 751)** 写本 G. 1 では、この行は本来の列において脱落しており、後の手によって次のように下部に書き込まれている: *Hic regis dextram gladio ferit, ille dolore*。そのため、これもまた別の手によって訂正されたものと思われる。なぜなら流布本は *Is fratris dextram gladio ferit* を有し、ヴォルフェンビュッテル第2写本（G. 2）は *Hinc fratris* 等とし、ライデン写本は *Hic fratris* を有すると言われているからである。これらの語は破損しているか、あるいは作者自身によって過度に簡潔かつ不明瞭に置かれたかのいずれかである。ホメロスの記述（Iliad. XI, 231 以下）によれば、事の次第は次のよう
+- **754 (LL 751)** 写本 G. 1 では、この行は本来の列において脱落しており、後の手によって次のように下部に書き込まれている: *Hic regis dextram gladio ferit, ille dolore*。そのため、これもまた別の手によって訂正されたものと思われる。なぜなら流布本は *Is fratris dextram gladio ferit* を有し、ヴォルフェンビュッテル第2写本（G. 2）は *Hinc fratris* 等とし、ライデン写本は *Hic fratris* を有すると言われているからである。これらの語は破損しているか、あるいは作者自身によって過度に簡潔かつ不明瞭に置かれたかのいずれかである。ホメロスの記述（Iliad. XI, 231 以下）によれば、事の次第は次のようであった。アガメムノンがイピダマスを討ち取った後、その兄コオンは弟の死を激しく悲しみ、折しもアガメムノンの傍らに立っていたが、槍でアガメムノンの腕の真ん中を突いた。しかし弟の遺体を引きずり出そうとしていたコオンを、間もなくアガメムノンは討ち取った。ここから高名なボンダムは *Vis fratris dextram gladio ferit* と校訂しているが、彼自身もこれでは依然として過度に簡潔かつ不明瞭な表現であると考えている。これに対しドルプは（*tum* または *tunc* の意味で）*Hic frater* を好み、自らの読みをライデン写本の権威によって裏づけている。私は写本の手引きに従い、次のようにしたい：*Hinc frater regis dextram ferit*。というのも、付け加えられた *gladio*（剣で）は余計であり、槍で突いたと記すホメロスに反しているからである。
 
 <!-- p. 580 (590) -->
 
@@ -1822,7 +1790,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）―であった。アガメムノンがイピダマスを討ち取った後、その兄コオンは弟の死を激しく悲しみ、折しもアガメムノンの傍らに立っていたが、槍でアガメムノンの腕の真ん中を突いた。しかし弟の遺体を引きずり出そうとしていたコオンを、間もなくアガメムノンは討ち取った。ここから高名なボンダムは *Vis fratris dextram gladio ferit* と校訂しているが、彼自身もこれでは依然として過度に簡潔かつ不明瞭な表現であると考えている。これに対しドルプは（*tum* または *tunc* の意味で）*Hic frater* を好み、自らの読みをライデン写本の権威によって裏づけている。私は写本の手引きに従い、次のようにしたい：*Hinc frater regis dextram ferit*。というのも、付け加えられた *gladio*（剣で）は余計であり、槍で突いたと記すホメロスに反しているからである。
 - **755 (LL 752)** *Antenore natum*（アンテノルの子）。すなわちイピダマスの兄弟コオンのこと。
 - **756 (LL 753)** *Traxitque ferox cum vulnere poenas*。すなわち、アガメムノンは傷を負っていたにもかかわらず、猛々しくコオンに対する復讐を続け、あるいは科し進めたということである。ヘルムシュテット写本（H.）は *Traxit ... graves cum sanguine poenas* とする。彼はこの言い回しをウェルギリウスの Aen. V, 785: « Non media de gente Phrygum exedisse nefandis Urbem odiis satis est, poenam traxisse per omnes Relliquias » から取ったと思われる。
 - **758 (LL 755)** *Mox perculsos agit*。トリヌス版およびスポンダヌス版、写本 H. はこの通りである。G. 1 および 2、A.、ライプツィヒ版は *percussos* とし、ライデン図書館の双方の写本にも同様にあることを、小ブルマンが『ラテン詩選』(*Anthol. Lat.*) 第1巻 81 頁で証言しており、そこで彼はこの混同が通例のものであることを多くの例で証明している。ホラーティウスの Epod. XI, 3 に対するベントリーを見よ。私はこの箇所では *perculsos* を好む。
@@ -1862,7 +1829,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **772 (LL 769)** A. は *Fugiunt linquentes castra*（陣営を捨てて逃げ去る）とする。――この読みは、ヴェルンスドルフが採る *fugiunt omnes in castra*（陣営の中へと皆逃げ込む）よりも真実であるように思われ、また後続の文脈によっても裏付けられる。そのため私はこれを本文に採用した。パリ編者。
 - **773 (LL 770)** H. および G. 1 が保持する *Urget Trojana* を、直前に現れたばかりの流布本の読み *instat* よりも優先した。
 - **776 (LL 773)** G. 1 は *Istic hostis et illic* とする。
-- **777 (LL 774)** *Idomenei dextra*（イドメネウスの右手によって）：流布本が持つ *Dextraque Idomenei* の代わりに、G. 1 および 2 からこのように置いた。*cadit Asius*（アシオスが倒れる）の代わりに G. 1 は *cadit Iffirus* と記すが、この奇怪な語のうちに、ホメロスがこの会戦においてテウクロスによって最初に討たれたと語るイムブリオス（Iliad. XIII, 171）が潜んでいるのではないだろうか。そうであれば、古代の写本にはイドメネウスの名の代わりにテウクロスの名が次のように現れていたのかもしれない: *Jam Teucri dextra cadit Imbrius*（いまやテウクロスの右手によってイムブリオスが倒れる）。確かに、ここでアシオスが最初に、ヘクトルによって討たれるアムピマコスよりも前に名指されているが、ホメロスによれば彼が討たれたのはアムピマコスよりずっと後のことである（Iliad. XIII, 384）。また、われらの詩人はこの戦いにおけるイドメネウスの武勲を黙殺しているわけではなく、すぐ後にアンキセスの娘婿アルカトオスが彼によって討たれたことを記しており、この討ち取りはアシオスのそれよりも記憶されるべきものであった。したがって、私が推測したようにこの行は、
+- **777 (LL 774)** *Idomenei dextra*（イドメネウスの右手によって）：流布本が持つ *Dextraque Idomenei* の代わりに、G. 1 および 2 からこのように置いた。*cadit Asius*（アシオスが倒れる）の代わりに G. 1 は *cadit Iffirus* と記すが、この奇怪な語のうちに、ホメロスがこの会戦においてテウクロスによって最初に討たれたと語るイムブリオス（Iliad. XIII, 171）が潜んでいるのではないだろうか。そうであれば、古代の写本にはイドメネウスの名の代わりにテウクロスの名が次のように現れていたのかもしれない: *Jam Teucri dextra cadit Imbrius*（いまやテウクロスの右手によってイムブリオスが倒れる）。確かに、ここでアシオスが最初に、ヘクトルによって討たれるアムピマコスよりも前に名指されているが、ホメロスによれば彼が討たれたのはアムピマコスよりずっと後のことである（Iliad. XIII, 384）。また、われらの詩人はこの戦いにおけるイドメネウスの武勲を黙殺しているわけではなく、すぐ後にアンキセスの娘婿アルカトオスが彼によって討たれたことを記しており、この討ち取りはアシオスのそれよりも記憶されるべきものであった。したがって、私が推測したようにこの行は読まれるべきであり、そこにテウクロスとイムブリオスの名が復元されるべきであることにはほとんど疑いを持たない。
 
 <!-- p. 582 (592) -->
 
@@ -1883,7 +1850,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）［推測したようにこの行は、］読まれるべきであり、そこにテウクロスとイムブリオスの名が復元されるべきであることにはほとんど疑いを持たない。
 - **778 (LL 775)** *Nec non incumbit in armis*。流布本はこのように誤って読んでいる。H. において私が見出し、また名高いドルピウスが 127 頁でライデン写本に現れており、かつ写本の手がかりなしにシュラーダーが推測したと証言しているように、*occumbit*（討ち死にする）と書くべきである。G. 1 は *Procumbit*（倒れ伏す）を提示する。
 - **779 (LL 776)** 刊本にある *Gener Achatius* は未知の誤った名であり、ドルピウスとファン・デル・デュッセンはホメロスに基づいてこれに代えて正しく *Alcathous*（アルカトオス）を復元している。私の 3 つの写本も明らかに同じ名を伝えている。
 - **780 (LL 777)** すべての刊本において *Ductor Rhodius*（ロドス人の指導者）となっているが、アルカトオスを討ったイドメネウスは、ホメロスによってクレタ人の指導者と呼ばれている（Il. XIII, 221, 259, 274、その他）。したがってドルピウスは前掲箇所で正しく *Magnanimus ductor Cretum*（クレタ人の気高き指導者）と校訂している。彼はこれを *Rhodius* の代わりに *Rhaeteis* を持つライデン大学図書館蔵写本の異読によって論証しているだけでなく、私も 2 つのヴォルフェンビュッテル写本（いずれも *Retheus* と読んでいる）から確認することができる。ヘルムシュテット写本は類似しているがより不明瞭な語を持つ。――*Fervidus hasta*（槍に熱り立つ）の代わりに *Fervidus ira*（怒りに燃え立つ）と読まれている。流布刊本のこの読みは、名高いドルピウスが 128 頁で注意を促すように、ウェルギリウスの箇所 Aen. VIII, 230: « ter totum fervidus ira Lustrat Aventini montem » によって確かに擁護されうる。しかし真の読みは *tunc fervidus hasta* であり、彼はこれをライデン写本の手による加筆に見出し、私も同様に H. および G. 2 で見出した。
@@ -1892,7 +1858,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **784 (LL 781)** G. 2 は *Fundit* とする。
 - **786 (LL 783)** 流布本の読み *fluentis* の代わりに、H. および G. 2 が持つ *fluento* と読まれるべきと思われる。L.（ライプツィヒ版）は *fluente* とする。G. 1 では、不注意な手によってページが切り取られたため、ここで 3 行が脱落している。
 - **788 (LL 785)** H. は *Immanat tellus* とする。
-- **789 (LL 786)** これら 4 行を、名高いボンダムの周到な校訂（171 頁以下）によりホメーロスの叙述（第 XIV 巻
+- **789 (LL 786)** これら 4 行を、名高いボンダムの周到な校訂（171 頁以下）によりホメーロスの叙述（第 XIV 巻 462–488 行）から校訂されたとおりに提示する。写字生たちの個々の逸脱や奇怪な語形をここに挙げて修正することに立ち止まる必要を避けるためである。流布本にある *Protenora* または *Prothenora* について、彼は、作者が上の 167 行で同様に *Clonius dux atque Protenor* と表現していることから、作者自身によって書かれたと考えている（ホメーロスに従えば *Prothoenora* と書くべきであるとしても）。しかしその箇所での人名の配置に誤りがあることは、写本に基づいて同箇所で私が示したとおりである。ボンダムによって引かれたミュンカーがヒュギーヌス『神話集』86 および 97 への注で、ラテン語の著述家たちがギリシア語の人名を記す際にシネレシス（母音収縮）をしばしば許容していると主張しているとはいえ、文字がしばしば同一のままであるときに、それがどのようにしてわれわれに理解されうるのか、私自身には理解しがたい。むしろ、古い書物を筆写する写本筆写生たちが概して二重母音を嫌う習癖を持つことを認めるべきであり、したがって縮約がなされたと見える彼らの綴りは、ギリシア語の正則な形式へと正されるべきなのである。
 
 <!-- p. 583 (593) -->
 
@@ -1911,7 +1877,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）［第 XIV 巻］462–488 行）から校訂されたとおりに提示する。写字生たちの個々の逸脱や奇怪な語形をここに挙げて修正することに立ち止まる必要を避けるためである。流布本にある *Protenora* または *Prothenora* について、彼は、作者が上の 167 行で同様に *Clonius dux atque Protenor* と表現していることから、作者自身によって書かれたと考えている（ホメーロスに従えば *Prothoenora* と書くべきであるとしても）。しかしその箇所での人名の配置に誤りがあることは、写本に基づいて同箇所で私が示したとおりである。ボンダムによって引かれたミュンカーがヒュギーヌス『神話集』86 および 97 への注で、ラテン語の著述家たちがギリシア語の人名を記す際にシネレシス（母音収縮）をしばしば許容していると主張しているとはいえ、文字がしばしば同一のままであるときに、それがどのようにしてわれわれに理解されうるのか、私自身には理解しがたい。むしろ、古い書物を筆写する写本筆写生たちが概して二重母音を嫌う習癖を持つことを認めるべきであり、したがって縮約がなされたと見える彼らの綴りは、ギリシア語の正則な形式へと正されるべきなのである。
 - **790 (LL 787)** *Telamonius Ajax*。この行の後に、G. 2 では第 794 行の *Instaurantque* が不用意に挿入されている。
 - **791 (LL 788)** *Sternit atrocem*。ここでは *quem sternit atroci Peneleus dextra*（ペーネレオースが残忍な右手で討ち倒す）としたいところである。
 - **792 (LL 789)** H. は *Cecidit Priameia*、G. 2 は *dextra ruit hinc Priameia* とする。
@@ -1987,7 +1952,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **827 (LL 824)** A. および L. は *Ut qui mentitur* とする。
 - **828 (LL 825)** G. 1 は *Tunc prius* とする。
 - **829 (LL 826)** G. 1 および 2 から *Dardanides* を置いた。A. は刊本とともに *Priamides* を有する。
-- **830 (LL 827)** *Et mutua dona*（そして返礼の贈り物を）。これらの言葉についてバルトは Advers. LVIII, 14, p. 2752 で、打撃を贈り物と呼ぶのは作者特有の語法（idiotismus）であると指摘している。しかし実際にはウェルギリウスも同様に語っている（Aen. X, v. 881）: « Desine, jam venio moriturus, et haec tibi porto Dona prius »。――カトゥルスがカルウスへの諷刺詩［第 14 歌 20 行］で « Ac te his suppliciis remunerabor » と言い、ウァレリウス・フラックスが V, 550 で « Qui gemitus, irasque pares, et mutua Graiis dona ferant » と言っているのも同様である。すでにヨハンネス・シュラーダーが Observ. I, cap. 3, 35 頁でこのことを指摘していた。
+- **830 (LL 827)** *Et mutua dona*（そして返礼の贈り物を）。これらの言葉についてバルトは Advers. LVIII, 14, p. 2752 で、打撃を贈り物と呼ぶのは作者特有の語法（idiotismus）であると指摘している。しかし実際にはウェルギリウスも同様に語っている（Aen. X, v. 881）: « Desine, jam venio moriturus, et haec tibi porto Dona prius »。――カトゥルスがカルウスへの諷刺詩［第 14 歌 20 行］で « Ac te his suppliciis remunerabor » と言い、ウァレリウス・フラックスが V, 550 で « Qui gemitus, irasque pares, et mutua Graiis dona ferant » と言っているのも同様である。すでにヨハンネス・シュラーダーが Observ. I, cap. 3, 35 頁でこのことを指摘していた。同様に、*gratiam referre*（恩を返す）も悪い意味で復讐あるいは報復の意で用いられる。テレンティウス『宦官』V, 3, 2: « qui referam illi sacrilego gratiam »。パリ編者。
 
 <!-- p. 586 (596) -->
 
@@ -2011,7 +1976,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）同様に、*gratiam referre*（恩を返す）も悪い意味で復讐あるいは報復の意で用いられる。テレンティウス『宦官』V, 3, 2: « qui referam illi sacrilego gratiam »。パリ編者。
 - **831 (LL —)** *Objicit*。この行は G. 1 では欠けており、H. では余白に加筆されている。G. 2 は *Multo et magno cum pondere* とする。
 - **833 (LL 829)** H. は *Cominus armis Inter se pugnant*、G. 1 は *annis* とする。
 - **835 (LL 831)** A. および L. は *Simulantis pandit* とする。
@@ -2020,7 +1984,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **840 (LL 836)** L. は *Vendicat exstinctum* とし、同版では次の行が付加されている: *Ingentes lacrymas gemitusque in corpore fudit*（亡骸の上に大粒の涙と呻きを注ぎかけた）。
 - **842 (LL 838)** H. および G. 2 は *Danai sua funera* とする。刊本は *Danai dum funera* を持つ。
 - **844 (LL 840)** 流布本はすべて *Testorides* と読んでいる。しかし碩学たちはとうの昔に *Nestorides*（ネストールの子）、すなわちアンティロコスと推測しており、ドルピウスは前掲箇所 129 頁でそれがフォッスィウス写本によって裏付けられると述べている。私が用いている 3 つの写本についても同じことが断言できる。――刊本において *In castra gerit* と読まれているのは誤りと思われる。G. 1 はライデン写本と同様に *in castra refert* を有する。ヘルムシュテット写本は *in castra trahit* とする。なお、ここでも作者はホメロスとは異なって物語っている。というのも、ホメロスによればメネラオスとメリオネスがパトロクロスの遺体を陣営へと運び帰り、アンティロコスはその死の知らせをアキレウスのもとへ届けたにすぎないからである。
-- **845 (LL 841)** *Tunc ut Pelidae*。流布本の読みを維持したが、ただ *diverberat* よりは *deverberat*（打ちつける）のほうを採った。ヘルムシュテット写本（H.）は *Pelidis aures deverberat impius hor-*［不敬な恐れがペーレウスの子の耳を打つ］とする。
+- **845 (LL 841)** *Tunc ut Pelidae*。流布本の読みを維持したが、ただ *diverberat* よりは *deverberat*（打ちつける）のほうを採った。ヘルムシュテット写本（H.）は *Pelidis aures deverberat impius horror*（不敬な恐れがペーレウスの子の耳を打つ）とする。G. 1 は *Tunc ut Pelide hic aures diverberat horror*。G. 2 は *Pelidis aures diverberat horror*。バルトは『雑考』(*Advers.*) 2752 頁で、*diverberare aures rumorem*（噂が耳を打つ）をわれらの詩人特有の語法（イディオティスムス）と見なしている。しかしながら、他の作家たちも同様の表現を用いている。プラウトゥス『アンピトリュオ』I, 1, 177 において: « vox aures verberat »；またルカヌス VII, 25: « tuba verberat aures »。――本著作第2巻128頁でわれわれが引いたペトロニウスの断片において: « subitis rumoribus oppida pulsat »。パリ編者。――同人『サテュリコン』第68章: « nullus sonus unquam acidior percussit aures meas »。
 
 <!-- p. 587 (597) -->
 
@@ -2034,11 +1998,10 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）［-ror］。G. 1 は *Tunc ut Pelide hic aures diverberat horror*。G. 2 は *Pelidis aures diverberat horror*。バルトは『雑考』(*Advers.*) 2752 頁で、*diverberare aures rumorem*（噂が耳を打つ）をわれらの詩人特有の語法（イディオティスムス）と見なしている。しかしながら、他の作家たちも同様の表現を用いている。プラウトゥス『アンピトリュオ』I, 1, 177 において: « vox aures verberat »；またルカヌス VII, 25: « tuba verberat aures »。――本著作第2巻128頁でわれわれが引いたペトロニウスの断片において: « subitis rumoribus oppida pulsat »。パリ編者。――同人『サテュリコン』第68章: « nullus sonus unquam acidior percussit aures meas »。
 - **847 (LL 843)** 流布本は *Tristia membra simul materno nectit amictu* を掲げるが、そこでは *tristia* と *nectit* が不適切に思われる。ヘルムシュテット写本、G. 1 および 2 は *Membra simul lacrymans* と読んでおり、私はこれを採用した。また後半は G. 1 から *materno tersit amictu* を採った（あるいは *texit* のほうが良いかもしれないが）。しかし「母の衣をもって（*materno amictu*）」、すなわち「母から授かった［衣をもって］」とわれらの詩人が言うのは、母親が出征する息子たちのために衣を織ったと述べる他の詩人たちの箇所に疑いなく由来している。例えばラウススについて Virgil. Aen. XI, 818；アテュスについて Statius, Theb. VIII, 566；アタランテの子パルテノパイオスについて同 IX, 691 に見られ、おそらくアキレウスについてもどこかで同様のことが言われているのであろう。しかしこの箇所においてホメロスは母の衣に言及していない。
 - **848 (LL 844)** *Deflens Aeacides tristi de caede*（アイアコスの子孫は痛ましい殺戮を悼んで泣き）。前掲箇所のバルトが *deflere de caede* を作者特有の語法、それどころか極めて異例な言いまわしと見なしているのに対し、全面的に同意すべきかどうか私には分からない。*deflere* は、*declamare*（大声で演説する）、*defatigare*（疲れ果てさせる）、*detonare*（雷鳴を轟かせ尽くす）などが言われるのと同様に、おびただしく泣き、泣くことによって悲しみを満たすという意味で解されるべきである。また *de caede* は *ob* または *propter caedem*（殺戮のゆえに）の代わりに置かれている。それどころか、この行自体があまりに拙劣に組み立てられ生命力に欠けているため、とりわけ 852 行でほぼ同じことが言われている以上、まるごと削除したいほどである。G. 1 が *tristis de caede* と読んでいることも、この行を少しも良くしてはいない。
 - **849 (LL 845)** *Comptos in pulvere crines Deformat*（塵の中に美しく整えられた髪を汚す）。私は G. 1 に基づき、*comptos* の前の接続詞なしでこのように記した。刊本もこれを省いている。喪に服して自らに塵を振りかける習俗は、聖書から知られるようにユダヤ人だけでなく、実例は稀であるとはいえギリシア人やローマ人にも行われていたことを、ベルナルティウスが Stat. Theb. III, 50 への注で指摘している。スタティウスはしばしばこれに触れており、とりわけ Theb. VI, 30: « sed et ipse exsutus honore Vittarum nexu genitor, squallentiaque ora Sparsus, et incultam ferali pulvere barbam »。――またフォス版の Catullus in Epithal. Pel. 183 頁を参照せよ: « Canitiem terra atque infuso pulvere foedans »。パリ編者。――われらの詩人はまた、古代人の慣習に従って動詞 *deformat*（姿を損なう、汚す）を用いている。古代人はこのように塵を浴びた者を好んで *informes*（無残な姿の、醜悪な）と呼んだからである。スタティウスの前掲箇所: « haustaque informis arena Questibus implet agros »。そしてコルネリウス・セウェルス「キケロの死について」16 行: « Informes vultus sparsamque cruore nefando Canitiem »。
-- **850 (LL 846)** *Scindit de pectore vestes*（胸から衣服を引き裂く）。喪において衣服を裂-
+- **850 (LL 846)** *Scindit de pectore vestes*（胸から衣服を引き裂く）。喪において衣服を裂くという万民共通のこの習俗を、バルトは注釈の多くの箇所で、とりわけスタティウスの次の箇所（Theb. IX, 353）への注で論証した: « Exsiliit furibunda comis, ac verbere crebro Oraque, pectoraque, et viridem scidit horrida vestem »。同人の Stat. Silv. II, 1, 171 への注記と比較せよ。また Sil. Ital. XIII, 389 を付け加えることができる: « Pulsato lacerat violenter pectore amictus »。
 
 <!-- p. 588 (598) -->
 
@@ -2056,7 +2019,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）-くという万民共通のこの習俗を、バルトは注釈の多くの箇所で、とりわけスタティウスの次の箇所（Theb. IX, 353）への注で論証した: « Exsiliit furibunda comis, ac verbere crebro Oraque, pectoraque, et viridem scidit horrida vestem »。同人の Stat. Silv. II, 1, 171 への注記と比較せよ。また Sil. Ital. XIII, 389 を付け加えることができる: « Pulsato lacerat violenter pectore amictus »。
 - **853 (LL 849)** H. は *Ubi deponit questum*；G. 1 は *ubi depulsi questus*；G. 2 は *ubi depositi gemitus*。*questus*（嘆き）が直前に現れたばかりであるため、*gemitus*（呻き）を優先すべきと思われる。
 - **854 (LL —)** *Tristis ait*（悲しげに言う）。この行は疑いなく後から挿入された偽作である。というのも、ヘルムシュテット写本および G. 1 には欠けており、G. 2 では 858 行の後に同様に不適切に置かれており、挿入の明白な証拠を示しているからである。また 856 行で反復される *ait*（言う）という語も、この箇所に誤って挿入されたことを示している。したがって、バルトが Adv. 2753 頁において、この行に現れる *cruciabere*（苦しむであろう）という語が *dolebis*（悲しむであろう）の代わりに置かれて野卑な語法（バルバリスムス）に陥っているとして憤慨する必要はなかったし、高名なアントン・デ・ローイが Spic. crit. 99 頁で行ったように *obtruncabere*（首を切り落とされるであろう）と校訂を試みる必要もない。むしろ行全体が排除されるべきであり、この意味での *cruciabere* という語は私にはどこか庶民的で粗野な言葉の響きを帯びているように思われるからである。
 - **856 (LL 851)** *Magnasque meo, violente, dolori Persolves poenas*（狂暴な者よ、我が悲痛に対し大いなる罰を償うがよい）。ヘルムシュテット写本（H.）はこのように最善の読みを呈しており、G. 1 および 2 もそれに通じている（*magnoque ..... dolore*）。流布本は何と劣悪なことか！（*magnoque meo, violento, labore Persolves poenas*）。なお、バルトは Adv. 2753 頁で、作者は *violentum*（乱暴な者）を罵詈や非難の意で受け取らせようとしたのであり、それゆえそのような語が本来あるべき適切さを欠いて濫用されるようになった時代に書いたように見える、と考えている。しかし私は、ここで罵詈や非難を探し求めるのは無駄であると考える。むしろ大胆不敵で無謀であり、己の力を悪用する者が *violentus* として叱責されているのである。確かに、ここで作者が追随したと思われるオウィディウスも Met. IX, 121 で同様に述べている: « Quo te fiducia, clamat, Vana pedum, violente, rapit »。――ティブルスもマルス自身について IV, 2, 3 で同様に述べている: « at tu, violente, caveto Ne tibi miranti turpiter arma cadant »。そしてオウィディウス『イービス』20 行: « At tibi, calcasti qui me, violente, jacentem »。パリ編者。
@@ -2086,7 +2048,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **864 (LL 859)** *Mox effecta refert*。H.、G. 1 および 2 はこのように読んでいる。流布本および A. は *Mox effecta ferens*。
 - **865 (LL 860)** 流布本は *Evolat ad Thetidem*（テティスのもとへ飛び去る）とするが、これはホメーロスによって足萎えと描かれているウゥルカーヌスには全くそぐわない。――そしてそれゆえに彼はカトゥッルス（Carm. 31）によって「鈍足の神（*tardipes Deus*）」と呼ばれている。パリ編者。――このため G. 1 は *Advolat et Thetis* とするが、これは韻律に反する。また G. 2 はいつもの流儀で二重の読みを提示しており、*Et donat Thetidi*（そしてテティスに与える）と、その上に重ねてヘルムシュテット写本と同じく *Et volat ad Thetidem* を記している。前者が最も適切であり、私はこれを採用した。
 - **867 (LL 862)** *Illic Ignipotens*、すなわちウルカヌス。105 行への注で述べたところを見よ。*axem* の代わりに私は G. 2 にある *axes* を好む。H. は *Arcem* と記す。作者は Ovid. Metam. XIII, 110: « Nec clypeus vasti caelatus imagine mundi » を念頭に置いているように思われる。括弧で囲んだ後続の諸行の言葉は偽作として削除されるべきである。このことは第二補論（Excursus II）において証明した。
-- **870 (LL 864)** *Terras, et cinctum Nerea circum*（大地と、周りを取り巻かれたネーレウスを）。すべての刊本および写本 G. 2 はこのように読んでいるが、G. 2 は不合理にも *tinctum* を書き添えている。ヴォルフェンビュッテル第1写本（G. 1）、A. および L. は確かに *terris et cinctum*（大地に取り巻かれた）としているが、これは認めがたい。なぜなら、宇宙の独立した一部分としてここで大地（*terras*）を名指す必要があるし、ネーレウス、すなわち海は、大地を取り巻くものであって、逆に大地に取り巻かれているとは言えないからである。われらの詩人が疑いなく念頭に置いたオウィディウスの Met. II, 6 に次のようにあるのと同様である: « Aequora caelarat medias cingentia terras »。プリスキアヌス『周航記』の冒頭: « Oceanum, tellus quo cingitur aequore tota »。またわれわれがルキリウスの『エトナ』93 行への注で述べたところと比較せよ。それゆえ、われらの詩人の *cinctum Nerea circum* という表現も疑わしく見えうる。バルトは前掲箇所で *et euntem Nerea*（そして流れ行くネーレウスを）と読むことを望んでおり、私はこれを誠に妥当と認めて、より良い案を知らないため本文に採用した。しかしながら *cinctus circum* は作者によって意味を変えて *circumductus*（巡らされた）あるいは *circumfusus*（周りに注がれた）の代わりに置かれた可能性もあり、したがって *cinctum* に
+- **870 (LL 864)** *Terras, et cinctum Nerea circum*（大地と、周りを取り巻かれたネーレウスを）。すべての刊本および写本 G. 2 はこのように読んでいるが、G. 2 は不合理にも *tinctum* を書き添えている。ヴォルフェンビュッテル第1写本（G. 1）、A. および L. は確かに *terris et cinctum*（大地に取り巻かれた）としているが、これは認めがたい。なぜなら、宇宙の独立した一部分としてここで大地（*terras*）を名指す必要があるし、ネーレウス、すなわち海は、大地を取り巻くものであって、逆に大地に取り巻かれているとは言えないからである。われらの詩人が疑いなく念頭に置いたオウィディウスの Met. II, 6 に次のようにあるのと同様である: « Aequora caelarat medias cingentia terras »。プリスキアヌス『周航記』の冒頭: « Oceanum, tellus quo cingitur aequore tota »。またわれわれがルキリウスの『エトナ』93 行への注で述べたところと比較せよ。それゆえ、われらの詩人の *cinctum Nerea circum* という表現も疑わしく見えうる。バルトは前掲箇所で *et euntem Nerea*（そして流れ行くネーレウスを）と読むことを望んでおり、私はこれを誠に妥当と認めて、より良い案を知らないため本文に採用した。しかしながら *cinctus circum* は作者によって意味を変えて *circumductus*（巡らされた）あるいは *circumfusus*（周りに注がれた）の代わりに置かれた可能性もあり、したがって *cinctum* におそらく *ductum* や *fusum* を代入することもできよう。Ovid. Met. I, 12: « Et circumfuso pendebat in aere tellus »。――動詞 *cingere* は詩人たちによって、*circumducere*（巡らす）、*circum adponere*（周囲に配する）あるいは *adjungere*（周囲に添える）の意で時折用いられるようである。シリウス VIII, 617: « Non totidem Ilva viros, sed lectos cingere ferrum »；もっともそこでは *gignere ferrum* あるいは *stringere* と読むのを好む者もいる。しかしポムポニウス・メラはまさにわれらの詩人と同じように *cingere* を用いたように見受けられる（第3巻第1章）: « Restat ille circuitus, quem, ut initio diximus, cingit Oceanus »、すなわち「巡らしている（*circumducit*）」。だがここでもバルトは *gignit* と校訂しようとしている。次巻に収載されるアウィエヌス『世界誌』78 行に対するわれわれの注記を見よ。パリ編者。
 
 <!-- p. 590 (600) -->
 
@@ -2100,11 +2062,10 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）おそらく *ductum* や *fusum* を代入することもできよう。Ovid. Met. I, 12: « Et circumfuso pendebat in aere tellus »。――動詞 *cingere* は詩人たちによって、*circumducere*（巡らす）、*circum adponere*（周囲に配する）あるいは *adjungere*（周囲に添える）の意で時折用いられるようである。シリウス VIII, 617: « Non totidem Ilva viros, sed lectos cingere ferrum »；もっともそこでは *gignere ferrum* あるいは *stringere* と読むのを好む者もいる。しかしポムポニウス・メラはまさにわれらの詩人と同じように *cingere* を用いたように見受けられる（第3巻第1章）: « Restat ille circuitus, quem, ut initio diximus, cingit Oceanus »、すなわち「巡らしている（*circumducit*）」。だがここでもバルトは *gignit* と校訂しようとしている。次巻に収載されるアウィエヌス『世界誌』78 行に対するわれわれの注記を見よ。パリ編者。
 - **871 (LL 865)** 流布本に従って *Annorumque vices*（年の移り変わりを；G. 1 は *Astrorumque*）と記し、また G. 1 および 2 に従って *dimensaque*（測られた…を）と記した。流布本は *diversaque* とする。G. 2 は双方の読異を掲げている。
 - **872 (LL 866)** 刊本は *Arcton ab Austro* とするが、私は *Arctos* と訂正した。
 - **874 (LL 868)** G. 2 は *Unde suis et Hesperus*。――A. および L. は *Unus et alter* とするが、他の諸本が持つ *unus uterque*（各々でありながら一つである）が正しい。詩人たちはルキフェル（明けの明星）とヘスペルス（宵の明星）を名前の上では区別するが、同一の星と認めているからである。――本著作第2巻232頁以下の『マエケナス哀歌』補論、129-132行に対するわれわれの注を参照せよ。パリ編者。――セネカは『ヒッポリュトス』750行でこれを明瞭に示している: « Qualis est primas referens tenebras Nuntius noctis, modo lotus undis Hesperus, pulsis iterum tenebris Lucifer idem »。同一の星であることを示すため、別のものとして現れるときには馬を乗り換える（または軽業師のように馬を乗り移る）のだと詩人たちは言う。スタティウスは Theb. VI, 237 で雄弁に語っている: « Roscida jam novies caelo dimiserat astra Lucifer, et totidem Lunae praevenerat ignes Mutato nocturnus equo; nec conscia fallit Sidera, et alterno deprenditur unus in ortu »。したがって、ルキフェルとヘスペルスは乗り換えた馬によって見分けられるため、われらの詩人は両者がそれぞれの馬で昇る（*suis equis*）と述べているのである。もっとも他の諸本、とりわけライプツィヒ版や G. 2 は *aquis*（水から）と書いており、高名なアントン・デ・ローイ（99頁）もそれを好んでいるが。なお、私はルキリウスの『エトナ』の中に、われらの詩人がここで暗示していると思われる詩行が読まれることに気づいた。なぜならその 168 行に: « Hinc furtim Borea atque Noto, nunc unus uterque »；また 239 行に: « Lucifer unde micet, quave Hesperus, unde Bootes » とあるからである。ルキリウスのもう一つの類似の箇所を次の行の注で挙げる。ここから、われらの作者がルキリウスを読んでいたという論拠を容易に引き出すことができよう。
-- **875 (LL 869)** 刊本は *Exoriatur equis* としているが、ドルピウスの判定（129頁）によれば *Exoreretur* と読むほうが優れており、彼によればライデン写本にそれがあり、私もヘルムシュテット写本および G. 1 にそれを見出している。近接する語 *distaret*、*mearet*、*lustraret* もこれを要求している。さらに H. および G. 1 は *et quantus in orbe mearet* と読み、A. および L. は *et quantum in orbe* と読む。しかし *quantus* が何を指すのかは見極めることができない。先行するヘスペルスについて解することはできず、また後には
+- **875 (LL 869)** 刊本は *Exoriatur equis* としているが、ドルピウスの判定（129頁）によれば *Exoreretur* と読むほうが優れており、彼によればライデン写本にそれがあり、私もヘルムシュテット写本および G. 1 にそれを見出している。近接する語 *distaret*、*mearet*、*lustraret* もこれを要求している。さらに H. および G. 1 は *et quantus in orbe mearet* と読み、A. および L. は *et quantum in orbe* と読む。しかし *quantus* が何を指すのかは見極めることができない。先行するヘスペルスについて解することはできず、また後にはLuna（月）が続いているからである。流布本の読異 *quantum vel in orbe mearet* は、後期ラテン語の慣習に従って *vel* が *et* の代わりに置かれており（『ウェヌスのウェーギリア』53 行を見よ）、*quanto vel in orbe mearet Luna*、すなわち月がその運行においていかに大きな軌道を巡るか、と校訂される場合にのみ意味をなしうる。ルキリウスが『エトナ』228 行以下で次のように述べるのと同様である: « Solis scire modum et quanto minor orbita Lunae est, Haec brevior cur bissenos cita pervolet orbes, Annuus ille meet »。しかしこの行にはさらに深い傷が隠されている。というのも、ルキフェルとヘスペルス、次いで月が名指されながら、なぜ特に名指されるべきであり、引用したルキリウスの詩行や、作者がこの箇所で表現しているホメロス自身（Il. XVIII, 484）においてなされているように月と結合されるべき太陽について沈黙しているのか。したがって私は、流布本にあるその *vel* は *Sol*（太陽）という語から生じたものであり、それゆえ *quantus* を持つ写本の助けを借りて、次のように読まれるべきであると強く推測する: *quantus Sol orbe mearet, Quantum et Luna cava lustraret lampade terras*。こうすれば、常に満ちている太陽の円軌道に対して、月の窪んだ灯火が対置されることになるからである。実際、次の行で流布本は *Luna cava et nitida lustraret* とし、G. 1 は *Quantum et cornuta lustraret* とする。さらに G. 2 は *terras* の代わりに *caelum* を有している。
 
 <!-- p. 591 (601) -->
 
@@ -2121,7 +2082,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）Luna（月）が続いているからである。流布本の読異 *quantum vel in orbe mearet* は、後期ラテン語の慣習に従って *vel* が *et* の代わりに置かれており（『ウェヌスのウェーギリア』53 行を見よ）、*quanto vel in orbe mearet Luna*、すなわち月がその運行においていかに大きな軌道を巡るか、と校訂される場合にのみ意味をなしうる。ルキリウスが『エトナ』228 行以下で次のように述べるのと同様である: « Solis scire modum et quanto minor orbita Lunae est, Haec brevior cur bissenos cita pervolet orbes, Annuus ille meet »。しかしこの行にはさらに深い傷が隠されている。というのも、ルキフェルとヘスペルス、次いで月が名指されながら、なぜ特に名指されるべきであり、引用したルキリウスの詩行や、作者がこの箇所で表現しているホメロス自身（Il. XVIII, 484）においてなされているように月と結合されるべき太陽について沈黙しているのか。したがって私は、流布本にあるその *vel* は *Sol*（太陽）という語から生じたものであり、それゆえ *quantus* を持つ写本の助けを借りて、次のように読まれるべきであると強く推測する: *quantus Sol orbe mearet, Quantum et Luna cava lustraret lampade terras*。こうすれば、常に満ちている太陽の円軌道に対して、月の窪んだ灯火が対置されることになるからである。実際、次の行で流布本は *Luna cava et nitida lustraret* とし、G. 1 は *Quantum et cornuta lustraret* とする。さらに G. 2 は *terras* の代わりに *caelum* を有している。
 - **877 (LL 871)** H. は *Addideratque fretis*。G. 2 は極めて誤って *fortis*。
 - **878 (LL 872)** 刊本は誤って *Vertentem Protea semper* と読んでいる。バルトは 2808 頁で、これが *verso* または *vertibili*（姿を変える）の代わりの優雅な古語法（ἀρχαϊσμὸς）であると述べているが、私が用いるすべての写本が持つ *nec eumdem Protea semper*（決して常に同じ姿ならぬプロテウス）のほうが断然優れている。トリヌスのバーゼル版も欄外注でこれを記している。
 - **879 (LL 873)** *Tritonesque feros*（そして野性的なトリトンたち）。彼らが *feri*（野獣のような）と呼ばれるのは、体の一部が怪獣のようであり、足の代わりに魚の尾を持っているからである。クラウディアヌスも『ホノリウスの婚礼』138 および 145 行でトリトンを *ferus* および *semifer*（半獣の）と呼んでいる。この行の後に G. 1 および 2 は、補論（Excursus）で述べたように、869 行 « Fecerat et liquidas mira Nereidas arte » を繰り返している。しかしこれはヘルムシュテット写本およびライプツィヒ版では省かれている。
@@ -2161,7 +2121,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **893 (LL 888)** *Pendent in rupe capellae*（雌山羊たちが岩壁に身を乗り出す）。高名なドルピウス（130頁）はライデン写本に読まれる *de rupe* を好んでおり、Virg. Ecl. I, 77 からそれを立証している: « Non ego vos posthac viridi projectus in antro Dumosa pendere procul de rupe videbo »。
 - **894 (LL 889)** これら3行は私の4つの写本において著しく挿入・改変されており、それらの異読は流布本のテキストよりも優れているとはほとんど認められず、退屈を招くことなしにはすべてを報告することはできない。とはいえ、選抜して挙げておこう。ヴォルフェンビュッテル第1写本（G. 1）はここで *mediis stabat* と記し、G. 2 は不合理にも次の行を付け加えている: « Quem circa Divi reliqui circumque sedebant »。これらの行で提示されている図像それ自体については、本篇末尾の第三補論（Excursus III）を見よ。
 - **895 (LL 890)** *Diva potens Atropos*（力ある女神アトロポス）。他のものよりも整っており適切に思われたため、私はこの行をヴォルフェンビュッテル第1写本（G. 1）から採用した。というのも、刊本は *Atropos hunc circum stabat, reliquaeque sorores* と読み、ヘルムシュテット写本（H.）は *Hunc Atropos circum Divae reliquaeque sedebant* とする。また G. 2 は次の不適切な行を付け加えている: *Postquam Diva potens reliquae circumque sedebant*。
-- **896 (LL 891)** *Sanguineis maestae*（血の色に悲痛な［…］）。［作者が］暗示（仄めかし）をした［と思われるのは］―
+- **896 (LL 891)** *Sanguineis maestae*（血の色に悲痛な［…］）。作者はウェルギリウスの半行（*Aen.* III, 64: « Caeruleis moestae vittis »）をほのめかしているように思われる。――また運命の女神たち（パルカたち）について、カトゥルスは『ペレウスの祝婚歌』(*Epithal. Pel.*) p. 186 Voss. で次のように述べている: « At roseae niveo residebant vertice vittae »。パリ編者。
 
 <!-- p. 593 (603) -->
 
@@ -2179,7 +2139,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）ウェルギリウスの半行（*Aen.* III, 64: « Caeruleis moestae vittis »）をほのめかしているように思われる。――また運命の女神たち（パルカたち）について、カトゥルスは『ペレウスの祝婚歌』(*Epithal. Pel.*) p. 186 Voss. で次のように述べている: « At roseae niveo residebant vertice vittae »。パリ編者。
 - **898 (LL 893)** *Immani turbine*（恐るべき旋風をもって）。ヘルムシュテット写本（H.）は *cum magno turbine* とする。G. 2 ではこの詩行が誤って 901 行の後に置かれている。
 - **899 (LL 894)** G. 1 および G. 2 は *Cum casta Pallade* とする。G. 2 は *Praebent* を掲げる。
 - **900 (LL 895)** G. 1 は *Dant animos* とする。ヘルムシュテット写本（H.）は *Hunc contra Cythereius* を持つ。
@@ -2268,7 +2227,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **935 (LL 930)** 683 行を見よ。パリ編者。
 - **937 (LL 932)** *Quem non duri timor undique Martis*（四方からの過酷な軍神の恐れも彼を［引き留めない］）。刊本および G. 1 はこう読んでいる。G. 2 は *Quem nec duri* とする。ファン・デル・デュッセンは p. 40 で、われらの詩人が上でアキレウスの武勇について同様に « Non illum vis ulla tenet » と述べていることから、*duri furor undique Martis*（過酷な軍神の狂気）を好む。これに対し高名なドルプは p. 130 で、ライデン写本にそう記されており、またルーカーヌスが I, 459 で « Felices errore suo, quos ille timorum Maximus haud urget leti metus » と述べていることから、*durae mortis*（過酷な死［の恐れ］）と訂正すべきと判断する。だが私もヘルムシュテット写本に同様の読みを見出しており、その読みはある程度ウェルギリウスの詩行（Aeneid. II, 369: « ubique pavor, et plurima mortis imago »）によっても裏付けられる。
 - **940 (LL 936)** *Ante oculos subito*（不意に目の前に）。バルトは『雑考』(*Advers.*) p. 2809 で、この詩行は悪しき手によって挿入されたものであり、952 行の本来の位置からここへ移されたものと考えている。そして彼の主張が正しいことは、ホメロスを調べれば容易に理解される。ホメロスは、作者が 952 行で伝えているもの以外のパラスの顕現を伝えていないからである。私が用いている 3 つの写本において、この行が別の位置、すなわち次の行の後に置かれていることも、この詩行が疑わしいことを示している。
-- **941 (LL 935)** すべての写本および刊本は *Quem procul ut vidit tectum*（彼が［天上の武具に］身を包んでいるのを遠くから見るや）と読んでいる。高名なアントニウス・デ・ローイは p. 100 で、前の行で名指されているパラスのことと解釈したため、*Quam procul ut vidit tectam* と校訂することを望んだ。しかし今やその行を偽作と宣告した以上、アキレウスを指している流布本の読みを保持すべきである。したがって *in caelestibus armis*（天上の武具を身にまとって）はウルカヌスによって鍛造されたアキレウスの武具と理解すべきであり、マロ（ウェルギリウス）が Aen. XII, 167 でアイネイアスについて « Sidereo flagrans clypeo et caelestibus armis » と述べているのと同様である。そしてヘクトルが
+- **941 (LL 935)** すべての写本および刊本は *Quem procul ut vidit tectum*（彼が［天上の武具に］身を包んでいるのを遠くから見るや）と読んでいる。高名なアントニウス・デ・ローイは p. 100 で、前の行で名指されているパラスのことと解釈したため、*Quam procul ut vidit tectam* と校訂することを望んだ。しかし今やその行を偽作と宣告した以上、アキレウスを指している流布本の読みを保持すべきである。したがって *in caelestibus armis*（天上の武具を身にまとって）はウルカヌスによって鍛造されたアキレウスの武具と理解すべきであり、マロ（ウェルギリウス）が Aen. XII, 167 でアイネイアスについて « Sidereo flagrans clypeo et caelestibus armis » と述べているのと同様である。そしてヘクトルが武具に輝くアキレウスを見て恐怖を抱いたことは、ホメロスが『イリアス』XXII, 136 で伝えている。
 
 <!-- p. 597 (607) -->
 
@@ -2283,13 +2242,12 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）武具に輝くアキレウスを見て恐怖を抱いたことは、ホメロスが『イリアス』XXII, 136 で伝えている。
 - **943 (LL 938)** ヘルムシュテット写本（H.）および G. 2 は *Sequitur Nereius heros* とする。刊本は *Thetideius* を持つ。下の 980 行でも彼は同様に *Nereius* と呼ばれており、サレイウス［・バッスス］も『ピーソーへの詩』(*Carm. in Pis.*) 164 行でその名を用いている。G. 1 では理由は不明ながら、この詩行が削り取られて抹消されている。
 - **944 (LL 939)** G. 2 は *Insomnis* および *insolita* と記している。この詩行は、諸刊本にあるのとは異なって句読点を打ち、後続の行と結びつけられるべきものであり、夢を見ている者たちとの比喩を含んでいる。これはホメロス（『イリアス』XXII, 199 以下）およびウェルギリウス（Aen. XII, 908）が用いたもので、走って他者に追いつくか、あるいは他者から逃げているように思えるのに、眠りに圧迫されて気だるく何も果たせない夢想者のことである。われらの詩人は両者の箇所を念頭に置き、一部を模倣しようとしたように思われるが、成功していない。
 - **945 (LL 940)** 諸刊本は *Hic rursus super insequitur* と読んでいる。バルトは前掲箇所で *Hic cursu* と読むべきであると正しく見抜いたが、*super insequitur* は依然として誤脱があるように思われる。それゆえ私はヘルムシュテット写本（H.）に従って *Hic cursu superum sequitur*、あるいは *insequitur* と読み、*superum* を、前にいて走りで勝っており、逃げているように見える者のことと解釈する。
 - **946 (LL 941)** *Gressum labor ipse moratur*（骨折りそのものが歩みを遅らせる）。バルトは前掲箇所でこのように書くべきであると教えており、写本 H. および G. 1 もそれを示している。流布本は *labor ille* とし、G. 2 は誤って *gressu labor ille movetur* としている。作者は同じ比喩におけるマロ（ウェルギリウス）の思想（Aeneid. XII, 909: « nequidquam avidos extendere cursus Velle videmur, et in mediis conatibus aegri Succidimus »）を表現しようとしたものと思われる。
 - **947 (LL 942)** *Alternis poterant insistere coepta*。諸刊本および G. 1 にはこう記されている。他の諸本はわずかに異なり、H. および G. 2 は *Alterius*、A. および L. は *Alternis poterant ut sistere* とする。*Insistere coepta* はここでは逃走を続けること、走り続けることを意味し、ウェルギリウスが Georg. III, 164 で *viam insistere*（道を進む）と言ったのと同様である。しかしながら *poterant* という語、および次行の *aderat* はこの箇所にまったく適合せず、私が見るかぎり、*Alternis properant insistere coepta periclis* と読むべきである。すなわち、両者が交代する危難のうちに、今はこちらが、今はあちらが危険にさらされ、あるいは相手の危険を期待しながら、自らが始めた疾走を続けようと急ぐ、という意味である。
-- **948 (LL 943)** *Nec requies aderat, furor undique concitat iras*。トリヌス版はこう読んでいる。しかし H.、G. 1、A.、および L. は *timor undique* としており、こちらのほうがより正しい。というのも、双方の英雄が相手に打ち負かされるのを恐れるあまり、この恐れが彼らの怒りを研ぎ澄まし、抗争を高めるからである。ヴォルフェンビュッテル第2写本（G. 2）は *concipit iras* を掲げるが、私はこれを重要視しない。しかし前半の半行においては « Nec requies datur, et timor undique concitat iras » と読むべきであると私は考える。そしておそらくわれらの詩人は、オウィディウスが Metam. I, 539 で描写した、アポロに追われるダプネの逃走を念頭に置いていたのであろう: « Sic Deus et virgo
+- **948 (LL 943)** *Nec requies aderat, furor undique concitat iras*。トリヌス版はこう読んでいる。しかし H.、G. 1、A.、および L. は *timor undique* としており、こちらのほうがより正しい。というのも、双方の英雄が相手に打ち負かされるのを恐れるあまり、この恐れが彼らの怒りを研ぎ澄まし、抗争を高めるからである。ヴォルフェンビュッテル第2写本（G. 2）は *concipit iras* を掲げるが、私はこれを重要視しない。しかし前半の半行においては « Nec requies datur, et timor undique concitat iras » と読むべきであると私は考える。そしておそらくわれらの詩人は、オウィディウスが Metam. I, 539 で描写した、アポロに追われるダプネの逃走を念頭に置いていたのであろう: « Sic Deus et virgo est: hic spe celer, illa timore. Qui tamen insequitur, pennis adjutus amoris Ocior est, requiemque negat, tergoque fugacis Imminet »。
 
 <!-- p. 598 (608) -->
 
@@ -2312,7 +2270,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）est: hic spe celer, illa timore. Qui tamen insequitur, pennis adjutus amoris Ocior est, requiemque negat, tergoque fugacis Imminet »。
 - **951 (LL 946)** *Summa dies suprema luce*。諸刊本はこのように読んでいる。しかしこれは同語反復的（ταυτολόγως）であり、あまり優雅ではない。とりわけ *suprema* という語が二度置かれている点においてである。しかし写本 A. は *extrema luce* を持っており、私はこれを好む。あるいは望むならば、*Quem jam summa dies fatorum lege premebat* と読んでもよい。
 - **952 (LL 947)** 諸刊本は *Huic subito* とする。H. および G. 1 は *Hinc subito* を持ち、こちらのほうがより適切である。A. およびライプツィヒ版は *Oculos visa est Tritonia Pallas* とする。
 - **954 (LL 949)** 諸刊本は *Nam nunc* とする。ヘルムシュテット写本（H.）は *Nam dum* とし、私はこれを他よりも優先した。G. 1 は *Jam tum*、ライプツィヒ版は *Nam tunc* とする。
@@ -2345,7 +2302,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **967 (LL 962)** *Inflectitur auro*（黄金によって曲げられる）。著名なデ・ローイは 100 頁で *aere*（青銅によって）を代入している。Virgil. Aen. II, 545 に « quod protinus aere repulsum » とあり、ホメーロスも Iliad. III, 348 で盾に青銅（χαλκόν）を付しているからである。しかしだからといって *auro* を動かすべきではない。なぜならここではウルカヌス作の武具のことが論じられており、それが黄金で鍛造されたと、われらの詩人は上の 863 行で述べているからである。また古代の英雄たちが黄金を彫り施した盾を携えることも稀ではない。Ovid. Metam. VIII, vs. 26: « Seu sumpserat auro Fulgentem clypeum, clypeum sumpsisse decebat »。
 - **968 (LL 963)** *Dissiluit mucro*（剣が砕け散った）。これは幾分唐突に見え、何か行が脱落したのではないかと疑われるほどである。というのも、直前では投げられた槍のことが語られていたのに、ここでは *mucro*、すなわち剣のことが語られているからである。そして *Dissiluit* において作者は、Virg. Aen. XII, 739 でトゥルヌスに起こったこと、すなわち « postquam arma Dei ad Vulcania ventum est, Mortalis mucro, glacies ceu futilis, ictu Dissiluit » を表現しているかのように見える。しかしここで、黄金によって曲げられた（すなわち、刃を鈍らされた、あるいは逸らされた）刃は、砕け散った（粉々に散った）とは言えず、むしろ落ちた（*decidisse*）と言うべきである。それゆえ、古いライプツィヒ版のみが掲げる異読 *Desiliit mucro*（剣が跳ね落ちた）、あるいは文脈のつながり上より良いと思われる *Desilit*、もしくは *Decidit et mucro* を擁護すべきではないかと考えるほどである。だが、他の諸写本が支持していないため、これを指摘するにとどめ、これ以上の改訂は試みない。
 - **969 (LL 964)** *collatis* の代わりに H. は *collectis*。G. 2 は *collatis* と *collectis* の両方を備える。
-- **970 (LL 965)** トリヌス版およびスポンダーヌス版（edd. Tor. et Sp.）は *Inque vicem strictos commutant* と読んでいる。しかしバルトは『雑考』(*Adv.*) LVIII, 14, p. 2753 において、*commutare enses*（剣を交わす）を、互いに剣の一撃を浴びせ合うという意味で用いるのは純然たるドイツ語法（チュートニズム）であると見なしている。この表現はファン・デル・デュッセンにとっても疑わしく思われ、彼は前掲書 40 頁で *committunt*（交える）を好んでいる。しかし私の手稿本 G. 1 および G. 2 は *Inque vicem duros evitant cominus enses* と読んでいる。H.、A.、および L. は *duros commutant* とする。そこで私は *duros evitant* を支持し、これを「剣を手にぶつかり合った両者は、互いの一撃を順に避けて傷を負わないよう、長く剣で渡り合う」と解釈する。実際、その後ヘクトルは再び退却して逃亡するからである。あるいは、959行の例に倣って次のように
+- **970 (LL 965)** トリヌス版およびスポンダーヌス版（edd. Tor. et Sp.）は *Inque vicem strictos commutant* と読んでいる。しかしバルトは『雑考』(*Adv.*) LVIII, 14, p. 2753 において、*commutare enses*（剣を交わす）を、互いに剣の一撃を浴びせ合うという意味で用いるのは純然たるドイツ語法（チュートニズム）であると見なしている。この表現はファン・デル・デュッセンにとっても疑わしく思われ、彼は前掲書 40 頁で *committunt*（交える）を好んでいる。しかし私の手稿本 G. 1 および G. 2 は *Inque vicem duros evitant cominus enses* と読んでいる。H.、A.、および L. は *duros commutant* とする。そこで私は *duros evitant* を支持し、これを「剣を手にぶつかり合った両者は、互いの一撃を順に避けて傷を負わないよう、長く剣で渡り合う」と解釈する。実際、その後ヘクトルは再び退却して逃亡するからである。あるいは、959行の例に倣って次のように読むこともできよう：« Inque vicem duros commutant cominus ictus »。――*Mutare ictus*（打撃を交わす）または *commutare enses*（剣を交わす）という表現は、クラウディアヌスの『ホノリウスとマリアの婚礼について』(*de Nupt. Hon. et Mar.*) 86行における « permutare radios »（光線を交わす）と同様の理路で言われていると思われる。すなわち、互いに交錯する一撃を繰り出し、また打ち返すということである。剣も光線も同様に互いを掠め、また掠められ、閃いては打ち返し合い、それゆえに「交換される」のである。パリ編者。
 
 <!-- p. 600 (610) -->
 
@@ -2362,12 +2319,11 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）読むこともできよう：« Inque vicem duros commutant cominus ictus »。――*Mutare ictus*（打撃を交わす）または *commutare enses*（剣を交わす）という表現は、クラウディアヌスの『ホノリウスとマリアの婚礼について』(*de Nupt. Hon. et Mar.*) 86行における « permutare radios »（光線を交わす）と同様の理路で言われていると思われる。すなわち、互いに交錯する一撃を繰り出し、また打ち返すということである。剣も光線も同様に互いを掠め、また掠められ、閃いては打ち返し合い、それゆえに「交換される」のである。パリ編者。
 - **972 (LL 967)** Tor. および Sp.、ならびに写本 G. 2 は *Horruit instantem* と読む。しかし G. 1、A.、および L. は *Instantem Aeaciden*、H. は *Instantemque Aeacidem* とする。これは注記（グロッサ）から紛れ込んだと思われるが、あの *Horruit* も十分に納得がいくものではない。おそらく両方の読異を次のように調停できるかもしれない：« sortemque supremam Horret in Aeacide »。次に *defectis viribus* について、ブルマンは Anthol. Lat. I, p. 89 で *defectus* と訂正している。
 - **973 (LL 968)** *Fraternaque fessus in armis*（そして兄弟の武具の中で疲弊し）。流布版のこの読異は、ファン・デル・デュッセンとドルプの両者を等しく不快にさせた。前者は *pressus in armis*（武具の中で追い詰められ）を求め、ここでの *pressus* は、窮地に追い込まれ、敵が素早い足取りで追撃し戦いを強要するような人物を指すとし、ウェルギリウスの箇所 Aen. I, 471 を引いて論証している。しかし、彼が語 *pressus* を持ち込むことで表現しようとした内容は、著名なドルプがライデン写本の手引きによって *rebus in arctis*（危急の窮地において）と書くことで、はるかに見事に与えている。この極めて頻出する語句は、ドルプによってクラウディアヌスの箇所 de IV Cons. Hon. 407 および in Eutrop. II, 354 から論証されている。これに加えて私の3つの写本もそれぞれ *rebus in artis* を示しており、A. は誤って *rebus* を脱落させて *fraternaque in artis* とし、ライプツィヒ版は誤って *rebus in armis* としている。
 - **975 (LL 970)** G. 2 は *Sentit adesse*。――*quid agat?*（彼はいかにすべきか？）という定型表現については、本著作第2巻、哀歌第12歌37行、301頁の注記を参照すべきである。そして、ここで *quae numina supplex Invocet?*（伏して願うにいかなる神々に祈るべきか？）と言われているのと同様に、上掲のレポシアヌス145行でも « Quod numen poscat? » とある。パリ編者。
 - **976 (LL 971)** Tor. および Sp. の両版は G. 2 とともに *In toto languescunt* と記すが、他の古本である H.、G. 1、A.、および L. が保持している *et toto* を採るべきであると考えた。
-- **979 (LL 974)** Tor. および Sp. の両版は *Defenso auxilium* を掲げるが、学者たちはその読異の欠陥を容易に嗅ぎ取った。ファン・デル・デュッセンは 42 頁で *deprenso* と校訂し、*deprensus*（捕らえられた者）とは、あらゆる逃げ道が塞がれるほど包囲され圧迫された者を指すとして、Virg. Aen. VIII, 247、Catull. XXV, 15、Propert. II, 25 の箇所を付言している。ドルプは 131 頁で、より確実で作者の意図に即して不可欠な校訂 *Defesso auxilium*（疲れ果てた者への助け）を提示したが、これはライデン写本によって裏付けられており、さらに付け加えるなら私の4つの
+- **979 (LL 974)** Tor. および Sp. の両版は *Defenso auxilium* を掲げるが、学者たちはその読異の欠陥を容易に嗅ぎ取った。ファン・デル・デュッセンは 42 頁で *deprenso* と校訂し、*deprensus*（捕らえられた者）とは、あらゆる逃げ道が塞がれるほど包囲され圧迫された者を指すとして、Virg. Aen. VIII, 247、Catull. XXV, 15、Propert. II, 25 の箇所を付言している。ドルプは 131 頁で、より確実で作者の意図に即して不可欠な校訂 *Defesso auxilium*（疲れ果てた者への助け）を提示したが、これはライデン写本によって裏付けられており、さらに付け加えるなら私の4つの古本 H.、G. 1、A.、および L. によっても支持されている。G. 2 は逸脱して *Auferre auxilium* と記している。
 
 <!-- p. 601 (611) -->
 
@@ -2392,7 +2348,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）古本 H.、G. 1、A.、および L. によっても支持されている。G. 2 は逸脱して *Auferre auxilium* と記している。
 - **981 (LL 976)** H. と G. 1 は *Premit procul*。ここでは、他所なら *proturbatum*（遠くへ追い立てられた）と言うべきところを *turbatum procul*（混乱のうちに遠くへ追いやられた）と述べている。
 - **982 (LL 977)** 私の諸本はすべて確かに *Transfixit*（貫いた）としているが、私は *transfigit*（貫く）を好む。
 - **984 (LL 979)** G. 1 は *Tum sic*、他は *Tunc*。この行の後、G. 2 には見事な挿入句（エンブレーマ）が続いている：« Achilles, si non mihi vis concedere vitam, En concede, etc. »。
@@ -2401,7 +2356,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **989 (LL 984)** H. は *Nec vulnere victi* とするが、これがヘクトールについて理解されるとすれば、ほとんど不条理である。
 - **991 (LL 986)** G. 2 は誤って *Moveat te Pelops* とする。
 - **992 (LL 987)** 刊本は *nostro* の代わりに *pignore*（担保／子）とするが、H.、G. 1、2、および L. が持つ *nostro corpore*（わが身体）のほうがはるかに優れている。というのも、われらの詩人は子の代わりに *corpus* を置くのを常としているからである。89行を見よ。
-- **995 (LL 990)** *Pectora? quem possem*（胸をか？ 私がなし得るなら…）。これに対してバルトは『スタティウス註解』(*comm. ad Stat.*) 第3巻 942 頁で、*quem poscam*、すなわち *velim*（欲する）、*optem*（望む）と書くべきであるとし、これがホメロスの言葉 Iliad. XXII, 346 に合致すると考えている。メラニッポスの頭部と脳を噛み砕いたテュデウスの例（スタ-
+- **995 (LL 990)** *Pectora? quem possem*（胸をか？ 私がなし得るなら…）。これに対してバルトは『スタティウス註解』(*comm. ad Stat.*) 第3巻 942 頁で、*quem poscam*、すなわち *velim*（欲する）、*optem*（望む）と書くべきであるとし、これがホメロスの言葉 Iliad. XXII, 346 に合致すると考えている。メラニッポスの頭部と脳を噛み砕いたテュデウスの例（スタティウスが Theb. VIII, 755 以下で伝えている）に倣って、バルトは前掲箇所でこの言語に絶する残虐行為の事例を歴史から数多く集めている。*discerptum* の代わりに H. は *dereptum* と読み、G. 1、A.、および L. は *direptum*、G. 2 は *direptum* と *discerptum* の両方を備える。
 
 <!-- p. 602 (612) -->
 
@@ -2419,14 +2374,13 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）-ティウスが Theb. VIII, 755 以下で伝えている）に倣って、バルトは前掲箇所でこの言語に絶する残虐行為の事例を歴史から数多く集めている。*discerptum* の代わりに H. は *dereptum* と読み、G. 1、A.、および L. は *direptum*、G. 2 は *direptum* と *discerptum* の両方を備える。
 - **996 (LL 991)** *absumere* の代わりにヘルムシュテット写本（H.）は *consumere*。
 - **998 (LL 993)** *Canes tua viscera pascent*（犬どもがお前の内臓を喰らうだろう）。このあまりラテン語らしくない表現について、著名なドルプは 132 頁で次のように校訂すべきだと考えている：*avidosque canes tua viscera pascent*（そしてお前の内臓が飢えた犬どもを養うだろう）。Ovid. in Ib. 194: « Hic inconsumpto viscere pascet avem » とあるのと同様である。そして確かに、*pascere* が能動の意味で *vorare*（貪り食う）の意に用いられる例は優れた作家においては滅多に見出されないが、複合動詞 *depascere* は Colum. VII, 5 に見出され、また本作のような作家においては、すべての語を最善の語法に厳格に合わせることは到底できない。したがって、ここでは判断を保留すべきである（*ampliandum*）と考える。
 - **999 (LL 994)** G. 2 は *Hoc ex se capient*。
 - **1000 (LL 995)** G. 1 は *Si sapiunt*（もし分別があるならば）とするが、これは不適切である。おそらくこれはウェルギリウスの Georg. IV, 489 のあの句から模取されたものであろう：« Ignoscenda quidem, scirent si ignoscere Manes »。またカルプルニウス VIII, 38：« Si sentire datur post fata quietis »。
 - **1002 (LL 997)** H. は *Hunc animi*、G. 2 は *et animus ... Achillis*。*nondum satiatus*（いまだ満ち足りず）という言葉に接して、私は Anthol. Lat. 第1巻94に収められ、『ヘクトルの引きずりについて』と題されたエピグラムを思い起こす：« Funere turbat equos necdum satiatus Achilles, Hector et exanimis funere turbat equos »。このエピグラムにおいて私は *turbat*（かき乱す／怯えさせる）という語に違和感を覚えるが、われらの要約者（エピトマートル）と照らし合わせるならば、誰もがこれが誤って用いられていると考えるであろう。なぜならわれらの詩人は1005行で、アキレウスの馬たちが取り乱したり怯えたりしたのではなく、むしろヘクトルの遺骸によっていっそう誇らしく、傲然と歩んだと述べているからである。それゆえおそらく *turbat* の代わりに、Statius, Achill. I, 88: « modo crassa exire vetabit (Achilles) Flamina, et Hectoreo tardabit funere currus » の例に倣って、*tardat*（遅らせる）と読むべきかもしれない。
 - **1003 (LL 998)** H. および G. 1 は *Deligat ad currum* としており、私は流布本の *Adligat* よりもこれを採った。
-- **1004 (LL 999)** *Ter circum muros victor trahit*（勝者は三度城壁の周りを引きずり回す）。ここでわれらの作者は再び、ホメロスその人からではなく、Aen. I, 483 で « Ter circum Iliacos raptaverat Hectora muros » と述べたウェルギリウスに依拠してホメロスを再現している。しかしホメロス自身は、戦車に結びつけられたヘクトルがアキレウスによって引きずり回されたのは、トロイアの城壁の周りではなく、パトロクロスの塚の周りを三度であったと記している。他の古代ギリシアおよびラテンの詩人たちも城壁の周りを引きずられたと伝えているが、「3度」という数については沈黙している。Ovid. Metam. XII, 591 および in Ib. 336 を見よ。ピエール・ベールは『歴史批評辞典』(*Diction.*) の項目
+- **1004 (LL 999)** *Ter circum muros victor trahit*（勝者は三度城壁の周りを引きずり回す）。ここでわれらの作者は再び、ホメロスその人からではなく、Aen. I, 483 で « Ter circum Iliacos raptaverat Hectora muros » と述べたウェルギリウスに依拠してホメロスを再現している。しかしホメロス自身は、戦車に結びつけられたヘクトルがアキレウスによって引きずり回されたのは、トロイアの城壁の周りではなく、パトロクロスの塚の周りを三度であったと記している。他の古代ギリシアおよびラテンの詩人たちも城壁の周りを引きずられたと伝えているが、「3度」という数については沈黙している。Ovid. Metam. XII, 591 および in Ib. 336 を見よ。ピエール・ベールは『歴史批評辞典』(*Diction.*) の項目「アキレウス」（*Achille*）、注 H において、ウェルギリウス以後の詩人の中でこれを伝えているのは唯一『イリアス・ラティナ』の作者のみであると指摘し、さらにアウソニウスもホメロス『イリアス』第22巻の要約（ペリオカ）で同じことを行っており、そのためにマリアンジェロ［・アックルシオ］から非難されたと付言している。このような特異な点におけるアウソニウスとわれらのホメロス詩人との一致は、仮にこの要約詩（エピトメー）の作者がアウソニウス自身でないとしても、少なくとも『ペリオカ』の作者と同一人物であると推測させ得るほどのものである（もっとも『ペリオカ』がアウソニウスに帰属されること自体、それほど確実というわけではないが）。
 
 <!-- p. 603 (613) -->
 
@@ -2446,7 +2400,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）「アキレウス」（*Achille*）、注 H において、ウェルギリウス以後の詩人の中でこれを伝えているのは唯一『イリアス・ラティナ』の作者のみであると指摘し、さらにアウソニウスもホメロス『イリアス』第22巻の要約（ペリオカ）で同じことを行っており、そのためにマリアンジェロ［・アックルシオ］から非難されたと付言している。このような特異な点におけるアウソニウスとわれらのホメロス詩人との一致は、仮にこの要約詩（エピトメー）の作者がアウソニウス自身でないとしても、少なくとも『ペリオカ』の作者と同一人物であると推測させ得るほどのものである（もっとも『ペリオカ』がアウソニウスに帰属されること自体、それほど確実というわけではないが）。
 - **1005 (LL 1000)** *Fert domini successus equos*（主人の成功が馬たちを高揚させる）。バルトは『雑考』(*Adv.*) 2809 頁で、これは見事に、またホメロス風に表現されていると考えている。というのも詩人たちは英雄の馬たちを、ある種の未来の予兆を知るものとするからである。バルトは Stat. Theb. I, 275、および『プロセルピナの略奪』(*de Raptu Proserp.*) 第1巻の最終行への注でも同様のことを記している。クラウディアヌスの de Cons. Olybr. 4行の次の句にも同様の言いまわしが見られる：« Blandius elato surgant temone jugales »。ライプツィヒ版は前行で *altior ipsos* と記し、本行では G. 1 が *dum maximus* とする。
 - **1007 (LL 1002)** H. は *Deflent sua funera* とするが、これは 983 行からここへ移入されたものと思われる。ヴォルフェンビュッテル第2写本（G. 2）は *deflent simul et plangunt* を掲げ、異読として *funera* と *corpora* を示している。
 - **1008 (LL 1003)** H. は *Deflent cum corpore victo*、G. 1 は *Cum funere moesti*、G. 2 は *Captum deflent cum funere corpus* とする。これらはすべて流布本の読異に勝るものでは全くない。
@@ -2454,7 +2407,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **1010 (LL 1005)** *Pompasque ad funera ducit*（葬礼へと行列を導く）。Virg. Georg. III, 22: « solennes ducere pompas Ad delubra juvat »。
 - **1011 (LL 1006)** ここでは確かに、流布本の読異はヘクトルの四肢がパトロクロスの塚の周りを三度引きずり回されたと述べており、ホメロス自身も Iliad. XXIV, 16 でそう述べている。しかし私の手元にある最も優れた諸写本はその *ter*（三度）を認めておらず、ヘルムシュテット写本は *Tunc circa tumulum, etc.*、ヴォルフェンビュッテル第1写本は *Tum circa tumulos* と読んでいる。私はこれらに従うべきであると考える。なぜなら、後代の詩人たちがウェルギリウスに従って、ホメロスの伝えるパトロクロスの塚の周りの3度の引きずり回しから、トロイアの城壁の周りの同数の引きずり回しを作り出した可能性が高いからである。われらの詩人は上にすでにそれを述べている以上、この箇所で再びそれを示したとは考えられないからである。
 - **1012 (LL 1007)** G. 2 は *Inducit honores*。
-- **1013 (LL 1008)** *Tydides*。この行はすべての諸本においてひどい扱いを受け腐敗しており、私がこれまで利用できた学者たちの所見によっても誤謬が一掃されていない。流布本は次のように記している：« Tydides tirisum cursu pedibusque-
+- **1013 (LL 1008)** *Tydides*。この行はすべての諸本においてひどい扱いを受け腐敗しており、私がこれまで利用できた学者たちの所見によっても誤謬が一掃されていない。流布本は次のように記している：« Tydides tirisum cursu pedibusque ferocem Merionem superat »。これに対しヘルムシュテット写本は *Tytides tirsim*、G. 1 は *thirsim*、G. 2 は *tirsum* とする。この破損した語の下に固有名詞が潜んでいるわけではない。*Merionem* が後に続いているからである。ここで論じられているのは戦車競走（競馬）のことであり、そこではディオメデスがメリオネスを破ったのだが、ここではメリオネスが足において獰猛（*pedibus ferox*）、あるいはライプツィヒ版にあるように敏捷（*velox*）と不条理にも言われている。私は次のように読むべきであると断定する：« Tydides circi cursu pedibusque ferorum Merionem superat »（テューデウスの子は競技場の走路において、また駿馬たちの足によってメリオネスを凌駕する）。――詩人たちによって競馬場（ヒッポドロモス）について *circus* が用いられることは、シュラーダーが『校訂考』(*Emend.*) 第8章 160 頁で指摘している。パリ編者。――*equorum*（馬たちの）の代わりに *ferorum*（野獣たちの／猛獣たちの）と言ったのは、Virg. Aen. II, 51、V, 818；Manilius 第5巻 76行（競技場の御者自身について：« Aut quum laxato fregerunt cardine claustra, Exagitare feros, pronumque anteire volantes »）の例に倣ったものである。さらにペトロニウス 89章『トローイアの陥落』(*Trojae halosis*) 12行、およびディオメデスの *feros*、すなわち馬たちと述べているアウソニウスの Epist. 24, 17 を加えよ。このように、単なる推測からではあるものの校訂した上で、意味が通じるように本文にこの行を収めた。
 
 <!-- p. 604 (614) -->
 
@@ -2475,14 +2428,13 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）-ferocem Merionem superat »。これに対しヘルムシュテット写本は *Tytides tirsim*、G. 1 は *thirsim*、G. 2 は *tirsum* とする。この破損した語の下に固有名詞が潜んでいるわけではない。*Merionem* が後に続いているからである。ここで論じられているのは戦車競走（競馬）のことであり、そこではディオメデスがメリオネスを破ったのだが、ここではメリオネスが足において獰猛（*pedibus ferox*）、あるいはライプツィヒ版にあるように敏捷（*velox*）と不条理にも言われている。私は次のように読むべきであると断定する：« Tydides circi cursu pedibusque ferorum Merionem superat »（テューデウスの子は競技場の走路において、また駿馬たちの足によってメリオネスを凌駕する）。――詩人たちによって競馬場（ヒッポドロモス）について *circus* が用いられることは、シュラーダーが『校訂考』(*Emend.*) 第8章 160 頁で指摘している。パリ編者。――*equorum*（馬たちの）の代わりに *ferorum*（野獣たちの／猛獣たちの）と言ったのは、Virg. Aen. II, 51、V, 818；Manilius 第5巻 76行（競技場の御者自身について：« Aut quum laxato fregerunt cardine claustra, Exagitare feros, pronumque anteire volantes »）の例に倣ったものである。さらにペトロニウス 89章『トローイアの陥落』(*Trojae halosis*) 12行、およびディオメデスの *feros*、すなわち馬たちと述べているアウソニウスの Epist. 24, 17 を加えよ。このように、単なる推測からではあるものの校訂した上で、意味が通じるように本文にこの行を収めた。
 - **1016 (LL 1011)** *Superavit Epeus*（エペイオスが打ち勝った）：ドルプとファン・デル・デュッセンはこのように校訂しており、ホメロスも Iliad. XXIII, 665 でそう教えている。流布本および諸写本には *Ephoebus*、*Ephebus*、*Ephemus* とある。
 - **1017 (LL 1012)** *Fortis Polypoetes*（勇敢なるポリュポイテース）：ホメロス Iliad. XXIII, 836 に拠ってこのように書くべきである。刊本は *Poliboetes* とする。G. 1 および L. は *forti Polibetes*。
 - **1020 (LL 1015)** ヘルムシュテット写本は *Phryges* の代わりに *Troes Hectora* とする。
 - **1021 (LL 1016)** *Miseranda querelas Infelix*（哀れにも悲嘆に暮れる不幸な女）。われらの詩人は、一方が副詞的に解釈されるべき場合に形容語句（エピテトン）を重ねるのを常としており、ここでの *miseranda* はすなわち *miserandum in modum*（哀れを誘うように）の意である。同様の用法は1026行でも再び現れる。
 - **1023 (LL 1018)** *De pectore vestes*（胸から衣服を）。850行を見よ。
 - **1024 (LL 1019)** *Tanto spoliata viro*（これほど偉大な夫を奪われ）。Ovid. Met. XIV, 839: « Praecipuum matrona decus, dignissima tanti Ante fuisse viri conjux » とあるのと同様である。
-- **1025 (LL 1020)** *In uno Hectore caussa Phrygum*（ヘクトル一人のうちにプリュギア人の大義／命運がある）：ペンタディウスの『ヘクトルの塚にて』(*in tumulo Hect.*) に « Occubuere simul spesque salusque Phrygum » とあり、またアウソニウスの『英雄たちの墓碑銘』(*Epitaph. Her.*) XIV に « Hectoris hic tumulus, cum quo sua Troja sepulta est. Conduntur pariter, qui periere simul » とあるのと同様である。1045行および1059行を参照。――刊本では *Defecta senectus*（衰え果てた老境）とあり、A. では *funesta senectus*（不吉な老境）とある。
+- **1025 (LL 1020)** *In uno Hectore caussa Phrygum*（ヘクトル一人のうちにプリュギア人の大義／命運がある）：ペンタディウスの『ヘクトルの塚にて』(*in tumulo Hect.*) に « Occubuere simul spesque salusque Phrygum » とあり、またアウソニウスの『英雄たちの墓碑銘』(*Epitaph. Her.*) XIV に « Hectoris hic tumulus, cum quo sua Troja sepulta est. Conduntur pariter, qui periere simul » とあるのと同様である。1045行および1059行を参照。――刊本では *Defecta senectus*（衰え果てた老境）とあり、A. および L. では *funesta senectus*（不吉な老境）とある。私は G. 1 および G. 2 が H とともに有する *defessa* を選んだ。
 
 <!-- p. 605 (615) -->
 
@@ -2506,7 +2458,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）および L に見られる。私は G. 1 および G. 2 が H とともに有する *defessa* を選んだ。
 - **1028 (LL 1023)** *quin iret* の代わりに、ライプツィヒ版は *quando iret inermis* とする。作者は上の 938 行でも同一の構文を用いている。
 - **1031 (LL 1026)** G. 2 は *Ipse trementes*。
 - **1032 (LL 1027)** *adfusus* の代わりに *Adfusis genibus* とあるのは刊本の植字の誤りである。上の 19 行および 86 行の注を参照。ヴォルフェンビュッテル第1写本（G. 1）は *Effusus* を持つ。
@@ -2514,7 +2465,7 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 - **1037 (LL 1032)** *Et patris adflicti genibus*（そしてあなたの膝元に打ちひしがれた父の）。刊本は G. 2 とともにこう読む。H. および A. は *Adfusi genibus*。G. 1 は *Et patris adflictis rebus miserere precantis*。この読みは写字生による校正に由来すると思われ、写字生は *adflicti genibus* を異例と考え、頻出の決まり文句である *adflictis rebus*（打ちひしがれた境遇）と置き換えるべきだと考えたのであろう。実際、写本では *adflictis* の後に空隙または余白がある。ファン・デル・デュッセンは 45 頁で同様に難じて、H. にある *adfusi genibus*、あるいは *Et patris adflicti gemitus miserere* を好んでいる。私は何も改めるべきではないと考え、バルト（スタティウス註釈、第3巻394頁）とともに、*adflicti genibus* を「あなたの膝元に打ちつけられた、あたかも何らかの力で押しつけられた」と説明する。スエトニウスの Jul. 20 に « ad genua accidere »（膝元に倒れ伏す）と読まれるのと同様である。
 - **1039 (LL 1034)** *Sin nec precibus*：バルトは前掲箇所でこのように読まれるべきことを見抜き、G. 1 でも小辞 *si* の下に文字 *n* が書き添えられて訂正されている。他のすべての諸本は *si nec* と読んでいるからである。
 - **1040 (LL 1035)** G. 1、2、A. および L. は *Extremis ... annis*。しかし流布本の読みのほうがはるかに優れている。
-- **1042 (LL 1037)** 刊本はここで次のように読んでいる: « Nec jam vita mihi magnos concedit (L. concedet) honores, Sed funus crudele meum »。その意味は不合理であるか、皆無である。はるか-
+- **1042 (LL 1037)** 刊本はここで次のように読んでいる: « Nec jam vita mihi magnos concedit (L. concedet) honores, Sed funus crudele meum »。その意味は不合理であるか、皆無である。はるかに正しく、ヘルムシュテット写本（H.）は « Nec vitam mihi, nec magnos concedere honores, Sed funus crudele peto » と読んでおり、これは確かにプリアモスの先行する言葉とも整合し、アキッレウスの人物像にも適している。ヴォルフェンビュッテル第1写本（G. 1）は *Non vitam mihi* と書くが、他は同じである。G. 2 も大差なく、*Non vitam mihi nec magnos concedis honores* とする。作者は、殺されたパラスの父が Virg. Aeneid. XI, 180 で語る言葉からこれを創作したように思われる: « Non vitae gaudia quaero, Nec fas, sed nato Manes perferre sub imos »。
 
 <!-- p. 606 (616) -->
 
@@ -2529,11 +2480,10 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）-により正しく、ヘルムシュテット写本（H.）は « Nec vitam mihi, nec magnos concedere honores, Sed funus crudele peto » と読んでおり、これは確かにプリアモスの先行する言葉とも整合し、アキッレウスの人物像にも適している。ヴォルフェンビュッテル第1写本（G. 1）は *Non vitam mihi* と書くが、他は同じである。G. 2 も大差なく、*Non vitam mihi nec magnos concedis honores* とする。作者は、殺されたパラスの父が Virg. Aeneid. XI, 180 で語る言葉からこれを創作したように思われる: « Non vitae gaudia quaero, Nec fas, sed nato Manes perferre sub imos »。
 - **1043 (LL 1038)** 写本 H. の導きに従って *Sed funus crudele peto* と記した。G. 1 は *Crudele mei*。流布本の読みは前行の注に掲げた。バルトはスタティウス註釈、第3巻394頁で、これを次のように校訂しようとした: *Stet vulnus crudele meum*（私の残酷な傷にとどまれ）、すなわち、これまでこれほど深く傷つけられてきた私を、これ以上さらに傷つけるのをやめよ、の意である。しかし、われわれが写本 H. から掲げた読みほど適切なものはない。オウィディウスの Met. IX, 179 にも類似の思想がある: « diris cruciatibus aegram Invisamque animam, natamque laboribus aufer, Mors mihi munus erit »。行末において G. 2 は *parentis* と *precantis* という異読を挙げており、その一方はおそらく Virg. Aen. X, 598 から採られたものであろう。
 - **1044 (LL 1039)** 流布刊本は *Meo de funere disce* と読む。しかしトリヌス版は欄外に *de corpore* と注記しており、これは G. 1 および G. 2 が持つものである。他方 H. は *de pectore* とする。これらの中での選択は実に難しい。バルトは『雑考』(*Adv.*) 2810 頁で流布本の *de funere* に固執し、プリアモスが息子の殺害後に自らを屍（*funus*）と呼んでいると考え、それはウェルギリウスが『キリス』(*Ciris*) においてある老女を骸（*cadaver*）と呼んだのと同様であるとする。私は *de corpore* を選ぶが、それはより優れた諸写本に依拠しているとともに、息子を *corpus* と呼ぶことの多い作者の文体にも合致するからである。89 行および 992 行を参照。
 - **1046 (LL 1041)** *Sortis reminiscere victor Humanae*（勝者よ、人の身の運命を思い起こせ）。この思想が、われらの作者の他の多くの箇所と同様に、オウィディウスの Trist. III, 11, 67 の言葉をほのめかしていることは明白である: « Humanaeque memor sortis, quae tollit eosdem, Et premit, incertas ipse verere vices »。オウィディウスから借用されたこの同じ言葉を、アウソニウスが『イリアス摘要』第24巻で用いている。ユピテルはテティスを息子のもとへ遣わし、死者に対して荒れ狂うのをやめ、息絶えた敵において人間の運命を畏れよという指示を与える。この末尾の語句は誤脱または不完全に見えるが、オウィディウスの言葉から補って *fatique hominum vices ... vereatur* と校訂するのが最善である。実に、われらの作者とアウソニウスがここで提示しているような思想は、マリアンゲルスとウィネトゥスがかつてアウソニウス註釈で指摘したように、ホメロスにはまったく見られない。ホメロスからの離脱においても、オウィディウスの思想の採用においても、両者の一致は実に注目に値し、両作品の作者が同一人物であったのではないかと、おそらく推測することもできる。
-- **1048 (LL 1043)** すべての写本および印-
+- **1048 (LL 1043)** すべての写本および印刷本はここで *precibus motus grandaevus Achilles* と読んでいる。しかし、われらのホメーリストを精査した碩学たち――バルト（『雑考』2810頁およびスタティウス註釈、第3巻394頁）、ドルプ（『考察』134頁）、ファン・デル・デュッセン（『序説』45頁）――は、*precibus grandaevi*（すなわちプリアモスの）*motus Achilles* と読まれるべきであると見抜き、注意を促した。そして事柄自体がこれを示している。だが私は *grandaevum* と記して、後続の *adlevat* にかけるほうを好む。
 
 <!-- p. 607 (617) -->
 
@@ -2548,10 +2498,9 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）-刷本はここで *precibus motus grandaevus Achilles* と読んでいる。しかし、われらのホメーリストを精査した碩学たち――バルト（『雑考』2810頁およびスタティウス註釈、第3巻394頁）、ドルプ（『考察』134頁）、ファン・デル・デュッセン（『序説』45頁）――は、*precibus grandaevi*（すなわちプリアモスの）*motus Achilles* と読まれるべきであると見抜き、注意を促した。そして事柄自体がこれを示している。だが私は *grandaevum* と記して、後続の *adlevat* にかけるほうを好む。
 - **1050 (LL 1045)** *Post haec sua dona reportat*（こののちプリアモスは自らの賜物を持ち帰る）。バルトはスタティウス註釈の前掲箇所で、この語句が健全であるか疑っている。というのも、ホメロスにおいてアキレウスが運ばれてきた贈り物をプリアモスに返還したなどということは決してなく、それどころか贈り物ゆえにヘクトルの遺体を返還するのだと公言しているからである。そこでバルトは *sua dona reportat Achilles, It patriam Priamus*（アキレウスは自らの贈り物を持ち去り、プリアモスは祖国へと向かう）と書くことを欲している。しかし私は、その点にこだわる必要はないと考え、*dona*（賜物）によって、プリアモスに与えられたヘクトルの遺体そのものが意味されていると解する。
 - **1053 (LL 1048)** *Tunc pyra construitur* の代わりに、G. 2 はあたかも解釈であるかのように *Tunc ignis et rogus struitur* を置く。――流布本は *Qua bis sex* と読むが、スタティウス刊本のルタティウスは *quo* としており、こちらのほうがより正しく思われる。――すべての刊本およびそれらとほぼ常に一致する写本 A は *Corpora Troum*（トロイア人の遺体）と読んでいるが、私が手元に持つ残りの写本は *corpora Graium*（ギリシア人の遺体）とし、ルタティウスもスタティウス古註においてそのように引用している。しかしバルトはスタティウス註釈、第3巻395頁でルタティウスの読異に異議を唱え、ヘクトルとともに火葬されたのは断じてトロイア人の遺体であって、ギリシア人のものではないと主張している。彼が考えるには、古代人においては敵が同一の火葬塚に葬られることのないよう厳重な宗教的配慮がなされていたこと、ギリシア人が埋葬のために自軍の遺体をきわめて熱心に回収したことは明白であるからプリアモスの手元にギリシア人の遺体は存在しなかったこと、さらに生きた者を用いることは恩知らずのプリアモスに対するアキレウスの激しい怒りを招く大きな危険なしにはあり得なかったこと、がその理由である。そして実に、作者はこの件においてヘクトルの葬儀に関するホメロスの記述から離脱しており、パトロクロスの火葬塚に関するホメロスの別の記述（Il. XXIII, 171）や、パラスに捧げられた追悼供儀に関するマロの記述（Aen. XI, 80 以下）に合わせて自らの物語を構成したように思われる。しかしながら、最善の諸写本によって裏づけられている *corpora Graium* という読みは、バルトによって決して退けられるべきではなく、もしそこに何らかの誤りがあるとしても、それは写字生たちの誤りではなく作者自身の過誤である。またバルトが *Troum* と読むべきだとする論拠のすべてに私が賛同できるわけでもない。――*corpora Graium* という読みは、シュラーダーによっても擁護されている（『考察集』第1巻第5章61頁）。パリ編者。
-- **1054 (LL 1049)** 流布刊本および写本は *Quadrupedes* とするが、スタティウス刊本のルタティウスは *quadrupedesque* としており、これを維持すべきと考えた。――流布本は *Adduntur eis*；H. および G. 1 は *adduntur equi* であり、ルタティウスもそのように引用している。G. 2 は *Quadrupedes adducuntur*。――火葬塚に戦車やラッパが加えられたと付け加えている点については、ホメロスにはまったく見られないものであり、おそらくウェルギリウスから不適切に
+- **1054 (LL 1049)** 流布刊本および写本は *Quadrupedes* とするが、スタティウス刊本のルタティウスは *quadrupedesque* としており、これを維持すべきと考えた。――流布本は *Adduntur eis*；H. および G. 1 は *adduntur equi* であり、ルタティウスもそのように引用している。G. 2 は *Quadrupedes adducuntur*。――火葬塚に戦車やラッパが加えられたと付け加えている点については、ホメロスにはまったく見られないものであり、おそらくウェルギリウスから不適切に借用されたものであろう。ウェルギリウスはミセヌスの墓について Aen. VI, 232 で次のように述べている: « Imponit suaque arma viro, remumque, tubamque »。しかしウィクトルは『ローマ民族起源論』第9章において、ウェルギリウスのその箇所を引用しつつ、ホメロスによればトロイア時代にはラッパの使用は知られていなかったと指摘している。
 
 <!-- p. 608 (618) -->
 
@@ -2574,7 +2523,6 @@ Title: XIV. / INCERTI AUCTORIS / (VULGO PINDARI THEBANI) / EPITOME ILIADOS HOMER
 
 ### 注釈
 
-- **(cont.)** （前頁からの続き）借用されたものであろう。ウェルギリウスはミセヌスの墓について Aen. VI, 232 で次のように述べている: « Imponit suaque arma viro, remumque, tubamque »。しかしウィクトルは『ローマ民族起源論』第9章において、ウェルギリウスのその箇所を引用しつつ、ホメロスによればトロイア時代にはラッパの使用は知られていなかったと指摘している。
 - **1055 (LL 1050)** トリヌス版およびスポンダヌス版は G. 2 とともに *Galeaeque graves* を持つ。G. 1、A. および L. は *cavae*；H. は *leves*。流布本は *argutaque tela*；H. は *robustaque*；G. 1、トリヌス版の欄外、およびルタティウス古註は *Argivaque* を持つ。G. 2 は *Archiva*、*Archolica*、*Archuta* とする。
 - **1056 (LL 1051)** H. は *Deponitur Hector*。
 - **1057 (LL 1052)** *Stant circum Iliades*（トロイアの女たちが周りに立つ）。ウェルギリウスはポリュドロスとパラスの葬儀においてこの慣習が遵守されたことを、Aen. III, 65 および XI, 35 の次の行で示している: *Stant circum Iliades crinem de more solutae*。したがって、われらの詩人が用いる *abrumpere crines*（髪を引きちぎる）は、ウェルギリウスの *solvere crines*（髪を解く）と同じ意味である。

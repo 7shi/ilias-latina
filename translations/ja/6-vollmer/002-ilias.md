@@ -495,7 +495,7 @@
 - **243** Euphimusque ほぼ Ω | clarusque Ω, claraque CF | Pyraechmes ボンダム, piragmes (-gnes DM) Ω
 - **244** et Mesthles ボンダム, et mnesteus (me- FL¹, mene- N, ne- B¹MVL²) Ω, emnesteus P
 - **245** きわめて乱れた行で、Ω ではほぼ次のように伝えられていた: Ippodus atque athamas uenere pierius una (D は nec non et pigreus una を改作挿入、Monac. 29038 は feroxque pierius una); 名をヴァン・コーテンが Hippothous、ヴェルンスドルフが Pirous と復元した。全体を L. ミュラーが次のように校訂した: Hippothous venere Acamasque et Pirous una、ベーレンスはそれより劣る: Hippothousque Acamasque iuere et Pirous una
-- **246** Arsinooque フォルマー (アポロドロス『サマリー』3, 35 p. 199 ワーグナーによる), Axinonoque (Axio- CDF, Anxio- M, Anxino- N) Ω, Axui nonoque P, Hesione B; Alcinooque ヴァン・コーテン (アウソニウス『墓碑銘』32 [239 p. 79 パイパー] より) | cromiusque N, c(h)roniusque PBCDEFLV, cromusque WM | atque Ennomus ヴァン・コーテンの友人, eumonius (-men- P) PW, et
+- **246** Arsinooque フォルマー (アポロドロス『サマリー』3, 35 p. 199 ワーグナーによる), Axinonoque (Axio- CDF, Anxio- M, Anxino- N) Ω, Axui nonoque P, Hesione B; Alcinooque ヴァン・コーテン (アウソニウス『墓碑銘』32 [239 p. 79 パイパー] より) | cromiusque N, c(h)roniusque PBCDEFLV, cromusque WM | atque Ennomus ヴァン・コーテンの友人, eumonius (-men- P) PW, et eunomus CFL¹NV, et eunonius D, et enouius M, et eunonus B, et euomonus E¹
 
 <!-- p. 13 (171) -->
 
@@ -528,7 +528,6 @@
 
 ### 校訂装置
 
-- **(cont.)** eunomus CFL¹NV, et eunonius D, et enouius M, et eunonus B, et euomonus E¹
 - **247** forcus (ph- E¹M) Ω, fortis DE²V²
 - **248** Ascanius Ω, Ascalaphus M | simul et iouis (iocas D) Ω, iouisque simul V
 - **249** claraque (CF は que を省略) Ω, Thracaque ノデル | c(h)or(o)ebus Ω, Pylaemen ベーレンス
@@ -901,7 +900,7 @@
 - **430** Maeoniden Phaestum シュラーダー, Meridone または -dione (Merione BMNL²) satum (-us MN²) Ω | post funera Ω, pro funere BCFV; 518行を参照 | l(a)etus Ω, Atrides シュラーダー
 - **431** Et Strophio シュラーダー, Et strepio PWB¹C, Estrepio E¹FLV, Estripio MN | demittit FW², dim- Ω
 - **432** Meriones PM², -nis WBCEFLM¹NV | Phereclum シュラーダー, puerum Ω | librata Ω, uibrata αβδ | percutit Ω, perculit シュラーダー
-- **433** Pedaeumque Meges シュラーダー, tum
+- **433** Pedaeumque Meges シュラーダー, tum uastis L. ミュラー: Phegeumque (Pregeumq; BCE¹L¹, Pregeiumq; F, Pergeumq; MN, Pregneum quoq; V) megestus (-eus L², mestus V) uastisque (E は que を省略) Ω
 
 <!-- p. 22 (180) -->
 
@@ -927,7 +926,6 @@
 
 ### 校訂装置
 
-- **(cont.)** uastis L. ミュラー: Phegeumque (Pregeumq; BCE¹L¹, Pregeiumq; F, Pergeumq; MN, Pregneum quoq; V) megestus (-eus L², mestus V) uastisque (E は que を省略) Ω
 - **434** Euripilus (-phil- MN, -rupil- L) CEFLMNVW², Eripides (Eur- B) PW¹B | uenientem BLE³W²αβδ, uehementem PW¹CE¹FV, uetuentem MN; 288行を参照 | Hypsenora ボンダム, (h)erpedona Ω | fundit (-at W¹) PWCFLV, fudit BEMN
 - **435** uita iuuenem PWELMN, iu. uita (-ã V) BCFV
 - **436** uolitat Ω, -ant E¹, -ans MN | pandarus Ω, pind- EMN; 239行を参照
@@ -1163,7 +1161,7 @@
 - **545** R は省略
 - **548** armatas Ω, ornatas L. ミュラー, aerias ホージウス
 - **549** festis Ω, festisq; MNW²
-- **550 s.** 上のとおり PWBEMN Helmstad., Mon. 5594, Vind. C²L²; ただし ex more は PWL² のみ, de more は Helmstad., ad templa は BC²E¹MN; 551行は E¹ が省略し余白に追加; これらすべては (h)ec(c)uba (het- W), L² は -bę; 2行の代わりに次の1行 Ex-
+- **550 s.** 上のとおり PWBEMN Helmstad., Mon. 5594, Vind. C²L²; ただし ex more は PWL² のみ, de more は Helmstad., ad templa は BC²E¹MN; 551行は E¹ が省略し余白に追加; これらすべては (h)ec(c)uba (het- W), L² は -bę; 2行の代わりに次の1行 Exornant ceduntque (cedesq; C¹FV ポンマースフェルデン写本) sacras ad templa mineru(a)e C¹FL¹RV ポンマースフェルデン写本
 
 <!-- p. 28 (186) -->
 
@@ -1197,7 +1195,6 @@
 
 ### 校訂装置
 
-- **(cont.)** ornant ceduntque (cedesq; C¹FV ポンマースフェルデン写本) sacras ad templa mineru(a)e C¹FL¹RV ポンマースフェルデン写本
 - **552** genitrix Ω
 - **554** L¹M¹N は前の que を省略
 - **555** Qui Ω, Quis BCFL | ferat Ω, fuerat F, foret λ
@@ -1423,7 +1420,7 @@
 - **667** Hic Ω, Tunc MN | occurrit (fertur occ- F¹) fatis Ω, fatis occurrit R | Agelaus ボンダム, egeus (-ens B¹C¹) Ω
 - **669** ense (-en C¹) Ω, asta B¹
 - **670** Hinc PBCEGRVW²N², Hic W¹FMN¹, Hin L | frigas E³, friges Ω | protectus Ω, contentus B
-- **671** agit
+- **671** agit spargitque (E¹ は que を省略, L は q; なしで sparsit) leues Ω, agitque leues torquetque CF
 
 <!-- p. 34 (192) -->
 
@@ -1451,7 +1448,6 @@
 
 ### 校訂装置
 
-- **(cont.)** spargitque (E¹ は que を省略, L は q; なしで sparsit) leues Ω, agitque leues torquetque CF
 - **672** Gorgythiona ボンダム, Corit(h)iona ほぼ Ω, Cretheona E³ | ferum Ω, ferumq; MN | uulnere fundit (fudit MN) Ω, f. u. B¹
 - **674** troius Ω, troicus E³M² | heros Ω, hector B
 - **675** excussoque (-usq; P) PWLMNR Helmstad., -umque (F は q; を省略) BCEFGV | incautum PWMN Helmstad., in quantum R, extento CFGVB²E³, ex toto E¹L (B¹?) | proterit Ω, -git PF¹ | arcu Ω, argum PW¹E², ictu αβδ
@@ -1465,7 +1461,7 @@
 - **685** curasque ヒヒト, curas Ω, curamque B¹, curis ヴェルンスドルフ
 - **686** danaum (-ai F¹) proceres Ω, proc. dan. B
 - **688** mox hoste repulso P (W¹ 削り取り) GMNR, tamen h. r. E, atq. oste repulsos B, sic hoste repulso V, hosteque (-iq. W²) repulso CFLW²; 私は mox Nestore pulsi と推測した
-- **690** tetideius βδφ, tetidius E¹, thitideius G, titideus Helmstad.,
+- **690** tetideius βδφ, tetidius E¹, thitideius G, titideus Helmstad., at thetius (-cius B¹E³) PWB¹E³L², at thetideius R, at t(h)etideus FL¹VC²B³, at tideus C¹, at thetides MN, at Thessalus L. ミュラー; 892行を参照
 
 <!-- p. 35 (193) -->
 
@@ -1492,7 +1488,6 @@
 
 ### 校訂装置
 
-- **(cont.)** at thetius (-cius B¹E³) PWB¹E³L², at thetideius R, at t(h)etideus FL¹VC²B³, at tideus C¹, at thetides MN, at Thessalus L. ミュラー; 892行を参照
 - **692** referre cupit (capit B¹C¹) Ω, fere (ferre L) cepit LR, fere accepit E¹, ferus cepit Helmstad. | non Ω, nec enim G
 - **693** corpore Ω, in c. MN
 - **694** pelasgis Ω, -gi B¹
@@ -1685,7 +1680,7 @@
 - **782** Concurrit Ω, Occ- E¹, Cucurrit B
 - **783** lauere Ω, -are FMN | fluentis PW, -to 他の諸本, -tos M; ウェルギリウス『アエネーイス』4, 143 を参照
 - **785** et manat (exm- LR) Ω, manat et E¹ | infecta (-facta L) Ω, infesta CFRV | cruore Ω, -rē L
-- **786** Polidamas (-madas E) Ω, Palidomas L, Prolidamas (-dim- W¹B)
+- **786** Polidamas (-madas E) Ω, Palidomas L, Prolidamas (-dim- W¹B) PW²B | Prothoenora φv, prot(h)enora (-era FV) Ω | percutit PWBCFG² (G¹ は判読不能) LN¹, -lit EMRVN²
 
 <!-- p. 40 (198) -->
 
@@ -1710,7 +1705,6 @@
 
 ### 校訂装置
 
-- **(cont.)** PW²B | Prothoenora φv, prot(h)enora (-era FV) Ω | percutit PWBCFG² (G¹ は判読不能) LN¹, -lit EMRVN²
 - **787** Archilocum (que を省略) αβδ, Amphiloc(h)umque Ω | antenoriden Eφ, -dem Pβ, -dē (annor- M) Ω
 - **788** Boeotumque ボンダム, B(o)et(h)eumque ほぼ Ω | Promachum quem sternit ヴェルンスドルフ, promac(h)umque sternit CFLRV, -chumq: quoq; st. E, -chumq; // st. G, promacē prosternit (sternit P) PW, promac̃ (B³ は quoque を追加) st. B, machumque prosternit MN | atrocis PWLN¹R (E¹G¹ は読めない), atrocem BCFMVE²G²N²
 - **789** Penelei (Pelle- W¹) Ω, P(o)eneli(a)e CFLVG² (G¹ は不確定), Lenelię R | dextra inde cadit Ω, dextraque c. F, dextra incumbit C
@@ -1810,7 +1804,7 @@
 - **839** pube Ω, plebe PW
 - **840** Nest(h)orides (-en N², -is E³) Ω, T(h)est(h)- PW¹ | ferunt B¹ELRN², fer// N¹, refert CFGVB³αβδφ, tulit M, gerit Wλ, gemit P | miserabile Ω, mira- FN
 - **841** Tunc (Hic EN², Hinc B, Nunc L) ut (L¹ は ut を省略) pelidis (恐らく E¹ と W¹ は -des, 同様に φ, -d(a)e CFLMNαβδ, ここで G は -de) aures diuerberat horror (rumor diu. aures λ) Ω; 2行の断片か?
-- **843** Membra Ω, Tristia membra (lacrimans を省略) Bλ | lacrimans (-atis L)
+- **843** Membra Ω, Tristia membra (lacrimans を省略) Bλ | lacrimans (-atis L) ELMNRP²W²G²αβδφ, -mas PW¹, -mis CFV, -mas か -mis か G¹ | materno Ω, -na W¹ と思われる | nectit Ω, et n. CF, tersit G; あるいは肢体がパトロクロスのものとなるよう vestit か? ヒヒトはこの行を 844行とともに排除した
 
 <!-- p. 43 (201) -->
 
@@ -1836,7 +1830,6 @@
 
 ### 校訂装置
 
-- **(cont.)** ELMNRP²W²G²αβδφ, -mas PW¹, -mis CFV, -mas か -mis か G¹ | materno Ω, -na W¹ と思われる | nectit Ω, et n. CF, tersit G; あるいは肢体がパトロクロスのものとなるよう vestit か? ヒヒトはこの行を 844行とともに排除した
 - **844** Deflens Ω, Flens R | eacides Ω, -de L | tristis PWBCEFG, tristi LMNRVφλ, iusti αβδ
 - **845** com(p)tosque (MVλ は que を省略) in Ω, cultosque in フィリップ詞華集, captosque in αβδφ; ウェルギリウス『アエネーイス』12, 99 を参照 | scindit (-ens φ) firmas de Ω, scindit frn̄as (de なし) M, scinditque suas de βδ (1018行より); あるいは maternas か?
 - **848/49** E¹ は次のように載せる: Crudeles fundit questus lacrimeq. quierunt; E³ が補完した
@@ -2189,7 +2182,7 @@
 - **1000** tum Ω, dum G, tunc PM
 - **1001** Detulit Ω, Ret- E, Att- P
 - **1002** plangunt Ω, deflent PW | funera WEGM, uulnera P, corpora CFLNV
-- **1003** captos deflent cum funere (mu- F¹) mestos (mesti G, tristi E¹, muros λ, teucri φ) Ω, captos deflent (se flent とすべきであった) cum corpore
+- **1003** captos deflent cum funere (mu- F¹) mestos (mesti G, tristi E¹, muros λ, teucri φ) Ω, captos deflent (se flent とすべきであった) cum corpore mesto ヘルムシュテット本, captum deflent cum funere corpus E³, corpus deflent cum funere captum MN
 
 <!-- p. 52 (210) -->
 
@@ -2214,7 +2207,6 @@
 
 ### 校訂装置
 
-- **(cont.)** mesto ヘルムシュテット本, captum deflent cum funere corpus E³, corpus deflent cum funere captum MN
 - **1004** defleti Ω, -tum λ
 - **1005** ad funera Ω, ウェルギリウス『農耕詩』3, 22 を参照
 - **1006** Ter MN ミュンヘン写本 29038 λ, Tum WCEFGLVαβδφ, Tunc P | circa Ωλ, circum αβδφ | rapit Ω, trahit PW | uapido (-dos CF¹) PWCFV, rapidos L, uarios EGMN ヘルムシュテット本 αβδφλ | indicit (-cat V) Ω, inducit GE³φ

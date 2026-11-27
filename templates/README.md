@@ -99,8 +99,15 @@ file|description
     twice), and its number links to it as a permalink, like the page
     marks.  Every cell has the class `col-` and the header of its
     column (`col-verse`, `col-text`, `col-homer`, …).
+  - An item continued from the previous page ("(cont.)") is joined to
+    the last item of that page, as befits an electronic edition, so
+    the joined text comes before the mark of its page; a word broken
+    by a hyphen across them is joined.  In the translations a second
+    "(cont.)" or a Japanese note that it continues is dropped with
+    it.  Plessis's "(cont.)" is not joined, since it is mostly the
+    book division in the manuscripts, not a continuation.
   - The other additions: "(LL n)" in Lemaire's note labels is dropped;
-    "(cont.)", the title before Lemaire's text ("Title: …", set as a
+    Plessis's "(cont.)", the title before Lemaire's text ("Title: …", set as a
     title) and the two notes of the transcriber (Plessis p. 2, Vollmer
     p. X) are set apart from the text of the book.
   - `{{printed|fixed}}` (`{{printed\|fixed}}` in a table row), a

@@ -279,7 +279,7 @@
 - **134** duces 私の校訂: ducem 0
 - **135** cōlaudās（-s は第2筆により削去箇所に）L | grates（que を省略）FL quorum grates V
 - **136** tunc FNV | thesidis（第2筆が行間に tersites を記入）E thersitis V -tus L | non] nec V（E 第2筆が行間に記入）
-- **137** linguaue G: lingua = =（第2筆が行上に nec を前置）E nec lingua
+- **137** linguaue G: lingua = =（第2筆が行上に nec を前置）E nec lingua FMNV = = lingua（第2筆が que を追加）L。B ではこの行を欠く | proteruior、0 はこのとおり | ultra Bergk: 前行から alter 0
 
 <!-- p. 14 (018) -->
 
@@ -307,7 +307,6 @@
 
 ### 校訂装置
 
-- **(cont.)** FMNV = = lingua（第2筆が que を追加）L。B ではこの行を欠く | proteruior、0 はこのとおり | ultra Bergk: 前行から alter 0
 - **138** patrias（que を省略）BFLV。これを採用すれば hortatus と推測できよう
 - **139** M を除き諸写本は illustris
 - **140** eburno（第1筆が行間に † neo を記入）L
@@ -524,7 +523,7 @@
 - **242** Hodiusque Bondam: rodiusq; 0（q; は FMN が省略、L では第1筆が行上に） | epistrophus B: epistropus 0（-peius E、-fus、ただし f は訂正による L）
 - **243** Euphimusq; 0（Euf. L Eph. B Euphym. E） | piragmes 0（pyr. E、-nes M）、Bondam により訂正
 - **244** Mesthles Bondam: nesteus 0（mnesteus E mesteus F、および［と思われる］L 第1筆、nestes M menesteus N） | BE を除き諸写本は antipus
-- **245** Hippothous Kooten: Ippodeus FV および（第1筆が行上に e）L Ipodeus N Ipotens M Ipodos E（これは第2筆により -domus に訂正）、Ipodomus B | -que 私の校訂: atq;（L では行上に q;）0 | Acamasque iuere 私の校訂: athamas（atamas BE）uenere 0、ただし V は uete、L は ue（e は訂正による）= =（削去箇所の上に第1筆 nere）、B は訂正により ur̄r̄e | et Wernsdorf: 0 は省略 | Pirous
+- **245** Hippothous Kooten: Ippodeus FV および（第1筆が行上に e）L Ipodeus N Ipotens M Ipodos E（これは第2筆により -domus に訂正）、Ipodomus B | -que 私の校訂: atq;（L では行上に q;）0 | Acamasque iuere 私の校訂: athamas（atamas BE）uenere 0、ただし V は uete、L は ue（e は訂正による）= =（削去箇所の上に第1筆 nere）、B は訂正により ur̄r̄e | et Wernsdorf: 0 は省略 | Pirous同氏（Wernsdorf）: poyorus B piereus FNV pigereus E（第2筆により2番目の e の上に i）M pierius（両方の i は訂正による）L
 
 <!-- p. 20 (024) -->
 
@@ -551,7 +550,6 @@
 
 ### 校訂装置
 
-- **(cont.)** 同氏（Wernsdorf）: poyorus B piereus FNV pigereus E（第2筆により2番目の e の上に i）M pierius（両方の i は訂正による）L
 - **246** Alcinooque Kooten の友人: Axinonoq; 0（Ixinoneq;、ただし I と e は第2筆の訂正による L Anxinonoq; N Anxionoq; M Axionoq; F Hesione B） | cromiusq; N: croniusq; 0 | atque Kooten の友人: et 0 | eunomus 0（euomonus E、-uius M、-nus B、L では第2筆により n が d に訂正）
 - **247** phorcus（第2筆が行間に fortis を記入）E: forcus 他の諸本（V は余白に fortis）
 - **249** Pylaemen 私の校訂: chorebus 0（E 第2筆が行間に borelus を記入）Coroebus 通俗本。しかしこの人物はホメロスにおいて言及されておらず、Pylaemenes だけがいまだ名指されずに残っている。書写者たちがウェルギリウスから彼を持ち込んだのである。上掲の Chromis の代わりに Chromius と同様、名前を少し変えて Pylaemen とした
@@ -741,7 +739,7 @@
 - **348** suamisq; E
 - **349** Discidit F。dissicit か？ | tremeb. EMN: gemeb. 他の諸本
 - **351** Peoniis 0（= eoniis L）: Poenais B Poenis V
-- **352** incedens E | uisit 私の校訂: uictor ELFV,
+- **352** incedens E | uisit 私の校訂: uictor ELFV, misit は E 第2筆が行間に記入および F は余白、uenit MN mitit illum B 初期の刊本は mittit
 
 <!-- p. 25 (029) -->
 
@@ -768,7 +766,6 @@
 
 ### 校訂装置
 
-- **(cont.)** misit は E 第2筆が行間に記入および F は余白、uenit MN mitit illum B 初期の刊本は mittit
 - **353** fortesq; MN
 - **355 sq.** 『ベレンガリウス事績録』II 180 以下が有する
 - **355** utrimq; は E および訂正後の L: utrumq; 0（uirumq; FNV）hinc illincque 『ベレンガリウス事績録』
@@ -1215,7 +1212,7 @@
 - **573** Ut m̄s LV Unicus B
 - **Lib. VII** 0 は省略。563 の注を参照
 - **575** bellum E
-- **576** in 0: ad 通俗本
+- **576** in 0: ad 通俗本（M は in を省略して certamine と記す。N ではこの行は後の筆により追加） | L において第2筆により est を追加
 
 <!-- p. 36 (040) -->
 
@@ -1245,7 +1242,6 @@
 
 ### 校訂装置
 
-- **(cont.)**（M は in を省略して certamine と記す。N ではこの行は後の筆により追加） | L において第2筆により est を追加
 - **577** processit MN
 - **580** Ac は At に訂正 F（余白に Et）At V Icferus B | idum. E 第1筆 | notus] iunctus Weytingh
 - **582** duo clari et 私の校訂: duo claris 0（duos V clarisq; L duris MN）duo et claris L. Mueller
@@ -1920,7 +1916,7 @@
 - **896** Occurrit feruens 私の校訂: Concurrit（第2筆により Con の上に 0）forte E Occurritq; uiro 他の諸本（uiros L） | sed enim non E et enim non L: sed non cum 他の諸本（E 第2筆）
 - **897** erat compar Spondanus: corpus erat 0（opus V、余白で訂正）
 - **899** ni GV
-- **900** Nec（第2筆が行間に ut を記入）E Et L | profugus
+- **900** Nec（第2筆が行間に ut を記入）E Et L | profugus letus は第1筆により -gis letis に訂正 E; Latiis Bondam | armis 0、Barth により訂正
 
 <!-- p. 52 (056) -->
 
@@ -1950,7 +1946,6 @@
 
 ### 校訂装置
 
-- **(cont.)** letus は第1筆により -gis letis に訂正 E; Latiis Bondam | armis 0、Barth により訂正
 - **901** Angustumq; MN
 - **902** Hec（第2筆が行間に non を記入）E T≡L | carae Kooten: 前行から clarae 0
 - **post 902** E は Ni se proriperet curruq; innisus abiret を追加
@@ -1970,7 +1965,7 @@
 - **918** auersaq; flumine L | rupit E
 - **919** disiectos N: disiectis L diectos（第2筆により di の上に e）E deiectos 他の諸本
 - **920** quem（ママ）longe nā prouida L
-- **921** Asseruit 0: Admonuit E Seruauit V | rabidae 私の校訂: rapidae 0 | qua L:
+- **921** Asseruit 0: Admonuit E Seruauit V | rabidae 私の校訂: rapidae 0 | qua L: quia FV quo MN ne G tandem（第2筆削除）quod E | ictibus G: ignibus 0（E は省略、第2筆が追加）imbribus L. Mueller
 
 <!-- p. 53 (057) -->
 
@@ -1999,7 +1994,6 @@
 
 ### 校訂装置
 
-- **(cont.)** quia FV quo MN ne G tandem（第2筆削除）quod E | ictibus G: ignibus 0（E は省略、第2筆が追加）imbribus L. Mueller
 - **926** mouit L; tenet E 第2筆 | fatigat ς: fatigant 0 fatiscunt L. Mueller
 - **927** pugnando L: bellando 他の諸本（E は -ntum） | succensus E、第2筆により訂正
 - **929** Aut EFLV: Atque 他の諸本（E 第2筆） | inter FMNV
@@ -2150,7 +2144,7 @@
 - **1005** ac munera 私の校訂（et munera L. Mueller）: ad funera 0 in funere Schenkl
 - **1006** Ter MN: Tum 他の諸本
 - **1007** uarios] rapidos L uapido ≡ F uapido V | inducit E 第2筆
-- **1008** Titides（Thyt., Titydes）写本はいつもの流儀 | cunctos 私の校訂: tyrsin E thyrsum F thyrsim GL tirsim MV tirph sim N。curru の前に cunctos が脱落した箇所に、何らかの修道士風の捏造が押し込まれたのである
+- **1008** Titides（Thyt., Titydes）写本はいつもの流儀 | cunctos 私の校訂: tyrsin E thyrsum F thyrsim GL tirsim MV tirph sim N。curru の前に cunctos が脱落した箇所に、何らかの修道士風の捏造が押し込まれたのである | curru Kooten; cursu 0（curtu L casu N） | feroces 私の校訂: ferocem 0 fugacem Higt
 
 <!-- p. 57 (061) -->
 
@@ -2180,7 +2174,6 @@
 
 ### 校訂装置
 
-- **(cont.)** 脱落した | curru Kooten; cursu 0（curtu L casu N） | feroces 私の校訂: ferocem 0 fugacem Higt
 - **1009** Aeolides 私の校訂: Merionem E ≡ erion et L Merionē 他の諸本（Meronē M） | ludendo MN
 - **1010** laercius G（E 第2筆）lertius V: ilercius ELN illercius (-tius) FM | hastur L acer は削去箇所に F
 - **1011** aduersos LV: aduersis 他の諸本。aduersum Euryalum と考える | epeos EL: ephebus（-bos F）他の諸本（E 第2筆）

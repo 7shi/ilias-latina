@@ -279,7 +279,7 @@ English translation of the apparatus in [../../../texts/3-baehrens/002-ilias.md]
 - **134** duces I have written: ducem 0
 - **135** cōlaudās (-s in an erasure by m. 2) L | grates (omitting que) FL quorum grates V
 - **136** tunc FNV | thesidis (tersites written above by m. 2) E thersitis V -tus L | non] nec V (E m. 2 written above)
-- **137** linguaue G: lingua = = (m. 2 prefixed nec above the line) E nec lingua
+- **137** linguaue G: lingua = = (m. 2 prefixed nec above the line) E nec lingua FMNV = = lingua (m. 2 added que) L; in B this verse is lacking | proteruior, so 0 | ultra Bergk: alter 0 from the previous verse
 
 <!-- p. 14 (018) -->
 
@@ -307,7 +307,6 @@ English translation of the apparatus in [../../../texts/3-baehrens/002-ilias.md]
 
 ### Apparatus
 
-- **(cont.)** FMNV = = lingua (m. 2 added que) L; in B this verse is lacking | proteruior, so 0 | ultra Bergk: alter 0 from the previous verse
 - **138** patrias (omitting que) BFLV, which being accepted you might conjecture hortatus
 - **139** illustris manuscripts except M
 - **140** eburno († neo written above by m. 1) L
@@ -524,7 +523,7 @@ English translation of the apparatus in [../../../texts/3-baehrens/002-ilias.md]
 - **242** Hodiusque Bondam: rodiusq; 0 (q; omitted by FMN, above the line by m. 1 L) | epistrophus B: epistropus 0 (-peius E, -fus, but f from correction L)
 - **243** Euphimusq; 0 (Euf. L Eph. B Euphym. E) | piragmes 0 (pyr. E, -nes M), corrected by Bondam
 - **244** Mesthles Bondam: nesteus 0 (mnesteus E mesteus F and, as it seems, L m. 1 nestes M menesteus N) | antipus manuscripts except BE
-- **245** Hippothous Kooten: Ippodeus FV and (e above the line by m. 1) L Ipodeus N Ipotens M Ipodos E, which was corrected to -domus by m. 2, Ipodomus B | -que I: atq; (q; above the line L) 0 | Acamasque iuere I: athamas (atamas BE) uenere 0, but uete V, ue (e from correction) = = (nere by m. 1 above an erasure) L, ur̄r̄e from correction B | et Wernsdorf: omitted by 0 | Pirous
+- **245** Hippothous Kooten: Ippodeus FV and (e above the line by m. 1) L Ipodeus N Ipotens M Ipodos E, which was corrected to -domus by m. 2, Ipodomus B | -que I: atq; (q; above the line L) 0 | Acamasque iuere I: athamas (atamas BE) uenere 0, but uete V, ue (e from correction) = = (nere by m. 1 above an erasure) L, ur̄r̄e from correction B | et Wernsdorf: omitted by 0 | Pirous the same: poyorus B piereus FNV pigereus E (i above the second e by m. 2) M pierius (both i from correction) L
 
 <!-- p. 20 (024) -->
 
@@ -551,7 +550,6 @@ English translation of the apparatus in [../../../texts/3-baehrens/002-ilias.md]
 
 ### Apparatus
 
-- **(cont.)** the same: poyorus B piereus FNV pigereus E (i above the second e by m. 2) M pierius (both i from correction) L
 - **246** Alcinooque a friend of Kooten: Axinonoq; 0 (Ixinoneq; but I and e from correction by m. 2 L Anxinonoq; N Anxionoq; M Axionoq; F Hesione B) | cromiusq; N: croniusq; 0 | atque a friend of Kooten: et 0 | eunomus 0 (euomonus E, -uius M, -nus B, n corrected to d by m. 2 L)
 - **247** phorcus (fortis written above by m. 2) E: forcus the others (fortis V in the margin)
 - **249** Pylaemen I have written: chorebus 0 (borelus written above by m. 2 E) Coroebus vulgate; but neither is this man mentioned by Homer, and Pylaemenes now remains alone unnamed; the scribes imported that one from Virgil; Pylaemen with the name slightly changed, as above Chromius for Chromis
@@ -741,7 +739,7 @@ English translation of the apparatus in [../../../texts/3-baehrens/002-ilias.md]
 - **348** suamisq; E
 - **349** Discidit F; perhaps dissicit? | tremeb. EMN: gemeb. the others
 - **351** Peoniis 0 (= eoniis L): Poenais B Poenis V
-- **352** incedens E | uisit I have written: uictor ELFV,
+- **352** incedens E | uisit I have written: uictor ELFV, misit E m. 2 written above and F in the margin, uenit MN mitit illum B mittit early editions
 
 <!-- p. 25 (029) -->
 
@@ -768,7 +766,6 @@ English translation of the apparatus in [../../../texts/3-baehrens/002-ilias.md]
 
 ### Apparatus
 
-- **(cont.)** misit E m. 2 written above and F in the margin, uenit MN mitit illum B mittit early editions
 - **353** fortesq; MN
 - **355 sq.** Gesta Berengarii II 180 sq. has them
 - **355** utrimq; both E and L from correction: utrumq; 0 (uirumq; FNV) hinc illincque Gesta Berengarii
@@ -1215,7 +1212,7 @@ English translation of the apparatus in [../../../texts/3-baehrens/002-ilias.md]
 - **573** Ut m̄s LV Unicus B
 - **Lib. VII** omitted by 0: cf. on 563
 - **575** bellum E
-- **576** in 0: ad vulgate
+- **576** in 0: ad vulgate (in omitted by M writing certamine; in N this verse was added by a recent hand) | est added in L by m. 2
 
 <!-- p. 36 (040) -->
 
@@ -1245,7 +1242,6 @@ English translation of the apparatus in [../../../texts/3-baehrens/002-ilias.md]
 
 ### Apparatus
 
-- **(cont.)** (in omitted by M writing certamine; in N this verse was added by a recent hand) | est added in L by m. 2
 - **577** processit MN
 - **580** Ac corrected to At F (Et in the margin) At V Icferus B | idum. m. 1 E | notus] iunctus Weytingh
 - **582** duo clari et I have written: duo claris 0 (duos V clarisq; L duris MN) duo et claris L. Mueller
@@ -1920,7 +1916,7 @@ English translation of the apparatus in [../../../texts/3-baehrens/002-ilias.md]
 - **896** Occurrit feruens I have written: Concurrit (0 above Con by m. 2) forte E Occurritq; uiro the others (uiros L) | sed enim non E et enim non L: sed non cum the others (E m. 2)
 - **897** erat compar de Sponde: corpus erat 0 (opus V, corrected in the margin)
 - **899** ni GV
-- **900** Nec (ut written above by m. 2) E Et L | profugus
+- **900** Nec (ut written above by m. 2) E Et L | profugus letus corrected to -gis letis by m. 1 E; Latiis Bondam | armis 0, corrected by Barth
 
 <!-- p. 52 (056) -->
 
@@ -1950,7 +1946,6 @@ English translation of the apparatus in [../../../texts/3-baehrens/002-ilias.md]
 
 ### Apparatus
 
-- **(cont.)** letus corrected to -gis letis by m. 1 E; Latiis Bondam | armis 0, corrected by Barth
 - **901** Angustumq; MN
 - **902** Hec (non written above by m. 2) E T≡L | carae Kooten: clarae 0 from the previous verse
 - **post 902** E adds Ni se proriperet curruq; innisus abiret
@@ -1970,7 +1965,7 @@ English translation of the apparatus in [../../../texts/3-baehrens/002-ilias.md]
 - **918** auersaq; flumine L | rupit E
 - **919** disiectos N: disiectis L diectos (e above di by m. 2) E deiectos the others
 - **920** quem (so) longe nā prouida L
-- **921** Asseruit 0: Admonuit E Seruauit V | rabidae I: rapidae 0 | qua L:
+- **921** Asseruit 0: Admonuit E Seruauit V | rabidae I: rapidae 0 | qua L: quia FV quo MN ne G tandem (deleted by m. 2) quod E | ictibus G: ignibus 0 (omitted by E, added by m. 2) imbribus L. Mueller
 
 <!-- p. 53 (057) -->
 
@@ -1999,7 +1994,6 @@ English translation of the apparatus in [../../../texts/3-baehrens/002-ilias.md]
 
 ### Apparatus
 
-- **(cont.)** quia FV quo MN ne G tandem (deleted by m. 2) quod E | ictibus G: ignibus 0 (omitted by E, added by m. 2) imbribus L. Mueller
 - **926** mouit L; tenet E m. 2 | fatigat ς: fatigant 0 fatiscunt L. Mueller
 - **927** pugnando L: bellando the others (-ntum E) | succensus E, corrected by m. 2
 - **929** Aut EFLV: Atque the others (E m. 2) | inter FMNV
@@ -2150,7 +2144,7 @@ English translation of the apparatus in [../../../texts/3-baehrens/002-ilias.md]
 - **1005** ac munera I (et munera L. Mueller): ad funera 0 in funere Schenkl
 - **1006** Ter MN: Tum the others
 - **1007** uarios] rapidos L uapido ≡ F uapido V | inducit E m. 2
-- **1008** Titides (Thyt., Titydes) manuscripts in the usual manner | cunctos I have written: tyrsin E thyrsum F thyrsim GL tirsim MV tirph sim N; because some kind of monastic fiction was forced in, when cunctos fell out before curru
+- **1008** Titides (Thyt., Titydes) manuscripts in the usual manner | cunctos I have written: tyrsin E thyrsum F thyrsim GL tirsim MV tirph sim N; because some kind of monastic fiction was forced in, when cunctos fell out before curru | curru Kooten; cursu 0 (curtu L casu N) | feroces I have written: ferocem 0 fugacem Higt
 
 <!-- p. 57 (061) -->
 
@@ -2180,7 +2174,6 @@ English translation of the apparatus in [../../../texts/3-baehrens/002-ilias.md]
 
 ### Apparatus
 
-- **(cont.)** [fell] out | curru Kooten; cursu 0 (curtu L casu N) | feroces I have written: ferocem 0 fugacem Higt
 - **1009** Aeolides I have written: Merionem E ≡ erion et L Merionē the others (Meronē M) | ludendo MN
 - **1010** laercius G (E m. 2) lertius V: ilercius ELN illercius (-tius) FM | hastur L acer in an erasure F
 - **1011** aduersos LV: aduersis the others; I think aduersum Euryalum | epeos EL: ephebus (-bos F) the others (E m. 2)

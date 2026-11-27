@@ -495,7 +495,7 @@ English translation of the testimonia and apparatus in [../../../texts/6-vollmer
 - **243** Euphimusque generally Ω | clarusque Ω, claraque CF | Pyraechmes Bondam, piragmes (-gnes DM) Ω
 - **244** et Mesthles Bondam, et mnesteus (me- FL¹, mene- N, ne- B¹MVL²) Ω, emnesteus P
 - **245** a most corrupt verse was thus generally handed down in Ω: Ippodus atque athamas uenere pierius una (D interpolated nec non et pigreus una, Monac. 29038 feroxque pierius una); van Kooten restored the name Hippothous, Wernsdorf Pirous; L. Müller emended the whole thus: Hippothous venere Acamasque et Pirous una, less well Baehrens: Hippothousque Acamasque iuere et Pirous una
-- **246** Arsinooque Vollmer (from Apollod. Epit. 3, 35 p. 199 Wagner), Axinonoque (Axio- CDF, Anxio- M, Anxino- N) Ω, Axui nonoque P, Hesione B; Alcinooque van Kooten from Ausonius, Epitaph. 32 (239 p. 79 Peiper) | cromiusque N, c(h)roniusque PBCDEFLV, cromusque WM | atque Ennomus a friend of van Kooten, eumonius (-men- P) PW, et
+- **246** Arsinooque Vollmer (from Apollod. Epit. 3, 35 p. 199 Wagner), Axinonoque (Axio- CDF, Anxio- M, Anxino- N) Ω, Axui nonoque P, Hesione B; Alcinooque van Kooten from Ausonius, Epitaph. 32 (239 p. 79 Peiper) | cromiusque N, c(h)roniusque PBCDEFLV, cromusque WM | atque Ennomus a friend of van Kooten, eumonius (-men- P) PW, et eunomus CFL¹NV, et eunonius D, et enouius M, et eunonus B, et euomonus E¹
 
 <!-- p. 13 (171) -->
 
@@ -528,7 +528,6 @@ English translation of the testimonia and apparatus in [../../../texts/6-vollmer
 
 ### Apparatus
 
-- **(cont.)** eunomus CFL¹NV, et eunonius D, et enouius M, et eunonus B, et euomonus E¹
 - **247** forcus (ph- E¹M) Ω, fortis DE²V²
 - **248** Ascanius Ω, Ascalaphus M | simul et iouis (iocas D) Ω, iouisque simul V
 - **249** claraque (CF omit que) Ω, Thracaque Nodell | c(h)or(o)ebus Ω, Pylaemen Baehrens
@@ -901,7 +900,7 @@ English translation of the testimonia and apparatus in [../../../texts/6-vollmer
 - **430** Maeoniden Phaestum Schrader, Meridone or -dione (Merione BMNL²) satum (-us MN²) Ω | post funera Ω, pro funere BCFV; cf. 518 | l(a)etus Ω, Atrides Schrader
 - **431** Et Strophio Schrader, Et strepio PWB¹C, Estrepio E¹FLV, Estripio MN | demittit FW², dim- Ω
 - **432** Meriones PM², -nis WBCEFLM¹NV | Phereclum Schrader, puerum Ω | librata Ω, uibrata αβδ | percutit Ω, perculit Schrader
-- **433** Pedaeumque Meges Schrader, tum
+- **433** Pedaeumque Meges Schrader, tum uastis L. Müller: Phegeumque (Pregeumq; BCE¹L¹, Pregeiumq; F, Pergeumq; MN, Pregneum quoq; V) megestus (-eus L², mestus V) uastisque (E omits que) Ω
 
 <!-- p. 22 (180) -->
 
@@ -927,7 +926,6 @@ English translation of the testimonia and apparatus in [../../../texts/6-vollmer
 
 ### Apparatus
 
-- **(cont.)** uastis L. Müller: Phegeumque (Pregeumq; BCE¹L¹, Pregeiumq; F, Pergeumq; MN, Pregneum quoq; V) megestus (-eus L², mestus V) uastisque (E omits que) Ω
 - **434** Euripilus (-phil- MN, -rupil- L) CEFLMNVW², Eripides (Eur- B) PW¹B | uenientem BLE³W²αβδ, uehementem PW¹CE¹FV, uetuentem MN; cf. v. 288 | Hypsenora Bondam, (h)erpedona Ω | fundit (-at W¹) PWCFLV, fudit BEMN
 - **435** uita iuuenem PWELMN, iu. uita (-ã V) BCFV
 - **436** uolitat Ω, -ant E¹, -ans MN | pandarus Ω, pind- EMN; cf. v. 239
@@ -1163,7 +1161,7 @@ English translation of the testimonia and apparatus in [../../../texts/6-vollmer
 - **545** omitted by R
 - **548** armatas Ω, ornatas L. Müller, aerias Hosius
 - **549** festis Ω, festisq; MNW²
-- **550 s.** as above PWBEMN Helmstad., Mon. 5594, Vind. C²L², but ex more only PWL², de more Helmstad., ad templa BC²E¹MN; v. 551 omitted by E¹, added in the margin; (h)ec(c)uba (het- W) all these, -bę L²; in place of the two verses this single one Ex-
+- **550 s.** as above PWBEMN Helmstad., Mon. 5594, Vind. C²L², but ex more only PWL², de more Helmstad., ad templa BC²E¹MN; v. 551 omitted by E¹, added in the margin; (h)ec(c)uba (het- W) all these, -bę L²; in place of the two verses this single one Exornant ceduntque (cedesq; C¹FV Pommersfeld.) sacras ad templa mineru(a)e C¹FL¹RV Pommersfeld.
 
 <!-- p. 28 (186) -->
 
@@ -1197,7 +1195,6 @@ English translation of the testimonia and apparatus in [../../../texts/6-vollmer
 
 ### Apparatus
 
-- **(cont.)** ornant ceduntque (cedesq; C¹FV Pommersfeld.) sacras ad templa mineru(a)e C¹FL¹RV Pommersfeld.
 - **552** genitrix Ω
 - **554** L¹M¹N omit the former que
 - **555** Qui Ω, Quis BCFL | ferat Ω, fuerat F, foret λ
@@ -1423,7 +1420,7 @@ English translation of the testimonia and apparatus in [../../../texts/6-vollmer
 - **667** Hic Ω, Tunc MN | occurrit (fertur occ- F¹) fatis Ω, fatis occurrit R | Agelaus Bondam, egeus (-ens B¹C¹) Ω
 - **669** ense (-en C¹) Ω, asta B¹
 - **670** Hinc PBCEGRVW²N², Hic W¹FMN¹, Hin L | frigas E³, friges Ω | protectus Ω, contentus B
-- **671** agit
+- **671** agit spargitque (E¹ omits que, sparsit without q; L) leues Ω, agitque leues torquetque CF
 
 <!-- p. 34 (192) -->
 
@@ -1451,7 +1448,6 @@ English translation of the testimonia and apparatus in [../../../texts/6-vollmer
 
 ### Apparatus
 
-- **(cont.)** spargitque (E¹ omits que, sparsit without q; L) leues Ω, agitque leues torquetque CF
 - **672** Gorgythiona Bondam, Corit(h)iona generally Ω, Cretheona E³ | ferum Ω, ferumq; MN | uulnere fundit (fudit MN) Ω, f. u. B¹
 - **674** troius Ω, troicus E³M² | heros Ω, hector B
 - **675** excussoque (-usq; P) PWLMNR Helmstad., -umque (F omits q;) BCEFGV | incautum PWMN Helmstad., in quantum R, extento CFGVB²E³, ex toto E¹L (B¹?) | proterit Ω, -git PF¹ | arcu Ω, argum PW¹E², ictu αβδ
@@ -1465,7 +1461,7 @@ English translation of the testimonia and apparatus in [../../../texts/6-vollmer
 - **685** curasque Higt, curas Ω, curamque B¹, curis Wernsdorf
 - **686** danaum (-ai F¹) proceres Ω, proc. dan. B
 - **688** mox hoste repulso P (W¹ erased) GMNR, tamen h. r. E, atq. oste repulsos B, sic hoste repulso V, hosteque (-iq. W²) repulso CFLW²; I conjectured mox Nestore pulsi
-- **690** tetideius βδφ, tetidius E¹, thitideius G, titideus Helmstad.,
+- **690** tetideius βδφ, tetidius E¹, thitideius G, titideus Helmstad., at thetius (-cius B¹E³) PWB¹E³L², at thetideius R, at t(h)etideus FL¹VC²B³, at tideus C¹, at thetides MN, at Thessalus L. Müller; cf. 892
 
 <!-- p. 35 (193) -->
 
@@ -1492,7 +1488,6 @@ English translation of the testimonia and apparatus in [../../../texts/6-vollmer
 
 ### Apparatus
 
-- **(cont.)** at thetius (-cius B¹E³) PWB¹E³L², at thetideius R, at t(h)etideus FL¹VC²B³, at tideus C¹, at thetides MN, at Thessalus L. Müller; cf. 892
 - **692** referre cupit (capit B¹C¹) Ω, fere (ferre L) cepit LR, fere accepit E¹, ferus cepit Helmstad. | non Ω, nec enim G
 - **693** corpore Ω, in c. MN
 - **694** pelasgis Ω, -gi B¹
@@ -1685,7 +1680,7 @@ English translation of the testimonia and apparatus in [../../../texts/6-vollmer
 - **782** Concurrit Ω, Occ- E¹, Cucurrit B
 - **783** lauere Ω, -are FMN | fluentis PW, -to the others, -tos M; cf. Virgil, Aen. 4, 143
 - **785** et manat (exm- LR) Ω, manat et E¹ | infecta (-facta L) Ω, infesta CFRV | cruore Ω, -rē L
-- **786** Polidamas (-madas E) Ω, Palidomas L, Prolidamas (-dim- W¹B)
+- **786** Polidamas (-madas E) Ω, Palidomas L, Prolidamas (-dim- W¹B) PW²B | Prothoenora φv, prot(h)enora (-era FV) Ω | percutit PWBCFG² (G¹ cannot be read) LN¹, -lit EMRVN²
 
 <!-- p. 40 (198) -->
 
@@ -1710,7 +1705,6 @@ English translation of the testimonia and apparatus in [../../../texts/6-vollmer
 
 ### Apparatus
 
-- **(cont.)** PW²B | Prothoenora φv, prot(h)enora (-era FV) Ω | percutit PWBCFG² (G¹ cannot be read) LN¹, -lit EMRVN²
 - **787** Archilocum (omits que) αβδ, Amphiloc(h)umque Ω | antenoriden Eφ, -dem Pβ, -dē (annor- M) Ω
 - **788** Boeotumque Bondam, B(o)et(h)eumque generally Ω | Promachum quem sternit Wernsdorf, promac(h)umque sternit CFLRV, -chumq: quoq; st. E, -chumq; // st. G, promacē prosternit (sternit P) PW, promac̃ (B³ adds quoque) st. B, machumque prosternit MN | atrocis PWLN¹R (E¹G¹ cannot be read), atrocem BCFMVE²G²N²
 - **789** Penelei (Pelle- W¹) Ω, P(o)eneli(a)e CFLVG² (G¹ ambiguous), Lenelię R | dextra inde cadit Ω, dextraque c. F, dextra incumbit C
@@ -1810,7 +1804,7 @@ English translation of the testimonia and apparatus in [../../../texts/6-vollmer
 - **839** pube Ω, plebe PW
 - **840** Nest(h)orides (-en N², -is E³) Ω, T(h)est(h)- PW¹ | ferunt B¹ELRN², fer// N¹, refert CFGVB³αβδφ, tulit M, gerit Wλ, gemit P | miserabile Ω, mira- FN
 - **841** Tunc (Hic EN², Hinc B, Nunc L) ut (L¹ omits ut) pelidis (as it seems E¹ and W¹ -des, likewise φ, -d(a)e CFLMNαβδ, -de here G) aures diuerberat horror (rumor diu. aures λ) Ω; fragments of two verses?
-- **843** Membra Ω, Tristia membra (omits lacrimans) Bλ | lacrimans (-atis L)
+- **843** Membra Ω, Tristia membra (omits lacrimans) Bλ | lacrimans (-atis L) ELMNRP²W²G²αβδφ, -mas PW¹, -mis CFV, -mas or -mis G¹ | materno Ω, -na W¹ as it seems | nectit Ω, et n. CF, tersit G; or vestit, so that the limbs are those of Patroclus? Higt condemned the verse along with 844
 
 <!-- p. 43 (201) -->
 
@@ -1836,7 +1830,6 @@ English translation of the testimonia and apparatus in [../../../texts/6-vollmer
 
 ### Apparatus
 
-- **(cont.)** ELMNRP²W²G²αβδφ, -mas PW¹, -mis CFV, -mas or -mis G¹ | materno Ω, -na W¹ as it seems | nectit Ω, et n. CF, tersit G; or vestit, so that the limbs are those of Patroclus? Higt condemned the verse along with 844
 - **844** Deflens Ω, Flens R | eacides Ω, -de L | tristis PWBCEFG, tristi LMNRVφλ, iusti αβδ
 - **845** com(p)tosque (MVλ omit que) in Ω, cultosque in Floril. Phillipp., captosque in αβδφ; cf. Virgil, Aen. 12, 99 | scindit (-ens φ) firmas de Ω, scindit frn̄as (without de) M, scinditque suas de βδ from v. 1018; or maternas?
 - **848/49** thus gives E¹: Crudeles fundit questus lacrimeq. quierunt; E³ filled it out
@@ -2189,7 +2182,7 @@ English translation of the testimonia and apparatus in [../../../texts/6-vollmer
 - **1000** tum Ω, dum G, tunc PM
 - **1001** Detulit Ω, Ret- E, Att- P
 - **1002** plangunt Ω, deflent PW | funera WEGM, uulnera P, corpora CFLNV
-- **1003** captos deflent cum funere (mu- F¹) mestos (mesti G, tristi E¹, muros λ, teucri φ) Ω, captos deflent (he ought to have written se flent) cum corpore
+- **1003** captos deflent cum funere (mu- F¹) mestos (mesti G, tristi E¹, muros λ, teucri φ) Ω, captos deflent (he ought to have written se flent) cum corpore mesto Helmstad., captum deflent cum funere corpus E³, corpus deflent cum funere captum MN
 
 <!-- p. 52 (210) -->
 
@@ -2214,7 +2207,6 @@ English translation of the testimonia and apparatus in [../../../texts/6-vollmer
 
 ### Apparatus
 
-- **(cont.)** mesto Helmstad., captum deflent cum funere corpus E³, corpus deflent cum funere captum MN
 - **1004** defleti Ω, -tum λ
 - **1005** ad funera Ω, cf. Virgil, Georg. 3, 22
 - **1006** Ter MN Mon. 29038 λ, Tum WCEFGLVαβδφ, Tunc P | circa Ωλ, circum αβδφ | rapit Ω, trahit PW | uapido (-dos CF¹) PWCFV, rapidos L, uarios EGMN Helmstad. αβδφλ | indicit (-cat V) Ω, inducit GE³φ
