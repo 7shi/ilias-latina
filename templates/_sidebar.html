@@ -1,14 +1,21 @@
 <nav class="sidebar" aria-label="Contents">
-    <div class="sidebar-title"><a href="{{ base }}index.html">{{ site_title }}</a></div>
-    <p class="sidebar-group">Editions</p>
+    <div class="sidebar-title"><a href="{{ base }}{{ ui.home }}">{{ site_title }}</a></div>
+    {% if alternates is defined %}
+    <ul class="lang-switch" aria-label="Language">
+        {% for alt in alternates %}
+        <li>{% if alt.lang == lang %}<span aria-current="true">{{ alt.label }}</span>{% else %}<a href="{{ base }}{{ alt.href }}" hreflang="{{ alt.lang }}" lang="{{ alt.lang }}">{{ alt.label }}</a>{% endif %}</li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+    <p class="sidebar-group">{{ ui.editions }}</p>
     {% for ed in editions %}
     <section class="sidebar-edition{% if current_edition is defined and current_edition == ed.key %} current{% endif %}">
-        <h2><a href="{{ base }}{{ ed.out }}"{% if current_edition is defined and current_edition == ed.key and current_file is not defined %} class="active" aria-current="page"{% endif %}>{{ ed.name }}</a></h2>
+        <h2><a href="{{ base }}{{ ed.out }}"{% if current_edition is defined and current_edition == ed.key and current_file is not defined %} class="active" aria-current="page"{% endif %}>{{ ed.names[lang] }}</a></h2>
         <ul class="sidebar-files">
             {% for tf in ed.files %}
             {% set active = current_file is defined and current_edition == ed.key and current_file == tf.name %}
             <li>
-                <a href="{{ base }}{{ tf.out }}"{% if active %} class="active" aria-current="page"{% endif %}>{{ tf.section }}</a>
+                <a href="{{ base }}{{ tf.out }}"{% if active %} class="active" aria-current="page"{% endif %}>{{ tf.sections[lang] }}</a>
                 {% if active and tf.pages %}
                 <ul class="sidebar-pages" aria-label="Pages">
                     {% for p in tf.pages %}

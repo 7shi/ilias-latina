@@ -1,15 +1,20 @@
 {% extends "base.html" %}
-{% block meta %}<meta name="description" content="The Ilias Latina in four public-domain editions: Wernsdorf (Lemaire), Baehrens, Plessis and Vollmer, transcribed page by page.">{% endblock %}
+{% block meta %}
+{% if lang == "ja" %}
+<meta name="description" content="『イリアス・ラティナ』のパブリックドメインの校訂版4点（ヴェルンスドルフ〔ルメール〕、ベーレンス、プレシス、フォルマー）をページごとに翻刻。">
+{% else %}
+<meta name="description" content="The Ilias Latina in four public-domain editions: Wernsdorf (Lemaire), Baehrens, Plessis and Vollmer, transcribed page by page.">
+{% endif %}
+{% endblock %}
 {% block content %}
 <header class="page-header">
-    <p class="eyebrow">Baebius Italicus</p>
-    <h1>Ilias Latina</h1>
+    <p class="eyebrow">{{ "バエビウス・イタリクス" if lang == "ja" else "Baebius Italicus" }}</p>
+    <h1>{{ site_title }}</h1>
 </header>
+{% for heading, html in sections %}
 <section class="prose">
-    {{ about|safe }}
+    {% if heading %}<h2>{{ heading }}</h2>{% endif %}
+    {{ html|safe }}
 </section>
-<section class="prose">
-    <h2>The editions</h2>
-    {{ editions_intro|safe }}
-</section>
+{% endfor %}
 {% endblock %}

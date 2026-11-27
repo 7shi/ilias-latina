@@ -37,9 +37,28 @@ TEMPLATES_DIR = ROOT / "templates"
 STATIC_DIR = TEMPLATES_DIR / "static"
 DIST_DIR = ROOT / "dist"
 TEXTS_DIR = ROOT / "texts"
+TRANSLATIONS_DIR = ROOT / "translations"
 INDEX_MD = ROOT / "src" / "INDEX.md"
 REPO_URL = "https://github.com/7shi/ilias-latina"
 SITE_TITLE = "Ilias Latina"
+
+# The words of the site itself in each language.
+UI = {
+    "en": {
+        "site_title": "Ilias Latina",
+        "home": "index.html",
+        "editions": "Editions",
+        "footer": "Transcriptions of public-domain scans on the Internet Archive, checked against the page images.",
+        "source": "Source on GitHub",
+    },
+    "ja": {
+        "site_title": "イリアス・ラティナ",
+        "home": "index-ja.html",
+        "editions": "校訂版",
+        "footer": "Internet Archive で公開されているパブリックドメインのスキャンの翻刻（ページ画像と照合済み）。",
+        "source": "GitHub のソース",
+    },
+}
 
 EDITIONS = ["2-lemaire", "3-baehrens", "4-plessis", "6-vollmer"]
 ITEM_NOTE_RE = re.compile(r"\s*\(item \d+ of the \[Internet Archive\]\([^)]*\) list\)")
@@ -65,6 +84,9 @@ class TextFile:
     printed: str  # printed pages, e.g. "515–610"
     title: str = ""
     pages: list[dict] = field(default_factory=list)
+    # The section in each language of the site: "en" from INDEX.md, "ja"
+    # from the heading of the Japanese translation.
+    sections: dict[str, str] = field(default_factory=dict)
 
     @property
     def src(self) -> Path:
@@ -78,8 +100,11 @@ class TextFile:
 @dataclass
 class Edition:
     key: str
-    name: str  # README heading, e.g. "Lemaire"
+    name: str  # README heading, e.g. "Lemaire (1824)"
     files: list[TextFile]
+    # The name in each language of the site: "en" the README heading, "ja"
+    # from the list of editions in translations/ja/README.md.
+    names: dict[str, str] = field(default_factory=dict)
 
     @property
     def out(self) -> str:
@@ -333,8 +358,23 @@ def load_edition(key: str) -> Edition:
     for row in table_rows((TEXTS_DIR / key / "INDEX.md").read_text()):
         m = TABLE_LINK_RE.fullmatch(row[0])
         stem = m.group(1).removesuffix(".md")
-        files.append(TextFile(key, stem, row[1], row[3]))
-    return Edition(key, name, files)
+        tf = TextFile(key, stem, row[1], row[3])
+        heading = (TRANSLATIONS_DIR / "ja" / key / f"{stem}.md").read_text().split("\n", 1)[0]
+        tf.sections = {"en": row[1], "ja": heading.split(": ", 1)[1].strip()}
+        files.append(tf)
+    ja_readme = (TRANSLATIONS_DIR / "ja" / "README.md").read_text()
+    ja_name = re.search(rf"\[([^\]]+)\]\(\.\./\.\./texts/{key}/README\.md\)", ja_readme).group(1)
+    return Edition(key, name, files, {"en": name, "ja": ja_name})
+
+
+def landing_ja() -> list[tuple[str, str]]:
+    """The sections of translations/ja/README.md, the text of the Japanese
+    landing page, as (heading, Markdown)."""
+    text = (TRANSLATIONS_DIR / "ja" / "README.md").read_text()
+    return [
+        (s.split("\n", 1)[0].strip(), s.split("\n", 1)[1].strip())
+        for s in text.split("\n## ")[1:]
+    ]
 
 
 def edition_intro(key: str) -> str:
@@ -470,19 +510,41 @@ def main() -> None:
     def write(out: str, template: str, **ctx) -> None:
         base = os.path.relpath(".", os.path.dirname(out) or ".")
         base = "" if base == "." else base + "/"
+        lang = ctx.pop("lang", "en")
         html = env.get_template(template).render(
-            base=base, editions=editions, site_title=SITE_TITLE, repo_url=REPO_URL, **ctx
+            base=base, editions=editions, lang=lang, ui=UI[lang], site_title=UI[lang]["site_title"],
+            repo_url=REPO_URL, **ctx
         )
         path = DIST_DIR / out
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(html)
 
+    # The landing page in each language, linked to each other.
+    alternates = [
+        {"lang": "en", "href": "index.html", "label": "English"},
+        {"lang": "ja", "href": "index-ja.html", "label": "日本語"},
+    ]
     about, editions_md = landing_intro()
     write(
         "index.html",
         "index.html",
-        about=render(about, ROOT / "README.md", "index.html", github=True),
-        editions_intro=render(editions_md, TEXTS_DIR / "README.md", "index.html", github=True),
+        alternates=alternates,
+        sections=[
+            ("", render(about, ROOT / "README.md", "index.html", github=True)),
+            ("The editions", render(editions_md, TEXTS_DIR / "README.md", "index.html", github=True)),
+        ],
+    )
+    src = TRANSLATIONS_DIR / "ja" / "README.md"
+    sections = landing_ja()
+    write(
+        "index-ja.html",
+        "index.html",
+        lang="ja",
+        alternates=alternates,
+        sections=[
+            ("" if i == 0 else heading, render(text, src, "index-ja.html", github=True))
+            for i, (heading, text) in enumerate(sections)
+        ],
     )
 
     for ed in editions:

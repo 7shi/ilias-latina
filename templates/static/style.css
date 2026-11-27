@@ -80,6 +80,16 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* --- sidebar ----------------------------------------------------------- */
 
+.lang-switch { display: flex; gap: 0.75rem; margin: 0.75rem 0 0 !important; font-size: 0.8125rem; }
+.lang-switch span { color: var(--ink); font-weight: 600; }
+
+/* Japanese: serif and sans-serif fonts for the Japanese text. */
+html[lang="ja"] body { font-family: var(--font-text), "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif; line-height: 1.8; }
+html[lang="ja"] .sidebar, html[lang="ja"] .page-footer, html[lang="ja"] .eyebrow {
+    font-family: var(--font-ui), "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif;
+}
+html[lang="ja"] .sidebar-title a { font-style: normal; }
+
 .sidebar-title a {
     font-family: var(--font-text);
     font-size: 1.5rem;

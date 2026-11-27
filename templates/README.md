@@ -9,13 +9,22 @@ file|description
 ----|----
 [base.html](base.html) | page skeleton shared by all pages: sidebar, main column and footer (with the link to the repository on GitHub)
 [_sidebar.html](_sidebar.html) | sidebar: the editions and their files, with the printed pages of the current file
-[index.html](index.html) | landing page: "About the poem" from the root [README.md](../README.md) and the list of editions from [texts/README.md](../texts/README.md)
+[index.html](index.html) | landing pages: `index.html`, "About the poem" from the root [README.md](../README.md) and the list of editions from [texts/README.md](../texts/README.md); `index-ja.html`, the same in Japanese from [translations/ja/README.md](../translations/ja/README.md)
 [edition.html](edition.html) | per-edition page (`texts/NAME/index.html`, the name of the edition without the number of the Internet Archive list: `texts/lemaire/`): the edition's README up to its Files section, and the full contents of its scan
 [text.html](text.html) | per-file page (`texts/NAME/NNN-SECTION.html`; the number keeps the order of the files in the book): one section file of an edition
 [static/](static/) | CSS copied as-is into `dist/assets/`
 [deploy.sh](deploy.sh) | publishes `dist/` to the `gh-pages` branch
 
 ## What build.py reads
+
+- **Languages**: the site is English, with a Japanese landing page,
+  `index-ja.html`; the two landing pages link to each other (`hreflang`
+  and a switch in the sidebar).  The words of the site itself are in
+  `UI` in build.py.  On a Japanese page the sidebar and the footer are in
+  Japanese: the names of the editions are the link texts of the list in
+  translations/ja/README.md, and the sections of their files the
+  headings of the Japanese translations (`# Lemaire: 本文と注釈`).
+  The pages of the editions are in English only for now.
 
 - **Editions**: the four directories of texts/; each edition's name is
   the heading of its README.md, and its files, with their sections and

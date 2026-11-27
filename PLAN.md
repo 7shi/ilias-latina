@@ -54,9 +54,10 @@ static HTML, so that they can be found by search engines.
    URLs and names, the verse tables give each edition's own verse
    numbers instead of The Latin Library's (see templates/README.md),
    and GitHub is linked only as the repository.
-2. Next: a Japanese landing page, index-ja.html, beside index.html;
-   committed when done.
-3. Then: the English and Japanese versions of the pages of each
+2. Done: a Japanese landing page, index-ja.html, beside index.html,
+   from translations/ja/README.md, with the sidebar and the footer in
+   Japanese.
+3. Next: the English and Japanese versions of the pages of each
    edition, from its translations in translations/{en,ja}/EDITION/.
    The languages are switched as in bou-thakuranir_haat, keeping the
    page bodies static; how the pages of each language are laid out and
