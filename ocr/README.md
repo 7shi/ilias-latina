@@ -65,3 +65,29 @@ make 6-vollmer/tesseract/152.tsv # run Tesseract on a single page
 ```
 
 Pages whose `.tsv` (or `glm-ocr/*.txt`) already exists are skipped.
+
+## Checking in this repository
+
+The general method is in [GUIDE.md](GUIDE.md).  In this repository:
+
+- **Base text**: extracted into [../texts/](../texts/README.md) by the
+  scripts in [../src/](../src/README.md) from coordinate-aware OCR
+  (`pdftotext -bbox-layout` for `3-baehrens`, `4-plessis` and `6-vollmer`;
+  the ABBYY `_hocr.html` of the Internet Archive for `2-lemaire`),
+  proofread through five passes against the 150 dpi `NNN.jpg` scans and
+  high-resolution crops, and split into `<edition>/NNN.txt` without the
+  page headers.
+- **Editions' own readings**: the editions differ in spelling (Lemaire
+  `j`/`v`, Baehrens `i`/`u`), and the base normalizes `æ`/`œ` to
+  `ae`/`oe`; these, and the Markdown of the base (table pipes, `###`
+  headings, bold and list markers), are kept as `printed`.
+- **Scratch files** (`TMP/` in the guide): `../tmp/`, which is not
+  committed.  The source PDFs for high-resolution renders are there too
+  (`../tmp/<number>-<id>.pdf`).
+- **Derived texts**: `make join` in `../texts/` rebuilds the section files
+  from the page files, then `make notes iliad` there the files derived
+  from them.  `txtsync.py` looks in the commentary, the translations in
+  `../translations/` and the overviews.
+- **Order**: the editions were checked one at a time from the smallest:
+  `3-baehrens` (57 pages), `6-vollmer` (72), `4-plessis` (144),
+  `2-lemaire` (167).
