@@ -1,4 +1,4 @@
-# Plessis
+# Plessis (1885)
 
 The *Ilias Latina* in F. Plessis's edition, *Italici Ilias Latina*
 (Paris: Hachette, 1885), a Latin thesis, from the Internet Archive scan

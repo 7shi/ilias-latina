@@ -1,4 +1,4 @@
-# Lemaire
+# Lemaire (1824)
 
 The *Ilias Latina* in J. C. Wernsdorf's edition (*Poetae Latini
 Minores* IV, 1784), as reprinted in N. E. Lemaire's *Poetae Latini

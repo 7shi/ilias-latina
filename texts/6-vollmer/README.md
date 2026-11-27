@@ -1,4 +1,4 @@
-# Vollmer
+# Vollmer (1913)
 
 The *Ilias Latina* in F. Vollmer's edition, *Homerus Latinus*, in
 *Poetae Latini Minores* II, fasc. 3 (Leipzig: Teubner, 1913), from the

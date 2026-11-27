@@ -1,4 +1,4 @@
-# Baehrens
+# Baehrens (1881)
 
 The *Ilias Latina* in E. Baehrens's edition, *Italici Ilias Latina*, in
 *Poetae Latini Minores* III (Leipzig: Teubner, 1881), pp. 3–59, from the
