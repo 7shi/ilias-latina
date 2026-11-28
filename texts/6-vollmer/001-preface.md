@@ -6,7 +6,7 @@ The preface and the list of manuscripts, *Poetae Latini Minores* II 3
 
 <!-- p. IV (152) -->
 
-Baebii Italici¹) epitomen Iliados Baehrens qui ut in aliis poetis ita in hoc primus fundamentum solidum criticis iecit, ediderat ex octo codicibus, qui erant hice:
+Baebii Italici¹⁾ epitomen Iliados Baehrens qui ut in aliis poetis ita in hoc primus fundamentum solidum criticis iecit, ediderat ex octo codicibus, qui erant hice:
 
 B cod. musei Britannici Londoniensis 20963 (Add. 15601) saec. XII—XIII, olim monasterii Caelestinorum Avinionis (Avignon), qui fol. 102ᵛ ad 108ᴿ exhibet v. 1—882. manum primam B¹ correxerunt vel depravaverunt B² fere saec. XIII°, B³ saec. XV° aut XVI°.
 
@@ -72,7 +72,7 @@ moneo autem me minime omnes eorum recepisse lectiones.
 
 ut codicum lectiones et auctoritates recte diiudices, sciendum ad Carolinos pervenisse unum exemplar vetustum, fortasse ex Hispania, et hoc descriptum generasse eam copiam apographorum, qua in ludis litterariis ut videtur sedulo utebantur magistri inde a nono fere saeculo. quibus in codicibus fere omnibus quamquam licentissime egerunt et qui descripserunt et qui evolvebant expellendo antiquas lectiones sive errore sive cum consilio et substituendo vel glossas vel coniecturas et interpolationes, tamen hodieque dinosci possunt duae familiae; alterius sunt PW(A), ex altera ducta primum stirps MN, tum ELR, denique CFV; notandum tamen aliquot bonas lectiones ex PW cum in codicis E exemplar tum plures in id unde deducti sunt CFV translatas esse. recentiores ut BG Helmstadiensis alii omnes mixti sunt generis.
 
-hactenus de codicibus. quod autem in illis carmen mille fere versuum in 24 libros discriptum legitur, tantum abest ut ipsum Italicum hoc praecepisse credam, ut exeunte imperio Romano tum cum in Italia adhuc evolvebantur libri Graeci iam magistellum aliquem epitomen in usum scholarum redegisse inde concludam. ideo in apparatum non recepi codicum de librorum finibus et initiis adnotationes nedum errores hoc in loco a singulis commissos. addo in margine imo indicem¹);
+hactenus de codicibus. quod autem in illis carmen mille fere versuum in 24 libros discriptum legitur, tantum abest ut ipsum Italicum hoc praecepisse credam, ut exeunte imperio Romano tum cum in Italia adhuc evolvebantur libri Graeci iam magistellum aliquem epitomen in usum scholarum redegisse inde concludam. ideo in apparatum non recepi codicum de librorum finibus et initiis adnotationes nedum errores hoc in loco a singulis commissos. addo in margine imo indicem¹⁾;
 
 1) (the footnote continues on p. VIII)
 

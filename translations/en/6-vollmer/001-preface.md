@@ -4,7 +4,7 @@ English translation of [../../../texts/6-vollmer/001-preface.md](../../../texts/
 
 <!-- p. IV (152) -->
 
-The epitome of the *Iliad* by Baebius Italicus¹) had been edited by Baehrens, who, as for other poets, so for this one first laid a solid foundation for the critics, from eight manuscripts, which were these:
+The epitome of the *Iliad* by Baebius Italicus¹⁾ had been edited by Baehrens, who, as for other poets, so for this one first laid a solid foundation for the critics, from eight manuscripts, which were these:
 
 B, manuscript of the British Museum in London 20963 (Add. 15601), of the twelfth to thirteenth century, formerly of the monastery of the Celestines at Avignon, which gives vv. 1–882 on fol. 102ᵛ to 108ᴿ.  The first hand B¹ was corrected or corrupted by B², about the thirteenth century, and B³, of the fifteenth or sixteenth century.
 
@@ -70,7 +70,7 @@ I note, however, that I have by no means taken up all their readings.
 
 To judge the readings and authority of the manuscripts rightly, one must know that a single old exemplar, perhaps from Spain, came down to the Carolingians, and that this, being copied, produced that abundance of copies which the masters, as it seems, used diligently in the schools from about the ninth century onwards.  In nearly all these manuscripts both those who copied and those who read them acted with great licence, expelling ancient readings either by error or by design and substituting glosses or conjectures and interpolations; yet two families can still be distinguished today: to the one belong PW(A); from the other was derived first the stock MN, then ELR, and finally CFV.  It is to be noted, however, that some good readings from PW were transferred both into the exemplar of manuscript E and, in greater number, into that from which CFV are derived.  The more recent ones, such as B, G, the Helmstadiensis and the others, are all of a mixed kind.
 
-So much for the manuscripts.  But as to the fact that in them the poem of about a thousand verses is read divided into 24 books, I am so far from believing that Italicus himself prescribed this, that I conclude from it that at the end of the Roman Empire, when Greek books were still read in Italy, some petty schoolmaster had already arranged the epitome for the use of schools.  Therefore I have not taken into the apparatus the notes of the manuscripts on the ends and beginnings of the books, much less the errors committed in this matter by individual ones.  I add at the foot of the page a list¹);
+So much for the manuscripts.  But as to the fact that in them the poem of about a thousand verses is read divided into 24 books, I am so far from believing that Italicus himself prescribed this, that I conclude from it that at the end of the Roman Empire, when Greek books were still read in Italy, some petty schoolmaster had already arranged the epitome for the use of schools.  Therefore I have not taken into the apparatus the notes of the manuscripts on the ends and beginnings of the books, much less the errors committed in this matter by individual ones.  I add at the foot of the page a list¹⁾;
 
 1) (the footnote continues on p. VIII)
 
