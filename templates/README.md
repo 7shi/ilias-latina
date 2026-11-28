@@ -99,7 +99,8 @@ file|description
   section of the commentary ("Commentary →", 解説 →), which links back
   in the same way ("Reading →", 読解 →).  Each group of verses
   (`#### Lines 4–5`) becomes a table of its Latin without a head, with
-  the anchors of the verses, then its reading; the subheading is left
+  the anchors of the verses and the translation of each verse from the
+  same section of the commentary, then its reading; the subheading is left
   out.  A line above says how the readings were made and links to
   reading/README.md on GitHub.  The row of tabs scrolls on its own
   when it is too wide for the screen.

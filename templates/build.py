@@ -16,7 +16,8 @@ README.md and INDEX.md, and generates:
 - dist/ilias/NN-{en,ja}-reading.html
                                     the readings of the Latin word by word
                                     (reading/{en,ja}/NN/), with the same
-                                    anchors
+                                    anchors and the translation of each
+                                    verse from the commentary
 - dist/ilias/names{,-ja}.html       all the proper names, a row per person,
                                     place or word (commentary/PROPER_NOUN.tsv),
                                     each with the books it is found in,
@@ -435,12 +436,14 @@ def render_book(book: Book, variant: str) -> str:
 
 def render_reading(book: Book, lang: str) -> str:
     """The reading of a book section by section: each group of verses as
-    a table of the Latin, then the reading of it."""
+    a table of the Latin with the translation of the commentary, then the
+    reading of it."""
     out = book.outs(lang + "-reading")
     other = os.path.basename(book.outs(lang))
     parts = []
-    for s in book.readings[lang]:
+    for s, c in zip(book.readings[lang], book.sections[lang]):
         src = READING_DIR / lang / f"{book.number:02d}" / f"{s['first']:04d}.md"
+        csrc = COMMENTARY_DIR / lang / f"{book.number:02d}" / f"{c['first']:04d}.md"
         parts.append(
             f'<h2 id="s{s["first"]}">{inline(s["heading"], src, out)}'
             + section_link(f'{other}#s{s["first"]}', UI[lang]["to_commentary"]) + "</h2>"
@@ -448,7 +451,7 @@ def render_reading(book: Book, lang: str) -> str:
         for g in s["groups"]:
             parts += [
                 '<div class="reading-group">',
-                verse_table([(n, latin, None) for n, latin in g["verses"]], lang, head=False),
+                verse_table([(n, latin, inline(c["verses"][n], csrc, out)) for n, latin in g["verses"]], lang, head=False),
                 render(g["body"], src, out),
                 "</div>",
             ]
