@@ -1,4 +1,4 @@
-# 旧版の編者たちは『ラテン語イリアス』をどう見たか
+# 旧版の編者たちは『イリアス・ラティナ』をどう見たか
 
 [../../texts/OVERVIEW.md](../../texts/OVERVIEW.md) の日本語訳（英訳は [../en/OVERVIEW.md](../en/OVERVIEW.md)）。
 
