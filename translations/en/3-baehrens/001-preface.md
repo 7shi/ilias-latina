@@ -6,7 +6,7 @@ English translation of [../../../texts/3-baehrens/001-preface.md](../../../texts
 
 XVIII.
 
-THE LATIN ILIAD OF ITALICUS.
+THE *ILIAS LATINA* OF ITALICUS.
 
 An epitome of the *Iliad* in the Latin language, chiefly after Virgil and Ovid, was composed by a certain Italicus, as the parastichis of verses 1–8 and 1063–70 attests.  Fr. Buecheler, who first detected that device [Rhein. Mus. XXXV p. 390 f.], persuaded himself that he was the well-known author of the *Punica*, less rightly, since it is established from Martial [VII 63] that Silius began to write poetry only after the death of Nero, whereas L. Mueller [Philologus XV p. 481], following Lachmann [Kleine philol. Schriften p. 161 f.], has proved that this poem came out, if not earlier, then certainly while Nero was still alive.  But although the person of Italicus is unknown and his name was soon forgotten, you will conclude not without reason from Lactantius, the commentator on Statius (cf. on v. 1048), that the little work itself passed already in antiquity into the schools (for whose use it had perhaps been composed); for whether M. Schmidt [preface to Hyginus p. LI] rightly detected a trace of it in the *Fabulae* of Hyginus is not so certain.  Corrupted in many ways, it reached the so-called Middle Age, in which from Charlemagne onwards it enjoyed no small honour; for between 850 and 855 Ermenricus, in his letter to Grimold [ed. Duemmler, Halle 1873, p. 10], cited v. 7 with the words *ut apud Homerum in Iliade* ("as in Homer in the *Iliad*"), and in the tenth century the poet who sang the deeds of the emperor Berengar took not a few small pieces of our
 
