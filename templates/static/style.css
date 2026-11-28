@@ -240,6 +240,17 @@ h1 { margin: 0; font-size: 2.25rem; line-height: 1.2; font-weight: 700; }
     text-transform: uppercase;
     color: var(--ink-faint);
 }
+/* The overview is prose: its sections are headed as text, not as the
+   labels of a transcription. */
+.overview h2, .overview h3 {
+    font-family: inherit;
+    font-weight: 700;
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--ink);
+}
+.overview h2 { margin: 2.5rem 0 0.75rem; font-size: 1.375rem; }
+.overview h3 { margin: 1.75rem 0 0.5rem; font-size: 1.0625rem; }
 
 .page-mark {
     display: flex;
@@ -262,6 +273,17 @@ h1 { margin: 0; font-size: 2.25rem; line-height: 1.2; font-weight: 700; }
 
 /* Tables */
 .transcription table { border-collapse: collapse; width: 100%; margin: 0 0 1.25rem; font-size: 0.95rem; }
+
+/* The overview is prose: its lists are bulleted and its tables of quoted
+   verses are set in the size of the text, not as notes and apparatus. */
+.overview ul { list-style: disc; padding-left: 1.5rem; font-size: inherit; line-height: inherit; }
+.overview ol { margin: 0 0 1rem; padding-left: 1.5rem; }
+.overview ul ul, .overview ul ol { margin: 0.35rem 0 0; }
+.overview ul ul { list-style: circle; }
+.overview li { padding-left: 0; text-indent: 0; }
+.overview li > p { margin: 0 0 0.35rem; }
+.overview table { font-size: inherit; }
+html[lang="ja"] .overview table { font-size: 0.9rem; }
 .transcription th {
     padding: 0.3rem 0.5rem;
     border-bottom: 1px solid var(--rule);
