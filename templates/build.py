@@ -954,6 +954,8 @@ def landing_ja() -> list[tuple[str, str | None, str]]:
     for s in text.split("\n## ")[1:]:
         heading, body = (part.strip() for part in s.split("\n", 1))
         m = TABLE_LINK_RE.fullmatch(heading)
+        if heading == "校訂版":
+            body = newest_first(body)
         sections.append((m.group(1), m.group(2), body) if m else (heading, None, body))
     return sections
 
@@ -1047,6 +1049,25 @@ def edition_contents(key: str, out: str) -> dict:
     }
 
 
+def newest_first(md: str) -> str:
+    """The list of editions in md, whose items are in the order of the
+    numbers of their directories, the oldest first, turned round so that
+    the site lists them newest first, as in the sidebar; the text around
+    the list stays as it is."""
+    lines = md.split("\n")
+    start = next(i for i, line in enumerate(lines) if line.startswith("- "))
+    end = start
+    while end < len(lines) and (lines[end].startswith(("- ", "  ")) and lines[end].strip()):
+        end += 1
+    items: list[list[str]] = []
+    for line in lines[start:end]:
+        if line.startswith("- "):
+            items.append([])
+        items[-1].append(line)
+    assert len(items) == len(EDITIONS), items
+    return "\n".join(lines[:start] + [l for item in reversed(items) for l in item] + lines[end:])
+
+
 # The works of the References of the root README cited on the landing
 # page, by the beginning of their entries.
 LANDING_REFERENCES = ["- Bébio Itálico,", "- D. B. Monro and T. W. Allen"]
@@ -1081,7 +1102,7 @@ def landing_intro() -> tuple[str, str, str, str]:
         1,
     )
     assert "[OVERVIEW.md]" not in overview, overview
-    return about.strip(), overview.strip(), editions.strip(), refs
+    return about.strip(), overview.strip(), newest_first(editions.strip()), refs
 
 
 # --- build --------------------------------------------------------------
@@ -1137,7 +1158,7 @@ def main() -> None:
         lang = ctx.pop("lang", "en")
         ctx.setdefault("variant", "ja" if lang == "ja" else "")
         html = env.get_template(template).render(
-            base=base, editions=editions, books=books, poem_out=poem_out, names_out=names_out, overview=overview, lang=lang, ui=UI[lang], site_title=UI[lang]["site_title"],
+            base=base, editions=editions[::-1], books=books, poem_out=poem_out, names_out=names_out, overview=overview, lang=lang, ui=UI[lang], site_title=UI[lang]["site_title"],
             repo_url=REPO_URL, **ctx
         )
         path = DIST_DIR / out
