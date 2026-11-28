@@ -713,6 +713,17 @@ class SiteTreeprocessor(Treeprocessor):
                         cell.remove(child)
                         a.append(child)
                     cell.append(a)
+            # The verse tables of the editions (verse_tables) have no head,
+            # except Vollmer's, which keeps an empty one with only "Homer"
+            # over the lines of the Iliad in his margin.
+            thead = table.find("thead")
+            if self.out.startswith("texts/") and "Text" in heads and thead is not None:
+                if "Homer" in heads:
+                    for th in thead.iter("th"):
+                        if (th.text or "").strip() != "Homer":
+                            th.text = None
+                else:
+                    table.remove(thead)
 
 
 class SiteExtension(Extension):

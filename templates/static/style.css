@@ -279,7 +279,7 @@ h1 { margin: 0; font-size: 2.25rem; line-height: 1.2; font-weight: 700; }
 table.verses td { border-bottom: none; padding-top: 0.1rem; padding-bottom: 0.1rem; }
 table.verses tr:target td { background: var(--accent-soft); }
 table.verses td.col-text { font-size: 1.0625rem; width: 100%; }
-table.verses td:not(.col-text):not(.col-translation) {
+table.verses td:not(.col-text):not(.col-translation):not(.col-book) {
     white-space: nowrap;
     font-family: var(--font-ui);
     font-size: 0.75rem;
@@ -288,6 +288,8 @@ table.verses td:not(.col-text):not(.col-translation) {
     padding-top: 0.3rem;
 }
 table.verses td.col-verse { text-align: right; min-width: 2.5rem; }
+/* Baehrens's book numbers in his margin, in the face of the text. */
+table.verses td.col-book { white-space: nowrap; font-size: 1.0625rem; color: var(--ink-faint); }
 /* The translation of each verse beside it, on the pages of the translations. */
 table.verses.translated td.col-text { width: 50%; }
 table.verses.translated td.col-translation { width: 50%; padding-left: 1rem; font-size: 0.9375rem; color: var(--ink-soft); }

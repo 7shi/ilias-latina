@@ -174,6 +174,8 @@ file|description
     order (873 *Nereidas*, 874 *Tritones*), as his index shows.  As an
     exception, Baehrens's Book has "I" at the first verse
     (`BOOK_ADDITIONS`), though he numbers the books only from II.
+    The tables have no head, except Vollmer's, which keeps one with
+    only "Homer" over his margin and the other headers empty.
   - The row of each verse has the anchor `#v` and its number
     (`#v123`, `#v245bis`; the first row only, where a verse is printed
     twice), and its number links to it as a permalink, like the page

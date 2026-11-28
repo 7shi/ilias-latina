@@ -508,7 +508,7 @@ Crudum manduces Priamum Priamique pisinnos,
 
 まずウェルギリウスからの借用：
 
-| 行 | 本梗概の詩行 |
+| Verse | Text |
 |---|---|
 | 58. | Dixerat; exarsit subito violentia regis. |
 | 『アエネイス』XI, 376. | Talibus exarsit dictis violentia Turni. |
@@ -535,7 +535,7 @@ Crudum manduces Priamum Priamique pisinnos,
 
 オウィディウスからの借用：
 
-| 行 | 本梗概の詩行 |
+| Verse | Text |
 |---|---|
 | 39. | Cur o tua dextera cessat? |
 | 『変身物語』II, 279. | Quid o tua fulmina cessant? |
@@ -552,7 +552,7 @@ Crudum manduces Priamum Priamique pisinnos,
 
 イタリクスはオウィディウスおよびウェルギリウスからこれらやその他の表現を自作に取り入れている。ホラティウスやルクレティウスからの借用は極めて稀である。
 
-| 行 | 本梗概の詩行 |
+| Verse | Text |
 |---|---|
 | 111. | Nox erat et toto fulgebant sidera mundo 1. |
 | ホラティウス『エポドス』15, 1: | Nox erat et caelo fulgebat luna sereno. |
