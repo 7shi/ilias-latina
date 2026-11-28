@@ -73,10 +73,10 @@ file|description
   numbers of the books, shown on every page; the heading links to the
   contents of the poem
   (`ilias/index.html`, `ilias/index-ja.html`): a table of the books,
-  their verses and their summaries in a line (commentary/BOOKS.tsv).  The Latin page is a table of the verses with their numbers;
+  their verses and their summaries in a line (commentary/BOOKS.tsv).  The Latin page is a table of the verses with their numbers, without a head;
   a translation has the summary of the book (its README.md), then each
   section file (`NNNN.md`): its heading (`### 1–8 (*Iliad* 1.1–7)`,
-  with the anchor `#s1`), its verses as a table with the Latin as the
+  with the anchor `#s1`), its verses as a table without a head, with the Latin as the
   file quotes it, macronized (see [../macron/](../macron/README.md)),
   and the translation without its parentheses, and the commentary;
   only the Latin page keeps the spelling of ilias.txt.  Every verse has the anchor `#v` and its number on the

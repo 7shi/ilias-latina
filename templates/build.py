@@ -381,16 +381,13 @@ def ll_signs(text: str, lang: str) -> str:
     return "".join(out)
 
 
-def verse_table(rows: list[tuple[int, str, str | None]], lang: str, head: bool = True) -> str:
-    """A table of verses like those of the editions: the number (the
-    permalink of its verse, #v123), the Latin and, in a translation, the
-    translation of the verse (already HTML)."""
+def verse_table(rows: list[tuple[int, str, str | None]], lang: str) -> str:
+    """A table of verses without a head: the number (the permalink of its
+    verse, #v123), the Latin and, in a translation, the translation of the
+    verse (already HTML)."""
     ui = UI[lang]
     translated = any(tr is not None for _, _, tr in rows)
-    heads = ["Verse", "Text"] + (["Translation"] if translated else [])
     out = [f'<table class="verses{" translated" if translated else ""}">']
-    if head:
-        out += ["<thead><tr>"] + [f'<th class="col-{h.lower()}">{h}</th>' for h in heads] + ["</tr></thead>"]
     out += ["<tbody>"]
     for n, latin, tr in rows:
         cells = [
@@ -451,7 +448,7 @@ def render_reading(book: Book, lang: str) -> str:
         for g in s["groups"]:
             parts += [
                 '<div class="reading-group">',
-                verse_table([(n, latin, inline(c["verses"][n], csrc, out)) for n, latin in g["verses"]], lang, head=False),
+                verse_table([(n, latin, inline(c["verses"][n], csrc, out)) for n, latin in g["verses"]], lang),
                 render(g["body"], src, out),
                 "</div>",
             ]
