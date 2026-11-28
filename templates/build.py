@@ -1081,7 +1081,7 @@ def newest_first(md: str) -> str:
 
 # The works of the References of the root README cited on the landing
 # page, by the beginning of their entries.
-LANDING_REFERENCES = ["- Bébio Itálico,", "- D. B. Monro and T. W. Allen"]
+LANDING_REFERENCES = ['- "[Ilias Latina]', "- Bébio Itálico,", "- D. B. Monro and T. W. Allen"]
 
 
 def landing_intro() -> tuple[str, str, str, str]:

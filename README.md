@@ -6,14 +6,16 @@ summary of Homer's Iliad.
 
 ## About the poem
 
-The *Ilias Latina* retells Homer's *Iliad* in Latin hexameters, reducing
-the 15,693 lines of the original (15,687 in the edition of Monro and
-Allen) to 1,070.  It is attributed to Publius
-Baebius Italicus, reportedly a Roman senator, and dated to about AD 60–70.
-The poem was popular in antiquity and remained a standard school text
-throughout the Middle Ages; Ernst Robert Curtius nevertheless called it a
-"crude condensation".  Its opening lines, once emended, form the acrostic
-ITALICUS and its closing lines SCRIPSIT, together "Italicus wrote (it)".
+The *Ilias Latina* retells Homer's *Iliad* in 1,070 Latin hexameters,
+against the 15,687 lines of the original in the edition of Monro and
+Allen.  Its opening and closing lines form the acrostics ITALICUS and
+SCRIPSIT, "Italicus wrote (it)", once two verses are emended, and a
+15th-century Vienna manuscript gives the full name, Baebius Italicus.
+The poem is generally placed before the death of Nero (AD 68), and of
+the Latin translations of Homer it alone survives complete.  It seems
+to have been used in schools already in antiquity, and it was read in
+them throughout the Middle Ages, known as *Homerus* and later as
+*Pindarus Thebanus*.
 
 ## Background
 
@@ -230,7 +232,8 @@ its volume.  `make build` in this directory builds it into `dist/`,
 ## References
 
 - "[Ilias Latina](https://en.wikipedia.org/wiki/Ilias_Latina)", English
-  Wikipedia (retrieved 2026-09-25).  Source of the summary above.
+  Wikipedia (retrieved 2026-09-25).  The poem first came to our
+  attention through this article.
 - [*Ilias Latina*](https://www.thelatinlibrary.com/ilias.html), The Latin
   Library.  The Latin text used by the tools and published as
   [texts/ilias.txt](texts/ilias.txt).  The site
