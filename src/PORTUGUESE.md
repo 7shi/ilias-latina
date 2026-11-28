@@ -3,7 +3,7 @@
 Notes on the line-by-line correspondence between the Portuguese
 translation (Bébio Itálico, *A Ilíada Latina*, translated by Priscilla
 A. F. Almeida, Coimbra University Press, 2021) and the Latin text of The
-Latin Library, as paired in `tmp/ilias_la_pt.txt` (see
+Latin Library, as paired line by line by `make pt` (see
 [README.md](README.md#verse-numbering) for the verse numbering).
 
 ## Quotations
@@ -27,8 +27,7 @@ released under CC0, which is why nothing of it is adapted here.
 LLM (gpt-5.6-terra) in chunks cut at the ends of Latin sentences once
 a chunk exceeds 20 verses, and has it return the labels of the matching
 (ok) and mismatching (ng) verses as structured output.  Words moved to the
-adjacent line by enjambment count as ok.  The judgments are written to
-`tmp/ilias_la_pt_check.json`.
+adjacent line by enjambment count as ok.
 
 Of the 1070 verses, 10 were judged ng:
 

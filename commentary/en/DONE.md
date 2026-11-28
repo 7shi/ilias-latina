@@ -61,8 +61,8 @@ and the problems reported before anything is edited.
    reading that LL does not have (151 *Pelasgi*, 195 *Nireus*) are
    kept; whether a row applies is judged here.
 3. **The Portuguese.**  The finished translation is compared with the
-   Portuguese (src/tmp/ilias_la_pt.txt, the Latin and Portuguese line
-   by line, minding the differences in src/PORTUGUESE.md), as an aid
+   Portuguese (paired with the Latin line by line by `make pt` in src/,
+   minding the differences in src/PORTUGUESE.md), as an aid
    for checking the content only (see [Rules](../../PLAN.md#rules)).
 
 A mechanical first pass is allowed (e.g. listing the verses whose

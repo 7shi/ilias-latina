@@ -134,9 +134,8 @@ Each step depends only on the ones before it.
   numbering and book divisions (texts/books.tsv).
 - The Portuguese translation (Almeida, Coimbra 2021, on Scaffai's
   edition), from a PDF the user has, is extracted and paired with LL
-  line by line by `make pt` in src/ (tmp/ilias_la_pt.txt, not
-  committed); `make check-pt` confirmed that the pairing holds
-  throughout, and src/PORTUGUESE.md records the places where the
+  line by line by `make pt` in src/ (not committed); `make check-pt`
+  confirmed that the pairing holds throughout, and src/PORTUGUESE.md records the places where the
   translation departs from LL (75–76 and 100–101 transposed, 827a,
   864, 890).  The book divisions of texts/books.tsv follow it, except
   book 15 (see texts/README.md, Books).
