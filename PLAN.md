@@ -5,10 +5,13 @@ commentary/README.md, texts/README.md and src/README.md first.
 
 ## Current state and next work
 
-The work is complete.  What remains is to publish it: `make deploy`
-(the first run creates the `gh-pages` branch), the setting of GitHub
-Pages, and pushing `main`, which is ahead of `origin/main`.  These wait
-for the user's instruction.
+The work is complete and published at
+<https://7shi.github.io/ilias-latina/>, linked from the root README:
+the site is deployed from `main` to the `gh-pages` branch, and `main`
+is pushed.  Nothing is pending.  A correction found later is made as
+described under [Correcting the data](#correcting-the-data), committed,
+and published again with `make deploy` and a push of `main`, at the
+user's instruction.
 
 What is done:
 
@@ -62,7 +65,7 @@ What is done:
   a word.  The output of the Latin Macronizer was read through in all
   24 books, with each correction recorded in macron/REVIEW.tsv and the
   names not found in the poem in macron/LEMMAS.tsv.
-- **The website**, described below.
+- **The website**, described below, published on GitHub Pages.
 
 ## Website
 
@@ -111,6 +114,12 @@ in these steps:
    "Commentary and reading", the numbers of the books linked to the
    name in the table of each book, and the Latin of each book's row
    linked back to it.
+7. A note at the top of both landing pages, as in the root README,
+   that the translations, commentary and readings are machine-generated
+   and not reviewed by a professional translator or scholar
+   (`machine_note` in templates/build.py).
+
+GitHub Pages is set to serve the `gh-pages` branch.
 
 ## Completed workflows
 
