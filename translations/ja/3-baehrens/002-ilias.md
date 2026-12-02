@@ -6,7 +6,7 @@
 
 | Verse | Baehrens | Text | Translation | Printed | Book |
 |---|---|---|---|---|---|
-| 1 | 1 | Iram pande mihi Pelidae, Diua, superbi, | 女神よ、傲慢なペリデスの怒りを我に語りたまえ、 |  |  |
+| 1 | 1 | Iram pande mihi Pelidae, Diua, superbi, | 女神よ、誇り高いペリデスの怒りを我に語りたまえ、 |  |  |
 | 2 | 2 | Tristia quae miseris iniecit funera Grais | その怒りは悲惨な死を憐れなギリシア人にもたらし、 |  |  |
 | 3 | 3 | Atque animas fortes heroum tradidit orco, | 英雄たちの雄々しい魂をオルクスへと引き渡し、 |  |  |
 

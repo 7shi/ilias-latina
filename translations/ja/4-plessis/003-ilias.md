@@ -31,7 +31,7 @@
 
 | Verse | Text | Translation | Printed |
 |---|---|---|---|
-| 1 | Iram pande mihi Pelidae, Diva, superbi, | 女神よ、傲慢なペリデスの怒りを我に語りたまえ、 |  |
+| 1 | Iram pande mihi Pelidae, Diva, superbi, | 女神よ、誇り高いペリデスの怒りを我に語りたまえ、 |  |
 | 2 | Tristia quae miseris injecit funera Grais | その怒りは悲惨な死を憐れなギリシア人にもたらし、 |  |
 | 3 | Atque animas fortes heroum tradidit orco, | 英雄たちの雄々しい魂をオルクスへと引き渡し、 |  |
 | 4 | Latrantumque dedit rostris volucrumque trahendos | 吠える犬どもの顎と鳥どもの嘴に、引き裂かれるよう与えた、 |  |
