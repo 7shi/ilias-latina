@@ -23,6 +23,7 @@ pattern. All 24 books are complete and corrected by hand. The
 | GPT-5.6 Terra | Drafted book 8. |
 | Gemini 3.8 Flash | Drafted books 11 and 14–24 without review (books 15–24 in the Antigravity CLI, not by generate.py), and drafted and reviewed book 12, and reviewed book 13. |
 | GPT-6.1 Sol | Reviewed books 5, 8 and 9, replacing GPT-6 Astra once its free daily quota was used up, and drafted books 6 and 7 without review. |
+| Gemini 4 Neon, Gemini 4 Hydrogen | Reviewed the corrected readings of all 24 books together with the Japanese commentary, Gemini 4 Neon as orchestrator instructing Gemini 4 Hydrogen and compiling the report. |
 
 | Book | Draft | Review | Correction |
 |---|---|---|---|
@@ -57,6 +58,18 @@ in turn, giving the reviewer the places found by mechanical checks.
 Books 6 and 7 were drafted by a single model, which reviews only a draft that
 leaves Latin words unread; none did.
 The raw output of each book is committed before its corrections.
+
+After all 24 books were corrected, Gemini 4 Neon and Gemini 4 Hydrogen
+reviewed them together with the
+[Japanese commentary](../../commentary/ja/README.md#production-and-review),
+and Claude Opus 5.5 checked and applied the findings. Of the 354
+findings, 186 were in the readings: later words revealed early, often
+in the same sentence that says they are not yet given; the number,
+owner, voice or construction of a word read differently from the Latin,
+the translation or the commentary, or a weapon or detail added that the
+verse lacks; and wording out of place, such as a common noun called a
+name, an opponent in the funeral games called an enemy, or
+「*-que* とともに *Xque*」.
 
 The drafts of GPT-6 Astra in book 1, made before ONESHOT.md was given
 to the models, quoted glosses and spoke of the Latin as words

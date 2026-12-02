@@ -5,24 +5,10 @@ commentary/README.md, texts/README.md and src/README.md first.
 
 ## Current state and next work
 
-The work is complete in content.  One more step comes before it is
-published; how it is done is to be settled with the user first:
-
-1. A review of the Japanese translation by other models, for wording
-   that is correct but hard to follow.  The reading of book 1 found
-   such places: in its summary, "笏を執るアトリデス、アガメムノン" read
-   as two people (ead0876, where the English had the same fault and
-   was corrected too), and 敵手 for someone the speaker is not
-   fighting suggested the Trojans (428f2dc, in the commentary and the
-   readings of four books).  Similar places are likely throughout the
-   commentary and the readings.  What is found is reported first and
-   corrected after the user agrees, in the English as well where the
-   cause is there.
-
-Then it is published: `make deploy` (the first run creates the
-`gh-pages` branch), the setting of GitHub Pages, and pushing `main`,
-which is ahead of `origin/main`.  These wait for the user's
-instruction.
+The work is complete.  What remains is to publish it: `make deploy`
+(the first run creates the `gh-pages` branch), the setting of GitHub
+Pages, and pushing `main`, which is ahead of `origin/main`.  These wait
+for the user's instruction.
 
 What is done:
 
@@ -40,6 +26,15 @@ What is done:
   reported draft differences, are in
   [English proofreading](commentary/en/PROOFREADING.md) and
   [Japanese proofreading](commentary/ja/PROOFREADING.md#reviewing-the-reported-draft-differences).
+- **The review of the Japanese** by other models, for wording that is
+  correct but hard to follow, in the commentary, the summaries and the
+  readings of all 24 books: Gemini 4 Neon, as orchestrator, instructed
+  Gemini 4 Hydrogen and compiled the findings, which were checked and
+  applied, in the English as well where it shared the fault (see
+  [commentary/ja/README.md](commentary/ja/README.md#production-and-review)).
+  The summaries lost their lists of other names, epithets and glosses,
+  and the proper-name tables the summary as a location of the names
+  only those lists gave.
 - **The known-to-unknown method**
   ([commentary/METHOD.md](commentary/METHOD.md)): the commentary has
   been checked with it in all 24 books, in English and Japanese; and

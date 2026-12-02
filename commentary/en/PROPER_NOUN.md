@@ -28,24 +28,24 @@ Latin verses 1–110.
 
 | Latin | English | Category / Description | Verse / Location |
 |---|---|---|---|
-| Achīvī | Achaeans | Collective name for the Greek forces | v. 69, v. 101, commentary 68–69, commentary 98–105, summary |
+| Achīvī | Achaeans | Collective name for the Greek forces | v. 69, v. 101, commentary 68–69, commentary 98–105 |
 | Achillēs | Achilles | Leader of the Myrmidons; son of Peleus | v. 8, v. 50, v. 54, v. 60, v. 72, v. 78, v. 91, v. 99, commentary 1–8, commentary 9–22, commentary 23–26, commentary 50–51, commentary 52–57, commentary 58–64, commentary 67, commentary 68–69, commentary 70–73, commentary 74–77, commentary 78–80, commentary 81–82, commentary 83–84, commentary 85, commentary 86–87, commentary 88–92, commentary 93–96, commentary 97, commentary 98–105, commentary 106–107, commentary 108, summary |
-| Aeacidēs | Aeacides | Descendant of Aeacus (Achilles) | v. 74, commentary 74–77, summary |
+| Aeacidēs | Aeacides | Descendant of Aeacus (Achilles) | v. 74, commentary 74–77 |
 | Aeacus | Aeacus | Grandfather of Achilles | commentary 74–77 |
 | Agamemnōn | Agamemnon | King of Mycenae; commander in chief of the Greek army | commentary 1–8, commentary 9–22, commentary 23–26, commentary 27–31, commentary 32–43, commentary 45–49, commentary 50–51, commentary 52–57, commentary 58–64, commentary 65–66, commentary 67, commentary 68–69, commentary 70–73, commentary 74–77, commentary 81–82, commentary 83–84, commentary 88–92, summary |
 | Apollō / Phoebus | Apollo / Phoebus | God of prophecy, archery and poetry | v. 27, v. 55, v. 68, commentary 9–22, commentary 23–26, commentary 27–31, commentary 32–43, commentary 44, commentary 45–49, commentary 50–51, commentary 52–57, commentary 58–64, commentary 65–66, commentary 67, commentary 68–69, commentary 70–73, commentary 109–110, summary |
-| Argolicus | Argive peoples | Collective name for the Greek forces | v. 80, commentary 78–80, summary |
+| Argolicus | Argive peoples | Collective name for the Greek forces | v. 80, commentary 78–80 |
 | — | Asia Minor | Region containing Troy and Chryse | commentary 1–8 |
 | — | Atreus | Father of Agamemnon and Menelaus | commentary 1–8, commentary 9–22, commentary 70–73, commentary 74–77, commentary 81–82, commentary 88–92 |
-| Atrīdēs | Atrides | Son of Atreus (Agamemnon / Menelaus) | v. 8, v. 19, v. 24, v. 70, v. 75, v. 90, commentary 1–8, commentary 9–22, commentary 23–26, commentary 70–73, commentary 74–77, commentary 88–92, summary |
+| Atrīdēs | Atrides | Son of Atreus (Agamemnon / Menelaus) | v. 8, v. 19, v. 24, v. 70, v. 75, v. 90, commentary 1–8, commentary 9–22, commentary 23–26, commentary 70–73, commentary 74–77, commentary 88–92 |
 | Brīsēis | Briseis | Woman held captive by Achilles | v. 72, commentary 58–64, commentary 70–73, commentary 74–77, commentary 78–80, commentary 81–82, commentary 88–92, summary |
 | Calchās | Calchas | Seer of the Greek army; son of Thestor | v. 52, commentary 52–57, commentary 58–64, summary |
 | Chrȳsē | Chryse | Town in Asia Minor with a temple of Apollo | commentary 52–57, commentary 65–66 |
 | Chrȳsēis | Chryseis | Daughter of Chryses, priest of Apollo | v. 23, v. 56, v. 64, v. 70, commentary 9–22, commentary 23–26, commentary 52–57, commentary 58–64, commentary 65–66, commentary 67, commentary 68–69, commentary 70–73, summary |
 | Chrȳsēs | Chryses | Priest of Apollo | v. 13, v. 24, commentary 9–22, commentary 23–26, commentary 27–31, commentary 32–43, commentary 44, commentary 45–49, commentary 50–51, commentary 52–57, commentary 58–64, commentary 68–69, summary |
 | — | Clytemnestra | Wife of Agamemnon | commentary 23–26 |
-| Danaī | Danaans | Collective name for the Greek forces | v. 12, v. 19, v. 45, v. 50, v. 57, v. 67, commentary 9–22, commentary 32–43, commentary 45–49, commentary 50–51, commentary 52–57, commentary 67, commentary 68–69, summary |
-| Delphī | Delphi | Sacred site of Apollo's oracle | v. 32, commentary 32–43, summary |
+| Danaī | Danaans | Collective name for the Greek forces | v. 12, v. 19, v. 45, v. 50, v. 57, v. 67, commentary 9–22, commentary 32–43, commentary 45–49, commentary 50–51, commentary 52–57, commentary 67, commentary 68–69 |
+| Delphī | Delphi | Sacred site of Apollo's oracle | v. 32, commentary 32–43 |
 | Dōris | Doris | Wife of the sea god Nereus; mother of Thetis | v. 99, commentary 98–105, summary |
 | — | Ethiopians | People at the world's edge whom Zeus and the other gods visit for a feast | commentary 85 |
 | Grāī | Greeks | Greek forces on the expedition against Troy | v. 2, v. 46, commentary 1–8, commentary 9–22, commentary 23–26, commentary 32–43, commentary 45–49, commentary 50–51, commentary 52–57, commentary 67, commentary 68–69, commentary 78–80, commentary 83–84, commentary 85, commentary 88–92, commentary 98–105, commentary 106–107, commentary 108, summary |
@@ -53,7 +53,7 @@ Latin verses 1–110.
 | Ignipotēns | Ignipotens | God who rules fire (Vulcan / Hephaestus) | v. 106, commentary 106–107 |
 | Iūnō | Juno / Hera | Goddess; wife of Jupiter | v. 98, commentary 78–80, commentary 93–96, commentary 98–105, commentary 106–107, commentary 109–110, summary |
 | Iuppiter | Jupiter / Zeus | Father of the gods; supreme god | v. 10, v. 93, commentary 1–8, commentary 9–22, commentary 81–82, commentary 83–84, commentary 85, commentary 86–87, commentary 88–92, commentary 93–96, commentary 97, commentary 98–105, commentary 106–107, commentary 108, commentary 109–110, summary |
-| Lātōna | Latona | Mother of Apollo and Diana | v. 10, commentary 9–22, summary |
+| Lātōna | Latona | Mother of Apollo and Diana | v. 10, commentary 9–22 |
 | — | Lemnos | Island in the northern Aegean where Vulcan fell from heaven | commentary 106–107 |
 | Menelāus | Menelaus | King of Sparta; younger brother of Agamemnon | commentary 9–22 |
 | Minerva / Pallas | Minerva / Athena / Pallas | Goddess of wisdom and war | v. 78, commentary 74–77, commentary 78–80, commentary 81–82, summary |
@@ -64,15 +64,15 @@ Latin verses 1–110.
 | Olympus | Olympus | Sacred mountain where the gods reside | v. 107, v. 108, commentary 45–49, commentary 85, commentary 86–87, commentary 93–96, commentary 97, commentary 106–107, commentary 108, commentary 109–110, summary |
 | Orcus | Orcus / Hades | God of the underworld; also the underworld itself | v. 3, commentary 1–8, summary |
 | Patroclus | Patroclus | Close friend of Achilles | commentary 70–73 |
-| Pelasgī | Pelasgians | Ancient collective name for the Greeks | v. 10, commentary 9–22, summary |
+| Pelasgī | Pelasgians | Ancient collective name for the Greeks | v. 10, commentary 9–22 |
 | Pēleus | Peleus | King of Phthia; father of Achilles | commentary 1–8, commentary 81–82 |
-| Pēlīdēs | Pelides | Son of Peleus (Achilles) | v. 1, v. 81, commentary 1–8, commentary 81–82, summary |
+| Pēlīdēs | Pelides | Son of Peleus (Achilles) | v. 1, v. 81, commentary 1–8, commentary 81–82 |
 | Plīsthenēs | Plisthenes | Ancestor of Agamemnon; his father in an alternative genealogy | commentary 81–82 |
-| Plīsthenidēs | Plisthenides | Son of Plisthenes (Agamemnon) | v. 82, commentary 81–82, summary |
+| Plīsthenidēs | Plisthenides | Son of Plisthenes (Agamemnon) | v. 82, commentary 81–82 |
 | Thestor | Thestor | Father of Calchas | commentary 52–57, commentary 58–64 |
-| Thestoridēs | Thestorides | Son of Thestor (Calchas) | v. 52, v. 59, commentary 52–57, commentary 58–64, summary |
+| Thestoridēs | Thestorides | Son of Thestor (Calchas) | v. 52, v. 59, commentary 52–57, commentary 58–64 |
 | Thetis | Thetis | Sea goddess; mother of Achilles | v. 83, commentary 81–82, commentary 83–84, commentary 85, commentary 86–87, commentary 88–92, commentary 93–96, commentary 97, commentary 98–105, summary |
-| Trōēs | Trojans / Trojan | People and forces on the Trojan side | v. 102, commentary 88–92, commentary 98–105 |
+| Trōēs | Trojans / Trojan | People and forces on the Trojan side | v. 102, commentary 88–92, commentary 98–105, summary |
 | Troia | Troy | Fortified city where the war takes place | commentary 1–8, commentary 9–22, commentary 45–49, commentary 50–51, commentary 52–57, commentary 67, commentary 78–80, commentary 83–84, commentary 98–105 |
 | Ulixēs | Ulysses / Odysseus | King of Ithaca; resourceful warrior | v. 65, commentary 65–66, commentary 67, commentary 68–69, summary |
 | Vulcānus | Vulcan / Hephaestus | God of smithcraft and fire | commentary 106–107, commentary 109–110 |
@@ -84,9 +84,9 @@ Latin verses 111–251.
 | Latin | English | Category / Description | Verse / Location |
 |---|---|---|---|
 | Abantes | Abantes | Tribe of Euboea | commentary 200 |
-| Acamās | Acamas (Thracian) | Leader of the Thracians | v. 245, commentary 245, summary (paragraph 6) |
-| Acamās | Acamas (son of Antenor) | Trojan warrior; son of Antenor | v. 237, commentary 237, summary (paragraph 6) |
-| Achīvī | Achaeans | Collective name for the Greek forces | v. 151, commentary 113–119, commentary 132–135, commentary 147–151, summary |
+| Acamās | Acamas (Thracian) | Leader of the Thracians | v. 245, commentary 245, summary (paragraph 6), summary |
+| Acamās | Acamas (son of Antenor) | Trojan warrior; son of Antenor | v. 237, commentary 237, summary (paragraph 6), summary |
+| Achīvī | Achaeans | Collective name for the Greek forces | v. 151, commentary 113–119, commentary 132–135, commentary 147–151 |
 | Achillēs | Achilles | Son of Peleus; strongest warrior of the Greek forces | v. 191, v. 211, commentary 111–112, commentary 113–119, commentary 120–128, commentary 136–138, commentary 179–181, commentary 191–192, commentary 193–194, commentary 210–211, summary |
 | Admētus | Admetus | King of Pherae; father of Eumelus | commentary 197–198 |
 | Adrastus | Adrastus | Commander of the Trojan allies; son of Merops | v. 240, commentary 240, summary |
@@ -97,28 +97,27 @@ Latin verses 111–251.
 | — | Aetolians | People of Aetolia | commentary 202–203 |
 | Agamemnōn | Agamemnon | King of Mycenae; commander in chief of the Greek army | v. 121, v. 171, commentary 113–119, commentary 120–128, commentary 129, commentary 130–131, commentary 132–135, commentary 136–138, commentary 139, commentary 155–160, commentary 171–173, commentary 174, summary |
 | Agapēnor | Agapenor | Leader of the Arcadians; son of Ancaeus | v. 175, commentary 175, commentary 176–178, summary |
-| Aiāx (Locrus) | Ajax (Locrian) | Leader of the Locrians | v. 189, v. 216, commentary 189, commentary 190, commentary 205, commentary 215–216, summary (paragraphs 3 and 4) |
-| Aiāx (Telamōnius) | Ajax (Telamonian) | Leader of the forces from Salamis | v. 198, v. 205, commentary 189, commentary 195, commentary 197–198, commentary 205, commentary 206–207, commentary 215–216, summary (paragraph 4) |
+| Aiāx (Locrus) | Ajax (Locrian) | Leader of the Locrians | v. 189, v. 216, commentary 189, commentary 190, commentary 205, commentary 215–216, summary (paragraphs 3 and 4), summary |
+| Aiāx (Telamōnius) | Ajax (Telamonian) | Leader of the forces from Salamis | v. 198, v. 205, commentary 189, commentary 195, commentary 197–198, commentary 205, commentary 206–207, commentary 215–216, summary (paragraph 4), summary |
 | Alcinous | Alcinous | Variant reading for Arsinous in Plessis; also the name used by Ausonius | commentary 246 |
 | — | Amarynceus | Father of Diores | commentary 213–214 |
-| Amphimachus | Amphimachus (Carian) | Leader of the Carians; son of Nomion | v. 241, commentary 241, commentary 242, summary (paragraph 6) |
-| Amphimachus | Amphimachus (son of Cteatus) | One of the Elean leaders; son of Cteatus | v. 212, commentary 212, commentary 213–214, summary (paragraph 4) |
+| Amphimachus | Amphimachus (Carian) | Leader of the Carians; son of Nomion | v. 241, commentary 241, commentary 242, summary (paragraph 6), summary |
+| Amphimachus | Amphimachus (son of Cteatus) | One of the Elean leaders; son of Cteatus | v. 212, commentary 212, commentary 213–214, summary (paragraph 4), summary |
 | Amphīus | Amphius | Commander of the Trojan allies; son of Merops | v. 240, commentary 240, summary |
 | Ancaeus | Ancaeus | Father of Agapenor | commentary 175 |
 | Anchīsēs | Anchises | Father of Aeneas | commentary 236 |
 | Andraemōn | Andraemon | Father of Thoas | v. 202, commentary 202–203, summary |
 | Antēnor | Antenor | Trojan elder | v. 237, commentary 237, summary |
 | Antilochus | Antilochus | Son of Nestor | commentary 176–178 |
-| Antiphus | Antiphus (Maeonian) | Leader of the Maeonians; son of Talaemenes | v. 244, commentary 244, summary (paragraph 6) |
-| Antiphus | Antiphus (son of Thessalus) | Leader of the Thessalians; son of Thessalus | v. 193, commentary 193–194, summary (paragraph 4) |
+| Antiphus | Antiphus (Maeonian) | Leader of the Maeonians; son of Talaemenes | v. 244, commentary 244, summary (paragraph 6), summary |
+| Antiphus | Antiphus (son of Thessalus) | Leader of the Thessalians; son of Thessalus | v. 193, commentary 193–194, summary (paragraph 4), summary |
 | Apollō | Apollo | God of prophecy, archery and poetry (Latin / Greek forms) | v. 165, commentary 161–166, commentary 239, summary |
 | — | Apollodorus | Ancient Greek mythographer and author (Bibliotheca) | commentary 246 |
 | — | Arcadians | People of Arcadia in the central Peloponnese | commentary 175 |
 | Arcesilāus | Arcesilaus | Leader of the Boeotians | v. 168, commentary 167–170, summary |
 | Archelochus | Archelochus | Trojan warrior; son of Antenor | v. 237, commentary 237, summary |
 | — | Ares | God of war | commentary 182–183, commentary 187–188, commentary 200, commentary 201 |
-| Argīvus / Argolicus | Argive | Epithet indicating origin in Argos | v. 115, commentary 113–119, commentary 185–186, commentary 187–188, summary |
-| Argolicus / Argīvī | Argives | Collective name for the Greek forces | summary |
+| Argīvus / Argolicus | Argive | Epithet indicating origin in Argos | v. 115, commentary 113–119, commentary 185–186, commentary 187–188 |
 | — | Argos | City and region in the Peloponnese | commentary 184, commentary 187–188 |
 | Arsinous | Arsinous | Father of Chromius and Ennomus; the Latin reading, also found in Apollodorus | v. 246, commentary 246, summary |
 | Ascalaphus | Ascalaphus | Leader of the forces from Orchomenus | v. 187, commentary 187–188, summary |
@@ -130,7 +129,7 @@ Latin verses 111–251.
 | Athēniēnsēs | Athenians | People of Athens | v. 211, commentary 210–211, summary |
 | — | Athens | City in Attica | commentary 197–198, commentary 205, commentary 210–211, commentary 212 |
 | — | Atreus | Father of Agamemnon | commentary 120–128, commentary 155–160 |
-| Atrīdēs | Atrides | Son of Atreus (here Agamemnon) | v. 124, v. 159, commentary 120–128, commentary 155–160, summary |
+| Atrīdēs | Atrides | Son of Atreus (here Agamemnon) | v. 124, v. 159, commentary 120–128, commentary 155–160 |
 | Aulis | Aulis | Boeotian harbor where the Greek fleet assembled | v. 147, commentary 147–151, summary |
 | Ausonius | Ausonius | Late Latin poet | commentary 246 |
 | Boeōtia | Boeotia | Region in central Greece | commentary 167–170, commentary 187–188, summary |
@@ -144,7 +143,7 @@ Latin verses 111–251.
 | Coroebus | Coroebus | Phrygian warrior; son of Mygdon | v. 249, commentary 249–251, summary |
 | Corōnus | Coronus | Leader of the Lapiths; father of Leonteus | commentary 182–183 |
 | Cōs | Cos | Island in the southeastern Aegean | commentary 193–194 |
-| Crētaeus | Cretans | Forces from Crete | v. 208, commentary 208–209 |
+| Crētaeus | Cretans | Forces from Crete | v. 208, commentary 208–209, summary |
 | Crēta | Crete / Cretan | Island of Crete | commentary 208–209, commentary 210–211, summary |
 | — | Cteatus | Father of Amphimachus | commentary 212 |
 | Cȳphus | Cyphus | Town whose forces are led by Guneus | commentary 206–207 |
@@ -162,8 +161,8 @@ Latin verses 111–251.
 | Ennomus | Ennomus | Leader of the Mysians; bird-diviner; son of Arsinous | v. 246, commentary 246, commentary 247–248, summary |
 | — | Enyalius | God of war (another name for Ares or a war deity) | commentary 208–209 |
 | Epēī | Epeans | Ancient name for the inhabitants of Elis | commentary 212, commentary 213–214 |
-| Epistrophus | Epistrophus (Halizonian) | Leader of the Halizones | v. 242, commentary 242, summary (paragraph 6) |
-| Epistrophus | Epistrophus (Phocian) | Leader of the Phocians; brother of Schedius | v. 179, commentary 179–181, commentary 182–183, summary (paragraph 3) |
+| Epistrophus | Epistrophus (Halizonian) | Leader of the Halizones | v. 242, commentary 242, summary (paragraph 6), summary |
+| Epistrophus | Epistrophus (Phocian) | Leader of the Phocians; brother of Schedius | v. 179, commentary 179–181, commentary 182–183, summary (paragraph 3), summary |
 | Euboea | Euboea | Island of Euboea | v. 200, commentary 189, commentary 200, summary |
 | Euhaemōn | Euhaemon | Father of Eurypylus | v. 190, commentary 190, summary |
 | Eumēlus | Eumelus | Leader of the forces from Pherae; son of Admetus | v. 197, commentary 197–198, commentary 199, summary |
@@ -192,7 +191,7 @@ Latin verses 111–251.
 | Īris | Iris | Goddess of the rainbow; messenger of the gods | v. 223, commentary 223–225, commentary 226–235, summary |
 | — | Italy | Destination of Aeneas' journey | commentary 236 |
 | Ithaca | Ithaca | Island in the Ionian Sea; homeland of Ulysses | commentary 204 |
-| Ithacus | Ithacan | Epithet of Ulysses | v. 204, commentary 204, summary |
+| Ithacus | Ithacan | Epithet of Ulysses | v. 204, commentary 204 |
 | Iuppiter | Jupiter / Zeus | Father of the gods; supreme god | v. 248, commentary 111–112, commentary 113–119, commentary 120–128, commentary 129, commentary 130–131, commentary 223–225, commentary 247–248, commentary 249–251, summary |
 | — | Lapiths | Warlike tribe of Thessaly | commentary 182–183 |
 | Lārissa | Larissa | City of the Pelasgians | commentary 240 |
@@ -224,7 +223,7 @@ Latin verses 111–251.
 | Nīreus | Nireus | Leader of the forces from Syme; son of Charopus and Aglaia | commentary 195 |
 | — | Nomion | Father of Nastes and Amphimachus | commentary 241 |
 | Odius | Odius | Leader of the Halizones | v. 242, commentary 242, summary |
-| Oīleus | Oileus | Father of the lesser Ajax | v. 216, commentary 189, commentary 205, commentary 215–216, summary |
+| Oīleus | Oileus | Father of the lesser Ajax | v. 216, commentary 189, commentary 205, commentary 215–216 |
 | Olympus | Olympus | Mountain where the gods dwell | commentary 130–131 |
 | — | Orchomenus | City near Boeotia | commentary 187–188 |
 | — | Paeonians | Allied tribe of the hinterland north of the Aegean | commentary 243 |
@@ -232,11 +231,11 @@ Latin verses 111–251.
 | Paris | Paris | Trojan prince whose abduction of Helen caused the war | v. 234, commentary 174, commentary 226–235, summary |
 | Pīrous | Pirous | Leader of the Thracians; son of Imbrasus | v. 245, commentary 245, summary |
 | Pelasgī | Pelasgians | Poetic name for the Greeks; also a name for the Trojan people | v. 224, commentary 223–225, commentary 240, commentary 245, summary |
-| Pelopēius hērōs | Pelopeian hero | Title of Agamemnon | v. 131, commentary 130–131, summary |
+| Pelopēius hērōs | Pelopeian hero | Title of Agamemnon | v. 131, commentary 130–131 |
 | — | Peloponnese | Peninsula in southern Greece | commentary 175, commentary 176–178, commentary 184, commentary 212 |
-| Pelops | Pelops | Ancestor of Agamemnon and others | v. 131, commentary 130–131, summary |
+| Pelops | Pelops | Ancestor of Agamemnon and others | v. 131, commentary 130–131 |
 | Pēneleōs | Peneleus | Foremost leader of the Boeotians | v. 167, summary |
-| Pergama | Pergama | Citadel of Troy; another name for the city | v. 164, commentary 161–166, summary |
+| Pergama | Pergama | Citadel of Troy; another name for the city | v. 164, commentary 161–166 |
 | — | Peteos | Father of Menestheus | commentary 210–211 |
 | Pherae | Pherae | City in Thessaly; seat of Admetus and Eumelus | commentary 197–198 |
 | Phīdippus | Phidippus | Leader of the Thessalian island forces; son of Thessalus | v. 193, commentary 193–194, summary |
@@ -249,14 +248,14 @@ Latin verses 111–251.
 | — | Phylace | City in Thessaly; seat of Protesilaus | commentary 215–216 |
 | — | Pirithous | King of the Lapiths; father of Polypoetes | commentary 182–183 |
 | — | Plessis | Nineteenth-century French editor of the Ilias Latina | commentary 195, commentary 201, commentary 246 |
-| Podalīrius | Podalirius | Physician and warrior; son of Aesculapius | v. 218, commentary 218–222 |
+| Podalīrius | Podalirius | Physician and warrior; son of Aesculapius | v. 218, commentary 218–222, summary |
 | Podarcēs | Podarces | Younger brother of Protesilaus; warrior who succeeded him | v. 215, commentary 215–216, summary |
 | Poeās | Poeas | Father of Philoctetes | v. 217, commentary 217, summary |
 | Polītēs | Polites | Trojan prince and swift-footed warrior; son of Priam | v. 235, commentary 223–225, commentary 226–235, summary |
 | Polypoetēs | Polypoetes | Leader of the Lapiths; son of Pirithous | v. 182, commentary 182–183, summary |
 | Polyxenus | Polyxenus | One of the Elean leaders; son of Agasthenes | v. 213, commentary 213–214, summary |
 | Priamus | Priam | Aged king of Troy | v. 223, commentary 223–225, commentary 226–235, commentary 236, summary |
-| Prīamidēs | Priamides | Son of Priam (Hector and others) | v. 226, commentary 226–235, summary |
+| Prīamidēs | Priamides | Son of Priam (Hector and others) | v. 226, commentary 226–235 |
 | Prōtesilāus | Protesilaus | Hero who was the first to die when the Greeks landed at Troy | v. 215, commentary 215–216, commentary 217, summary |
 | Prothoēnor | Prothoenor | Leader of the Boeotians | v. 168, summary |
 | Prothous | Prothous | Leader of the Magnetes; son of Tenthredon | v. 199, commentary 199, commentary 200, summary |
@@ -267,8 +266,8 @@ Latin verses 111–251.
 | — | Rome | City claiming Aeneas as its ancestor | commentary 236 |
 | Salamis | Salamis | Island homeland of the greater Ajax | v. 198, commentary 195, commentary 197–198, commentary 205, summary |
 | Sarpēdōn | Sarpedon | Leader of the Lycians; son of Jupiter | v. 249, commentary 239, commentary 247–248, commentary 249–251, summary |
-| Sāturnus | Saturn | Father of Jupiter | v. 223, commentary 223–225, summary |
-| Sāturnius | Saturn’s son | Patronymic of Jupiter | v. 223, commentary 223–225, summary |
+| Sāturnus | Saturn | Father of Jupiter | v. 223, commentary 223–225 |
+| Sāturnius | Saturn’s son | Patronymic of Jupiter | v. 223, commentary 223–225 |
 | — | Scamander | River flowing through the Trojan plain | commentary 155–160 |
 | Schedius | Schedius | Leader of the Phocians | v. 179, commentary 179–181, commentary 182–183, summary |
 | Somnus | Somnus | God of sleep | v. 113, v. 120, commentary 113–119, commentary 120–128, commentary 129, summary |
@@ -287,7 +286,7 @@ Latin verses 111–251.
 | Thetis | Thetis | Sea goddess; mother of Achilles | commentary 111–112, commentary 113–119, commentary 191–192 |
 | — | Thracians | Allied tribe of Thrace | commentary 245 |
 | Thrasymēdēs | Thrasymedes | Son of Nestor | commentary 176–178 |
-| Tonāns | Thunderer | Metonym or title of Jupiter | v. 124, commentary 120–128, summary |
+| Tonāns | Thunderer | Metonym or title of Jupiter | v. 124, commentary 120–128 |
 | Tītān | Titan | Sun god; metonym for the sun | v. 118, v. 126, v. 158, commentary 113–119, commentary 120–128, commentary 155–160, summary |
 | Tlēpolemus | Tlepolemus | Leader of the forces from Rhodes; son of Hercules | v. 196, commentary 196, summary |
 | Trōēs | Trojans / Trojan | People and forces on the Trojan side | commentary 113–119, commentary 223–225, commentary 226–235, commentary 236, commentary 238, commentary 239, commentary 249–251, summary |
@@ -308,17 +307,17 @@ Latin verses 252–343.
 |---|---|---|---|
 | Achīvī | Achaeans | Collective name for the Greek forces | commentary 277, commentary 281–282 |
 | Agamemnōn | Agamemnon | King of Mycenae; commander in chief of the Greek army; elder brother of Menelaus | commentary 278–280, commentary 320–331, commentary 341–343, summary |
-| Alexander | Alexander | Another name for the Trojan prince Paris | v. 282, v. 332, v. 340, commentary 253, commentary 281–282, commentary 283–289, commentary 332–335, commentary 339–340, summary |
+| Alexander | Alexander | Another name for the Trojan prince Paris | v. 282, v. 332, v. 340, commentary 253, commentary 281–282, commentary 283–289, commentary 332–335, commentary 339–340 |
 | — | Aphrodite | Goddess of love and beauty (Greek name of Venus) | commentary 272–276, commentary 307–309, commentary 310–312, commentary 314–316, commentary 317–319 |
 | — | Asia Minor | Region containing Troy | commentary 290–301, commentary 314–316, commentary 341–343 |
 | — | Athena | Goddess of wisdom and war (Greek name of Minerva) | commentary 332–335 |
-| — | Atreus | Father of Menelaus and Agamemnon | commentary 267–271, commentary 290–301, commentary 320–331, summary |
-| Atrīdēs | Atrides | Son of Atreus (here Menelaus) | v. 268, v. 290, v. 301, v. 322, v. 327, v. 332, commentary 267–271, commentary 290–301, commentary 320–331, commentary 332–335, summary |
-| Cygnēis | Cygneis | "Daughter of the swan" (designation of Helen) | v. 337, commentary 336–338, summary |
+| — | Atreus | Father of Menelaus and Agamemnon | commentary 267–271, commentary 290–301, commentary 320–331 |
+| Atrīdēs | Atrides | Son of Atreus (here Menelaus) | v. 268, v. 290, v. 301, v. 322, v. 327, v. 332, commentary 267–271, commentary 290–301, commentary 320–331, commentary 332–335 |
+| Cygnēis | Cygneis | "Daughter of the swan" (designation of Helen) | v. 337, commentary 336–338 |
 | Cythēra | Cythera | Island regarded as a center of Venus' worship | commentary 307–309, commentary 332–335 |
-| Cytherēa | Cytherea | Title of Venus (from the island of Cythera) | v. 309, v. 335, commentary 307–309, commentary 310–312, commentary 332–335, summary |
-| Danaī | Danaans | Collective name for the Greek forces | v. 268, commentary 267–271, summary |
-| Dardanius | Dardanian | Epithet derived from Dardanus, ancestor of the Trojans | v. 302, v. 318, commentary 302–306, commentary 317–319, summary |
+| Cytherēa | Cytherea | Title of Venus (from the island of Cythera) | v. 309, v. 335, commentary 307–309, commentary 310–312, commentary 332–335 |
+| Danaī | Danaans | Collective name for the Greek forces | v. 268, commentary 267–271 |
+| Dardanius | Dardanian | Epithet derived from Dardanus, ancestor of the Trojans | v. 302, v. 318, commentary 302–306, commentary 317–319 |
 | Dardanus | Dardanus | Legendary ancestor of the Trojan royal family | commentary 302–306, commentary 317–319 |
 | — | Dorians | One of the Greek tribes | commentary 320–331 |
 | Dōricus | Doric | Poetic expression for the Greeks | v. 324, commentary 320–331 |
@@ -334,8 +333,8 @@ Latin verses 252–343.
 | Menelāus | Menelaus | King of Sparta; husband of Helen; younger brother of Agamemnon | v. 254, v. 283, v. 312, v. 339, commentary 253, commentary 254, commentary 255, commentary 256–266, commentary 267–271, commentary 272–276, commentary 277, commentary 278–280, commentary 281–282, commentary 283–289, commentary 290–301, commentary 302–306, commentary 307–309, commentary 310–312, commentary 313, commentary 314–316, commentary 320–331, commentary 332–335, commentary 339–340, commentary 341–343, summary |
 | Minerva / Pallas | Minerva / Pallas | Goddess of wisdom and war | v. 333, commentary 332–335, summary |
 | Paris | Paris | Trojan prince; son of Priam | v. 253, v. 311, v. 318, v. 320, commentary 253, commentary 254, commentary 255, commentary 256–266, commentary 267–271, commentary 272–276, commentary 277, commentary 278–280, commentary 281–282, commentary 283–289, commentary 290–301, commentary 302–306, commentary 307–309, commentary 310–312, commentary 313, commentary 314–316, commentary 317–319, commentary 320–331, commentary 332–335, commentary 336–338, commentary 339–340, commentary 341–343, summary |
-| Phrygius | Phrygian | Epithet derived from Phrygia; used on its own as a designation of Paris | v. 292, v. 315, commentary 290–301, commentary 314–316, summary (paragraph 2) |
-| Phryges | Phrygians | Metonym or designation for the Trojan forces | v. 268, v. 342, commentary 267–271, commentary 341–343, summary (paragraph 4) |
+| Phrygius | Phrygian | Epithet derived from Phrygia; used on its own as a designation of Paris | v. 292, v. 315, commentary 290–301, commentary 314–316 |
+| Phryges | Phrygians | Metonym or designation for the Trojan forces | v. 268, v. 342, commentary 267–271, commentary 341–343 |
 | — | Plessis | Nineteenth-century French editor of the Ilias Latina | commentary 341–343 |
 | Priamus | Priam | Aged king of Troy | v. 271, v. 278, commentary 267–271, commentary 278–280, summary |
 | Trōēs | Trojans / Trojan | People and forces on the Trojan side | v. 281, v. 339, commentary 252, commentary 253, commentary 256–266, commentary 267–271, commentary 272–276, commentary 277, commentary 281–282, commentary 302–306, commentary 317–319, commentary 341–343, summary |
@@ -350,7 +349,7 @@ Latin verses 344–388.
 | Latin | English | Category / Description | Verse / Location |
 |---|---|---|---|
 | Achīvī | Achaeans | Collective name for the Greek forces | v. 387, commentary 380–388, summary |
-| Aeacidēs | Aeacides | Descendant of Aeacus (here Ajax, son of Telamon) | v. 368, commentary 366–372, summary |
+| Aeacidēs | Aeacides | Descendant of Aeacus (here Ajax, son of Telamon) | v. 368, commentary 366–372 |
 | Aeacus | Aeacus | Grandfather of Ajax; father of Telamon | commentary 366–372 |
 | Aesculāpius | Aesculapius | God of medicine; father of Podalirius and Machaon | commentary 349–350, commentary 351–352 |
 | Aetōlia | Aetolia | Region in western Greece; homeland of Thoas | commentary 380–388 |
@@ -417,7 +416,7 @@ Latin verses 389–537.
 | Latin | English | Category / Description | Verse / Location |
 |---|---|---|---|
 | Abās | Abas | Trojan warrior; son of Eurydamas | v. 445, commentary 445, summary |
-| Achīvī | Achaeans | Collective name for the Greek forces | v. 506, commentary 504–509, summary |
+| Achīvī | Achaeans | Collective name for the Greek forces | v. 506, commentary 504–509 |
 | Aenēās | Aeneas | Commander of the Dardanians; son of Anchises and Venus (Aphrodite) | v. 454, v. 472, v. 509, v. 516, commentary 454–459, commentary 460–463, commentary 464–466, commentary 467–468, commentary 469–470, commentary 472, commentary 473–482, commentary 483–485, commentary 486–495, commentary 504–509, commentary 510–512, commentary 513–516, commentary 517–518, commentary 519, summary |
 | Aetōlia | Aetolia | Region in west-central Greece; ancestral homeland of Diomedes | commentary 396–404, commentary 436–441, commentary 454–459 |
 | Agamemnōn | Agamemnon | King of Mycenae; commander in chief of the Greek army | commentary 424–428, commentary 429–430, commentary 496–499, commentary 500–503, commentary 504–509, commentary 510–512, summary |
@@ -430,18 +429,18 @@ Latin verses 389–537.
 | Astynous | Astynous | Trojan warrior | v. 443, commentary 443–444, summary |
 | — | Athena | Goddess of wisdom and war (Minerva / Pallas) | commentary 389–393, commentary 394–395, commentary 436–441, commentary 449–453, commentary 464–466, commentary 530–531, commentary 532–534, commentary 535–536 |
 | — | Atreus | Father of Agamemnon and Menelaus | commentary 424–428, commentary 504–509, commentary 510–512 |
-| Atrīdēs | Atrides | Son of Atreus (Agamemnon in vv. 424 and 504; v. 510 does not identify the person. Plessis takes him as Agamemnon; Vollmer lists him under both brothers with question marks) | v. 424, v. 504, v. 510, commentary 424–428, commentary 504–509, commentary 510–512, commentary 513–516, summary |
+| Atrīdēs | Atrides | Son of Atreus (Agamemnon in vv. 424 and 504; v. 510 does not identify the person. Plessis takes him as Agamemnon; Vollmer lists him under both brothers with question marks) | v. 424, v. 504, v. 510, commentary 424–428, commentary 504–509, commentary 510–512, commentary 513–516 |
 | — | Borus | Father of Phaestus in Homer; a Maeonian | commentary 429–430 |
 | Calydōn | Calydon | City in Aetolia in western Greece; homeland of Tydeus | commentary 396–404, commentary 436–441, commentary 454–459 |
-| Calydōnius | Calydonian | Designation of Diomedes through his father Tydeus' connection with Calydon | v. 399, v. 441, v. 454, commentary 396–404, commentary 436–441, commentary 454–459, summary |
+| Calydōnius | Calydonian | Designation of Diomedes through his father Tydeus' connection with Calydon | v. 399, v. 441, v. 454, commentary 396–404, commentary 436–441, commentary 454–459 |
 | — | Graces | Goddesses of beauty and grace | commentary 469–470 |
 | Chromius | Chromius | Son of Priam; Trojan warrior | v. 447, commentary 447–448, summary |
 | Crēta | Crete / Cretan | Island in the southern Aegean; homeland of Idomeneus | commentary 429–430, commentary 432 |
 | Crēthōn | Crethon | Son of Diocles; brother of Orsilochus | v. 517, commentary 517–518, commentary 519, summary |
 | Cythēra | Cythera | Island south of the Peloponnese; place of worship of Venus (Aphrodite) | commentary 469–470 |
-| Cytherēa | Cytherea | Goddess of Cythera (another name for Venus / Aphrodite) | v. 470, commentary 469–470, summary |
-| Danaī | Danaans | Collective name for the Greek forces | v. 389, v. 492, v. 496, v. 508, commentary 389–393, commentary 486–495, commentary 496–499, commentary 504–509, summary |
-| Dardanius | Dardanian | Designation derived from Dardanus, ancestor of the Trojans | v. 472, commentary 472, summary |
+| Cytherēa | Cytherea | Goddess of Cythera (another name for Venus / Aphrodite) | v. 470, commentary 469–470 |
+| Danaī | Danaans | Collective name for the Greek forces | v. 389, v. 492, v. 496, v. 508, commentary 389–393, commentary 486–495, commentary 496–499, commentary 504–509 |
+| Dardanius | Dardanian | Designation derived from Dardanus, ancestor of the Trojans | v. 472, commentary 472 |
 | Dardanus | Dardanus | Ancestor of the Trojan people | commentary 472 |
 | Darēs | Dares | Trojan priest of Hephaestus; father of Phegeus and Idaeus | v. 403, commentary 396–404, commentary 405–412, commentary 413–423, summary |
 | — | Deicoon | Son of Pergasus; companion in arms of Aeneas | commentary 504–509 |
@@ -459,7 +458,7 @@ Latin verses 389–537.
 | Hector | Hector | Commander in chief of the Trojan army; son of Priam | v. 486, v. 491, v. 529, commentary 486–495, commentary 496–499, commentary 513–516, commentary 520–522, commentary 529, commentary 530–531, summary |
 | Helena / Helenē | Helen | Queen of Sparta; wife of Menelaus, abducted by Paris | commentary 432, commentary 510–512, commentary 517–518 |
 | — | Hephaestus | God of smithcraft and fire (Vulcan) | commentary 396–404, commentary 413–423 |
-| — | Hera | Supreme goddess; wife of Zeus (Jupiter) (Juno) | commentary 537 |
+| — | Hera | Supreme goddess (Juno); wife of Zeus (Jupiter) | commentary 537 |
 | Herculēs | Hercules | Great hero; son of Zeus; father of Tlepolemus | v. 523, commentary 520–522, commentary 523–525, summary |
 | Homērus | Homer | Great poet of the original Iliad | commentary 389–393, commentary 394–395, commentary 396–404, commentary 405–412, commentary 413–423, commentary 424–428, commentary 429–430, commentary 431, commentary 432, commentary 433, commentary 434–435, commentary 436–441, commentary 442, commentary 443–444, commentary 445, commentary 446, commentary 447–448, commentary 449–453, commentary 454–459, commentary 460–463, commentary 464–466, commentary 467–468, commentary 469–470, commentary 471, commentary 472, commentary 473–482, commentary 483–485, commentary 486–495, commentary 496–499, commentary 500–503, commentary 504–509, commentary 510–512, commentary 513–516, commentary 517–518, commentary 519, commentary 520–522, commentary 523–525, commentary 526, commentary 527, commentary 528, commentary 529, commentary 530–531, commentary 532–534, commentary 535–536, commentary 537 |
 | Hypīrōn | Hypiron | Trojan warrior | v. 443, commentary 443–444, summary |
@@ -477,8 +476,8 @@ Latin verses 389–537.
 | Maeonia / Maeonius | Maeonia / Maeonian | Region in western Asia Minor and its inhabitants; their connection with Lydia is explained | commentary 429–430 |
 | Maeonidēs | Maeonides | Patronymic meaning son of Maeon; here may indicate Phaestus' Maeonian origin | v. 430, commentary 429–430, summary |
 | Mārs | Mars | God of war (Ares) | v. 390, v. 495, commentary 389–393, commentary 486–495, commentary 529, commentary 532–534, commentary 535–536, commentary 537, summary |
-| Māvors | Mavors | Ancient or poetic name of Mars, god of war | v. 532, commentary 529, commentary 532–534, commentary 535–536, commentary 537, summary |
-| Māvortius | Mavortian | Epithet expressing Hector's warlike character | v. 529, commentary 529, summary |
+| Māvors | Mavors | Ancient or poetic name of Mars, god of war | v. 532, commentary 529, commentary 532–534, commentary 535–536, commentary 537 |
+| Māvortius | Mavortian | Epithet expressing Hector's warlike character | v. 529, commentary 529 |
 | Megēs | Meges | Son of Phyleus; commander of the forces from Dulichium | v. 433, commentary 433, summary |
 | Menelāus | Menelaus | King of Sparta; younger brother of Agamemnon | v. 519, commentary 424–428, commentary 431, commentary 504–509, commentary 510–512, commentary 517–518, commentary 519, commentary 520–522, summary |
 | Mērionēs | Meriones | Deputy commander of the Cretans; son of Molus | v. 432, commentary 432, commentary 433, summary |
@@ -489,7 +488,7 @@ Latin verses 389–537.
 | Odius | Odius | Commander of the Halizones | v. 427, commentary 424–428, commentary 429–430, summary |
 | — | Odysseus | King of Ithaca (Ulysses) | commentary 527, commentary 528, commentary 529 |
 | — | Oeneus | Father of Tydeus; grandfather of Diomedes | commentary 464–466 |
-| Oenīdēs | Oenides | Here a designation of Diomedes, grandson of Oeneus | v. 466, commentary 464–466, summary |
+| Oenīdēs | Oenides | Here a designation of Diomedes, grandson of Oeneus | v. 466, commentary 464–466 |
 | Olympus | Olympus | Mountain where the gods dwell | commentary 469–470, commentary 472, commentary 535–536, commentary 537 |
 | Orsilochus | Orsilochus | Son of Diocles; brother of Crethon | v. 518, commentary 517–518, commentary 519, summary |
 | Pallas | Pallas | Another name for the goddess Athena (Minerva) | v. 394, v. 532, commentary 389–393, commentary 394–395, commentary 396–404, commentary 405–412, commentary 532–534, commentary 535–536, commentary 537, summary |
@@ -501,7 +500,7 @@ Latin verses 389–537.
 | Phaestus | Phaestus | Son of Borus of Maeonia; warrior among the Trojan allies | v. 430, commentary 429–430, commentary 431, summary |
 | Phēgeus | Phegeus | Son of Dares; brother of Idaeus | v. 405, commentary 396–404, commentary 405–412, commentary 413–423, summary |
 | Phereclus | Phereclus | Son of Tecton; shipwright who built Paris' ships | v. 432, commentary 432, commentary 433, summary |
-| Phryges | Phrygians | Metonym or designation for the Trojan forces | v. 401, v. 486, v. 493, v. 505, commentary 396–404, commentary 486–495, commentary 504–509, commentary 529, summary |
+| Phryges | Phrygians | Metonym or designation for the Trojan forces | v. 401, v. 486, v. 493, v. 505, commentary 396–404, commentary 486–495, commentary 504–509, commentary 529 |
 | — | Plessis | Nineteenth-century French editor of the Ilias Latina | commentary 510–512 |
 | Polyīdos | Polyidus | Son of Eurydamas; brother of Abas | v. 445, commentary 445, summary |
 | Priamus | Priam | Aged king of Troy | commentary 447–448, commentary 529 |
@@ -515,14 +514,14 @@ Latin verses 389–537.
 | — | Styx | River of the underworld | commentary 431 |
 | — | Tarne | Fertile city in Maeonia (Lydia) | commentary 429–430 |
 | Tartara | Tartarus | Here refers to the underworld as the realm of the dead, without implying a particular punishment | v. 448, commentary 447–448 |
-| Teucrī | Teucrians | Metonym or collective designation for the Trojan forces | v. 424, v. 508, commentary 424–428, commentary 504–509, summary |
+| Teucrī | Teucrians | Metonym or collective designation for the Trojan forces | v. 424, v. 508, commentary 424–428, commentary 504–509 |
 | — | Theano | Wife of Antenor; priestess of Athena | commentary 433 |
 | Thoōn | Thoon | Son of Phaenops; brother of Xanthus | v. 446, commentary 446, commentary 447–448, summary |
 | Tlēpolemus | Tlepolemus | Son of Hercules; leader of the forces from Rhodes | v. 523, commentary 520–522, commentary 523–525, commentary 526, summary |
 | Trōēs | Trojans / Trojan | Collective name for the Trojan forces | v. 438, commentary 389–393, commentary 396–404, commentary 424–428, commentary 434–435, commentary 436–441, commentary 473–482, commentary 486–495, commentary 500–503, commentary 504–509, commentary 532–534, commentary 535–536, summary |
 | Troia | Troy | Fortified city where the war takes place | commentary 389–393, commentary 396–404, commentary 429–430, commentary 432, commentary 433, commentary 447–448, commentary 472, commentary 486–495, commentary 496–499, commentary 510–512, commentary 513–516, commentary 517–518, commentary 520–522, commentary 523–525, commentary 526, commentary 529, commentary 530–531 |
 | Tȳdeus | Tydeus | Father of Diomedes; native of Calydon | commentary 389–393, commentary 396–404, commentary 405–412, commentary 413–423, commentary 436–441, commentary 449–453, commentary 454–459, commentary 530–531 |
-| Tȳdīdēs | Tydides | Son of Tydeus; patronymic of Diomedes | v. 390, v. 408, v. 416, v. 437, v. 449, v. 453, v. 459, v. 530, commentary 389–393, commentary 405–412, commentary 413–423, commentary 436–441, commentary 449–453, commentary 454–459, commentary 530–531, summary |
+| Tȳdīdēs | Tydides | Son of Tydeus; patronymic of Diomedes | v. 390, v. 408, v. 416, v. 437, v. 449, v. 453, v. 459, v. 530, commentary 389–393, commentary 405–412, commentary 413–423, commentary 436–441, commentary 449–453, commentary 454–459, commentary 530–531 |
 | Ulixēs | Ulysses | King of Ithaca | v. 527, commentary 527, commentary 528, commentary 529, summary |
 | Venus | Venus | Goddess of love and beauty (Aphrodite) | v. 464, v. 467, v. 483, commentary 464–466, commentary 467–468, commentary 469–470, commentary 471, commentary 472, commentary 483–485, commentary 535–536, summary |
 | — | Vollmer | Early twentieth-century German editor of the Ilias Latina | commentary 510–512 |
@@ -539,7 +538,7 @@ Latin verses 538–563.
 | Adrastus | Adrastus | Warrior on the Trojan side; captured alive by Menelaus | v. 539, commentary 539–541, summary |
 | Aenēās | Aeneas | Warrior who leads the Trojan forces with Hector | commentary 542–546 |
 | Aetōlia | Aetolia | Region in western Greece; homeland of Tydeus | commentary 553–562 |
-| Aetōlius | Aetolian | Designation derived from the Aetolian origin of Diomedes' father Tydeus | v. 556, commentary 553–562, summary |
+| Aetōlius | Aetolian | Designation derived from the Aetolian origin of Diomedes' father Tydeus | v. 556, commentary 553–562 |
 | Agamemnōn | Agamemnon | King of Mycenae; commander in chief of the Greek army; elder brother of Menelaus | commentary 539–541 |
 | Aiāx | Ajax | Son of Telamon, king of Salamis; the greater Ajax | v. 538, commentary 538, commentary 539–541, summary |
 | — | Aphrodite | Goddess of love and beauty (Venus) | commentary 553–562 |
@@ -556,10 +555,10 @@ Latin verses 538–563.
 | Hecuba / Hecubē | Hecuba | Queen of Troy; wife of Priam; mother of Hector | v. 546, v. 551, commentary 542–546, commentary 547–550, commentary 551–552, commentary 553–562, summary |
 | Helenus | Helenus | Trojan prince and seer; son of Priam | commentary 542–546 |
 | Homērus | Homer | Great poet of the original Iliad | commentary 538, commentary 539–541, commentary 542–546, commentary 547–550, commentary 551–552, commentary 553–562, commentary 563 |
-| Īliadēs | Iliades | Designation of the Trojan women | v. 549, commentary 547–550, summary |
+| Īliadēs | Iliades | Designation of the Trojan women | v. 549, commentary 547–550 |
 | — | Lycian | Epithet expressing Glaucus' Lycian origin | commentary 553–562 |
 | Mārs | Mars | God of war (Ares) | v. 560, commentary 553–562, summary |
-| Māvortius | Mavortian | Epithet expressing Hector's warlike character | v. 543, summary |
+| Māvortius | Mavortian | Epithet expressing Hector's warlike character | v. 543 |
 | Menelāus | Menelaus | King of Sparta; younger brother of Agamemnon | v. 539, commentary 539–541, summary |
 | Minerva | Minerva | Goddess of wisdom and war (Athena) | v. 551, commentary 542–546, commentary 547–550, commentary 551–552, summary |
 | — | Oeneus | King of Calydon; father of Tydeus; grandfather of Diomedes | commentary 553–562 |
@@ -568,7 +567,7 @@ Latin verses 538–563.
 | Telamōn | Telamon | Father of the greater Ajax; king of Salamis | commentary 538 |
 | — | Theano | Wife of Antenor; priestess of Athena | commentary 547–550, commentary 551–552 |
 | — | Thracians | Tribe led by Acamas | commentary 538 |
-| Trōēs | Trojans / Trojan | Collective name for the Trojan forces | v. 542, commentary 538, commentary 542–546, commentary 547–550 |
+| Trōēs | Trojans / Trojan | Collective name for the Trojan forces | v. 542, commentary 538, commentary 542–546, commentary 547–550, summary |
 | Troia | Troy | Fortified city where the war takes place | commentary 538, commentary 539–541, commentary 542–546, commentary 547–550, commentary 551–552, commentary 553–562 |
 | Venus | Venus | Goddess of love and beauty (Aphrodite) | v. 559, commentary 553–562, summary |
 | — | Zeus | Supreme god (Jupiter) | commentary 563 |
@@ -581,11 +580,11 @@ Latin verses 564–649.
 |---|---|---|---|
 | Achīvī | Achaeans | Collective name for the Greek forces | v. 638, commentary 636–640, summary |
 | Achillēs | Achilles | Leader of the Myrmidons; foremost warrior of the Greek army | v. 585, commentary 585, commentary 586, commentary 587–588, summary |
-| Aeacidēs | Aeacides | Descendant of Aeacus (Ajax) | v. 628, commentary 628–632, summary |
+| Aeacidēs | Aeacides | Descendant of Aeacus (Ajax) | v. 628, commentary 628–632 |
 | Aeacus | Aeacus | Father of Peleus, Achilles' father, and Telamon, father of the greater Ajax | commentary 628–632 |
 | Aenēās | Aeneas | Commander of the Dardanians; son of Venus | commentary 579–584 |
 | — | Aetolians | Greek tribe led by Thoas | commentary 579–584 |
-| Agamemnōn | Agamemnon | King of Mycenae; commander in chief of the Greek army (Atrides) | commentary 579–584, commentary 585, commentary 586, commentary 587–588, commentary 633–635, commentary 636–640, commentary 641–643 |
+| Agamemnōn | Agamemnon | King of Mycenae; commander in chief of the Greek army (Atrides) | commentary 579–584, commentary 585, commentary 586, commentary 587–588, commentary 633–635, commentary 636–640, commentary 641–643, summary |
 | Aiāx | Ajax | Son of Telamon; the greater Ajax. In v. 582 he appears alongside Oileus' son, the lesser Ajax | v. 582, v. 588, v. 601, v. 602, v. 611, v. 623, v. 629, commentary 579–584, commentary 585, commentary 587–588, commentary 589–594, commentary 595–604, commentary 605–607, commentary 608–610, commentary 611–613, commentary 614–616, commentary 617, commentary 618–619, commentary 620–627, commentary 628–632, summary |
 | Aiāx (Locrus) | Ajax (son of Oileus) | One of the two Ajaxes in v. 582; distinct from the greater Ajax who fights the duel | v. 582, commentary 579–584, summary |
 | Andraemōn | Andraemon | Father of Thoas, commander of the Aetolians | v. 583, commentary 579–584, summary |
@@ -621,14 +620,14 @@ Latin verses 564–649.
 | — | Odysseus | Homer's name for Ulysses | commentary 579–584 |
 | Oīleus | Oileus | Father of the lesser Ajax; king of Locris | commentary 579–584 |
 | Paris | Paris | Trojan prince; Alexander | v. 576, commentary 575–577, commentary 636–640, commentary 641–643, summary |
-| Phryges | Phrygians | Metonym or designation for the Trojan forces | v. 636, commentary 636–640, summary |
+| Phryges | Phrygians | Metonym or designation for the Trojan forces | v. 636, commentary 636–640 |
 | — | Plessis | Nineteenth-century French editor of the Ilias Latina | commentary 641–643 |
 | Priamus | Priam | Aged king of Troy; father of Hector | commentary 595–604, commentary 608–610, commentary 620–627, commentary 636–640 |
-| Prīamidēs | Priamides | Son of Priam (Hector) | v. 601, v. 610, commentary 595–604, commentary 608–610, summary |
+| Prīamidēs | Priamides | Son of Priam (Hector) | v. 601, v. 610, commentary 595–604, commentary 608–610 |
 | Scamandrius | Scamandrius | Hector's name for Astyanax | commentary 564–568 |
 | — | Talthybius | Greek envoy and herald | commentary 618–619 |
 | Telamōn | Telamon | King of Salamis; father of the greater Ajax; husband of Hesione | v. 610, v. 624, commentary 579–584, commentary 587–588, commentary 595–604, commentary 608–610, commentary 620–627, commentary 628–632, summary |
-| Telamōnius | Telamonian | Epithet referring to the greater Ajax, son of Telamon | v. 602, v. 623, commentary 595–604, commentary 620–627, summary |
+| Telamōnius | Telamonian | Epithet referring to the greater Ajax, son of Telamon | v. 602, v. 623, commentary 595–604, commentary 620–627 |
 | Teucer | Teucer | Son of Telamon; half-brother of Ajax | commentary 620–627 |
 | Thoās | Thoas | Son of Andraemon; commander of the Aetolians | v. 583, commentary 579–584, summary |
 | Tītān | Titan | Metonym for the sun god (Helios / Sol) | v. 617, commentary 617, summary |
@@ -652,7 +651,7 @@ Latin verses 650–685.
 | Archeptolemus | Archeptolemus | Hector's charioteer (name in Homer) | commentary 673–674 |
 | Argīvī / Argolicus | Argives | Collective name for the Greek forces | commentary 663–664 |
 | — | Atreus | Father of Agamemnon | commentary 663–664 |
-| Atrīdēs | Atrides | Son of Atreus (Agamemnon) | v. 663, commentary 663–664, summary |
+| Atrīdēs | Atrides | Son of Atreus (Agamemnon) | v. 663, commentary 663–664 |
 | Danaī | Danaans | Collective name for the Greek forces | v. 659, v. 679, commentary 656–659, commentary 679–681, summary |
 | — | Dawn | Personification of dawn in Homer | commentary 650 |
 | Diomēdēs | Diomedes | King of Argos; son of Tydeus (Tydides) | commentary 665–670, commentary 671, summary |
@@ -670,17 +669,17 @@ Latin verses 650–685.
 | — | Odysseus | King of Ithaca | commentary 663–664 |
 | Olympus | Olympus | Sacred mountain where the gods dwell | commentary 651–654 |
 | Phradmōn | Phradmon | Father of Agelaus, the Trojan warrior | commentary 665–670 |
-| Phrygia | Phrygia | Here refers to the Trojan homeland | v. 661, commentary 660–662, summary |
+| Phrygia | Phrygia | Here refers to the Trojan homeland | v. 661, commentary 660–662 |
 | Phryges | Phrygians | Designation of the Trojan forces | v. 657, v. 670, v. 682, commentary 656–659, commentary 665–670, commentary 671, commentary 682, summary |
 | Priamus | Priam | Aged king of Troy; father of Hector and Gorgythion | commentary 660–662, commentary 672 |
-| Prīamidēs | Priamides | Son of Priam (Hector) | v. 660, commentary 660–662, summary |
+| Prīamidēs | Priamides | Son of Priam (Hector) | v. 660, commentary 660–662 |
 | Teucer | Teucer | Son of Telamon; half-brother of Ajax; archer of the Greek army | v. 671, commentary 665–670, commentary 671, commentary 672, commentary 673–674, commentary 675, commentary 676, commentary 677–678, summary |
 | Tītān | Titan | Metonym for the sun god (Sol / Helios) | v. 650, commentary 650, summary |
-| Troiānus / Trōicus / Trōius / Trōs | Trojan | Epithet describing Hector | v. 674, commentary 673–674, summary |
+| Troiānus / Trōicus / Trōius / Trōs | Trojan | Epithet describing Hector | v. 674, commentary 673–674 |
 | Trōēs | Trojans / Trojan | Collective name for the Trojan forces | commentary 651–654, commentary 655, commentary 656–659, commentary 665–670, commentary 671, commentary 672, commentary 677–678, commentary 679–681, commentary 682, commentary 683–685, summary |
 | Troia | Troy | Fortified city where the war takes place | commentary 651–654, commentary 655, commentary 656–659, commentary 660–662, commentary 663–664, commentary 672 |
 | Tȳdeus | Tydeus | Father of Diomedes | commentary 665–670 |
-| Tȳdīdēs | Tydides | Son of Tydeus; patronymic of Diomedes | v. 665, commentary 665–670, summary |
+| Tȳdīdēs | Tydides | Son of Tydeus; patronymic of Diomedes | v. 665, commentary 665–670 |
 | Xanthus | Xanthus | River in the Trojan plain; assembly point in a Homeric scene | commentary 683–685 |
 
 ## Book 9
@@ -699,9 +698,9 @@ Latin verses 686–695.
 | Homērus | Homer | Great poet of the original Iliad | commentary 686–687, commentary 688, commentary 689–690, commentary 691–693, commentary 694, commentary 695 |
 | Nestor | Nestor | Aged king of Pylos; elder who proposed sending the embassy | v. 688, commentary 688, commentary 689–690, summary |
 | — | Odysseus | King of Ithaca; member of the embassy | commentary 689–690, commentary 694 |
-| Pelasgī | Pelasgians | Metonym or collective designation for the Greek forces | v. 694, commentary 694, summary |
+| Pelasgī | Pelasgians | Metonym or collective designation for the Greek forces | v. 694, commentary 694 |
 | — | Phoenix | Achilles' tutor and an aged warrior; leader of the embassy | commentary 689–690 |
-| Thetidēius | the hero, son of Thetis | Designation of Achilles as son of the sea goddess Thetis | v. 690, commentary 689–690, summary |
+| Thetidēius | the hero, son of Thetis | Designation of Achilles as son of the sea goddess Thetis | v. 690, commentary 689–690 |
 | Thetis | Thetis | Mother of Achilles; sea goddess | commentary 689–690 |
 | Trōēs | Trojans | Collective name for the Trojan forces | commentary 686–687 |
 | — | Zeus | Supreme god; father of the gods | commentary 689–690 |
@@ -714,7 +713,7 @@ Latin verses 696–740.
 |---|---|---|---|
 | Achillēs | Achilles | Leader of the Myrmidons | v. 719, commentary 696, commentary 697–703, commentary 704–706, commentary 719–727, summary |
 | Aetōlia | Aetolia | Region in western Greece; homeland of Tydeus | commentary 697–703 |
-| Aetōlius | Aetolian | Designation derived from the Aetolian origin of Diomedes' father Tydeus | v. 698, commentary 697–703, summary |
+| Aetōlius | Aetolian | Designation derived from the Aetolian origin of Diomedes' father Tydeus | v. 698, commentary 697–703 |
 | Agamemnōn | Agamemnon | King of Mycenae; commander in chief of the Greek army | commentary 737–740, summary |
 | Argīvus / Argolicus | Argive | Here an epithet describing the Greek fleet | v. 736, commentary 734–736, summary |
 | — | Athena | Goddess of wisdom and war | commentary 697–703, commentary 730–733, commentary 737–740 |
@@ -723,7 +722,7 @@ Latin verses 696–740.
 | Dīs | Dis | God of the dead; ruler of the rivers of the underworld | v. 723, commentary 719–727, summary |
 | Dolōn | Dolon | Trojan scout; son of Eumedes | v. 704, commentary 704–706, commentary 707–711, commentary 712–714, commentary 715–718, commentary 719–727, commentary 728–729, commentary 730–733, commentary 734–736, summary |
 | Eumēdēs | Eumedes | Father of Dolon in Homer; Trojan herald | commentary 704–706, commentary 707–711 |
-| Eumēdiadēs | Eumediades | Son of Eumedes; patronymic of Dolon | v. 710, commentary 707–711, summary |
+| Eumēdiadēs | Eumediades | Son of Eumedes; patronymic of Dolon | v. 710, commentary 707–711 |
 | Eurus | Eurus | East wind (personified east wind) | v. 734, commentary 734–736, summary |
 | Graecia | Greece | Region including Aetolia | commentary 697–703 |
 | Grāī | Greeks | Collective name for the Greek forces | commentary 696, commentary 697–703, commentary 704–706, commentary 707–711, commentary 712–714, commentary 719–727, commentary 728–729, commentary 730–733, commentary 734–736, commentary 737–740, summary |
@@ -731,8 +730,8 @@ Latin verses 696–740.
 | Homērus | Homer | Great poet of the original Iliad | commentary 696, commentary 697–703, commentary 704–706, commentary 707–711, commentary 712–714, commentary 715–718, commentary 719–727, commentary 728–729, commentary 730–733, commentary 734–736, commentary 737–740 |
 | Ithaca | Ithaca | Kingdom of Odysseus | commentary 697–703 |
 | Nestor | Nestor | Aged king of Pylos | v. 737, commentary 697–703, commentary 737–740, summary |
-| — | Odysseus | King of Ithaca (Ulysses) | commentary 696, commentary 697–703, commentary 707–711, commentary 715–718, commentary 719–727, commentary 730–733, commentary 734–736, commentary 737–740, summary |
-| Pelopēius | Pelopeian | Designation of Agamemnon as grandson of Pelops | v. 739, commentary 737–740, summary |
+| — | Odysseus | King of Ithaca (Ulysses) | commentary 696, commentary 697–703, commentary 707–711, commentary 715–718, commentary 719–727, commentary 730–733, commentary 734–736, commentary 737–740 |
+| Pelopēius | Pelopeian | Designation of Agamemnon as grandson of Pelops | v. 739, commentary 737–740 |
 | Pelops | Pelops | Grandfather of Agamemnon | commentary 737–740 |
 | Phrygius | Phrygian | Here an epithet describing the Trojan people | v. 727, commentary 719–727, summary |
 | Priamus | Priam | Aged king of Troy | v. 726, commentary 719–727, summary |
@@ -751,13 +750,13 @@ Latin verses 741–757.
 | Latin | English | Category / Description | Verse / Location |
 |---|---|---|---|
 | Agamemnōn | Agamemnon | King of Mycenae; commander in chief of the Greek army (king of the Danaans) | commentary 743–747, commentary 748, commentary 749, commentary 750–753, commentary 754–755, summary |
-| Antēnor | Antenor | Father of Iphidamas and Coon; distinguished in Vollmer's index from the Trojan elder in v. 237 | v. 752, commentary 750–753, summary |
+| Antēnor | Antenor | Father of Iphidamas and Coon; distinguished in Vollmer's index from the Trojan elder in v. 237 | v. 752, commentary 750–753 |
 | Antimachus | Antimachus | Trojan elder; father of Pisander and Hippolochus | commentary 749 |
 | Antiphus | Antiphus | Trojan warrior; son of Priam | v. 748, commentary 748, summary |
 | — | Apisaon | Trojan warrior killed by Eurypylus | commentary 757 |
 | Coōn | Coon | Eldest son of Antenor; elder brother of Iphidamas | commentary 750–753 |
-| Danaī | Danaans | Collective name for the Greek forces | v. 743, v. 747, commentary 743–747, summary |
-| Dardanī | Dardanians | Collective designation for the Trojan forces, derived from Dardanus | v. 743, commentary 743–747, summary |
+| Danaī | Danaans | Collective name for the Greek forces | v. 743, v. 747, commentary 743–747 |
+| Dardanī | Dardanians | Collective designation for the Trojan forces, derived from Dardanus | v. 743, commentary 743–747 |
 | Dardanus | Dardanus | Ancestor of the Trojan royal family | commentary 743–747 |
 | — | Dawn | Personification of dawn | commentary 741–742 |
 | Diomēdēs | Diomedes | King of Argos; son of Tydeus | commentary 741–742, commentary 756 |
@@ -775,7 +774,7 @@ Latin verses 741–757.
 | Pīsander | Pisander | Trojan warrior; son of Antimachus | v. 749, commentary 749, commentary 750–753, summary |
 | — | Plessis | Nineteenth-century French editor of the Ilias Latina | commentary 748 |
 | Priamus | Priam | Aged king of Troy; father of Hector and Antiphus | commentary 748 |
-| Prīamidēs | Priamides | Son of Priam (Hector) | v. 755, commentary 754–755, summary |
+| Prīamidēs | Priamides | Son of Priam (Hector) | v. 755, commentary 754–755 |
 | Thrācia | Thrace | Region where Iphidamas was brought up | commentary 750–753 |
 | — | Tithonus | Husband of the dawn goddess (Eos); Trojan prince | commentary 741–742 |
 | Trōēs | Trojans / Trojan | Collective name for the Trojan forces | commentary 743–747, commentary 754–755, commentary 756, commentary 757, summary |
@@ -791,14 +790,14 @@ Latin verses 758–771.
 |---|---|---|---|
 | Achīvī | Achaeans | Collective name for the Greek forces | commentary 767 |
 | — | Asia Minor | Region including Phrygia | commentary 762–766 |
-| Danaī | Danaans | Collective name for the Greek forces | v. 766, commentary 758–759, commentary 762–766, commentary 768–769, summary |
+| Danaī | Danaans | Collective name for the Greek forces | v. 766, commentary 758–759, commentary 762–766, commentary 768–769 |
 | Grāī | Greeks | Collective name for the Greek forces | v. 763, commentary 758–759, commentary 760–761, commentary 762–766, commentary 767, commentary 768–769, commentary 770–771, summary |
 | Hector | Hector | Commander in chief of the Trojan army; son of Priam | v. 760, commentary 758–759, commentary 760–761, commentary 762–766, commentary 768–769, summary |
 | Homērus | Homer | Great poet of the original Iliad | commentary 758–759, commentary 760–761, commentary 762–766, commentary 767, commentary 768–769, commentary 770–771 |
 | Mārs | Mars | Roman god of war | commentary 760–761 |
 | Mārtius | warlike | Epithet expressing Hector's warlike character | commentary 760–761, summary |
-| Pelasgī | Pelasgians | Metonym or collective designation for the Greek forces | v. 758, v. 769, commentary 758–759, commentary 768–769, summary |
-| Phryges | Phrygians | Metonym or collective designation for the Trojan forces | v. 762, commentary 762–766, summary |
+| Pelasgī | Pelasgians | Metonym or collective designation for the Greek forces | v. 758, v. 769, commentary 758–759, commentary 768–769 |
+| Phryges | Phrygians | Metonym or collective designation for the Trojan forces | v. 762, commentary 762–766 |
 | Trōēs | Trojans / Trojan | Collective name for the Trojan forces | v. 758, v. 767, v. 770, commentary 758–759, commentary 760–761, commentary 762–766, commentary 767, commentary 768–769, commentary 770–771, summary |
 | Troia | Troy | Fortified city where the war takes place | commentary 770–771 |
 | — | Zeus | Supreme god; king of the gods | commentary 758–759 |
@@ -816,7 +815,7 @@ Latin verses 772–778.
 | Ascalaphus | Ascalaphus | Son of Mars; leader of the forces from Orchomenus | v. 778, commentary 778, summary |
 | Āsius | Asius | Son of Hyrtacus; allied commander on the Trojan side | v. 774, commentary 774, summary |
 | Calchās | Calchas | Seer of the Greek forces | commentary 772–773 |
-| Crētaeus | Cretan | Epithet indicating Cretan origin | commentary 776–777, commentary 778, summary |
+| Crētaeus | Cretan | Epithet indicating Cretan origin | commentary 776–777, commentary 778 |
 | Crēta | Crete / Cretan | Island whose forces are led by Idomeneus | commentary 774, commentary 776–777 |
 | Danaī | Danaans | Collective name for the Greek forces | v. 772, commentary 772–773, summary |
 | Dēiphobus | Deiphobus | Trojan prince; son of Priam; brother of Hector | v. 778, commentary 778, summary |
@@ -827,7 +826,7 @@ Latin verses 772–778.
 | Īdomeneus | Idomeneus | Leader of the Cretans (Rhytieus) | v. 774, commentary 774, commentary 776–777, commentary 778, summary |
 | Mārs | Mars | God of war; father of Ascalaphus | commentary 778 |
 | Neptūnus | Neptune / Poseidon | God of the sea | v. 772, commentary 772–773, commentary 776–777, summary |
-| Rhytieus | Rhytieus | Designation of Idomeneus as a native of the Cretan city Rhytion | v. 777, commentary 776–777, summary |
+| Rhytieus | Rhytieus | Designation of Idomeneus as a native of the Cretan city Rhytion | v. 777, commentary 776–777 |
 | — | Rhytion | Cretan city; source of the name Rhytieus | commentary 776–777 |
 | Teucer | Teucer | Master archer of the Greek forces | commentary 775 |
 | Trōēs | Trojans / Trojan | Collective name for the Trojan forces | commentary 772–773 |
@@ -841,8 +840,8 @@ Latin verses 779–789.
 |---|---|---|---|
 | Acamās | Acamas | Trojan warrior; son of Antenor; distinct from the Thracian Acamas in Book 6 | v. 788, commentary 788, commentary 789, summary |
 | Aiāx | Ajax | Son of Telamon, king of Salamis; the greater Ajax | v. 780, v. 787, commentary 780–781, commentary 782, commentary 783–785, commentary 787, commentary 788, summary |
-| Antēnor | Antenor | Father of Archelochus and Acamas; Trojan elder | commentary 787, commentary 788, summary |
-| Antēnoridēs | Antenorides | Patronymic of Archelochus, son of Antenor | v. 787, commentary 787, summary |
+| Antēnor | Antenor | Father of Archelochus and Acamas; Trojan elder | commentary 787, commentary 788 |
+| Antēnoridēs | Antenorides | Patronymic of Archelochus, son of Antenor | v. 787, commentary 787 |
 | Archelochus | Archelochus | Trojan warrior; son of Antenor | v. 787, commentary 787, commentary 788, summary |
 | Boeōtia | Boeotia | Region in central Greece | commentary 788, commentary 789 |
 | Boeōtus | Boeotian | Designation indicating Promachus' origin | v. 788, summary |
@@ -875,12 +874,12 @@ Latin verses 790–804.
 | Apollō / Phoebus | Apollo / Phoebus Apollo | God of archery and prophecy | commentary 790–791 |
 | — | Asia Minor | Region including Phrygia | commentary 803–804 |
 | Danaī | Danaans | Collective name for the Greek forces | v. 794, v. 802, commentary 794, commentary 799–802, summary |
-| Grāī | Greeks | Collective name for the Greek forces | commentary 790–791, commentary 792–793, commentary 794, commentary 795, commentary 796–798, commentary 799–802, commentary 803–804, summary |
+| Grāī | Greeks | Collective name for the Greek forces | commentary 790–791, commentary 792–793, commentary 794, commentary 795, commentary 796–798, commentary 799–802, commentary 803–804 |
 | Hector | Hector | Commander in chief of the Trojan army; son of Priam | v. 794, v. 797, commentary 790–791, commentary 792–793, commentary 794, commentary 795, commentary 796–798, commentary 799–802, commentary 803–804, summary |
 | Homērus | Homer | Great poet of the original Iliad | commentary 790–791, commentary 792–793, commentary 794, commentary 795, commentary 796–798, commentary 799–802, commentary 803–804 |
 | Mārs | Mars | Roman god of war (Mavors) | commentary 796–798 |
 | Māvors | Mavors | Another name for Mars, god of war | commentary 796–798 |
-| Māvortius | Mavortian | Epithet expressing Hector's warlike character | v. 797, commentary 796–798, summary |
+| Māvortius | Mavortian | Epithet expressing Hector's warlike character | v. 797, commentary 796–798 |
 | Pelopēus | the youth of Pelops | Designation of the Greeks in Plessis' conjectural verse for the gap after v. 790 | commentary 792–793 |
 | Pelops | Pelops | Ancestor behind the designation "youths of Pelops" | commentary 792–793 |
 | Phryges | Phrygians | Metonym or collective designation for the Trojan forces | v. 803, commentary 803–804, summary |
@@ -902,7 +901,7 @@ Latin verses 805–835.
 | Apollō | Apollo | God of prophecy and light; patron deity of Troy (Trojan Apollo) | v. 830, commentary 815–830, commentary 831–833, commentary 834, summary |
 | — | Automedon | Charioteer of Achilles | commentary 812–814 |
 | Danaī | Danaans | Collective name for the Greek forces | v. 808, commentary 807–810, summary |
-| Dardanidēs | Dardanides | Designation of Hector as a descendant of Dardanus | v. 826, commentary 815–830, summary |
+| Dardanidēs | Dardanides | Designation of Hector as a descendant of Dardanus | v. 826, commentary 815–830 |
 | Dardanus | Dardanus | Ancestor of the Trojan royal family | commentary 815–830 |
 | — | Euphorbus | Trojan warrior; son of Panthous | commentary 831–833, commentary 834 |
 | Grāī | Greeks | Collective name for the Greek forces | commentary 805, commentary 806, commentary 807–810, commentary 812–814, commentary 815–830, commentary 834, commentary 835 |
@@ -912,7 +911,7 @@ Latin verses 805–835.
 | Iuppiter | Jupiter | Supreme god; father of Sarpedon | commentary 811 |
 | — | Lycians | Trojan allied forces led by Sarpedon | commentary 811, commentary 812–814 |
 | Mārs | Mars | Roman god of war | v. 822, commentary 815–830, summary |
-| Māvors | Mavors | Another name for Mars, god of war | v. 821, commentary 815–830, summary |
+| Māvors | Mavors | Another name for Mars, god of war | v. 821, commentary 815–830 |
 | Patroclus | Patroclus | Close friend of Achilles; son of Menoetius | v. 806, v. 827, commentary 805, commentary 806, commentary 807–810, commentary 811, commentary 812–814, commentary 815–830, commentary 831–833, commentary 834, commentary 835, summary |
 | Pēleus | Peleus | Father of Achilles | commentary 812–814, commentary 835 |
 | Sarpēdōn | Sarpedon | Son of Jupiter; leader of the Lycians | v. 811, commentary 811, commentary 812–814, summary |
@@ -935,8 +934,8 @@ Latin verses 836–838.
 | Homērus | Homer | Great poet of the original Iliad | commentary 836–838 |
 | Patroclus | Patroclus | Close friend of Achilles; fallen hero | commentary 836–838, summary |
 | Priamus | Priam | Aged king of Troy; father of Hector | commentary 836–838 |
-| Priamēius | the youth of Priam | Epithet describing young Trojans | v. 837, commentary 836–838, summary |
-| Telamōn | Telamon | Father of the greater Ajax | commentary 836–838, summary |
+| Priamēius | the youth of Priam | Epithet describing young Trojans | v. 837, commentary 836–838 |
+| Telamōn | Telamon | Father of the greater Ajax | commentary 836–838 |
 | Telamōnius | Telamonian | Epithet referring to the greater Ajax, son of Telamon | v. 836, summary |
 | Trōēs | Trojans / Trojan | Collective name for the Trojan forces | commentary 836–838, summary |
 
@@ -947,7 +946,7 @@ Latin verses 839–891.
 | Latin | English | Category / Description | Verse / Location |
 |---|---|---|---|
 | Achillēs | Achilles | Foremost warrior of the Greek forces; son of Peleus and Thetis | v. 860, commentary 839–840, commentary 841–844, commentary 845–846, commentary 847–855, commentary 856, commentary 857–858, commentary 859–861, commentary 862–863, commentary 864–875, commentary 876–877, commentary 878–879, summary |
-| Aeacidēs | Aeacides | Designation of Achilles as grandson of Aeacus | v. 844, commentary 841–844, summary |
+| Aeacidēs | Aeacides | Designation of Achilles as grandson of Aeacus | v. 844, commentary 841–844 |
 | Aeacus | Aeacus | Grandfather of Achilles | commentary 841–844 |
 | Aetna | Aetna | Volcano in Sicily; site of Vulcan's forge in Roman poetry | commentary 857–858 |
 | Aetnaeus | Aetnaean | Epithet describing the fire of the forge | v. 857, commentary 857–858, summary |
@@ -967,18 +966,18 @@ Latin verses 839–891.
 | — | Hephaestus | God of smithcraft (Vulcan / Mulciber) | commentary 856 |
 | Hesperus | Hesperus | Evening star (Venus) | v. 868, commentary 864–875, summary |
 | Homērus | Homer | Great poet of the original Iliad | commentary 839–840, commentary 841–844, commentary 845–846, commentary 847–855, commentary 856, commentary 857–858, commentary 859–861, commentary 862–863, commentary 864–875, commentary 876–877, commentary 878–879, commentary 880–884, commentary 885, commentary 886, commentary 887, commentary 888–891 |
-| Ignipotēns | Ignipotens | Epithet of Vulcan, god of smithcraft | v. 862, commentary 862–863, summary |
+| Ignipotēns | Ignipotens | Epithet of Vulcan, god of smithcraft | v. 862, commentary 862–863 |
 | Lachesis | Lachesis | One of the three Fates; seated around Mars on the shield | v. 891, commentary 888–891, summary |
 | Lūcifer | Lucifer | Morning star (Venus) | v. 868, commentary 864–875, summary |
 | Lūna | Luna | Moon goddess; the moon | v. 870, commentary 864–875, summary |
 | Mārs | Mars | God of war (Ares) | v. 889, commentary 888–891, summary |
 | Menelāus | Menelaus | Warrior who carries Patroclus' body in Homer | commentary 839–840 |
 | Mērionēs | Meriones | Warrior who carries Patroclus' body in Homer | commentary 839–840 |
-| Mulciber | Mulciber | Another name for Vulcan, god of smithcraft | v. 858, commentary 857–858, commentary 859–861, summary |
+| Mulciber | Mulciber | Another name for Vulcan, god of smithcraft | v. 858, commentary 857–858, commentary 859–861 |
 | Mūsae | Muses | Goddesses of poetry and the arts | commentary 880–884 |
 | Nērēides | Nereids | Daughters of Nereus and Doris; sea nymphs | v. 874, commentary 864–875, summary |
 | Nēreus | Nereus | Old sea god; husband of Doris; father of the Nereids | v. 864, v. 871, commentary 864–875, summary |
-| Nestor | Nestor | Father of Antilochus; elder of the Greek forces | commentary 839–840, summary |
+| Nestor | Nestor | Father of Antilochus; elder of the Greek forces | commentary 839–840 |
 | Nestoridēs | Nestorides | Patronymic of Antilochus, son of Nestor | v. 840, commentary 839–840, summary |
 | Nymphae | Nymphs | Female spirit of the waters; here represents water itself | v. 863, commentary 862–863, commentary 864–875, summary |
 | Ōceanus | Oceanus | God of the great river or ocean encircling the world | v. 864, v. 872, commentary 864–875, summary |
@@ -987,7 +986,7 @@ Latin verses 839–891.
 | Pallas | Pallas Athena | Goddess of wisdom and war | commentary 888–891 |
 | Patroclus | Patroclus | Close friend of Achilles; fallen hero | commentary 839–840, commentary 841–844, commentary 845–846, commentary 847–855, commentary 859–861, summary |
 | Pēleus | Peleus | Father of Achilles; son of Aeacus | commentary 841–844 |
-| Pēlīdēs | Pelides | Patronymic of Achilles | v. 841, commentary 841–844, summary |
+| Pēlīdēs | Pelides | Patronymic of Achilles | v. 841, commentary 841–844 |
 | Prōteus | Proteus | Shape-shifting old god of the sea | v. 872, commentary 864–875, summary |
 | — | Sicily | Island containing Mount Etna | commentary 857–858 |
 | Thetis | Thetis | Sea goddess; daughter of Nereus; mother of Achilles | v. 855, v. 860, commentary 841–844, commentary 847–855, commentary 856, commentary 857–858, commentary 859–861, commentary 862–863, commentary 864–875, summary |
@@ -1003,7 +1002,7 @@ Latin verses 892–910.
 | Latin | English | Category / Description | Verse / Location |
 |---|---|---|---|
 | Achillēs | Achilles | Son of Thetis; Greek warrior returning to battle | commentary 892–893, commentary 894, commentary 895–898, commentary 899–902, commentary 903–905, commentary 906–907, commentary 908–910, summary |
-| Aeacidēs | Aeacides | Designation of Achilles as grandson of Aeacus | v. 897, v. 903, commentary 895–898, commentary 903–905, summary |
+| Aeacidēs | Aeacides | Designation of Achilles as grandson of Aeacus | v. 897, v. 903, commentary 895–898, commentary 903–905 |
 | Aeacus | Aeacus | Grandfather of Achilles; source of the name Aeacides | commentary 895–898, commentary 903–905 |
 | Aenēās | Aeneas | Commander of the Dardanians; son of Venus (Cytherean hero) | commentary 895–898, commentary 899–902, commentary 903–905, summary |
 | Agamemnōn | Agamemnon | King of Mycenae; commander in chief of the Greek army | commentary 892–893 |
@@ -1012,8 +1011,8 @@ Latin verses 892–910.
 | Augustus | Augustan | Epithet describing the dynasty descended from Aeneas | v. 901, commentary 899–902, summary |
 | Augustus | Augustus | First emperor of Rome; descendant of Aeneas, ancestor of the Julian family | commentary 899–902 |
 | Cythēra | Cythera | Island associated with the worship of Venus | commentary 895–898 |
-| Cytherēius | Cytherean | Designation of Aeneas as son of Venus | v. 895, commentary 895–898, summary |
-| Dardanius | Dardanian | Epithet describing young Trojans | v. 905, commentary 903–905, commentary 906–907, summary |
+| Cytherēius | Cytherean | Designation of Aeneas as son of Venus | v. 895, commentary 895–898 |
+| Dardanius | Dardanian | Epithet describing young Trojans | v. 905, commentary 903–905, commentary 906–907 |
 | Dardanus | Dardanus | Ancestor of the Trojan royal family | commentary 899–902 |
 | Hector | Hector | Commander in chief of the Trojan army; son of Priam | v. 905, commentary 892–893, commentary 903–905, commentary 906–907, commentary 908–910, summary |
 | — | Hera | Supreme goddess; wife of Zeus (Juno) | commentary 894, commentary 906–907 |
@@ -1032,10 +1031,9 @@ Latin verses 892–910.
 | — | Plessis | Nineteenth-century French editor of the Ilias Latina | commentary 899–902 |
 | — | Poseidon | Greek god of the sea (Neptune) | commentary 899–902 |
 | Priamus | Priam | Aged king of Troy | commentary 895–898, commentary 899–902 |
-| — | Romans | People to whom the narrator belongs | summary |
 | — | Rome | Here the country and dynasty of Aeneas' descendants | commentary 899–902, commentary 903–905 |
-| Teucrī | Teucrians | Collective name for the Trojan forces | v. 903, commentary 903–905, summary |
-| Thetidēius | the hero, son of Thetis | Designation of Achilles as son of Thetis | v. 892, commentary 892–893, summary |
+| Teucrī | Teucrians | Collective name for the Trojan forces | v. 903, commentary 903–905 |
+| Thetidēius | the hero, son of Thetis | Designation of Achilles as son of Thetis | v. 892, commentary 892–893 |
 | Thetis | Thetis | Sea goddess; mother of Achilles | commentary 892–893 |
 | Troia | Troy | Fortified city where the war takes place; in Roman tradition, Aeneas founds a new homeland in Italy | v. 900, commentary 899–902, commentary 903–905, commentary 906–907, summary |
 | Venus | Venus | Goddess of love and beauty; mother of Aeneas | commentary 895–898, summary |
@@ -1051,7 +1049,7 @@ Latin verses 911–930.
 | Latin | English | Category / Description | Verse / Location |
 |---|---|---|---|
 | Achillēs | Achilles | Foremost warrior of the Greek forces | commentary 911–914, commentary 915–919, commentary 920, commentary 921, commentary 922–923, commentary 924–927, commentary 928–929, commentary 930, summary |
-| Aeacidēs | Aeacides | Designation of Achilles as grandson of Aeacus | v. 914, v. 924, commentary 911–914, commentary 922–923, commentary 924–927, summary |
+| Aeacidēs | Aeacides | Designation of Achilles as grandson of Aeacus | v. 914, v. 924, commentary 911–914, commentary 922–923, commentary 924–927 |
 | Aeacus | Aeacus | Grandfather of Achilles | commentary 911–914, commentary 924–927 |
 | Aenēās | Aeneas | Son of Venus; Trojan warrior | commentary 911–914 |
 | Apollō | Apollo | God of prophecy and light; patron deity of Troy (the Phrygian people) | v. 911, commentary 911–914, commentary 915–919, commentary 922–923, summary |
@@ -1088,12 +1086,11 @@ Latin verses 931–943.
 | Dēiphobus | Deiphobus | Trojan prince; brother of Hector (the form assumed by Pallas in disguise) | commentary 933–936 |
 | Hector | Hector | Warrior defending Troy; son of Priam and Hecuba | v. 932, commentary 931–932, commentary 933–936, commentary 937–938, commentary 939–943, summary |
 | Homērus | Homer | Great poet of the original Iliad | commentary 931–932, commentary 933–936, commentary 937–938, commentary 939–943 |
-| Minerva | Minerva | Goddess of wisdom and war (Pallas) | commentary 933–936, summary |
-| Nērēius | Nereian | Epithet describing Achilles through his mother Thetis, daughter of Nereus | v. 938, commentary 937–938, summary |
-| Nērēides | Nereid | Sea nymphs, daughters of Nereus; Thetis is one of them | summary |
-| Nēreus | Nereus | Old sea god; father of Thetis | commentary 937–938, summary |
+| Minerva | Minerva | Goddess of wisdom and war (Pallas) | commentary 933–936 |
+| Nērēius | Nereian | Epithet describing Achilles through his mother Thetis, daughter of Nereus | v. 938, commentary 937–938 |
+| Nēreus | Nereus | Old sea god; father of Thetis | commentary 937–938 |
 | Priamus | Priam | King of Troy; father of Hector | commentary 931–932, commentary 933–936 |
-| Thetis | Thetis | Sea goddess; daughter of Nereus; mother of Achilles | commentary 937–938, summary |
+| Thetis | Thetis | Sea goddess; daughter of Nereus; mother of Achilles | commentary 937–938 |
 | Trītōnia Pallas | Tritonia Pallas | Designation combining epithets of the goddess Minerva | v. 936, commentary 933–936, summary |
 | Troiānus / Trōicus / Trōius / Trōs | Trojan | Epithet applied to Hector, expressing Troy's safety | v. 931, commentary 931–932 |
 | Troia | Troy | Fortified city where the war takes place | commentary 931–932, commentary 933–936, commentary 937–938, commentary 939–943, summary |
@@ -1106,8 +1103,8 @@ Latin verses 944–1003.
 | Latin | English | Category / Description | Verse / Location |
 |---|---|---|---|
 | Achillēs | Achilles | Foremost warrior of the Greek forces (strongest warrior) | v. 957, v. 988, v. 995, v. 997, commentary 944–946, commentary 947–950, commentary 951–958, commentary 959, commentary 960–967, commentary 968–976, commentary 977–979, commentary 980–987, commentary 988–995, commentary 996–997, commentary 998–1001, summary |
-| Aeacidēs | Aeacides | Designation of Achilles as grandson of Aeacus | v. 967, commentary 960–967, summary |
-| Aeacus | Aeacus | Grandfather of Achilles | commentary 960–967, summary |
+| Aeacidēs | Aeacides | Designation of Achilles as grandson of Aeacus | v. 967, commentary 960–967 |
+| Aeacus | Aeacus | Grandfather of Achilles | commentary 960–967 |
 | — | Athena | Goddess of wisdom and war (Minerva / Pallas) | commentary 947–950, commentary 959, commentary 968–976 |
 | Danaī | Danaans | Collective name for the Greek forces | v. 950, v. 960, v. 978, v. 1001, v. 1002, commentary 947–950, commentary 960–967, commentary 977–979, commentary 998–1001, commentary 1002–1003, summary |
 | Dēiphobus | Deiphobus | Trojan prince; brother of Hector (the form assumed by Pallas in disguise) | v. 949, commentary 947–950, commentary 968–976, summary |
@@ -1119,22 +1116,22 @@ Latin verses 944–1003.
 | — | Ilios | Another name for Troy used in Homeric verses | commentary 1002–1003 |
 | Minerva | Minerva | Goddess of wisdom and war (Pallas) | commentary 947–950, summary |
 | — | Neoptolemus | Another name for Pyrrhus; son of Achilles | commentary 980–987 |
-| Nērēius | Nereian | Epithet describing Achilles through his mother Thetis, daughter of Nereus | v. 975, commentary 968–976, summary |
+| Nērēius | Nereian | Epithet describing Achilles through his mother Thetis, daughter of Nereus | v. 975, commentary 968–976 |
 | Nērēides | Nereids | Sea nymphs, daughters of Nereus; Achilles' mother Thetis is one of them | commentary 968–976 |
 | — | Orion’s Dog | Star to which Homer compares the brilliance of Achilles' armor; an omen of suffering | commentary 944–946 |
-| Pallas | Pallas | Another name for the goddess Minerva (Athena) | v. 950, commentary 947–950, summary |
+| Pallas | Pallas | Another name for the goddess Minerva (Athena) | v. 950, commentary 947–950 |
 | Patroclus | Patroclus | Beloved companion in arms of Achilles; hero killed by Hector | v. 994, commentary 988–995, commentary 996–997, commentary 998–1001, summary |
 | Pēleus | Peleus | Father of Achilles; son of Aeacus | v. 986, commentary 980–987, summary |
-| — | Plessis | Nineteenth-century French editor of the Ilias Latina | commentary 980–987, summary |
+| — | Plessis | Nineteenth-century French editor of the Ilias Latina | commentary 980–987 |
 | Priamus | Priam | King of Troy; father of Hector | v. 982, v. 983, v. 987, commentary 944–946, commentary 960–967, commentary 980–987, commentary 988–995, summary |
-| Priamēius | the hero, Priam’s son | Epithet describing Hector as son of Priam | v. 960, commentary 960–967, summary |
-| Prīamidēs | Priamides | Patronymic of Hector | v. 988, commentary 988–995, summary |
+| Priamēius | the hero, Priam’s son | Epithet describing Hector as son of Priam | v. 960, commentary 960–967 |
+| Prīamidēs | Priamides | Patronymic of Hector | v. 988, commentary 988–995 |
 | Pyrrhus | Pyrrhus | Son of Achilles; also called Neoptolemus | v. 987, commentary 980–987, summary |
-| Thetis | Thetis | Sea goddess; daughter of Nereus; mother of Achilles | commentary 968–976, summary |
-| Trītōnia | Tritonia | Epithet of the goddess Minerva (Athena) | v. 947, commentary 947–950, summary |
+| Thetis | Thetis | Sea goddess; daughter of Nereus; mother of Achilles | commentary 968–976 |
+| Trītōnia | Tritonia | Epithet of the goddess Minerva (Athena) | v. 947, commentary 947–950 |
 | Trōēs | Trojans / Trojan | Collective name for the Trojan forces | v. 963, v. 978, v. 1002, commentary 960–967, commentary 977–979, commentary 980–987, commentary 1002–1003, summary |
 | Troia | Troy | Fortified city where the war takes place | commentary 944–946, commentary 947–950, commentary 951–958, commentary 959, commentary 960–967, commentary 980–987, commentary 996–997, commentary 998–1001, commentary 1002–1003, summary |
-| — | Vollmer | Early twentieth-century German editor of the Ilias Latina | commentary 980–987, summary |
+| — | Vollmer | Early twentieth-century German editor of the Ilias Latina | commentary 980–987 |
 | Vulcānus | Vulcan | Roman god of smithcraft (Hephaestus) | v. 961, commentary 960–967, summary |
 
 ## Book 23
@@ -1144,8 +1141,8 @@ Latin verses 1004–1014.
 | Latin | English | Category / Description | Verse / Location |
 |---|---|---|---|
 | Achillēs | Achilles | Foremost warrior of the Greek forces (strongest warrior) | v. 1014, commentary 1004–1005, commentary 1006, commentary 1007, commentary 1008–1009, commentary 1010, commentary 1013, commentary 1014, summary |
-| Aeacidēs | Aeacides | Designation of Achilles as grandson of Aeacus | v. 1005, commentary 1004–1005, summary |
-| Aeacus | Aeacus | Grandfather of Achilles | commentary 1004–1005, summary |
+| Aeacidēs | Aeacides | Designation of Achilles as grandson of Aeacus | v. 1005, commentary 1004–1005 |
+| Aeacus | Aeacus | Grandfather of Achilles | commentary 1004–1005 |
 | Agamemnōn | Agamemnon | King of Mycenae; commander in chief of the Greek army | commentary 1004–1005, commentary 1013 |
 | Aiāx | Ajax | Son of Telamon, king of Salamis; the greater Ajax | v. 1009, commentary 1008–1009, commentary 1010, summary |
 | Crēta | Crete (Cretan) | Island homeland of Meriones | commentary 1008–1009, commentary 1013 |
@@ -1156,8 +1153,8 @@ Latin verses 1004–1014.
 | Hector | Hector | Warrior defending Troy; son of Priam and Hecuba | v. 1006, commentary 1004–1005, commentary 1006, commentary 1007, summary |
 | Homērus | Homer | Great poet of the original Iliad | commentary 1006, commentary 1007, commentary 1008–1009, commentary 1010, commentary 1011, commentary 1012, commentary 1013, commentary 1014 |
 | Īdomeneus | Idomeneus | Leader of the Cretans; king of Crete | commentary 1013 |
-| Lāertēs | Laertes | Father of Odysseus | commentary 1010, summary |
-| Lāertius | Laertes’ son | Designation of Ulysses; Plessis treats it as "son of Laertes", Vollmer as an adjective derived from Laertes | v. 1010, commentary 1010, summary |
+| Lāertēs | Laertes | Father of Odysseus | commentary 1010 |
+| Lāertius | Laertes’ son | Designation of Ulysses; Plessis treats it as "son of Laertes", Vollmer as an adjective derived from Laertes | v. 1010, commentary 1010 |
 | — | Lapiths | Warlike tribe of Thessaly | commentary 1012 |
 | Mērionēs | Meriones | Cretan warrior; hero of the archery contest and chariot race | v. 1009, v. 1013, commentary 1008–1009, commentary 1013, summary |
 | — | Panopeus | Father of Epeus | commentary 1011 |
@@ -1169,8 +1166,8 @@ Latin verses 1004–1014.
 | Thessalicus | Thessaly | Region in northern Greece | commentary 1012 |
 | Trōēs | Trojan | Collective name for the Trojan forces | commentary 1006 |
 | Troia | Troy | Fortified city where the war takes place | commentary 1006 |
-| Tȳdeus | Tydeus | Father of Diomedes | commentary 1008–1009, summary |
-| Tȳdīdēs | Tydides | Son of Tydeus; patronymic of Diomedes | v. 1008, commentary 1008–1009, summary |
+| Tȳdeus | Tydeus | Father of Diomedes | commentary 1008–1009 |
+| Tȳdīdēs | Tydides | Son of Tydeus; patronymic of Diomedes | v. 1008, commentary 1008–1009 |
 | Ulixēs | Ulysses | King of Ithaca | commentary 1008–1009, commentary 1010, summary |
 | — | Vollmer | Early twentieth-century German editor of the Ilias Latina | commentary 1008–1009 |
 
@@ -1181,7 +1178,7 @@ Latin verses 1015–1070.
 | Latin | English | Category / Description | Verse / Location |
 |---|---|---|---|
 | Achillēs | Achilles | Foremost warrior of the Greek forces (strongest warrior) | v. 1028, v. 1043, commentary 1015–1016, commentary 1018–1021, commentary 1022–1024, commentary 1025–1026, commentary 1027, commentary 1028–1042, commentary 1043–1045, commentary 1046, commentary 1047, commentary 1048–1050, summary |
-| Aeacidēs | Aeacides | Designation of Achilles as grandson of Aeacus | v. 1026, commentary 1025–1026, summary |
+| Aeacidēs | Aeacides | Designation of Achilles as grandson of Aeacus | v. 1026, commentary 1025–1026 |
 | Aeacus | Aeacus | Grandfather of Achilles | commentary 1025–1026 |
 | Andromachē | Andromache | Wife of Hector; mother of Astyanax | v. 1018, v. 1058, commentary 1018–1021, commentary 1051–1070, summary |
 | — | Aphrodite | Goddess of love and beauty (Venus) | commentary 1018–1021 |
@@ -1190,7 +1187,7 @@ Latin verses 1015–1070.
 | Astyanax | Astyanax | Young son of Hector and Andromache | v. 1059, commentary 1051–1070, summary |
 | — | Athena | Goddess of wisdom and war (Minerva / Pallas) | commentary 1051–1070 |
 | Calliopē | Calliope | Muse especially associated with epic poetry | v. 1064, commentary 1051–1070, summary |
-| Danaī | Danaans | Collective name for the Greek forces | v. 1025, commentary 1025–1026, summary |
+| Danaī | Danaans | Collective name for the Greek forces | v. 1025, commentary 1025–1026 |
 | Dardanius | Dardanian | Epithet describing Trojan youths and kingdoms | v. 1029, v. 1040, commentary 1028–1042, summary |
 | Grāius | Greek | Epithet describing Greek people or warriors | v. 1028, summary |
 | Grāī | Greeks | Collective name for the Greek forces | v. 1048, commentary 1015–1016, commentary 1022–1024, commentary 1025–1026, commentary 1048–1050, summary |

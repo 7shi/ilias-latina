@@ -16,9 +16,11 @@ editorial policy and source data are described in
 | Model | Contribution |
 |---|---|
 | GPT-6 Astra | Created the English translation and commentary used as the source. |
-| Claude Opus 5.5 | Structured the English translation. |
+| Claude Opus 5.5 | Structured the English translation, and applied the later review of the Japanese. |
 | Gemini 3.8 Flash | Translated the English translation and commentary into Japanese. |
 | GPT-6.1 Sol | Proofread the Japanese version, organized the proper-name tables and maintained the review records and directory guides. |
+| Gemini 4 Neon | Orchestrated the later review of the Japanese, instructing Gemini 4 Hydrogen, checking its results and compiling the report. |
+| Gemini 4 Hydrogen | Reviewed the Japanese in all 24 books under the instructions of Gemini 4 Neon. |
 
 GPT-6.1 Sol checked the Japanese translation, commentary and summaries
 in all 24 books against the English version, edition notes and
@@ -39,6 +41,19 @@ and descriptions. It removed the contents lists from both tables and
 moved the verse ranges from the Japanese headings into the text below
 them. It also archived completed work in `DONE.md` and `PROOFREADING.md`,
 kept pending work in `PLAN.md`, and wrote the directory guides.
+
+A later review looked for wording that is correct but hard to follow in
+the translation, commentary and summaries, and in the
+[Japanese readings](../../reading/ja/README.md), of all 24 books. Gemini
+4 Neon, as orchestrator, instructed Gemini 4 Hydrogen, checked its
+results and compiled a report of 354 findings. Claude Opus 5.5 checked
+each finding against the Latin and the files and applied it, in the
+English as well where the English shared the fault. The findings were
+mostly pronouns and reflexives of unclear reference, constructions
+carried over too literally from the English, quotations differing from
+the translation and, in the readings, later words revealed early. The
+summaries also lost their lists of other names, epithets and glosses;
+see the [English guide](../en/README.md#production-and-review).
 
 ## Files
 

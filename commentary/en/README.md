@@ -17,7 +17,7 @@ The corresponding Japanese files are described in
 | Model | Contribution |
 |---|---|
 | GPT-6 Astra | Created the English translation and commentary. |
-| Claude Opus 5.5 | Structured the English translation. |
+| Claude Opus 5.5 | Structured the English translation, and applied the later review of the Japanese, here as well where the English shared the fault. |
 | Gemini 3.8 Flash | Translated the English translation and commentary into Japanese. |
 | GPT-6.1 Sol | Performed subsequent proofreading, organized the proper-name tables and maintained the review records and directory guides. |
 
@@ -36,6 +36,20 @@ the contents lists from both tables and placed verse ranges below the
 book headings. It organized completed work in `DONE.md` and
 `PROOFREADING.md`, kept pending work in `PLAN.md`, and wrote the
 directory guides.
+
+The summaries of the books (`NN/README.md`) were generated as context
+for translating the next book, and the prompt asked for the persons
+with the names and epithets used for them
+([scripts/generate.py](../scripts/generate.py)). As a summary for
+reading, the lists of other names and titles that this produced were
+redundant, and at the user's instruction they were included in a later
+review of the Japanese for clarity, by Gemini 4 Neon and Gemini 4
+Hydrogen (see [ja/README.md](../ja/README.md#production-and-review)),
+and removed from the summaries in both languages by Claude Opus 5.5. The proper-name tables no longer give the summary as a
+location of the names that only those lists had mentioned; the rows
+found only there were dropped, also from
+[../PROPER_NOUN.tsv](../PROPER_NOUN.tsv). The summary was added to the
+rows of the names that it does mention where it had been left out.
 
 ## Files
 
