@@ -323,6 +323,18 @@ table.verses td.col-verse a strong { color: var(--link-soft); }
 table.verses td.col-verse a:hover, table.verses tr:target td.col-verse a { color: var(--accent); }
 table.verses td.col-verse a:hover strong, table.verses tr:target td.col-verse a strong { color: inherit; }
 
+/* The note on the landing pages that the translations are machine-generated. */
+.notice {
+    margin: 0 0 2rem;
+    padding: 0.75rem 1rem;
+    border-left: 3px solid var(--accent);
+    background: var(--paper-raised);
+    font-family: var(--font-ui);
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+}
+html[lang="ja"] .notice { font-family: var(--font-ui), "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; }
+
 /* Added in the transcription, not printed in the book. */
 .transcriber-note {
     margin: 0 0 1rem;
